@@ -26222,6 +26222,30 @@
     "tipo": "News"
    },
    "data": "2026-11-28"
+  },
+  "/blog/news-2026-11-28-datasette-charts-0-3a0-adds-chart-annotations-and-ui-tweaks.html": {
+   "post": {
+    "slug": "news-2026-11-28-datasette-charts-0-3a0-adds-chart-annotations-and-ui-tweaks",
+    "titolo": "datasette-charts 0.3a0 adds chart annotations and UI tweaks",
+    "descr": "The new pre‑release lets users add labels, lines and shaded areas to charts and improves editing and axis labels.",
+    "data": "2026-11-28",
+    "tema": "Software",
+    "corpo": "Simon Willison released datasette-charts 0.3a0 on 25 November 2026.\n\nThe update introduces chart annotations, allowing labels, lines and shaded areas on charts.\n\nBar charts can now be displayed horizontally or vertically, and axis labels adapt to small screens.\n\nEditing and re‑executing SQL on a query page refreshes the open chart with new results.\n\nDatasette Agent can use the new annotations to highlight interesting points on generated charts.\n\n## What it means for you\n\nThese features make visual data exploration easier for Datasette users, especially those building dashboards without coding. The free, open‑source plugin continues to improve local data analysis workflows.\n\n## Sources\n\n- [datasette-charts 0.3a0](https://simonwillison.net/2026/Nov/25/datasette-charts/), Simon Willison, 25 Nov 2026\n- [Release 0.3a0 · datasette/datasette-charts · GitHub](https://github.com/datasette/datasette-charts/releases/tag/0.3a0), github.com (official), 25 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-11-28-datasette-charts-0-3a0-adds-chart-annotations-and-ui-tweaks).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-11-28"
+  },
+  "/blog/news-2026-11-28-free-open-source-python-script-fck-data-brokers-automates-opt-out-requ.html": {
+   "post": {
+    "slug": "news-2026-11-28-free-open-source-python-script-fck-data-brokers-automates-opt-out-requ",
+    "titolo": "Free open‑source Python script fck_data_brokers automates opt‑out requests to data brokers",
+    "descr": "The fck_data_brokers.py tool lets users send legal deletion letters to over 600 data brokers without paying or using AI.",
+    "data": "2026-11-28",
+    "tema": "Guides",
+    "corpo": "A new GitHub repository, gary23w/f-ck_data_brokers, offers a single Python file that automates opt‑out and deletion requests to data brokers.\n\nThe script requires Python 3.8 or newer and an email address, then generates legal letters for each of the 600+ registered brokers and can send them via the user's mailbox.\n\nUsers interact through a terminal menu or command‑line flags; the tool creates a send.html page with pre‑filled emails for Gmail, Outlook, Yahoo and iCloud.\n\nThe project is free, has no dependencies, and stores all personal details locally, avoiding any subscription or AI service.\n\nThe author notes a dramatic increase in data‑broker activity since GPT‑4, estimating that cleaning up everyone's data would require trillion‑dollar compute resources.\n\n## What it means for you\n\nFor AI users concerned about privacy, the script provides a low‑cost way to reduce personal data exposure without relying on paid services. It also demonstrates how free, community‑driven tools can complement efforts to manage data in an era of expanding AI‑driven data collection.\n\n## Sources\n\n- [gary23w/f-ck\\_data\\_brokers: fck\\_data\\_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.](https://github.com/gary23w/f-ck_data_brokers), GitHub trending, 26 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-11-28-free-open-source-python-script-fck-data-brokers-automates-opt-out-requ).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-11-28"
   }
  },
  "ricostruzione": {

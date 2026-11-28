@@ -1,0 +1,35 @@
+{
+ "nome": "2026-11-28-datasette-charts-0-3a0-adds-chart-annotations-and-ui-tweaks",
+ "titolo": "datasette-charts 0.3a0 adds chart annotations and UI tweaks",
+ "descr": "The new pre‑release lets users add labels, lines and shaded areas to charts and improves editing and axis labels.",
+ "tema": "Software",
+ "paragrafi": [
+  "Simon Willison released datasette-charts 0.3a0 on 25 November 2026.",
+  "The update introduces chart annotations, allowing labels, lines and shaded areas on charts.",
+  "Bar charts can now be displayed horizontally or vertically, and axis labels adapt to small screens.",
+  "Editing and re‑executing SQL on a query page refreshes the open chart with new results.",
+  "Datasette Agent can use the new annotations to highlight interesting points on generated charts."
+ ],
+ "perche": [
+  "These features make visual data exploration easier for Datasette users, especially those building dashboards without coding. The free, open‑source plugin continues to improve local data analysis workflows."
+ ],
+ "pubblicato": "2026-11-28",
+ "titoloFonte": "datasette-charts 0.3a0",
+ "fonti": [
+  {
+   "nome": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
+   "titolo": "datasette-charts 0.3a0",
+   "ufficiale": false,
+   "data": "2026-11-25"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/datasette/datasette-charts/releases/tag/0.3a0",
+   "titolo": "Release 0.3a0 · datasette/datasette-charts · GitHub",
+   "ufficiale": true,
+   "data": "2026-11-25"
+  }
+ ],
+ "frasiTolte": 0
+}
