@@ -1,0 +1,27 @@
+{
+ "nome": "2026-11-28-open-source-100x-engineer-skill-automates-formally-verified-code-gener",
+ "titolo": "Open‑source 100x Engineer Skill automates formally verified code generation",
+ "descr": "The 100x skill, created by a former Cursor engineer, turns prompts into production‑ready code with formal verification and low rollback rates.",
+ "tema": "Software",
+ "paragrafi": [
+  "The skill claims to convert natural‑language prompts into formally verified, production‑ready code, handling over 1,000 pull requests per month with a rollback rate below 2%.",
+  "It breaks work into small blocks, asks six verification questions for each block, builds a model, and checks every reachable state for correctness.",
+  "A second AI model reviews the generated code and produces a report with screenshots, test results and any remaining issues.",
+  "The project reports 136 billion tokens processed in 30 days, involvement of one engineer, and $250 k in cache savings."
+ ],
+ "perche": [
+  "For developers, the skill promises faster, more reliable code delivery without extensive manual testing. For the free‑model community, its open‑source nature offers a tool to improve code quality without relying on paid AI services."
+ ],
+ "pubblicato": "2026-11-28",
+ "titoloFonte": "DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "titolo": "DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+   "ufficiale": false,
+   "data": "2026-11-23"
+  }
+ ],
+ "frasiTolte": 1
+}
