@@ -1,0 +1,126 @@
+# Riepilogo quotidiano delle notizie (29/11/2026, Marco: «Tutte e tre», dopo l'analisi del sistema di ziobuddalabs):
+# ogni mattina alla stessa ora un articolo «AI News Today» sul blog e uno Short con lo stampo fisso «notiziario».
+# Le notizie sono quelle già pubblicate e controllate da script/notizie.mjs; il testo lo scrive il codice (script/notiziario.mjs),
+# niente modelli. Lo Short va in release «video-breve-notiziario-<data>» e lo carica il flusso n8n dei video come gli altri.
+name: Notiziario
+
+on:
+  schedule:
+    # 7:20 UTC = 8:20 a Roma (9:20 con l'ora legale), dopo il giro delle notizie delle 6:40 UTC
+    - cron: '20 7 * * *'
+  workflow_dispatch:
+    inputs:
+      data:
+        description: 'Giorno del riepilogo (AAAA-MM-GG). Vuoto = oggi'
+        type: string
+        default: ''
+      prova:
+        description: 'Solo prova: fa lo Short ma non pubblica né articolo né video (lo Short resta come artefatto)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: video
+  cancel-in-progress: false
+
+jobs:
+  notiziario:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      HYPERFRAMES_PYTHON: python3
+      HYPERFRAMES_NO_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+      - run: npm ci
+      - name: Notizie del riepilogo, articolo e piano dello Short
+        id: testi
+        run: |
+          giorno="${{ inputs.data }}"; [ -n "$giorno" ] || giorno=$(date -u +%F)
+          extra=""; [ "${{ inputs.prova }}" = "true" ] && extra="--prova"
+          node script/notiziario.mjs --data "$giorno" $extra
+          if [ -f video/brag/info-notiziario.json ]; then echo "fatto=si" >> "$GITHUB_OUTPUT"; else echo "fatto=no" >> "$GITHUB_OUTPUT"; fi
+          echo "giorno=$giorno" >> "$GITHUB_OUTPUT"
+      # l'articolo esce subito, anche se poi lo Short non riuscisse
+      - name: Articolo sul blog (commit)
+        if: steps.testi.outputs.fatto == 'si' && !inputs.prova
+        run: |
+          git add contenuti/blog/ai-news-*.md contenuti/notiziario.json
+          if git diff --cached --quiet; then echo "Niente da salvare"; exit 0; fi
+          git config user.name "freellmarena-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Notiziario del ${{ steps.testi.outputs.giorno }}"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && break
+            [ "$i" = 5 ] && exit 1
+            sleep $((i * 10))
+          done
+      - uses: actions/setup-python@v5
+        if: steps.testi.outputs.fatto == 'si'
+        with:
+          python-version: '3.12'
+      - name: Strumenti (ffmpeg, caratteri, voce Kokoro)
+        if: steps.testi.outputs.fatto == 'si'
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-urw-base35 fonts-noto-core
+          pip install kokoro-onnx soundfile playwright numpy imageio-ffmpeg
+          python -m playwright install --with-deps chromium
+          echo "HYPERFRAMES_PYTHON=$(which python)" >> "$GITHUB_ENV"
+      - uses: actions/cache@v4
+        if: steps.testi.outputs.fatto == 'si'
+        with:
+          path: |
+            ~/.cache/hyperframes
+            ~/.npm/_npx
+          key: hyperframes-0.8.192-kokoro-parakeet-v1
+      - name: Modelli (Parakeet, browser)
+        if: steps.testi.outputs.fatto == 'si'
+        run: |
+          npx --yes hyperframes@0.8.192 models install parakeet --json
+          npx --yes hyperframes@0.8.192 browser ensure || true
+      - name: Short e release
+        if: steps.testi.outputs.fatto == 'si'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node script/video-hf/controlla.mjs video/brag/piano-notiziario.json
+          rm -rf video/hf/notiziario
+          node script/video-hf/monta.mjs video/brag/piano-notiziario.json video/hf/notiziario
+          nome=$(node -p "require('./video/brag/info-notiziario.json').nome")
+          d="video/esito/$nome"; mkdir -p "$d"
+          cp video/hf/notiziario/video.mp4 "$d/$nome.mp4"; cp video/hf/notiziario/copertina.jpg "$d/$nome.jpg"
+          cp video/hf/notiziario/video.srt "$d/$nome.srt"; cp video/brag/info-notiziario.json "$d/$nome.json"
+          node -p "require('./video/brag/info-notiziario.json').condividi" > "$d/share-copy.txt"
+          if [ "${{ inputs.prova }}" = "true" ]; then echo "Prova: $nome fatto, non pubblicato"; exit 0; fi
+          if gh release view "video-$nome" >/dev/null 2>&1; then echo "Già pubblicato: $nome"; exit 0; fi
+          titolo=$(node -p "require('./$d/$nome.json').titolo")
+          gh release create "video-$nome" "$d/$nome.mp4" "$d/$nome.jpg" "$d/$nome.srt" "$d/$nome.json" --title "$titolo" --notes-file "$d/share-copy.txt" --latest=false
+          echo "Pubblicato: $nome"
+          # lo Short in cima all'articolo gemello
+          node script/brag/lega.mjs "ai-news-${{ steps.testi.outputs.giorno }}" "$nome"
+          git add contenuti/legami-video.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "freellmarena-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Notiziario del ${{ steps.testi.outputs.giorno }}: Short in cima all'articolo"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main && git push && break
+            [ "$i" = 5 ] && exit 1
+            sleep $((i * 10))
+          done
+      - name: Short della corsa (artefatto, 7 giorni)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: notiziario
+          path: video/esito
+          retention-days: 7
+          if-no-files-found: ignore
