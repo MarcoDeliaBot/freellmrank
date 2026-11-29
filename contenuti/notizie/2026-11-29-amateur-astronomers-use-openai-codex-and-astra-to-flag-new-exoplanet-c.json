@@ -1,0 +1,35 @@
+{
+ "nome": "2026-11-29-amateur-astronomers-use-openai-codex-and-astra-to-flag-new-exoplanet-c",
+ "titolo": "Amateur astronomers use OpenAI Codex and Astra to flag new exoplanet candidates",
+ "descr": "Kevin Bond and Ethan Byrd applied OpenAI tools to Kepler and TESS data, uncovering signals that researchers are now reviewing.",
+ "tema": "Research",
+ "paragrafi": [
+  "OpenAI engineer Kevin Bond and Primitive founder Ethan Byrd each ran independent AI‑driven searches of public NASA telescope archives.",
+  "Bond used Codex to compare and merge published Kepler search methods, scanning light curves of about 100,000 stars and flagging over 200 signals, including two standout stars – KIC 5689121 and KIC 6691030.",
+  "Byrd employed the GPT‑6.2 Astra model to design broad and habitable‑zone searches of data on roughly 19 million TESS stars, producing an initial list of 49 candidates.",
+  "A SETI Institute astronomer independently confirmed the two Bond‑identified signals, while Astra’s strongest candidate has been sent to TESS mission researchers for further analysis, with two more candidates pending submission.",
+  "Both projects illustrate how citizen scientists can augment traditional exoplanet pipelines, though final confirmation will require follow‑up observations that may take months or years."
+ ],
+ "perche": [
+  "These efforts show that OpenAI’s code‑generation and scientific‑model tools can lower the barrier for non‑professionals to contribute to exoplanet discovery. For users of free or locally hosted models, the work highlights the value of specialized AI like Astra for data‑intensive research, while also underscoring the need for rigorous validation by the professional community."
+ ],
+ "pubblicato": "2026-11-29",
+ "titoloFonte": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+ "fonti": [
+  {
+   "nome": "The Decoder",
+   "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+   "titolo": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+   "ufficiale": false,
+   "data": "2026-11-29"
+  },
+  {
+   "nome": "openai.com",
+   "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+   "titolo": "Searching for distant planets with Astra | OpenAI",
+   "ufficiale": true,
+   "data": "2026-11-24"
+  }
+ ],
+ "frasiTolte": 0
+}
