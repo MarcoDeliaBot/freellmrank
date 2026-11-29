@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "GLM-5.3-Flash",
+    "Kimi K3 (Max)"
+  ],
+  "descr": "Kimi K3 scores higher than GLM-5.3-Flash in Arena chat votes.",
+  "risposta": "Kimi K3 is ahead of GLM-5.3-Flash in the Arena chat comparison. The vote margin is 12 points, which translates to about 52 % preference for Kimi K3. The difference is enough to count as a clear lead for Kimi K3.",
+  "dimensioni": "GLM-5.3-Flash weighs 321.3 B with 24.7 B active parameters and needs about 196 GB for a 4-bit download. Kimi K3 is larger at 2779.9 B with 104.6 B active parameters and requires roughly 1686 GB for a 4-bit download.",
+  "velocita": "Both models exceed the capacity of common home GPUs and high-end CPUs. None of the listed hardware, RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, or Ryzen AI Max+ 395 128 GB, can hold either model fully in memory for 8K generation at 4-bit.",
+  "gratisA": "GLM-5.3-Flash can be downloaded under an MIT license and run locally for free. It is also available to try directly on FreeLLMArena’s Try & Compare page.",
+  "gratisB": "Kimi K3 can be downloaded and run locally under its own Kimi K3 license. It is not listed on FreeLLMArena’s Try & Compare page, so it cannot be tried there for free.",
+  "sceglieA": "Pick GLM-5.3-Flash if you need a smaller model that fits within a 196 GB download budget and you prefer an MIT license. It is suitable for hobbyists who can manage the memory requirements on a custom setup.",
+  "sceglieB": "Pick Kimi K3 when you want the higher Arena scores in both chat and coding categories and you can handle a much larger download size. It is a good choice for users who prioritize performance over storage constraints.",
+  "categorie": {
+    "Chat": "In the Chat category GLM-5.3-Flash scores 1476 while Kimi K3 scores 1488, giving Kimi K3 the edge.",
+    "WebDev (coding)": "For coding tasks GLM-5.3-Flash reaches 1611 points versus Kimi K3’s 1658, again placing Kimi K3 ahead."
+  },
+  "scritto": "2026-11-29",
+  "aggiornato": "2026-11-29",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "Kimi K3 (Max)",
+    "gratisA": "download and run at home · MIT license",
+    "gratisB": "download and run at home · Kimi K3 license",
+    "puntiA": 1476,
+    "puntiB": 1488,
+    "dataArena": "2026-11-22"
+  }
+}

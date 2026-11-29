@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Kimi K3.1 Pro (Max)",
+    "MiMo-V2.6-Pro"
+  ],
+  "descr": "Kimi K3.1 Pro and MiMo-V2.6-Pro are about even in Arena scores, with close chat performance.",
+  "risposta": "The two models are essentially tied in the Arena chat benchmark. Kimi K3.1 Pro scores 1483 while MiMo-V2.6-Pro scores 1481. The two-point gap is too small to declare a clear winner. Both models behave similarly for most users.",
+  "dimensioni": "Kimi K3.1 Pro occupies 2780.1 B of storage, with 104.8 B active, and requires a 4-bit download of about 1686 GB. MiMo-V2.6-Pro uses 1024.2 B total, 43.9 B active, and needs a 4-bit download of roughly 622 GB. The size difference is significant for users with limited bandwidth or storage.",
+  "velocita": "Both models exceed the capacity of every home-grade GPU and CPU listed, including RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB. No single consumer machine can run either model at 4-bit with an 8K context under the assumed 64 GB RAM offload.",
+  "gratisA": "Kimi K3.1 Pro can be used for free by downloading the open weights and running the model locally under the Kimi K3.1 Pro License. The site does not host a free try-out page for this model.",
+  "gratisB": "MiMo-V2.6-Pro is also free to run after downloading the open weights and executing the model locally under an MIT license. No free try-out page is available on FreeLLMArena for this model.",
+  "sceglieA": "Pick Kimi K3.1 Pro if you need the strongest coding assistance. It leads the WebDev (coding) category with a score of 1683, outperforming its rival. The higher active parameter count may also benefit complex reasoning tasks.",
+  "sceglieB": "Choose MiMo-V2.6-Pro when download size and storage are a concern. Its 622 GB 4-bit package is less than half the size of Kimi K3.1 Pro, making it easier to obtain on slower connections. It still offers a solid chat score close to the top.",
+  "categorie": {
+    "Chat": "Kimi K3.1 Pro scores 1483 and MiMo-V2.6-Pro scores 1481 in the Chat arena, making them about even. Both provide strong conversational ability.",
+    "WebDev (coding)": "Kimi K3.1 Pro leads with a coding score of 1683 versus 1622 for MiMo-V2.6-Pro, giving it an edge for development tasks."
+  },
+  "scritto": "2026-11-29",
+  "aggiornato": "2026-11-29",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "download and run at home · Kimi K3.1 Pro License",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1483,
+    "puntiB": 1481,
+    "dataArena": "2026-11-22"
+  }
+}
