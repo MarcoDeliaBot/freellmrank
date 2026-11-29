@@ -1,0 +1,34 @@
+{
+ "nome": "2026-11-29-llamaindex-launches-ocria-nano-1-an-8-1m-parameter-ocr-model-for-cpus",
+ "titolo": "LlamaIndex launches OCRia-nano-1, an 8.1M‑parameter OCR model for CPUs",
+ "descr": "The new open‑weights OCRia‑nano‑1 runs on LiteParse, scores 59.2 on ParseBench‑2 and processes pages in 426 ms on a single core.",
+ "tema": "Software",
+ "paragrafi": [
+  "LlamaIndex announced OCRia‑nano‑1, an 8.1 million‑parameter OCR model designed to run on local CPUs using the LiteParse parser.",
+  "The model is released with open weights on Hugging Face and integrates seven specialized document models for text, table and layout extraction.",
+  "On the ParseBench‑2 benchmark OCRia‑nano‑1 achieved an overall score of 59.2, including 59.5 on tables, while processing a page in 426 ms on a single core.",
+  "The system supports multilingual recognition, handling Latin, CJK, right‑to‑left scripts and detects upside‑down pages before OCR."
+ ],
+ "perche": [
+  "Its CPU‑only design and free weights make it attractive for users seeking cost‑effective, privacy‑preserving OCR solutions."
+ ],
+ "pubblicato": "2026-11-29",
+ "titoloFonte": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+   "titolo": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+   "ufficiale": false,
+   "data": "2026-11-29"
+  },
+  {
+   "nome": "llamaindex.ai",
+   "url": "https://llamaindex.ai/blog/introducing-ocria-nano-1",
+   "titolo": "Introducing OCRia-nano-1 – LlamaIndex",
+   "ufficiale": true,
+   "data": "2026-11-23"
+  }
+ ],
+ "frasiTolte": 2
+}

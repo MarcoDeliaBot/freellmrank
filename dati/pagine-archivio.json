@@ -26270,6 +26270,18 @@
     "tipo": "News"
    },
    "data": "2026-11-28"
+  },
+  "/blog/news-2026-11-29-llamaindex-launches-ocria-nano-1-an-8-1m-parameter-ocr-model-for-cpus.html": {
+   "post": {
+    "slug": "news-2026-11-29-llamaindex-launches-ocria-nano-1-an-8-1m-parameter-ocr-model-for-cpus",
+    "titolo": "LlamaIndex launches OCRia-nano-1, an 8.1M‑parameter OCR model for CPUs",
+    "descr": "The new open‑weights OCRia‑nano‑1 runs on LiteParse, scores 59.2 on ParseBench‑2 and processes pages in 426 ms on a single core.",
+    "data": "2026-11-29",
+    "tema": "Software",
+    "corpo": "LlamaIndex announced OCRia‑nano‑1, an 8.1 million‑parameter OCR model designed to run on local CPUs using the LiteParse parser.\n\nThe model is released with open weights on Hugging Face and integrates seven specialized document models for text, table and layout extraction.\n\nOn the ParseBench‑2 benchmark OCRia‑nano‑1 achieved an overall score of 59.2, including 59.5 on tables, while processing a page in 426 ms on a single core.\n\nThe system supports multilingual recognition, handling Latin, CJK, right‑to‑left scripts and detects upside‑down pages before OCR.\n\n## What it means for you\n\nIts CPU‑only design and free weights make it attractive for users seeking cost‑effective, privacy‑preserving OCR solutions.\n\n## Sources\n\n- [LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs](https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/), MarkTechPost, 29 Nov 2026\n- [Introducing OCRia-nano-1 – LlamaIndex](https://llamaindex.ai/blog/introducing-ocria-nano-1), llamaindex.ai (official), 23 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-11-29-llamaindex-launches-ocria-nano-1-an-8-1m-parameter-ocr-model-for-cpus).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-11-28"
   }
  },
  "ricostruzione": {
