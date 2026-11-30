@@ -1,0 +1,28 @@
+{
+ "nome": "2026-11-30-qwen3-tts-0-6b-runs-on-vivo-x300-phonon-31m-achieves-real-time-speech-",
+ "titolo": "Qwen3‑TTS 0.6B runs on Vivo X300, Phonon‑31M achieves real‑time speech on Raspberry Pi 5",
+ "descr": "At Arm Create in Shenzhen, the Qwen3‑TTS 0.6B Base model was demonstrated running directly on a Vivo X300 Android phone.",
+ "tema": "Hardware",
+ "paragrafi": [
+  "At Arm Create in Shenzhen, the Qwen3‑TTS 0.6B Base model was demonstrated running directly on a Vivo X300 Android phone.",
+  "The model can synthesize speech in ten languages and, with Custom Voice, offers control over tone and emotion.",
+  "On a Samsung Galaxy S26, the same model achieved about 240 ms latency using one Arm CPU core with SME2 acceleration.",
+  "Gradium’s Phonon‑31M, a 31‑million‑parameter single‑language model, runs on a Raspberry Pi 5 with roughly 128 ms latency, delivering 2.5× faster‑than‑real‑time speech.",
+  "Both models operate entirely on‑device, eliminating the need for cloud connectivity and showcasing the maturity of edge AI for everyday devices."
+ ],
+ "perche": [
+  "Running TTS locally means users can access natural speech synthesis even without internet, preserving privacy and reliability. For developers seeking free, open‑source solutions, these models demonstrate that high‑quality voice output is achievable on modest Arm hardware."
+ ],
+ "pubblicato": "2026-11-30",
+ "titoloFonte": "Edge AI in wonderland",
+ "fonti": [
+  {
+   "nome": "Hugging Face",
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "titolo": "Edge AI in wonderland",
+   "ufficiale": true,
+   "data": "2026-11-30"
+  }
+ ],
+ "frasiTolte": 1
+}
