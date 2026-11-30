@@ -3,6 +3,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { STAMPI } from '../video-hf/stampi/index.mjs';
 import { monta } from '../video-hf/monta.mjs';
+import { conIscrizione } from '../video-hf/iscrizione.mjs';
 import { titoloYT, capitoliYT, conCapitoli, controlli } from '../brag/controllo-yt.mjs';
 import { approvedText, validateCard, digest } from './verifica.mjs';
 import { ROOT, plain } from './fonti.mjs';
@@ -88,8 +89,12 @@ export async function render(card,folder) {
     const errors=validatePlanWithMedia(checkCard,piano,screenshots);
     if(errors.length) throw Error(errors.join('; '));
     const dir=path.join(folder,short?'breve':'lungo');fs.mkdirSync(dir,{recursive:true});
-    fs.writeFileSync(path.join(dir,'piano.json'),JSON.stringify(piano,null,1));
-    await monta(piano,dir);
+    // 30/11/2026: monta() adds the channel's Subscribe scene (fixed text, not from the card, so not checked against it above).
+    // piano.json must hold the scenes actually rendered, or the frame gate reads one scene fewer than tempi.json
+    // (IndexError in fotogrammi.py: every skill rejected in run 46374352932).
+    const rendered=conIscrizione(piano);
+    fs.writeFileSync(path.join(dir,'piano.json'),JSON.stringify(rendered,null,1));
+    await monta(rendered,dir);
     run(process.env.PYTHON || (process.platform==='win32'?'python':'python3'),[path.join(ROOT,'script/skill/fotogrammi.py'),dir],{timeout:180000});
     const qa=JSON.parse(fs.readFileSync(path.join(dir,'controllo.json'),'utf8'));
     if(!qa.passed) throw Error(`Frame/layout gate failed: ${JSON.stringify(qa.errors)}`);
