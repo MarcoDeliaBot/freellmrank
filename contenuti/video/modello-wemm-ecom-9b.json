@@ -1,0 +1,155 @@
+{
+ "nome": "modello-wemm-ecom-9b",
+ "titolo": "WeMM-Ecom-9B: Hardware Needed and How to Run It Free",
+ "descrizione": "WeMM-Ecom-9B brings Tencent’s e-commerce multimodal expertise to a free, 9-billion-parameter model. Learn its capabilities, benchmark results, and who can benefit.\n\nSize: 9.4B parameters · context 256K · memory at 4-bit about 8 GB.\nRTX 3060 12 GB + 32 GB RAM: about 45 tokens/s\nRTX 4090 + 64 GB RAM: about 116 tokens/s\nRTX 5090 + 64 GB RAM: about 190 tokens/s\nMac M4 Max 128 GB: about 57 tokens/s\nNVIDIA DGX Spark 128 GB: about 34 tokens/s\nRyzen AI Max+ 395 128 GB: about 32 tokens/s\nMac Studio M3 Ultra 512 GB: about 78 tokens/s\nModel card: https://huggingface.co/tencent/WeMM-Ecom-9B\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "WeMM-Ecom-9B",
+  "Tencent"
+ ],
+ "condividi": "WeMM-Ecom-9B by Tencent: 9.4B parameters, about 8 GB at 4-bit; smallest home machine that holds it: RTX 4060. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "WeMM-Ecom-9B: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "WeMM-Ecom-9B: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "WeMM-Ecom-9B: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "WeMM-Ecom-9B : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "WeMM-Ecom-9B: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "WeMM-Ecom-9B",
+    "gb": 8,
+    "scheda": {
+     "id": "rtx4060",
+     "nome": "RTX 4060",
+     "gb": 8,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "WeMM-Ecom-9B",
+    "vel": 45,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "WeMM-Ecom-9B",
+    "vel": 116,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "WeMM-Ecom-9B",
+    "vel": 190,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "WeMM-Ecom-9B",
+    "vel": 57,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "WeMM-Ecom-9B",
+    "vel": 34,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "WeMM-Ecom-9B",
+    "vel": 32,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "WeMM-Ecom-9B",
+    "vel": 78,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "voce": [
+  "Tencent’s new WeMM-Ecom-9B brings multimodal e-commerce smarts to a 9-billion-parameter model. It beats leading open models on both shopping tasks and general vision-language benchmarks.",
+  "WeMM-Ecom-9B is a dense model with about nine billion parameters, developed by WeChat Vision at Tencent. Its native context can hold up to 262,144 tokens, letting you feed long product descriptions or multi-image streams. The model accepts text, single images, multiple images, and video inputs, and is released under an Apache-2.0 license, so you can download the weights for free from Hugging Face.",
+  "The standout feature is hybrid thinking, where the model can first reason and then give a concise answer. It ships in several formats, BF16, FP8, GPTQ, and GGUF, so you can pick the one that fits your hardware. Unlike many open models, it can process video frames directly, and its massive 256K-token context lets you handle extensive e-commerce catalogs in a single prompt.",
+  "According to the model card, WeMM-Ecom-9B was tested on 28 e-commerce benchmarks across eight scenarios and on 64 general-purpose benchmarks. In the e-commerce suite it outperforms Qwen3.5-9B by 5.19 points and Valley3-8B by 10.28 points. For broader vision-language tasks it leads Qwen3.5-9B by 0.83 points and Valley3-8B by 13.02 points.",
+  "The model shines in product attribute extraction, moderation, OCR, and multimodal reasoning, making it a solid choice for shopping-related AI. It also holds its own on standard visual question answering and grounding tasks. However, even in 4-bit mode it needs about eight gigabytes of GPU memory, and on a RTX 3060 it generates roughly 45 tokens per second, so real-time applications may need a stronger card.",
+  "If you’re experimenting with AI-powered product search, recommendation, or moderation, this model gives you a ready-made e-commerce brain. Researchers can use its hybrid thinking for studies on multimodal reasoning. Hobbyists interested in video analysis will appreciate the built-in video support. And because the weights are freely downloadable, anyone can give it a spin without a paid API.",
+  "What do you need to run it at home? At 4-bit it takes about 8 gigabytes of memory. The smallest home machine that holds it fully is an RTX 40 60. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 45 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 116 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the Apache 2.0 license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare WeMM Ecom 9B with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-wemm-ecom-9b",
+ "pubblicato": "2026-11-30"
+}

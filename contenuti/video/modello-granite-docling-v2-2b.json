@@ -1,0 +1,155 @@
+{
+ "nome": "modello-granite-docling-v2-2b",
+ "titolo": "granite-docling-v2-2b: How to Run It Free",
+ "descrizione": "Granite Docling V2 2B is a free, open vision-language model that converts page images into a detailed DocLang markup. It offers top-tier accuracy, multilingual support, and fast inference on modest hardware.\n\nSize: 2.7B parameters · context 128K · memory at 4-bit about 4 GB.\nRTX 3060 12 GB + 32 GB RAM: about 121 tokens/s\nRTX 4090 + 64 GB RAM: about 278 tokens/s\nRTX 5090 + 64 GB RAM: about 407 tokens/s\nMac M4 Max 128 GB: about 121 tokens/s\nNVIDIA DGX Spark 128 GB: about 95 tokens/s\nRyzen AI Max+ 395 128 GB: about 89 tokens/s\nMac Studio M3 Ultra 512 GB: about 149 tokens/s\nModel card: https://huggingface.co/ibm-granite/granite-docling-v2-2b\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "granite-docling-v2-2b",
+  "Ibm-granite"
+ ],
+ "condividi": "granite-docling-v2-2b by Ibm-granite: 2.7B parameters, about 4 GB at 4-bit; smallest home machine that holds it: RTX 4060. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "granite-docling-v2-2b: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "granite-docling-v2-2b: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "granite-docling-v2-2b: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "granite-docling-v2-2b : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "granite-docling-v2-2b: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "granite-docling-v2-2b",
+    "gb": 4,
+    "scheda": {
+     "id": "rtx4060",
+     "nome": "RTX 4060",
+     "gb": 8,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "granite-docling-v2-2b",
+    "vel": 121,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "granite-docling-v2-2b",
+    "vel": 278,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "granite-docling-v2-2b",
+    "vel": 407,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "granite-docling-v2-2b",
+    "vel": 121,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "granite-docling-v2-2b",
+    "vel": 95,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "granite-docling-v2-2b",
+    "vel": 89,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "granite-docling-v2-2b",
+    "vel": 149,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "voce": [
+  "Granite Docling V2 2B hits a 96.5% content accuracy across 16,205 pages, the highest reported in its benchmark suite. It also drops the edit distance to just 3.5%, six times lower than its predecessor.",
+  "According to the IBM-granite model card, Granite Docling V2 2B is a compact vision-language system that takes a page image and generates DocLang, a markup language describing every element on the page. Each element receives a type, a bounding box on a 512 by 512 grid, and its content. The output can be exported to Markdown, HTML or JSON using docling-core. One generation gives you headings, paragraphs, lists, tables with merged and header cells, LaTeX formulas, code blocks, pictures with captions, and even page headers and footers. The model succeeds SmolDocling and the earlier Granite-Docling 258M, offering a richer, token-efficient representation of document structure.",
+  "The model card highlights several advances over prior versions. First, the structure of each element is part of the output: every tag carries its type and exact location, and tables preserve full cell structure, including merges and headers. Second, pictures are no longer skipped; each image retains its type, caption, and any printed text, and a special prompt can add a generated description. Third, users can supply task prompts to request only tables, formulas, or text with location tokens, reducing unnecessary decoding. Finally, the model shows far stronger performance beyond English, especially on Chinese, Japanese, Korean, Hindi, Russian and Arabic, and it reads handwritten notes and forms much better than the 258M predecessor.",
+  "According to the IBM-granite evaluation, Granite Docling V2 2B achieves a top accuracy of 96.5% content 1-NED pooled over 16,205 pages from nine benchmarks, beating every system it was compared against, even those up to 2.1 times its size. The edit distance drops from 20.6% with the 258M model to just 3.5%, a six-fold improvement. Throughput testing on a single H100 GPU shows the model reaches 10.1 pages per second when using its multi-token-prediction (MTP) speculative decoding, compared with about 6.8 pages per second without MTP. These numbers place the model at the top of the Docling Benchmark Explorer for both accuracy and speed.",
+  "The model card and benchmark data point to several strengths. Its token-efficient DocLang format captures complex layouts, tables, formulas and images with high fidelity, leading to the best reported accuracy across a wide range of document types. Multilingual support and improved handwriting recognition make it useful for non-English documents and scanned notes. However, the card notes that printed text remains more accurate than handwritten content, indicating a remaining gap. Performance depends on hardware; while the model runs on consumer GPUs, achieving the reported 10 pages per second needs an H100 or comparable accelerator. On smaller GPUs, inference is slower, and memory requirements are around 6 GB in bfloat16, 4 GB in 8-bit.",
+  "Granite Docling V2 2B is aimed at anyone who wants to extract rich, structured information from document images without paying for a commercial OCR service. Researchers working on document understanding, layout analysis or multimodal AI can benefit from its high accuracy and detailed markup. Developers can integrate it into pipelines that need tables, formulas or picture captions in a machine-readable format. The model runs on GPUs as modest as an RTX 4060, making it accessible to hobbyists and small labs. Since the weights are released under the Apache 2.0 license on Hugging Face, it is free to download and use in open-source projects.",
+  "What do you need to run it at home? At 4-bit it takes about 4 gigabytes of memory. The smallest home machine that holds it fully is an RTX 40 60. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 121 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 278 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the Apache 2.0 license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare granite docling v2 2b with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-granite-docling-v2-2b",
+ "pubblicato": "2026-11-30"
+}
