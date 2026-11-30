@@ -194,7 +194,10 @@ def genera() -> dict:
     verifica("fonte", mono.px("● " + S.FONTE, 32))
     verifica("marchio e mese", 64 + 18 + serif[700].px("FreeLLMArena", 44) + 40 + mono.px(S.MESE, 32, 0.12))
     verifica("prova n. 1", mono.px(S.prova_n1(dati), 34))
-    verifica("etichetta n. 1", mono.px(n1["why_free"], 32) + 36)
+    # etichetta lunga (es. licenza dal nome lungo): carattere più piccolo, mai fuori dal riquadro (30/11: 938 px su 936)
+    dim_tag = lambda t: min(32, math.floor((L - 36) / mono.em(t)))
+    s_tag1 = dim_tag(n1["why_free"])
+    verifica("etichetta n. 1", mono.px(n1["why_free"], s_tag1) + 36)
 
     schede = []
     for k in range(9):
@@ -202,10 +205,11 @@ def genera() -> dict:
         imp = impagina_nome(m["name"], serif[600])
         for i, riga in enumerate(imp["righe"]):
             verifica(f"nome n. {m['rank']} riga {i + 1}", serif[600].px(riga, imp["size"]))
-        verifica(f"etichetta n. {m['rank']}", mono.px(m["why_free"], 32) + 36)
+        s_tag = dim_tag(m["why_free"])
+        verifica(f"etichetta n. {m['rank']}", mono.px(m["why_free"], s_tag) + 36)
         verifica(f"posizione e laboratorio n. {m['rank']}", serif[700].px(f"#{m['rank']}", 112) + 28 + mono.px(m["lab"], 34))
         verifica(f"punteggio n. {m['rank']}", serif[700].px(str(m["score"]), 240))
-        schede.append({"k": k, "m": m, "nome": imp})
+        schede.append({"k": k, "m": m, "nome": imp, "tag": s_tag})
 
     # valori distinti del tabellone, nell'ordine in cui compaiono (10 → 2)
     valori: list[int] = []
@@ -298,7 +302,7 @@ def genera() -> dict:
             f'<div class="card" id="card-{m["rank"]}">'
             f'<div class="rank-row"><span class="rank">#{m["rank"]}</span><span class="lab mono">{esc(m["lab"])}</span></div>'
             f'<div class="name" style="font-size: {imp["size"]}px; line-height: {lh}px">{righe}</div>'
-            f'<div class="tag mono">{esc(m["why_free"])}</div>'
+            f'<div class="tag mono" style="font-size: {sch["tag"]}px">{esc(m["why_free"])}</div>'
             f'</div>'
         )
     pila = "".join(f'<span class="tk-item">{v}</span>' for v in valori)
@@ -335,7 +339,7 @@ def genera() -> dict:
         <div id="t1-box" data-layout-allow-overflow="true"><div id="t1-num">{n1["score"]}</div></div>
         <div id="t1-label" class="abs mono">{esc(S.ETICHETTA_PUNTEGGIO)}</div>
         <div id="t1-proof" class="abs mono">{esc(S.prova_n1(dati))}</div>
-        <div id="t1-tag" class="abs mono">{esc(n1["why_free"])}</div>
+        <div id="t1-tag" class="abs mono" style="font-size: {s_tag1}px">{esc(n1["why_free"])}</div>
       </div>
     </div>
     <div id="outro" class="clip" data-start="{f3(S.OUTRO[0])}" data-duration="{f3(S.OUTRO[1] - S.OUTRO[0])}" data-track-index="2">

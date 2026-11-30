@@ -27,7 +27,8 @@ export function createFixture(root,{days=14}={}) {
   save(root,'contenuti/legami-video.json',links);
   save(root,'dati/skill-categorie.json',load(ROOT,'dati/skill-categorie.json'));
   save(root,'dati/skill.json',catalogue);
-  for(const f of fs.readdirSync(path.join(ROOT,'dati/skill-storico')))if(f.endsWith('.json'))save(root,`dati/skill-storico/${f}`,load(ROOT,`dati/skill-storico/${f}`));
+  // Real history only outside the synthetic months: a real 2026-11-14 turned the 13-day case into 14 (CI red from 15/11).
+  for(const f of fs.readdirSync(path.join(ROOT,'dati/skill-storico')))if(f.endsWith('.json')&&!/^2026-1[12]-/.test(f))save(root,`dati/skill-storico/${f}`,load(ROOT,`dati/skill-storico/${f}`));
   const history=[];
   for(let i=1;i<=days;i++) {
     const date=`2026-11-${String(i).padStart(2,'0')}`;
