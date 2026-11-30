@@ -26344,6 +26344,18 @@
     "tipo": "News"
    },
    "data": "2026-11-29"
+  },
+  "/blog/news-2026-11-30-safe-anything-security-reviewer-for-code-and-ai-agents-reaches-110-rul.html": {
+   "post": {
+    "slug": "news-2026-11-30-safe-anything-security-reviewer-for-code-and-ai-agents-reaches-110-rul",
+    "titolo": "Safe-Anything security reviewer for code and AI agents reaches 110 rules on GitHub",
+    "descr": "The Rust‑based tool scans nine languages, 15 lockfile formats and AI agent configurations for vulnerabilities, exposing XSS, SQL injection and secret leaks.",
+    "data": "2026-11-30",
+    "tema": "Software",
+    "corpo": "It implements 110 rules covering code flaws such as XSS, SQL injection, command injection, unsafe deserialization, weak crypto and insecure AI keys, each linked to a CWE identifier and OWASP category.\n\nThe tool supports nine programming languages, 15 lockfile formats and scans configuration files for Android, iOS, Docker, GitHub Actions, Kubernetes, Terraform, nginx and other stacks.\n\nInstallation is via Cargo or npx, and it can run as a pre‑commit or CI check, exiting with a non‑zero status for high or critical findings. Output formats include plain text, JSON and SARIF.\n\nSafe‑anything respects .gitignore and .safe‑anything‑ignore files, skips large generated files, and can operate offline to omit dependency checks.\n\n## What it means for you\n\nDevelopers can integrate safe‑anything into their workflows to catch common web and cloud vulnerabilities before code is merged, reducing the risk of data leaks and insecure AI agent behavior. The free, Rust‑only solution provides a practical option for teams seeking open‑source security tooling without additional licensing costs.\n\n## Sources\n\n- [erkamyaman/safe-anything: Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin a](https://github.com/erkamyaman/safe-anything), GitHub trending, 22 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-11-30-safe-anything-security-reviewer-for-code-and-ai-agents-reaches-110-rul).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-11-29"
   }
  },
  "ricostruzione": {
