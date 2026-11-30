@@ -7,6 +7,7 @@
 export const FRASE = "We test a new free AI model every day. Subscribe so you don't miss the next one.";
 export const SCRITTA_SHORT = ['Full test on the channel.', 'Subscribe'];
 export const ETICHETTA = 'Subscribe';
+export const DURATA_FISSA = 5;
 
 export const scenaIscrizione = () => ({
   stampo: 'titolo', etichetta: ETICHETTA, voce: FRASE,
@@ -31,7 +32,9 @@ export function conIscrizione(piano) {
   const scene = piano.scene || [];
   if (scene.length < 2 || scene.some((s) => s.etichetta === ETICHETTA)) return piano;
   const i = posizione(scene);
-  return { ...piano, scene: [...scene.slice(0, i), scenaIscrizione(), ...scene.slice(i)] };
+  // 30/11/2026: skill and tutorial plans have fixed scene timing; without a duration tempo.mjs saw NaN and every video stopped (from 25/11).
+  const scena = piano.tempiFissi === true ? { ...scenaIscrizione(), durata: DURATA_FISSA } : scenaIscrizione();
+  return { ...piano, scene: [...scene.slice(0, i), scena, ...scene.slice(i)] };
 }
 
 // filtro ffmpeg per gli Short: fascia scura in basso (sotto i sottotitoli, che stanno intorno al 70% dell'altezza) e due righe di testo negli ultimi 2 secondi (font nella cartella di lavoro)
