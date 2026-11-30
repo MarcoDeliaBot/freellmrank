@@ -2275,5 +2275,38 @@
   "contestoMax": 262144,
   "moe": true,
   "attivi": 3000000000
+ },
+ "ibm-granite/granite-docling-v2-2b": {
+  "strati": 24,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 24,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 131072,
+  "moe": false,
+  "attivi": 2683522544
+ },
+ "tencent/WeMM-Ecom-9B": {
+  "strati": 32,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 8,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 9409813744
+ },
+ "tencent/WeMM-Ecom-0.8B": {
+  "strati": 24,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 6,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 852985920
  }
 }
