@@ -1,0 +1,27 @@
+{
+ "nome": "2026-11-30-mistral-launches-clipstral-a-1-2b-open-weight-multimodal-embedder",
+ "titolo": "Mistral launches Clipstral, a 1.2B open-weight multimodal embedder",
+ "descr": "Clipstral unifies images, videos and multilingual text in one embedding space, beating larger open models on zero‑shot retrieval and classification.",
+ "tema": "Research",
+ "paragrafi": [
+  "Mistral announced the release of Mistral Multimodal Embed, also called Clipstral, on 30 November 2026. The model has 1.24 billion parameters, combining a 409 M vision transformer, a 50 M spatio‑temporal encoder and a 783 M text encoder.",
+  "Clipstral processes native‑resolution images and video clips, and accepts arbitrarily long multilingual text. It is designed for search, classification and dataset curation, with fast nearest‑neighbour lookup in a shared embedding space.",
+  "In a benchmark of 37 tasks covering image and video retrieval and classification, Clipstral outperformed all open‑weight models up to 4 B parameters. Only Qwen3‑VL‑Embedding (8 B) and PE‑Core‑G (2.42 B) scored higher on some tasks.",
+  "The weights and inference code are released on Hugging Face under the Apache 2.0 licence, enabling flexible deployment for real‑world applications."
+ ],
+ "perche": [
+  "For developers, Clipstral offers a compact, open‑weight option to embed visual and textual data without sacrificing retrieval quality. Its multilingual, unlimited‑length text support and native‑resolution handling make it suitable for building searchable media databases without relying on large proprietary models."
+ ],
+ "pubblicato": "2026-11-30",
+ "titoloFonte": "Introducing Mistral Multimodal Embed",
+ "fonti": [
+  {
+   "nome": "Mistral",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "titolo": "Introducing Mistral Multimodal Embed",
+   "ufficiale": true,
+   "data": "2026-11-30"
+  }
+ ],
+ "frasiTolte": 1
+}

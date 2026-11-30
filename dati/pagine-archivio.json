@@ -26469,6 +26469,42 @@
     "tipo": "News"
    },
    "data": "2026-11-30"
+  },
+  "/blog/news-2026-11-30-amazon-launches-ai-native-quick-docs-sheets-and-slides-to-rival-micros.html": {
+   "post": {
+    "slug": "news-2026-11-30-amazon-launches-ai-native-quick-docs-sheets-and-slides-to-rival-micros",
+    "titolo": "Amazon launches AI‑native Quick Docs, Sheets, and Slides to rival Microsoft and Google",
+    "descr": "AWS adds AI‑first productivity apps to its Quick workspace, previewing Docs in December and Sheets and Slides in January 2027.",
+    "data": "2026-11-30",
+    "tema": "Business",
+    "corpo": "Amazon Web Services announced three new AI‑native office apps—Quick Docs, Quick Sheets, and Quick Slides—on November 30, 2026.\n\nThe tools are part of AWS Quick, an agentic AI workspace that lets AI agents edit, comment, and make tracked changes within files, showing a visible cursor for users.\n\nAWS says agents can pull in personal context such as project details, past decisions, or recent emails, and can suggest updates when new information appears.\n\nQuick Docs will enter preview in December, with Quick Sheets and Quick Slides following in January 2027, and pricing starts at $20 per user per month.\n\nAmazon built the apps with AI coding agents, reducing development time, and the suite supports import and export of Microsoft Word, Excel, and PowerPoint formats.\n\n## What it means for you\n\nThe launch gives businesses an AI‑first alternative to Microsoft 365 and Google Workspace, potentially lowering costs for AWS customers. Users of free or locally hosted models may see increased pressure to adopt cloud‑based AI tools, but the competition could spur improvements across the productivity software market.\n\n## Sources\n\n- [Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/), TechCrunch, 30 Nov 2026\n- [Amazon launches AI office apps to challenge Microsoft and Google](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides), The Verge, 30 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-11-30-amazon-launches-ai-native-quick-docs-sheets-and-slides-to-rival-micros).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-11-30"
+  },
+  "/blog/news-2026-11-30-apple-partners-with-dozens-of-news-publishers-to-feed-siri-ai-with-up-.html": {
+   "post": {
+    "slug": "news-2026-11-30-apple-partners-with-dozens-of-news-publishers-to-feed-siri-ai-with-up-",
+    "titolo": "Apple partners with dozens of news publishers to feed Siri AI with up‑to‑date reports",
+    "descr": "Apple signs licensing deals with major and local news outlets, letting Siri AI cite recent articles and link to sources.",
+    "data": "2026-11-30",
+    "tema": "Business",
+    "corpo": "Apple announced new commercial partnerships that give Siri AI access to current news from a range of publishers.\n\nThe agreements cover outlets such as the Associated Press, BBC, CNN, The Atlantic, Condé Nast, The Washington Post, USA TODAY and local papers like The Arizona Republic and The Detroit News.\n\nSiri will be able to reference both past and real‑time reporting, and will include links to the original sources in its answers.\n\nApple says the move expands Siri’s “broad world knowledge” and aims to make responses more timely and accurate.\n\n## What it means for you\n\nUsers will see Siri provide citations and fresher information, reducing reliance on outdated answers. For those preferring free or locally hosted models, the deal highlights how large tech firms leverage licensed content to boost AI utility, a strategy not available to open‑source alternatives.\n\n## Sources\n\n- [Apple’s improving Siri AI responses through licensing deals with several news publishers](https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc), The Verge, 30 Nov 2026\n- [Apple strikes deals with news publishers to make Siri AI more useful](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/), TechCrunch, 30 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-11-30-apple-partners-with-dozens-of-news-publishers-to-feed-siri-ai-with-up-).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-11-30"
+  },
+  "/blog/news-2026-11-30-mistral-launches-clipstral-a-1-2b-open-weight-multimodal-embedder.html": {
+   "post": {
+    "slug": "news-2026-11-30-mistral-launches-clipstral-a-1-2b-open-weight-multimodal-embedder",
+    "titolo": "Mistral launches Clipstral, a 1.2B open-weight multimodal embedder",
+    "descr": "Clipstral unifies images, videos and multilingual text in one embedding space, beating larger open models on zero‑shot retrieval and classification.",
+    "data": "2026-11-30",
+    "tema": "Research",
+    "corpo": "Mistral announced the release of Mistral Multimodal Embed, also called Clipstral, on 30 November 2026. The model has 1.24 billion parameters, combining a 409 M vision transformer, a 50 M spatio‑temporal encoder and a 783 M text encoder.\n\nClipstral processes native‑resolution images and video clips, and accepts arbitrarily long multilingual text. It is designed for search, classification and dataset curation, with fast nearest‑neighbour lookup in a shared embedding space.\n\nIn a benchmark of 37 tasks covering image and video retrieval and classification, Clipstral outperformed all open‑weight models up to 4 B parameters. Only Qwen3‑VL‑Embedding (8 B) and PE‑Core‑G (2.42 B) scored higher on some tasks.\n\nThe weights and inference code are released on Hugging Face under the Apache 2.0 licence, enabling flexible deployment for real‑world applications.\n\n## What it means for you\n\nFor developers, Clipstral offers a compact, open‑weight option to embed visual and textual data without sacrificing retrieval quality. Its multilingual, unlimited‑length text support and native‑resolution handling make it suitable for building searchable media databases without relying on large proprietary models.\n\n## Sources\n\n- [Introducing Mistral Multimodal Embed](https://mistral.ai/news/mistral-multimodal-embed/), Mistral (official), 30 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-11-30-mistral-launches-clipstral-a-1-2b-open-weight-multimodal-embedder).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-11-30"
   }
  },
  "ricostruzione": {
