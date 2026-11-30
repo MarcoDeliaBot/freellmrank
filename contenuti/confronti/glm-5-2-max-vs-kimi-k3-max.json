@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "GLM-5.2 (Max)",
+    "Kimi K3 (Max)"
+  ],
+  "descr": "Kimi K3 beats GLM-5.2 in Arena scores and both need high-end hardware.",
+  "risposta": "Kimi K3 is ahead of GLM-5.2 in the Arena head-to-head comparison. The chat score difference of 13 points translates to a clear lead for Kimi K3. In blind votes about 52 % of respondents chose Kimi K3 over GLM-5.2.",
+  "dimensioni": "GLM-5.2 weighs in at 753.3 B total (50.3 B active) and requires roughly 458 GB to download in 4-bit format. Kimi K3 is larger, at 2779.9 B total (104.6 B active) with a 4-bit download size of about 1686 GB.",
+  "velocita": "Neither model fits on any of the listed home GPUs or CPUs, including RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, or Ryzen AI Max+ 395 128 GB. Both need more memory than the listed hardware can provide for 8K context generation in 4-bit mode.",
+  "gratisA": "GLM-5.2 can be used for free by downloading the open weights under an MIT license and running the model locally. The site does not offer an online free trial for this model.",
+  "gratisB": "Kimi K3 is also free to download under its own Kimi K3 license and can be run at home. Like GLM-5.2, it is not available for a free online trial on FreeLLMArena.",
+  "sceglieA": "Pick GLM-5.2 if you need a smaller download footprint and can accommodate a 458 GB model on your storage. It may suit projects where model size is a limiting factor.",
+  "sceglieB": "Choose Kimi K3 when you prioritize higher Arena scores in both chat and coding categories and can handle the larger 1686 GB download. It is the better option for users who value performance over size.",
+  "categorie": {
+    "Chat": "In the Chat category Kimi K3 scores 1488 versus GLM-5.2’s 1475, giving Kimi K3 the edge.",
+    "WebDev (coding)": "For coding tasks Kimi K3 leads with 1658 points against GLM-5.2’s 1607, confirming its advantage in WebDev."
+  },
+  "scritto": "2026-11-30",
+  "aggiornato": "2026-11-30",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "Kimi K3 (Max)",
+    "gratisA": "download and run at home · MIT license",
+    "gratisB": "download and run at home · Kimi K3 license",
+    "puntiA": 1475,
+    "puntiB": 1488,
+    "dataArena": "2026-11-22"
+  }
+}

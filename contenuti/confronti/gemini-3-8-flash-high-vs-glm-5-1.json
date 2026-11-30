@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3.8 Flash (High)",
+    "GLM-5.1"
+  ],
+  "descr": "GLM-5.1 vs Gemini 3.8 Flash: Gemini 3.8 Flash leads in Arena scores.",
+  "risposta": "Gemini 3.8 Flash is the better model. In blind human votes it scores 1498 points, beating GLM-5.1's 1465. The margin of 33 points represents a clear lead. Users who value overall chat quality should prefer Gemini 3.8 Flash.",
+  "dimensioni": "Gemini 3.8 Flash does not disclose its model size, so the download size is unknown. GLM-5.1 is 753.9 B with an active portion of 50.8 B, and the 4-bit version requires about 458 GB to download.",
+  "velocita": "Both models run only through online services on current consumer hardware. Gemini 3.8 Flash is listed as online-only for all tested GPUs and CPUs, and GLM-5.1 does not fit on any of the listed home machines. Neither can be run locally at full speed with 64 GB RAM.",
+  "gratisA": "Gemini 3.8 Flash can be accessed for free via Google’s Gemini API free tier. The model is under a proprietary license, so you cannot download the weights.",
+  "gratisB": "GLM-5.1 is released under an MIT license and can be downloaded and run at home for free. The model’s weights are openly available.",
+  "sceglieA": "Pick Gemini 3.8 Flash when you need the highest chat performance and better coding assistance according to Arena votes. It also works through a free API, so you do not need to host it yourself. The model’s proprietary status is not a barrier if you are fine with cloud access.",
+  "sceglieB": "Choose GLM-5.1 if you require open-source weights and the ability to run the model on your own hardware in the future. The MIT license lets you modify and redistribute the model. It is a solid alternative when you prefer self-hosting despite the current size constraints.",
+  "categorie": {
+    "Chat": "In the Chat category Gemini 3.8 Flash scores 1498 points while GLM-5.1 scores 1465. Gemini therefore holds the advantage for general conversational tasks.",
+    "WebDev (coding)": "For coding assistance Gemini 3.8 Flash leads with 1584 points compared to GLM-5.1's 1508. The higher score suggests better performance on programming queries."
+  },
+  "scritto": "2026-11-30",
+  "aggiornato": "2026-11-30",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "Gemini 3.8 Flash (High)",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1498,
+    "puntiB": 1465,
+    "dataArena": "2026-11-22"
+  }
+}
