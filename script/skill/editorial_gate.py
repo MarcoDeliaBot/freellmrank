@@ -72,6 +72,9 @@ def voice_span(file):
     active=np.flatnonzero(rms>max(.002,float(rms.max())*.025))
     return (float(active[0])*.02,float(active[-1]+1)*.02) if len(active) else (0,0)
 
+# Label of the channel's fixed Subscribe scene added by script/video-hf/iscrizione.mjs (centred title, no lesson visual).
+SUBSCRIBE='Subscribe'
+
 def inspect_video(folder,tool=None,check_frames=True,recorded_voice=False):
     folder=pathlib.Path(folder)
     plan=json.loads((folder/'piano.json').read_text(encoding='utf-8'))
@@ -144,7 +147,7 @@ def inspect_video(folder,tool=None,check_frames=True,recorded_voice=False):
                 percent=background_height(image,band)
                 if not caption_visible(image,band):errors.append(f'scene {i+1}: no visible encoded subtitle')
             empty.append({'scene':i+1,'emptyHeightPercent':percent})
-            if percent>35:errors.append(f'scene {i+1}: empty background height {percent}% exceeds 35%')
+            if percent>35 and plan['scene'][i].get('etichetta')!=SUBSCRIBE:errors.append(f'scene {i+1}: empty background height {percent}% exceeds 35%')
     return {'passed':not errors,'errors':errors,'voiceCoveragePercent':voice_percent,'scenes':details,'background':empty,'maxEmptyHeightPercent':max((x['emptyHeightPercent'] for x in empty),default=None),'measurement':'decoded RGB rows; background calibrated from outer gutters; >2% width with ink/content panels; faint grid excluded; caption band excluded'}
 
 if __name__=='__main__':

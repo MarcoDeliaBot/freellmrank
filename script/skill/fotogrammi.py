@@ -9,7 +9,7 @@ import threading
 from playwright.sync_api import sync_playwright
 from layout_check import CHECK_LAYOUT, TEXT_REGIONS, missing_text, CHECK_QUALITY
 from PIL import Image
-from editorial_gate import inspect_video
+from editorial_gate import inspect_video, SUBSCRIBE
 
 folder = pathlib.Path(sys.argv[1]).resolve()
 plan = json.loads((folder/'piano.json').read_text(encoding='utf-8'))
@@ -60,7 +60,10 @@ with sync_playwright() as pw:
         page.evaluate('document.fonts.ready')
         page.evaluate('(at)=>Object.values(window.__timelines||{}).forEach(t=>t.seek(at))',scene['durata']-.25)
         issues = page.evaluate(CHECK_LAYOUT,{'w':w,'limit':limit})
-        issues += page.evaluate(CHECK_QUALITY,{'w':w,'limit':limit,'opening':bool(plan['scene'][i].get('dati',{}).get('apertura'))})
+        # 30/11/2026: the channel's fixed Subscribe scene (script/video-hf/iscrizione.mjs) is not a lesson scene:
+        # the lesson quality rules (visual element, field spacing) do not apply; layout overflow and encoded text still do.
+        if plan['scene'][i].get('etichetta') != SUBSCRIBE:
+            issues += page.evaluate(CHECK_QUALITY,{'w':w,'limit':limit,'opening':bool(plan['scene'][i].get('dati',{}).get('apertura'))})
         with Image.open(frame) as encoded:
             absent=missing_text(encoded,page.evaluate(TEXT_REGIONS))
         if absent: issues.append({'missing_encoded_text':absent})
