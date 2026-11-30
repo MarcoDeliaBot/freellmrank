@@ -49,3 +49,13 @@ test('Short: scritta solo negli ultimi 2 secondi', () => {
   // un video più corto di 2 secondi: dall'inizio
   assert.match(filtroShort(1.5), /gte\(t,0\.00\)/);
 });
+
+test('piano a tempi fissi: la scena dell\'iscrizione ha una durata valida per tempo.mjs', async () => {
+  const { fitWindow } = await import('./tempo.mjs');
+  const piano = conIscrizione({ formato: 'orizzontale', tempiFissi: true, teaching: true, scene: [
+    { stampo: 'passo', etichetta: 'Intro', durata: 8 }, { stampo: 'passo', etichetta: 'Result', durata: 8 }, { stampo: 'passo', etichetta: 'Next', durata: 8 } ] });
+  const sc = piano.scene.find((s) => s.etichetta === 'Subscribe');
+  assert.equal(sc.durata, 5);
+  const fit = fitWindow(piano, sc, 4.6);
+  assert.ok(Number.isFinite(fit.fixed) && fit.speed <= 1.8 && fit.speed >= .5);
+});
