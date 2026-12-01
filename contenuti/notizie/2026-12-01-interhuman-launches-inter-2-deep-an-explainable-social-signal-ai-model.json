@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-01-interhuman-launches-inter-2-deep-an-explainable-social-signal-ai-model",
+ "titolo": "Interhuman launches Inter-2 Deep, an explainable social‑signal AI model",
+ "descr": "Inter-2 Deep reads hesitation, confidence and engagement in video, and provides a five‑step reasoning trace for each assessment.",
+ "tema": "Research",
+ "paragrafi": [
+  "Danish startup Interhuman AI introduced Inter-2 Deep, an audiovisual model that detects social signals such as hesitation, confidence and engagement.",
+  "The model differs by generating a five‑step social reasoning trace that explains what it saw, what it thinks is happening and why, making each prediction auditable.",
+  "In Interhuman’s internal evaluation on the Social Signal Bench video benchmark, Inter-2 Deep achieved an EW‑F1 score of 44.0, outperforming Meta’s Muse Spark 1.3 (40.9) and Google’s Gemini 3.8 Flash (40.6).",
+  "Interhuman adapts open‑weight models with specialist training and behavioral data rather than building large general‑purpose models, targeting use cases like communication coaching, research interviews and customer‑conversation review.",
+  "The company’s Inter-2 and Inter-2 Audio models are already on Hugging Face, and the Social Signal Bench dataset and technical report are publicly available."
+ ],
+ "perche": [
+  "For users, Inter-2 Deep offers real‑time analysis of social cues with transparent reasoning, useful for coaching and interview settings. For the free‑model community, the public benchmark and dataset provide a new testbed for developing specialized, explainable AI without relying on massive proprietary models."
+ ],
+ "pubblicato": "2026-12-01",
+ "titoloFonte": "Interhuman launches Inter-2 Deep, an AI model that explains how it reads social signals",
+ "fonti": [
+  {
+   "nome": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/01/interhuman-launches-inter-2-deep-an-ai-model-that-explains-how-it-reads-social-signals/",
+   "titolo": "Interhuman launches Inter-2 Deep, an AI model that explains how it reads social signals",
+   "ufficiale": false,
+   "data": "2026-12-01"
+  },
+  {
+   "nome": "huggingface.co",
+   "url": "https://huggingface.co/datasets/Interhuman/social-signal-bench",
+   "titolo": "Interhuman/social-signal-bench · Datasets at Hugging Face",
+   "ufficiale": true,
+   "data": "2026-12-01"
+  }
+ ],
+ "frasiTolte": 1
+}
