@@ -581,10 +581,10 @@
      "document": {
       "punti": 1450,
       "pos": 33,
-      "totale": 46,
-      "voti": 11809,
+      "totale": 48,
+      "voti": 11795,
       "nomeArena": "Kimi K2.6",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      }
     },
     "nomi": {
@@ -869,10 +869,10 @@
      "document": {
       "punti": 1438,
       "pos": 39,
-      "totale": 46,
-      "voti": 22601,
+      "totale": 48,
+      "voti": 22522,
       "nomeArena": "Kimi K2.5 (Thinking)",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      }
     },
     "nomi": {
@@ -1010,10 +1010,10 @@
      "document": {
       "punti": 1452,
       "pos": 31,
-      "totale": 46,
-      "voti": 15431,
+      "totale": 48,
+      "voti": 15722,
       "nomeArena": "Gemma 4 31B",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      }
     },
     "nomi": {
@@ -1333,12 +1333,21 @@
       "voti": 33444,
       "nomeArena": "Qwen3.5-397B-A17B",
       "data": "2026-11-25"
+     },
+     "document": {
+      "punti": 1435,
+      "pos": 41,
+      "totale": 48,
+      "voti": 20148,
+      "nomeArena": "Qwen3.5-397B-A17B",
+      "data": "2026-11-30"
      }
     },
     "nomi": {
      "chat": "Qwen3.5-397B-A17B",
      "code": "Qwen3.5-397B-A17B",
-     "vision": "Qwen3.5-397B-A17B"
+     "vision": "Qwen3.5-397B-A17B",
+     "document": "Qwen3.5-397B-A17B"
     },
     "api": null,
     "primo": "2026-02-19",
@@ -1508,10 +1517,10 @@
      "document": {
       "punti": 1435,
       "pos": 40,
-      "totale": 46,
-      "voti": 6617,
+      "totale": 48,
+      "voti": 6582,
       "nomeArena": "MiniMax-M3",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      },
      "agent": {
       "punti": 966,
@@ -10476,18 +10485,18 @@
      "video": {
       "punti": 1456,
       "pos": 11,
-      "totale": 50,
-      "voti": 29257,
+      "totale": 51,
+      "voti": 39543,
       "nomeArena": "MiniMax H3",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      },
      "i2v": {
-      "punti": 1493,
+      "punti": 1495,
       "pos": 3,
-      "totale": 50,
-      "voti": 121481,
+      "totale": 51,
+      "voti": 152480,
       "nomeArena": "MiniMax H3",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      },
      "vedit": {
       "punti": 1378,
@@ -10590,7 +10599,7 @@
    "modello": {
     "chiave": "ltx-2-19b",
     "nome": "LTX-2 19B",
-    "org": "",
+    "org": "lightricks",
     "licenza": "ltx-2-community-license-agreement",
     "aperto": true,
     "or": null,
@@ -10598,19 +10607,19 @@
     "cat": {
      "video": {
       "punti": 1156,
-      "pos": 43,
-      "totale": 50,
-      "voti": 92462,
+      "pos": 44,
+      "totale": 51,
+      "voti": 92322,
       "nomeArena": "LTX-2 19B",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      },
      "i2v": {
       "punti": 1161,
-      "pos": 47,
-      "totale": 50,
-      "voti": 310758,
+      "pos": 48,
+      "totale": 51,
+      "voti": 310422,
       "nomeArena": "LTX-2 19B",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      }
     },
     "nomi": {
@@ -10846,7 +10855,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 12911604,
+    "download": 12852598,
     "catPiccoli": [
      "chat"
     ],
@@ -10908,7 +10917,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 5407244,
+    "download": 5410511,
     "catPiccoli": [
      "chat"
     ],
@@ -10939,7 +10948,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 13342504,
+    "download": 13356073,
     "catPiccoli": [
      "chat"
     ],
@@ -11002,7 +11011,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 5384283,
+    "download": 5389044,
     "catPiccoli": [
      "chat",
      "vision"
@@ -11034,7 +11043,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 187366,
+    "download": 189379,
     "catPiccoli": [
      "chat"
     ],
@@ -11065,7 +11074,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 290159,
+    "download": 298656,
     "catPiccoli": [
      "chat"
     ],
@@ -11096,7 +11105,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 1651021,
+    "download": 1649800,
     "catPiccoli": [
      "chat",
      "vision"
@@ -11128,7 +11137,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 1022985,
+    "download": 1028890,
     "catPiccoli": [
      "chat"
     ],
@@ -11159,7 +11168,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 459465,
+    "download": 459238,
     "catPiccoli": [
      "chat"
     ],
@@ -11190,7 +11199,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 134739,
+    "download": 137849,
     "catPiccoli": [
      "chat"
     ],
@@ -11221,7 +11230,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 281907,
+    "download": 277817,
     "catPiccoli": [
      "chat"
     ],
@@ -11246,7 +11255,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 7615,
+    "download": 7704,
     "catPiccoli": [
      "chat",
      "vision"
@@ -11278,7 +11287,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 75657,
+    "download": 76593,
     "catPiccoli": [
      "chat"
     ],
@@ -11309,7 +11318,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 576922,
+    "download": 575189,
     "catPiccoli": [
      "chat"
     ],
@@ -11340,7 +11349,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 26003,
+    "download": 15743,
     "catPiccoli": [
      "chat"
     ],
@@ -11371,7 +11380,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 118817,
+    "download": 119000,
     "catPiccoli": [
      "chat"
     ],
@@ -11402,7 +11411,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 300303,
+    "download": 303023,
     "catPiccoli": [
      "chat"
     ],
@@ -11433,7 +11442,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 298992,
+    "download": 298860,
     "catPiccoli": [
      "chat"
     ],
@@ -11464,7 +11473,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 237048,
+    "download": 240131,
     "catPiccoli": [
      "chat"
     ],
@@ -11526,7 +11535,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 61745,
+    "download": 61511,
     "catPiccoli": [
      "chat"
     ],
@@ -11557,7 +11566,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 278029,
+    "download": 288421,
     "catPiccoli": [
      "chat"
     ],
@@ -11588,7 +11597,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 162082,
+    "download": 162112,
     "catPiccoli": [
      "chat",
      "vision"
@@ -11620,7 +11629,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 45475,
+    "download": 44358,
     "catPiccoli": [
      "chat",
      "vision"
@@ -11652,7 +11661,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 71091,
+    "download": 67687,
     "catPiccoli": [
      "chat"
     ],
@@ -11683,7 +11692,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 33574,
+    "download": 33046,
     "catPiccoli": [
      "chat",
      "vision"
@@ -11741,7 +11750,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 195648,
+    "download": 196772,
     "catPiccoli": [
      "chat",
      "vision"
@@ -11773,7 +11782,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 59615,
+    "download": 59250,
     "catPiccoli": [
      "chat"
     ],
@@ -11804,7 +11813,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 20771,
+    "download": 20566,
     "catPiccoli": [
      "chat"
     ],
@@ -11835,7 +11844,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 188633,
+    "download": 193391,
     "catPiccoli": [
      "chat",
      "vision"
@@ -11867,7 +11876,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 133365,
+    "download": 137410,
     "catPiccoli": [
      "chat"
     ],
@@ -11898,7 +11907,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 70215,
+    "download": 72500,
     "catPiccoli": [
      "chat",
      "vision"
@@ -11962,7 +11971,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 86095,
+    "download": 86364,
     "catPiccoli": [
      "chat"
     ],
@@ -11993,7 +12002,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 74515,
+    "download": 76268,
     "catPiccoli": [
      "chat",
      "vision"
@@ -12025,7 +12034,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 235920,
+    "download": 244611,
     "catPiccoli": [
      "chat",
      "vision"
@@ -12089,7 +12098,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 60731,
+    "download": 62210,
     "catPiccoli": [
      "chat"
     ],
@@ -12153,7 +12162,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 16752,
+    "download": 17261,
     "catPiccoli": [
      "chat",
      "vision"
@@ -12217,7 +12226,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 83129,
+    "download": 86086,
     "catPiccoli": [
      "chat"
     ],
@@ -12248,7 +12257,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 34013,
+    "download": 34510,
     "catPiccoli": [
      "chat",
      "vision"
@@ -12280,7 +12289,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 34042,
+    "download": 32791,
     "catPiccoli": [
      "chat"
     ],
@@ -12342,7 +12351,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 27335,
+    "download": 27871,
     "catPiccoli": [
      "chat"
     ],
@@ -12373,7 +12382,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 27626,
+    "download": 27923,
     "catPiccoli": [
      "chat"
     ],
@@ -12470,7 +12479,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 121863,
+    "download": 130211,
     "catPiccoli": [
      "chat",
      "vision"
@@ -12502,7 +12511,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 42104,
+    "download": 42342,
     "catPiccoli": [
      "chat",
      "vision"
@@ -12534,7 +12543,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 20476,
+    "download": 20815,
     "catPiccoli": [
      "chat"
     ],
@@ -12597,7 +12606,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 7209,
+    "download": 7357,
     "catPiccoli": [
      "chat"
     ],
@@ -12628,7 +12637,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 6491,
+    "download": 6896,
     "catPiccoli": [
      "chat",
      "vision"
@@ -12660,7 +12669,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 5479,
+    "download": 5547,
     "catPiccoli": [
      "chat"
     ],
@@ -12691,7 +12700,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 23374,
+    "download": 23754,
     "catPiccoli": [
      "chat"
     ],
@@ -12722,7 +12731,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 3009,
+    "download": 3030,
     "catPiccoli": [
      "chat"
     ],
@@ -12753,7 +12762,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 10565,
+    "download": 10570,
     "catPiccoli": [
      "chat"
     ],
@@ -12778,7 +12787,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 31607,
+    "download": 31582,
     "catPiccoli": [
      "chat"
     ],
@@ -12809,7 +12818,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 3042,
+    "download": 3183,
     "catPiccoli": [
      "chat"
     ],
@@ -12840,7 +12849,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 4051,
+    "download": 4113,
     "catPiccoli": [
      "chat"
     ],
@@ -12873,7 +12882,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 553882,
+    "download": 559637,
     "catPiccoli": [
      "chat",
      "vision"
@@ -12907,7 +12916,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 12644,
+    "download": 13032,
     "catPiccoli": [
      "chat"
     ],
@@ -13006,7 +13015,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 3737,
+    "download": 3605,
     "catPiccoli": [
      "chat"
     ],
@@ -13039,7 +13048,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 22671,
+    "download": 22471,
     "catPiccoli": [
      "image"
     ],
@@ -13099,7 +13108,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 119034,
+    "download": 119161,
     "catPiccoli": [
      "edit"
     ],
@@ -13273,7 +13282,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 857965,
+    "download": 842494,
     "catPiccoli": [
      "chat",
      "vision"
@@ -13305,7 +13314,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 492780,
+    "download": 495021,
     "catPiccoli": [
      "chat",
      "vision"
@@ -14454,7 +14463,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 1475,
+    "download": 1454,
     "catPiccoli": [
      "chat"
     ],
@@ -15374,7 +15383,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 2219,
+    "download": 2259,
     "catPiccoli": [
      "chat"
     ],
@@ -15429,7 +15438,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 2804,
+    "download": 2764,
     "catPiccoli": [
      "edit"
     ],
@@ -15456,7 +15465,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 1338,
+    "download": 1314,
     "catPiccoli": [
      "image"
     ],
@@ -15559,7 +15568,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 50904,
+    "download": 48635,
     "catPiccoli": [
      "chat"
     ],
@@ -15626,7 +15635,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 30962,
+    "download": 33980,
     "catPiccoli": [
      "chat",
      "vision"
@@ -15658,7 +15667,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 12101,
+    "download": 12082,
     "catPiccoli": [
      "chat",
      "vision"
@@ -15708,12 +15717,12 @@
       "data": "2026-11-25"
      },
      "document": {
-      "punti": 1469,
-      "pos": 19,
-      "totale": 46,
-      "voti": 6950,
+      "punti": 1471,
+      "pos": 18,
+      "totale": 48,
+      "voti": 9219,
       "nomeArena": "Gemini 3.8 Flash (High)",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      },
      "agent": {
       "punti": 1119,
@@ -15872,12 +15881,12 @@
       "data": "2026-11-25"
      },
      "document": {
-      "punti": 1454,
+      "punti": 1453,
       "pos": 30,
-      "totale": 46,
-      "voti": 3031,
+      "totale": 48,
+      "voti": 3015,
       "nomeArena": "Gemini 3.6 Flash (High)",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      }
     },
     "nomi": {
@@ -15937,11 +15946,11 @@
      },
      "document": {
       "punti": 1440,
-      "pos": 38,
-      "totale": 46,
-      "voti": 7538,
+      "pos": 37,
+      "totale": 48,
+      "voti": 7526,
       "nomeArena": "Gemini 3 Flash",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      }
     },
     "nomi": {
@@ -15970,7 +15979,7 @@
     "licenza": "Proprietary",
     "aperto": false,
     "or": {
-     "id": "google/gemini-2.5-pro",
+     "id": "google/gemini-2.5-pro-preview",
      "gratis": false
     },
     "hf": null,
@@ -16001,11 +16010,11 @@
      },
      "document": {
       "punti": 1433,
-      "pos": 41,
-      "totale": 46,
-      "voti": 26635,
+      "pos": 42,
+      "totale": 48,
+      "voti": 26561,
       "nomeArena": "Gemini 2.5 Pro",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      }
     },
     "nomi": {
@@ -16056,12 +16065,12 @@
       "data": "2026-11-25"
      },
      "document": {
-      "punti": 1446,
+      "punti": 1444,
       "pos": 36,
-      "totale": 46,
-      "voti": 7426,
+      "totale": 48,
+      "voti": 8530,
       "nomeArena": "Qwen3.7-Plus",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      },
      "agent": {
       "punti": 985,
@@ -16161,10 +16170,7 @@
     "org": "google",
     "licenza": "Proprietary",
     "aperto": false,
-    "or": {
-     "id": "google/gemini-2.5-flash",
-     "gratis": false
-    },
+    "or": null,
     "hf": null,
     "cat": {
      "chat": {
@@ -16323,7 +16329,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 4036,
+    "download": 4048,
     "catPiccoli": [
      "chat"
     ],
@@ -16464,7 +16470,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 5149,
+    "download": 5183,
     "catPiccoli": [
      "chat",
      "vision"
@@ -16498,7 +16504,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 5098,
+    "download": 4972,
     "catPiccoli": [
      "chat"
     ],
@@ -16529,7 +16535,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 18764,
+    "download": 18742,
     "catPiccoli": [
      "chat",
      "vision"
@@ -16561,7 +16567,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 135317,
+    "download": 134697,
     "catPiccoli": [
      "chat"
     ],
@@ -16630,7 +16636,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 6570,
+    "download": 6294,
     "catPiccoli": [
      "chat",
      "vision"
@@ -16714,12 +16720,12 @@
     "hf": null,
     "cat": {
      "video": {
-      "punti": 1175,
-      "pos": 39,
-      "totale": 50,
-      "voti": 2020,
+      "punti": 1173,
+      "pos": 40,
+      "totale": 51,
+      "voti": 2019,
       "nomeArena": "Kandinsky 5.0 Video Pro",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      }
     },
     "nomi": {
@@ -16744,20 +16750,20 @@
     "hf": null,
     "cat": {
      "video": {
-      "punti": 1168,
-      "pos": 40,
-      "totale": 50,
-      "voti": 4322,
+      "punti": 1166,
+      "pos": 41,
+      "totale": 51,
+      "voti": 4308,
       "nomeArena": "HunyuanVideo 1.5",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      },
      "i2v": {
       "punti": 1199,
-      "pos": 42,
-      "totale": 50,
-      "voti": 5498,
+      "pos": 43,
+      "totale": 51,
+      "voti": 5496,
       "nomeArena": "HunyuanVideo 1.5",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      }
     },
     "nomi": {
@@ -16784,19 +16790,19 @@
     "cat": {
      "video": {
       "punti": 1132,
-      "pos": 44,
-      "totale": 50,
+      "pos": 45,
+      "totale": 51,
       "voti": 10458,
       "nomeArena": "Wan 2.2 A14B",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      },
      "i2v": {
       "punti": 1171,
-      "pos": 45,
-      "totale": 50,
+      "pos": 46,
+      "totale": 51,
       "voti": 27054,
       "nomeArena": "Wan 2.2 A14B",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      }
     },
     "nomi": {
@@ -16822,12 +16828,12 @@
     "hf": null,
     "cat": {
      "video": {
-      "punti": 1113,
-      "pos": 46,
-      "totale": 50,
-      "voti": 1472,
+      "punti": 1112,
+      "pos": 47,
+      "totale": 51,
+      "voti": 1474,
       "nomeArena": "Kandinsky 5.0 Video Lite",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      }
     },
     "nomi": {
@@ -16853,11 +16859,11 @@
     "cat": {
      "video": {
       "punti": 1007,
-      "pos": 50,
-      "totale": 50,
+      "pos": 51,
+      "totale": 51,
       "voti": 5893,
       "nomeArena": "Mochi 1",
-      "data": "2026-11-09"
+      "data": "2026-11-30"
      }
     },
     "nomi": {
@@ -17059,7 +17065,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 42213,
+    "download": 41560,
     "catPiccoli": [
      "chat"
     ],
@@ -17187,7 +17193,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 3569,
+    "download": 3637,
     "catPiccoli": [
      "chat"
     ],
@@ -17235,6 +17241,14 @@
       "nomeArena": "Inkling 2 Small",
       "data": "2026-11-25"
      },
+     "document": {
+      "punti": 1426,
+      "pos": 43,
+      "totale": 48,
+      "voti": 1453,
+      "nomeArena": "Inkling 2 Small",
+      "data": "2026-11-30"
+     },
      "agent": {
       "punti": 1117,
       "pos": 27,
@@ -17256,6 +17270,7 @@
      "chat": "Inkling 2 Small",
      "code": "Inkling 2 Small",
      "vision": "Inkling 2 Small",
+     "document": "Inkling 2 Small",
      "agent": "Inkling 2 Small",
      "agentcode": "Inkling 2 Small"
     },
@@ -17289,7 +17304,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 4338,
+    "download": 4527,
     "catPiccoli": [
      "chat",
      "vision"
@@ -17321,7 +17336,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 8971,
+    "download": 10374,
     "catPiccoli": [
      "chat"
     ],
@@ -17348,7 +17363,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 2799,
+    "download": 2927,
     "catPiccoli": [
      "chat"
     ],
@@ -17406,7 +17421,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 9359,
+    "download": 9506,
     "catPiccoli": [
      "chat"
     ],
@@ -17437,7 +17452,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 29830,
+    "download": 29698,
     "catPiccoli": [
      "chat",
      "vision"
@@ -17622,7 +17637,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 4785525,
+    "download": 4804140,
     "catPiccoli": [
      "chat",
      "vision"
@@ -17654,7 +17669,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 60835,
+    "download": 61104,
     "catPiccoli": [
      "chat",
      "vision"
@@ -17688,7 +17703,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 8823,
+    "download": 9333,
     "catPiccoli": [
      "chat"
     ],
@@ -17753,7 +17768,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 14685959,
+    "download": 15653870,
     "catPiccoli": [
      "chat"
     ],
@@ -17786,7 +17801,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 2781,
+    "download": 2877,
     "catPiccoli": [
      "chat",
      "vision"
@@ -17820,7 +17835,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 6173,
+    "download": 6378,
     "catPiccoli": [
      "chat",
      "vision"
@@ -17854,7 +17869,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 3069,
+    "download": 3385,
     "catPiccoli": [
      "chat"
     ],
@@ -17902,6 +17917,14 @@
       "nomeArena": "Inkling 2 Mini",
       "data": "2026-11-25"
      },
+     "document": {
+      "punti": 1391,
+      "pos": 48,
+      "totale": 48,
+      "voti": 1465,
+      "nomeArena": "Inkling 2 Mini",
+      "data": "2026-11-30"
+     },
      "agent": {
       "punti": 996,
       "pos": 57,
@@ -17923,6 +17946,7 @@
      "chat": "Inkling 2 Mini",
      "code": "Inkling 2 Mini",
      "vision": "Inkling 2 Mini",
+     "document": "Inkling 2 Mini",
      "agent": "Inkling 2 Mini",
      "agentcode": "Inkling 2 Mini"
     },
@@ -17954,7 +17978,7 @@
     "cat": {},
     "nomi": {},
     "senzaVoti": true,
-    "download": 66965,
+    "download": 66942,
     "catPiccoli": [
      "chat"
     ],
@@ -17990,7 +18014,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 1347,
+    "download": 1636,
     "catPiccoli": [
      "chat"
     ],
@@ -18023,7 +18047,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 2849,
+    "download": 3168,
     "catPiccoli": [
      "chat",
      "vision"
@@ -18051,7 +18075,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 2958,
+    "download": 4002,
     "catPiccoli": [
      "edit"
     ],
@@ -18078,7 +18102,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 231,
+    "download": 248,
     "catPiccoli": [
      "video"
     ],
@@ -18111,7 +18135,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 4,
+    "download": 602,
     "catPiccoli": [
      "chat",
      "vision"
@@ -18145,7 +18169,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 2000,
+    "download": 2236,
     "catPiccoli": [
      "chat",
      "vision"
@@ -18179,7 +18203,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 2259,
+    "download": 2560,
     "catPiccoli": [
      "chat",
      "vision"
@@ -18213,7 +18237,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 0,
+    "download": 206,
     "catPiccoli": [
      "chat",
      "vision"
@@ -18247,7 +18271,7 @@
     "nomi": {},
     "senzaVoti": true,
     "nuovo": true,
-    "download": 55,
+    "download": 245,
     "catPiccoli": [
      "chat",
      "vision"
@@ -18255,6 +18279,67 @@
     "primo": "2026-10-14",
     "slug": "granite-vision-5-0-4b",
     "href": "/model/granite-vision-5-0-4b.html",
+    "categoriaMigliore": null
+   },
+   "data": "2026-12-01"
+  },
+  "/model/wemm-ecom-4b.html": {
+   "modello": {
+    "chiave": "tencent/WeMM-Ecom-4B",
+    "nome": "WeMM-Ecom-4B",
+    "org": "tencent",
+    "licenza": "",
+    "aperto": true,
+    "or": null,
+    "hf": {
+     "repo": "tencent/WeMM-Ecom-4B",
+     "b": 4.5,
+     "att": 4.5,
+     "kv": 4096,
+     "pf": 8,
+     "fw": 0,
+     "w": null,
+     "ctx": 262144
+    },
+    "cat": {},
+    "nomi": {},
+    "senzaVoti": true,
+    "nuovo": true,
+    "download": 2048,
+    "catPiccoli": [
+     "chat",
+     "vision"
+    ],
+    "primo": "2026-11-18",
+    "slug": "wemm-ecom-4b",
+    "href": "/model/wemm-ecom-4b.html",
+    "categoriaMigliore": null
+   },
+   "data": "2026-12-01"
+  },
+  "/model/scaledown-toolcall.html": {
+   "modello": {
+    "chiave": "scaledown/toolcall:free",
+    "nome": "ScaleDown: Toolcall",
+    "org": "scaledown",
+    "licenza": "",
+    "aperto": false,
+    "or": {
+     "id": "scaledown/toolcall:free",
+     "gratis": true
+    },
+    "hf": null,
+    "cat": {},
+    "nomi": {},
+    "senzaVoti": true,
+    "nuovo": true,
+    "download": 0,
+    "catPiccoli": [
+     "chat"
+    ],
+    "primo": null,
+    "slug": "scaledown-toolcall",
+    "href": "/model/scaledown-toolcall.html",
     "categoriaMigliore": null
    },
    "data": "2026-12-01"
@@ -26533,7 +26618,7 @@
     "descr": "At Arm Create in Shenzhen, the Qwen3‑TTS 0.6B Base model was demonstrated running directly on a Vivo X300 Android phone.",
     "data": "2026-11-30",
     "tema": "Hardware",
-    "corpo": "<div class=\"video-post\"><iframe src=\"https://www.youtube-nocookie.com/embed/67RQQia57cM\" title=\"Qwen3‑TTS 0.6B runs on Vivo X300, Phonon‑31M achieves real‑time speech on Raspberry Pi 5\" loading=\"lazy\" allow=\"accelerometer; encrypted-media; picture-in-picture\" allowfullscreen></iframe></div>\n\n[Watch on YouTube](https://youtu.be/67RQQia57cM)\n\nAt Arm Create in Shenzhen, the Qwen3‑TTS 0.6B Base model was demonstrated running directly on a Vivo X300 Android phone.\n\nThe model can synthesize speech in ten languages and, with Custom Voice, offers control over tone and emotion.\n\nOn a Samsung Galaxy S26, the same model achieved about 240 ms latency using one Arm CPU core with SME2 acceleration.\n\nGradium’s Phonon‑31M, a 31‑million‑parameter single‑language model, runs on a Raspberry Pi 5 with roughly 128 ms latency, delivering 2.5× faster‑than‑real‑time speech.\n\nBoth models operate entirely on‑device, eliminating the need for cloud connectivity and showcasing the maturity of edge AI for everyday devices.\n\n## What it means for you\n\nRunning TTS locally means users can access natural speech synthesis even without internet, preserving privacy and reliability. For developers seeking free, open‑source solutions, these models demonstrate that high‑quality voice output is achievable on modest Arm hardware.\n\n## Sources\n\n- [Edge AI in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland), Hugging Face (official), 30 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-11-30-qwen3-tts-0-6b-runs-on-vivo-x300-phonon-31m-achieves-real-time-speech-).</small>\n",
+    "corpo": "<div class=\"video-post\"><iframe src=\"https://www.youtube-nocookie.com/embed/67RQQia57cM\" title=\"Qwen3‑TTS 0.6B runs on Vivo X300, Phonon‑31M achieves real‑time speech on Raspberry Pi 5\" loading=\"lazy\" allow=\"accelerometer; encrypted-media; picture-in-picture\" allowfullscreen></iframe></div>\n\n[Watch on YouTube](https://youtu.be/67RQQia57cM) · [Watch the Short](https://youtube.com/shorts/CN-xjRXPgh4)\n\nAt Arm Create in Shenzhen, the Qwen3‑TTS 0.6B Base model was demonstrated running directly on a Vivo X300 Android phone.\n\nThe model can synthesize speech in ten languages and, with Custom Voice, offers control over tone and emotion.\n\nOn a Samsung Galaxy S26, the same model achieved about 240 ms latency using one Arm CPU core with SME2 acceleration.\n\nGradium’s Phonon‑31M, a 31‑million‑parameter single‑language model, runs on a Raspberry Pi 5 with roughly 128 ms latency, delivering 2.5× faster‑than‑real‑time speech.\n\nBoth models operate entirely on‑device, eliminating the need for cloud connectivity and showcasing the maturity of edge AI for everyday devices.\n\n## What it means for you\n\nRunning TTS locally means users can access natural speech synthesis even without internet, preserving privacy and reliability. For developers seeking free, open‑source solutions, these models demonstrate that high‑quality voice output is achievable on modest Arm hardware.\n\n## Sources\n\n- [Edge AI in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland), Hugging Face (official), 30 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-11-30-qwen3-tts-0-6b-runs-on-vivo-x300-phonon-31m-achieves-real-time-speech-).</small>\n",
     "tipo": "News"
    },
    "data": "2026-12-01"
@@ -26625,7 +26710,7 @@
     "descr": "Clipstral unifies images, videos and multilingual text in one embedding space, beating larger open models on zero‑shot retrieval and classification.",
     "data": "2026-11-30",
     "tema": "Research",
-    "corpo": "<div class=\"video-post\"><iframe src=\"https://www.youtube-nocookie.com/embed/srI3jrlW98E\" title=\"Mistral launches Clipstral, a 1.2B open-weight multimodal embedder\" loading=\"lazy\" allow=\"accelerometer; encrypted-media; picture-in-picture\" allowfullscreen></iframe></div>\n\n[Watch on YouTube](https://youtu.be/srI3jrlW98E)\n\nMistral announced the release of Mistral Multimodal Embed, also called Clipstral, on 30 November 2026. The model has 1.24 billion parameters, combining a 409 M vision transformer, a 50 M spatio‑temporal encoder and a 783 M text encoder.\n\nClipstral processes native‑resolution images and video clips, and accepts arbitrarily long multilingual text. It is designed for search, classification and dataset curation, with fast nearest‑neighbour lookup in a shared embedding space.\n\nIn a benchmark of 37 tasks covering image and video retrieval and classification, Clipstral outperformed all open‑weight models up to 4 B parameters. Only Qwen3‑VL‑Embedding (8 B) and PE‑Core‑G (2.42 B) scored higher on some tasks.\n\nThe weights and inference code are released on Hugging Face under the Apache 2.0 licence, enabling flexible deployment for real‑world applications.\n\n## What it means for you\n\nFor developers, Clipstral offers a compact, open‑weight option to embed visual and textual data without sacrificing retrieval quality. Its multilingual, unlimited‑length text support and native‑resolution handling make it suitable for building searchable media databases without relying on large proprietary models.\n\n## Sources\n\n- [Introducing Mistral Multimodal Embed](https://mistral.ai/news/mistral-multimodal-embed/), Mistral (official), 30 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-11-30-mistral-launches-clipstral-a-1-2b-open-weight-multimodal-embedder).</small>\n",
+    "corpo": "<div class=\"video-post\"><iframe src=\"https://www.youtube-nocookie.com/embed/srI3jrlW98E\" title=\"Mistral launches Clipstral, a 1.2B open-weight multimodal embedder\" loading=\"lazy\" allow=\"accelerometer; encrypted-media; picture-in-picture\" allowfullscreen></iframe></div>\n\n[Watch on YouTube](https://youtu.be/srI3jrlW98E) · [Watch the Short](https://youtube.com/shorts/WtUFS-9jyX0)\n\nMistral announced the release of Mistral Multimodal Embed, also called Clipstral, on 30 November 2026. The model has 1.24 billion parameters, combining a 409 M vision transformer, a 50 M spatio‑temporal encoder and a 783 M text encoder.\n\nClipstral processes native‑resolution images and video clips, and accepts arbitrarily long multilingual text. It is designed for search, classification and dataset curation, with fast nearest‑neighbour lookup in a shared embedding space.\n\nIn a benchmark of 37 tasks covering image and video retrieval and classification, Clipstral outperformed all open‑weight models up to 4 B parameters. Only Qwen3‑VL‑Embedding (8 B) and PE‑Core‑G (2.42 B) scored higher on some tasks.\n\nThe weights and inference code are released on Hugging Face under the Apache 2.0 licence, enabling flexible deployment for real‑world applications.\n\n## What it means for you\n\nFor developers, Clipstral offers a compact, open‑weight option to embed visual and textual data without sacrificing retrieval quality. Its multilingual, unlimited‑length text support and native‑resolution handling make it suitable for building searchable media databases without relying on large proprietary models.\n\n## Sources\n\n- [Introducing Mistral Multimodal Embed](https://mistral.ai/news/mistral-multimodal-embed/), Mistral (official), 30 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-11-30-mistral-launches-clipstral-a-1-2b-open-weight-multimodal-embedder).</small>\n",
     "tipo": "News"
    },
    "data": "2026-12-01"
@@ -26802,7 +26887,7 @@
     "descr": "Indian engineer Sachin Sharma releases a 85‑skill, 16‑command bundle for bug bounty and red‑team work on Claude Code.",
     "data": "2026-12-01",
     "tema": "Software",
-    "corpo": "<div class=\"video-post\"><video controls preload=\"none\" playsinline poster=\"https://github.com/MarcoDeliaBot/freellmrank/releases/download/video-notizia-meet-claude-bughunter-an-open-source-bug-bounty-skill-bu/notizia-meet-claude-bughunter-an-open-source-bug-bounty-skill-bu.jpg\" src=\"https://github.com/MarcoDeliaBot/freellmrank/releases/download/video-notizia-meet-claude-bughunter-an-open-source-bug-bounty-skill-bu/notizia-meet-claude-bughunter-an-open-source-bug-bounty-skill-bu.mp4\"></video></div>\n\n[Watch on YouTube](https://www.youtube.com/@FreeLLMArena)\n\nSachin Sharma (ElementalSoul) has open‑sourced Claude‑BugHunter, a skill bundle for Claude Code aimed at bug bounty hunting and external red‑team engagements.\n\nVersion 2.1.0 contains 85 skills and 16 slash commands, including 58 hunt‑* skills derived from 681 disclosed‑report patterns across 24 vulnerability classes.\n\nAn internal evaluation on OWASP Juice Shop showed a 3/3 success rate both with and without the skills, though the skills added a higher median cost per turn.\n\nInstallation can be done via the Claude Code plugin marketplace or by cloning the GitHub repo and running provided install scripts, with optional HackerOne API credentials for MCP integration.\n\n## What it means for you\n\nThe bundle lets security teams automate a structured bug‑hunting workflow without writing custom prompts, potentially lowering the expertise barrier for authorized testing. For developers of free or local AI tools, Claude‑BugHunter demonstrates how open‑source skill packs can extend model capabilities while keeping execution on modest hardware.\n\n## Sources\n\n- [Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code](https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/), MarkTechPost, 1 Dec 2026\n- [GitHub - elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vul](https://github.com/elementalsouls/Claude-BugHunter), github.com (official), 1 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-01-meet-claude-bughunter-an-open-source-bug-bounty-skill-bundle-for-claud).</small>\n",
+    "corpo": "<div class=\"video-post\"><iframe src=\"https://www.youtube-nocookie.com/embed/TWaIGv-q2_s\" title=\"Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code\" loading=\"lazy\" allow=\"accelerometer; encrypted-media; picture-in-picture\" allowfullscreen></iframe></div>\n\n[Watch on YouTube](https://youtu.be/TWaIGv-q2_s) · [Watch the Short](https://youtube.com/shorts/4AM0OdmoWtg)\n\nSachin Sharma (ElementalSoul) has open‑sourced Claude‑BugHunter, a skill bundle for Claude Code aimed at bug bounty hunting and external red‑team engagements.\n\nVersion 2.1.0 contains 85 skills and 16 slash commands, including 58 hunt‑* skills derived from 681 disclosed‑report patterns across 24 vulnerability classes.\n\nAn internal evaluation on OWASP Juice Shop showed a 3/3 success rate both with and without the skills, though the skills added a higher median cost per turn.\n\nInstallation can be done via the Claude Code plugin marketplace or by cloning the GitHub repo and running provided install scripts, with optional HackerOne API credentials for MCP integration.\n\n## What it means for you\n\nThe bundle lets security teams automate a structured bug‑hunting workflow without writing custom prompts, potentially lowering the expertise barrier for authorized testing. For developers of free or local AI tools, Claude‑BugHunter demonstrates how open‑source skill packs can extend model capabilities while keeping execution on modest hardware.\n\n## Sources\n\n- [Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code](https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/), MarkTechPost, 1 Dec 2026\n- [GitHub - elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vul](https://github.com/elementalsouls/Claude-BugHunter), github.com (official), 1 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-01-meet-claude-bughunter-an-open-source-bug-bounty-skill-bundle-for-claud).</small>\n",
     "tipo": "News"
    },
    "data": "2026-12-01"
