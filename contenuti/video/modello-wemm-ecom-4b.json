@@ -1,0 +1,155 @@
+{
+ "nome": "modello-wemm-ecom-4b",
+ "titolo": "WeMM-Ecom-4B: Hardware Needed and How to Run It Free",
+ "descrizione": "Learn its strengths, benchmarks, and who can run it for free.\n\nSize: 4.5B parameters · context 256K · memory at 4-bit about 5 GB.\nRTX 3060 12 GB + 32 GB RAM: about 86 tokens/s\nRTX 4090 + 64 GB RAM: about 208 tokens/s\nRTX 5090 + 64 GB RAM: about 318 tokens/s\nMac M4 Max 128 GB: about 95 tokens/s\nNVIDIA DGX Spark 128 GB: about 66 tokens/s\nRyzen AI Max+ 395 128 GB: about 62 tokens/s\nMac Studio M3 Ultra 512 GB: about 122 tokens/s\nModel card: https://huggingface.co/tencent/WeMM-Ecom-4B\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "WeMM-Ecom-4B",
+  "Tencent"
+ ],
+ "condividi": "WeMM-Ecom-4B by Tencent: 4.5B parameters, about 5 GB at 4-bit; smallest home machine that holds it: RTX 4060. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "WeMM-Ecom-4B: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "WeMM-Ecom-4B: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "WeMM-Ecom-4B: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "WeMM-Ecom-4B : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "WeMM-Ecom-4B: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "WeMM-Ecom-4B",
+    "gb": 5,
+    "scheda": {
+     "id": "rtx4060",
+     "nome": "RTX 4060",
+     "gb": 8,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "WeMM-Ecom-4B",
+    "vel": 86,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "WeMM-Ecom-4B",
+    "vel": 208,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "WeMM-Ecom-4B",
+    "vel": 318,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "WeMM-Ecom-4B",
+    "vel": 95,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "WeMM-Ecom-4B",
+    "vel": 66,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "WeMM-Ecom-4B",
+    "vel": 62,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "WeMM-Ecom-4B",
+    "vel": 122,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "voce": [
+  "WeMM-Ecom-4B beats the Qwen3.5-4B baseline by 6.47 points on e-commerce tasks. It also packs a 262,144-token context window in a 4-billion-parameter model.",
+  "According to Tencent, WeMM-Ecom-4B is a dense model with roughly four billion parameters. Its native context window stretches to 262,144 tokens, letting you feed very long product descriptions or catalogues in a single prompt. The model is released under the Apache-2.0 license, so you can download the weights from Hugging Face without cost. It accepts a range of media types, plain text, single images, multiple images, and even video clips, and can be run in several quantized formats like BF16, FP8, GPTQ, and GGUF. This makes the model flexible for many home-lab setups while still targeting the e-commerce domain.",
+  "The standout addition in this release is hybrid thinking, which lets the model reason step-by-step before giving a final answer. You can toggle between Instruct Mode for direct replies and Thinking Mode for chain-of-thought reasoning. The model also handles multiple product images in a single turn, enabling richer visual queries. Video input is supported through a TorchCodec integration, so you can ask about product demos frame by frame. Finally, the checkpoint is offered in BF16 Safetensors as well as FP8, GPTQ, and GGUF, giving you options to fit the model on different hardware configurations.",
+  "The model card reports that WeMM-Ecom-4B outperforms Qwen3.5-4B by 6.47 points on average across 28 e-commerce benchmarks covering attributes, moderation, OCR, retrieval, grounding, reasoning, public e-commerce tests, and product knowledge. On the broader suite of 64 general-purpose benchmarks, including VQA, document understanding, STEM reasoning, and multi-image tasks, it leads by 0.40 points. These scores use a 0-100 scale where higher is better, showing that the model keeps its e-commerce edge while staying competitive on generic multimodal tasks.",
+  "WeMM-Ecom-4B shines when you need fine-grained product understanding or reasoning over long catalogs, thanks to its large context window and hybrid thinking. The e-commerce benchmark lead of 6.47 points confirms this advantage. However, performance numbers show that on an RTX 3060 the model generates about 86 tokens per second, which may feel sluggish for interactive use. Faster cards like RTX 4090 reach 208 tokens per second, but the model still requires a decent GPU to stay responsive. Also, there is currently no free hosted API on OpenRouter, so you must run the weights locally.",
+  "If you build product recommendation or moderation tools, this model gives you a strong baseline without paying for a cloud service. Hobbyists who enjoy experimenting with images, multi-image chats, or short video clips will appreciate the flexible input handling. The memory footprint at 4-bit quantization is about 5 GB, meaning a modest RTX 4060 can hold the whole model in GPU memory. Finally, researchers exploring chain-of-thought reasoning in multimodal settings will find the Thinking Mode and extensive benchmark coverage useful.",
+  "What do you need to run it at home? At 4-bit it takes about 5 gigabytes of memory. The smallest home machine that holds it fully is an RTX 40 60. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 86 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 208 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the Apache 2.0 license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare WeMM Ecom 4B with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-wemm-ecom-4b",
+ "pubblicato": "2026-12-01"
+}
