@@ -1,0 +1,42 @@
+{
+ "nome": "2026-12-01-google-deepmind-releases-cellgemma-an-open-model-to-predict-cell-respo",
+ "titolo": "Google DeepMind releases CellGemma, an open model to predict cell responses",
+ "descr": "CellGemma, built on Gemma 4 E4B, predicts how human cells react to drugs, cytokines and CRISPR edits, running on a single GPU under Apache 2.0.",
+ "tema": "Research",
+ "paragrafi": [
+  "On Dec 1 2026 Google DeepMind announced CellGemma, an open‑weight foundation model that predicts human cell responses.",
+  "The model uses the lightweight Gemma 4 E4B architecture and is about one‑sixth the size of the earlier 27‑billion‑parameter Cell2Sentence‑Scale model.",
+  "It was trained on more than 564 million cell states. It can simulate reactions to small‑molecule drugs, cytokine signals, CRISPR perturbations and real‑world tumor datasets. It can also model multiple genetic changes at once.",
+  "DeepMind says CellGemma fits on a modern workstation GPU. The weights and code are released under an Apache 2.0 license on Hugging Face. Demos are available in Google Colab and AI Studio.",
+  "It identified compounds that raise GPNMB on thyroid‑cancer cells and let CAR T cells clear resistant tumors."
+ ],
+ "perche": [
+  "\"It doesn’t require expensive cloud computing clusters,\" Google said. Researchers can run large virtual screens locally, avoiding costly cloud services and keeping data private.,The open‑weight release lets anyone download and run the model on ordinary hardware. It shows that high‑impact scientific AI can be free and accessible."
+ ],
+ "pubblicato": "2026-12-01",
+ "titoloFonte": "Google DeepMind releases CellGemma to predict cell responses",
+ "fonti": [
+  {
+   "nome": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/google-deepmind-releases-cellgemma-to-predict-cell-responses/",
+   "titolo": "Google DeepMind releases CellGemma to predict cell responses",
+   "ufficiale": false,
+   "data": "2026-12-01"
+  },
+  {
+   "nome": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/01/google-deepmind-launches-lightweight-cellgemma-model-to-accelerate-cancer-treatment-research/",
+   "titolo": "Google DeepMind launches lightweight CellGemma model to accelerate cancer treatment research",
+   "ufficiale": false,
+   "data": "2026-12-01"
+  },
+  {
+   "nome": "ZDNet",
+   "url": "https://www.zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit/",
+   "titolo": "How Google’s CellGemma model could improve cancer research – and AI’s reputation",
+   "ufficiale": false,
+   "data": "2026-12-01"
+  }
+ ],
+ "frasiTolte": 1
+}

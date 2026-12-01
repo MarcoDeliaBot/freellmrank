@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-01-tencent-introduces-lit-a-random-sparse-weight-update-method-that-outpe",
+ "titolo": "Tencent introduces LiT, a random sparse weight update method that outperforms LoRA",
+ "descr": "LiT directly optimizes random weight subsets, delivering higher continual learning scores and less forgetting than LoRA.",
+ "tema": "Research",
+ "paragrafi": [
+  "Tencent researchers released a paper titled \"LiT: Towards Efficient Training for Continual Learning Intelligence\" on November 30, 2026.",
+  "The study proposes LiT, a training approach that updates a uniformly random subset of model weights instead of using low‑rank adapters like LoRA.",
+  "Experiments on the TRACE benchmark show LiT improving sequential learning scores by up to 18.95 points over LoRA and reducing performance loss when merging updates by up to 58.2%.",
+  "In reinforcement learning across six settings, LiT surpasses both LoRA and full fine‑tuning, while also preserving general capabilities and safety alignment better.",
+  "The paper notes that LiT achieves these gains under matched trainable parameter budgets, suggesting a more efficient alternative for continual learning tasks."
+ ],
+ "perche": [
+  "For AI practitioners, LiT offers a way to adapt large models with fewer parameters and less forgetting, which could lower computational costs. Users seeking free or locally run models may benefit from the reduced resource demands compared to full fine‑tuning or maintaining multiple LoRA adapters."
+ ],
+ "pubblicato": "2026-12-01",
+ "titoloFonte": "Tencent paper: LiT: Towards Efficient Training for Continual Learning Intelligence",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2611.41224",
+   "titolo": "Tencent paper: LiT: Towards Efficient Training for Continual Learning Intelligence",
+   "ufficiale": true,
+   "data": "2026-11-29"
+  }
+ ],
+ "frasiTolte": 0
+}
