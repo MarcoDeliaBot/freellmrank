@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "DeepSeek-V4-Pro (High, 20260813)",
+    "Gemini 3.8 Flash (High)"
+  ],
+  "descr": "Gemini 3.8 Flash leads DeepSeek-V4-Pro by 34 Arena points in blind voting.",
+  "risposta": "Gemini 3.8 Flash is the better model according to the Arena votes. It scores 1498 points, 34 points higher than DeepSeek-V4-Pro. The blind vote prefers Gemini about 55 % of the time. DeepSeek-V4-Pro trails behind.",
+  "dimensioni": "DeepSeek-V4-Pro totals 1598.8 B, with 74.7 B active parameters. A 4-bit download is about 970 GB. The model can be downloaded and run locally. Gemini 3.8 Flash does not publish its size, so no download estimate is available.",
+  "velocita": "Both models exceed the memory limits of the listed home hardware. They do not fit on RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, or Ryzen AI Max+ 395 128 GB. Running them therefore requires an online service rather than a personal machine.",
+  "gratisA": "DeepSeek-V4-Pro can be used for free by downloading the open weights and running the model at home. The code is released under an MIT license, allowing unrestricted local execution.",
+  "gratisB": "Gemini 3.8 Flash can be accessed for free through Google’s Gemini API free tier. The service runs under a proprietary license and does not require local installation.",
+  "sceglieA": "Pick DeepSeek-V4-Pro when you need an open-weight model that you can host yourself. It lets you avoid external API calls and keeps data on your own hardware. The lower Arena rank may be acceptable for offline hobby projects.",
+  "sceglieB": "Choose Gemini 3.8 Flash if you want the higher Arena score and are comfortable using a cloud API. Its free tier covers many typical use cases. The model suits developers who value Google’s ecosystem and the stronger chat performance.",
+  "categorie": {
+    "Chat": "In the Chat category Gemini 3.8 Flash leads with 1498 points versus DeepSeek-V4-Pro’s 1464. The margin shows a clear preference in blind conversations.",
+    "WebDev (coding)": "For WebDev (coding) the scores are close: DeepSeek-V4-Pro has 1581 and Gemini 3.8 Flash has 1584. The results are essentially even, indicating similar coding ability."
+  },
+  "scritto": "2026-12-01",
+  "aggiornato": "2026-12-01",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "Gemini 3.8 Flash (High)",
+    "gratisA": "download and run at home · MIT license",
+    "gratisB": "free API from Google (Gemini API free tier) · Proprietary license",
+    "puntiA": 1464,
+    "puntiB": 1498,
+    "dataArena": "2026-11-22"
+  }
+}
