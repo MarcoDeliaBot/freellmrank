@@ -1,0 +1,155 @@
+{
+ "nome": "modello-wemm-ecom-0.8b",
+ "titolo": "WeMM-Ecom-0.8B: Hardware Needed and How to Run It Free",
+ "descrizione": "WeMM-Ecom-0.8B brings specialized e-commerce understanding to a 0.8 B model, outperforming similar open models on benchmark scores. Learn its capabilities, strengths, and who can benefit from running it at home.\n\nSize: 0.9B parameters · context 256K · memory at 4-bit about 3 GB.\nRTX 3060 12 GB + 32 GB RAM: about 303 tokens/s\nRTX 4090 + 64 GB RAM: about 549 tokens/s\nRTX 5090 + 64 GB RAM: about 684 tokens/s\nMac M4 Max 128 GB: about 199 tokens/s\nNVIDIA DGX Spark 128 GB: about 248 tokens/s\nRyzen AI Max+ 395 128 GB: about 236 tokens/s\nMac Studio M3 Ultra 512 GB: about 222 tokens/s\nModel card: https://huggingface.co/tencent/WeMM-Ecom-0.8B\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "WeMM-Ecom-0.8B",
+  "Tencent"
+ ],
+ "condividi": "WeMM-Ecom-0.8B by Tencent: 0.9B parameters, about 3 GB at 4-bit; smallest home machine that holds it: RTX 4060. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "WeMM-Ecom-0.8B: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "WeMM-Ecom-0.8B: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "WeMM-Ecom-0.8B: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "WeMM-Ecom-0.8B : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "WeMM-Ecom-0.8B: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "WeMM-Ecom-0.8B",
+    "gb": 3,
+    "scheda": {
+     "id": "rtx4060",
+     "nome": "RTX 4060",
+     "gb": 8,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "WeMM-Ecom-0.8B",
+    "vel": 303,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "WeMM-Ecom-0.8B",
+    "vel": 549,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "WeMM-Ecom-0.8B",
+    "vel": 684,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "WeMM-Ecom-0.8B",
+    "vel": 199,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "WeMM-Ecom-0.8B",
+    "vel": 248,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "WeMM-Ecom-0.8B",
+    "vel": 236,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "WeMM-Ecom-0.8B",
+    "vel": 222,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "voce": [
+  "Tencent’s new WeMM-Ecom-0.8B packs e-commerce smarts into a 0.8 billion-parameter model.",
+  "WeMM-Ecom-0.8B is a lightweight dense model from WeChat Vision at Tencent. It has roughly 0.8 billion parameters and a context window of 262,144 tokens, which the data sheet lists as 256 K tokens. The weights are released under Apache 2.0 and have been downloaded 2,259 times from Hugging Face.",
+  "The model introduces a hybrid thinking capability, letting you switch between direct answers and a reasoning step called Thinking Mode. It can ingest text, single images, multiple images, and video frames. Tencent provides the checkpoint in BF16 as well as quantized FP8, GPTQ and GGUF formats for flexible deployment.",
+  "According to the model card, WeMM-Ecom-0.8B outperforms Qwen3.5-0.8B by 16.43 points and MiniCPM-V-4.7-1B by 13.03 points on average e-commerce benchmarks. On the broader general-capability suite it leads Qwen3.5-0.8B by 6.93 points. All scores use a 0-100 scale where higher is better.",
+  "The model shines in product attribute extraction, moderation, OCR and retrieval tasks, delivering the best e-commerce scores among its size class. It also holds its own on general vision-language tasks like VQA. However, at 0.8 billion parameters it cannot match the raw capacity of larger foundation models, so very complex reasoning may hit its limits.",
+  "If you have a modest GPU such as an RTX 4060, you can run the model fully in memory. It’s ideal for developers who want a free, open-source engine for product recommendation or moderation, and for researchers experimenting with multimodal prompts that include images or short video clips.",
+  "What do you need to run it at home? At 4-bit it takes about 3 gigabytes of memory. The smallest home machine that holds it fully is an RTX 40 60. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 303 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 549 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the Apache 2.0 license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare WeMM Ecom 0.8B with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-wemm-ecom-0.8b",
+ "pubblicato": "2026-12-01"
+}

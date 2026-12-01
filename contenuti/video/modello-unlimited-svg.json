@@ -1,0 +1,154 @@
+{
+ "nome": "modello-unlimited-svg",
+ "titolo": "Unlimited-SVG: Hardware Needed and How to Run It Free",
+ "descrizione": "Unlimited-SVG redraws any image as an editable SVG using only half a billion active parameters per token. Run it locally on a modest GPU and get real-time vector conversion.\n\nSize: 3.3B parameters (1B active) · context 32K · memory at 4-bit about 5 GB.\nRTX 3060 12 GB + 32 GB RAM: about 148 tokens/s\nRTX 4090 + 64 GB RAM: about 237 tokens/s\nRTX 5090 + 64 GB RAM: about 278 tokens/s\nMac M4 Max 128 GB: about 110 tokens/s\nNVIDIA DGX Spark 128 GB: about 125 tokens/s\nRyzen AI Max+ 395 128 GB: about 120 tokens/s\nMac Studio M3 Ultra 512 GB: about 121 tokens/s\nModel card: https://huggingface.co/baidu/Unlimited-SVG\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "Unlimited-SVG",
+  "Baidu"
+ ],
+ "condividi": "Unlimited-SVG by Baidu: 3.3B parameters, about 5 GB at 4-bit; smallest home machine that holds it: RTX 4060. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "Unlimited-SVG: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "Unlimited-SVG: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "Unlimited-SVG: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "Unlimited-SVG : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "Unlimited-SVG: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "Unlimited-SVG",
+    "gb": 5,
+    "scheda": {
+     "id": "rtx4060",
+     "nome": "RTX 4060",
+     "gb": 8,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "Unlimited-SVG",
+    "vel": 148,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Unlimited-SVG",
+    "vel": 237,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Unlimited-SVG",
+    "vel": 278,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Unlimited-SVG",
+    "vel": 110,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Unlimited-SVG",
+    "vel": 125,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Unlimited-SVG",
+    "vel": 120,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Unlimited-SVG",
+    "vel": 121,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "voce": [
+  "Unlimited-SVG can turn any picture into a fully editable SVG in real time. It does this with just half a billion active parameters per token.",
+  "Unlimited-SVG is a multimodal model that redraws any image as a structured, editable SVG. The model runs locally, so you don’t need a cloud API.",
+  "Its mixture-of-experts architecture lights up only about half a billion parameters for each token, which lets it keep generation fast even when the SVG stretches past ten thousand tokens. That makes long-horizon vector conversion practical on a compact, locally deployable model.",
+  "The model runs in real time on a modest RTX 4060 and even on a Mac M4 Max, thanks to its low active-parameter count. It produces editable SVGs with precise geometry and text, which is great for CAD, diagrams, and charts. However, there is no free hosted API, and the model has not yet been downloaded by anyone, so you’ll need to run it yourself.",
+  "If you run AI models at home and need to turn images into vector graphics, Unlimited-SVG is a good fit. It works on a single RTX 3060 with 12 GB of VRAM, delivering around 148 tokens per second. Designers who want exact geometry and text can keep the temperature low for deterministic results, while creators of natural scenes can raise it for more varied strokes.",
+  "What do you need to run it at home? At 4-bit it takes about 5 gigabytes of memory. The smallest home machine that holds it fully is an RTX 40 60. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 148 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 237 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the MIT license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare Unlimited SVG with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-unlimited-svg",
+ "pubblicato": "2026-12-01"
+}
