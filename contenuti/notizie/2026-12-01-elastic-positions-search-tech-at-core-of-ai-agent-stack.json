@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-01-elastic-positions-search-tech-at-core-of-ai-agent-stack",
+ "titolo": "Elastic positions search tech at core of AI agent stack",
+ "descr": "Elastic highlights data retrieval as the main production hurdle for AI agents, introducing ES|QL Data Federation and AWS DevOps Agent integration.",
+ "tema": "Business",
+ "paragrafi": [
+  "Elastic's general manager of Elasticsearch, Ajay Nair, said production AI agents often fail because accessing scattered enterprise data is harder than model performance.",
+  "The company announced ES|QL Data Federation, letting users query external sources without moving data into Elasticsearch.",
+  "Elastic's columnar mode reduces storage for analytics, and its context engine cut tool calls from 33 to nine and token use by 71% in a test.",
+  "Integration with AWS DevOps Agent enables agents to retrieve telemetry and context from Elastic, supporting faster incident investigations.",
+  "Nair warned that letting models decide data permissions is risky, urging permission enforcement in the data layer rather than model guesses."
+ ],
+ "perche": [
+  "For AI practitioners, robust retrieval and permission controls are now essential to move agents from demo to production. Users of free or local models must still rely on reliable data layers, making Elastic's tools valuable even when the model itself is inexpensive."
+ ],
+ "pubblicato": "2026-12-01",
+ "titoloFonte": "Demo isn't production: Why Elastic is moving to the center of the AI agent stack",
+ "fonti": [
+  {
+   "nome": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/11/30/elastic-puts-retrieval-center-ai-agents-awsreinvent/",
+   "titolo": "Demo isn't production: Why Elastic is moving to the center of the AI agent stack",
+   "ufficiale": false,
+   "data": "2026-11-30"
+  },
+  {
+   "nome": "elastic.co",
+   "url": "https://www.elastic.co/observability-labs/blog/aws-devops-agent-mcp-incident-triage",
+   "titolo": "Elastic integration with AWS DevOps Agent: Automated incident response | Elastic Observability Labs",
+   "ufficiale": true,
+   "data": "2026-11-24"
+  }
+ ],
+ "frasiTolte": 0
+}

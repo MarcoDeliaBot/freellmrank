@@ -26610,6 +26610,42 @@
     "tipo": "News"
    },
    "data": "2026-11-30"
+  },
+  "/blog/news-2026-12-01-elastic-positions-search-tech-at-core-of-ai-agent-stack.html": {
+   "post": {
+    "slug": "news-2026-12-01-elastic-positions-search-tech-at-core-of-ai-agent-stack",
+    "titolo": "Elastic positions search tech at core of AI agent stack",
+    "descr": "Elastic highlights data retrieval as the main production hurdle for AI agents, introducing ES|QL Data Federation and AWS DevOps Agent integration.",
+    "data": "2026-12-01",
+    "tema": "Business",
+    "corpo": "Elastic's general manager of Elasticsearch, Ajay Nair, said production AI agents often fail because accessing scattered enterprise data is harder than model performance.\n\nThe company announced ES|QL Data Federation, letting users query external sources without moving data into Elasticsearch.\n\nElastic's columnar mode reduces storage for analytics, and its context engine cut tool calls from 33 to nine and token use by 71% in a test.\n\nIntegration with AWS DevOps Agent enables agents to retrieve telemetry and context from Elastic, supporting faster incident investigations.\n\nNair warned that letting models decide data permissions is risky, urging permission enforcement in the data layer rather than model guesses.\n\n## What it means for you\n\nFor AI practitioners, robust retrieval and permission controls are now essential to move agents from demo to production. Users of free or local models must still rely on reliable data layers, making Elastic's tools valuable even when the model itself is inexpensive.\n\n## Sources\n\n- [Demo isn't production: Why Elastic is moving to the center of the AI agent stack](https://siliconangle.com/2026/11/30/elastic-puts-retrieval-center-ai-agents-awsreinvent/), SiliconANGLE, 30 Nov 2026\n- [Elastic integration with AWS DevOps Agent: Automated incident response | Elastic Observability Labs](https://www.elastic.co/observability-labs/blog/aws-devops-agent-mcp-incident-triage), elastic.co (official), 24 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-01-elastic-positions-search-tech-at-core-of-ai-agent-stack).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-11-30"
+  },
+  "/blog/news-2026-12-01-netomi-launches-agentic-digital-experience-studio-using-openai-models.html": {
+   "post": {
+    "slug": "news-2026-12-01-netomi-launches-agentic-digital-experience-studio-using-openai-models",
+    "titolo": "Netomi launches Agentic Digital Experience Studio using OpenAI models",
+    "descr": "Netomi's new ADX Studio lets enterprises run adaptive web experiences with real‑time AI reasoning via OpenAI.",
+    "data": "2026-12-01",
+    "tema": "Business",
+    "corpo": "Netomi announced its Agentic Digital Experience (ADX) Studio, a platform that applies OpenAI’s frontier models to shape a brand’s web and app interactions in real time.\n\nThe system uses a stream‑based AI architecture, a graph‑structured digital world model, and primed reasoning to continuously adapt content, offers and layout as customers explore.\n\nADX Studio ingests signals such as purchase history, dwell time and product availability, then reasons across them to meet enterprise objectives while respecting brand policies.\n\nTeams interact with the platform through Cortex, a natural‑language AI interface that provides observability, analytics and a simulator for testing changes before live deployment.\n\nNetomi’s founder Puneet Mehta said the goal is to enable “enterprise superintelligence,” where collective business judgment guides every customer relationship.\n\n## What it means for you\n\nFor enterprises, ADX Studio offers a way to deliver personalized, adaptive digital experiences without manually scripting every possible customer path. For users of free or local AI models, the announcement highlights the growing gap between specialized, high‑cost AI services and community‑driven alternatives.\n\n## Sources\n\n- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026), OpenAI (official), 30 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-01-netomi-launches-agentic-digital-experience-studio-using-openai-models).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-11-30"
+  },
+  "/blog/news-2026-12-01-open-source-ai-models-surge-in-popularity-and-capability-closing-gap-w.html": {
+   "post": {
+    "slug": "news-2026-12-01-open-source-ai-models-surge-in-popularity-and-capability-closing-gap-w",
+    "titolo": "Open-source AI models surge in popularity and capability, closing gap with proprietary systems",
+    "descr": "The Hugging Face State of Open Source report for Fall 2026 shows rapid growth in the open AI ecosystem.",
+    "data": "2026-12-01",
+    "tema": "Research",
+    "corpo": "The Hugging Face State of Open Source report for Fall 2026 shows rapid growth in the open AI ecosystem.\n\nQwen's Qwen3.8-27B received over 13,000 likes in its first month and surpassed 18,000 within three months, the fastest uptake ever recorded.\n\nOpen models are now only two to five months behind proprietary systems on benchmark leaderboards and cost roughly a tenth per token.\n\nDataset and evaluation uploads grew fifteen‑fold in a year, with the Hub hosting over three million public models and 1.1 million datasets.\n\nOpen models rank among the top free chat models on FreeLLMArena, with Kimi K3 and Qwen3.8‑Max in the top five.\n\n## What it means for you\n\nFor users, the expanding open‑source catalog offers high‑performing models at a fraction of the cost of proprietary services. Developers seeking free or locally runnable models can now choose from top‑ranked options like Kimi K3, while the growing dataset ecosystem supports rapid innovation without vendor lock‑in.\n\n## On FreeLLMArena\n\nFrom our rankings on 30 Nov 2026, based on Arena's blind votes:\n\n- [Kimi K3 (Max)](/model/kimi-k3-max.html): #2 among free chat models\n- [Qwen3.8-27B](/model/qwen3-8-27b.html): #33 among free chat models\n\n## Sources\n\n- [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026), Hugging Face (official), 30 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-01-open-source-ai-models-surge-in-popularity-and-capability-closing-gap-w).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-11-30"
   }
  },
  "ricostruzione": {
