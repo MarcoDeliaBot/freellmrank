@@ -2308,5 +2308,27 @@
   "contestoMax": 262144,
   "moe": false,
   "attivi": 852985920
+ },
+ "baidu/Unlimited-SVG": {
+  "strati": 12,
+  "tipo": "MHA",
+  "kvPerStrato": 5120,
+  "pieni": 12,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 32768,
+  "moe": true,
+  "attivi": 975499520
+ },
+ "ibm-granite/granite-vision-5.0-4b": {
+  "strati": 40,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 40,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 131072,
+  "moe": false,
+  "attivi": 3997203904
  }
 }
