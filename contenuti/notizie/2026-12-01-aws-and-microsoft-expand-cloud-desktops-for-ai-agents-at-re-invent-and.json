@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-01-aws-and-microsoft-expand-cloud-desktops-for-ai-agents-at-re-invent-and",
+ "titolo": "AWS and Microsoft Expand Cloud Desktops for AI Agents at Re:Invent and Ignite",
+ "descr": "AWS WorkSpaces and Windows 365 add AI agent capabilities, offering managed cloud desktops for enterprise automation.",
+ "tema": "Business",
+ "paragrafi": [
+  "At AWS re:Invent 2026, Amazon announced three WorkSpaces updates that target AI agents, including a preview where each desktop hosts a role‑specific agent and a GA service that gives each agent its own cloud desktop.",
+  "Administrators can select Amazon Bedrock models for agents, connect tools like GitHub and Asana, and enforce policies through existing identity and logging mechanisms.",
+  "WorkSpaces for AI agents supports on‑behalf‑of sign‑in, session replay with video and transcript stored in S3, and runs on Power bundles or larger in the US East (Ohio) Region on Windows Server 2025.",
+  "Microsoft revealed new Windows 365 for Agents features at Ignite 2026, making Cloud PCs available for AI agents, adding integration with Copilot Studio and Foundry, and enabling agents to access on‑premises apps using their identities.",
+  "Both vendors stress that desktop‑based agents can work with legacy applications lacking APIs, extending automation without costly modernization projects."
+ ],
+ "perche": [
+  "For enterprises, managed cloud desktops give AI agents the same governance and access controls as human users, simplifying deployment and audit. For users of free or local models, the trend highlights that powerful agents will often run in cloud environments, making it harder to run comparable workloads on personal hardware without similar desktop‑as‑a‑service infrastructure."
+ ],
+ "pubblicato": "2026-12-01",
+ "titoloFonte": "AWS re:Invent 2026: The cloud desktop becomes the control point for AI agents",
+ "fonti": [
+  {
+   "nome": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents/",
+   "titolo": "AWS re:Invent 2026: The cloud desktop becomes the control point for AI agents",
+   "ufficiale": false,
+   "data": "2026-11-30"
+  },
+  {
+   "nome": "techcommunity.microsoft.com",
+   "url": "https://techcommunity.microsoft.com/blog/Windows-ITPro-blog/windows-365-at-ignite-2026-introducing-new-cloud-pc-capabilities-for-people-agen/4570006",
+   "titolo": "Windows 365 at Ignite 2026: Introducing new Cloud PC capabilities for people, agents and IT",
+   "ufficiale": true,
+   "data": "2026-11-17"
+  }
+ ],
+ "frasiTolte": 0
+}

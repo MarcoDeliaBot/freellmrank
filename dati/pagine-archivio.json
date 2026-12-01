@@ -26770,6 +26770,42 @@
     "copertina": "/video/nuovo-wemm-ecom-0.8b.jpg"
    },
    "data": "2026-12-01"
+  },
+  "/blog/news-2026-12-01-aws-and-microsoft-expand-cloud-desktops-for-ai-agents-at-re-invent-and.html": {
+   "post": {
+    "slug": "news-2026-12-01-aws-and-microsoft-expand-cloud-desktops-for-ai-agents-at-re-invent-and",
+    "titolo": "AWS and Microsoft Expand Cloud Desktops for AI Agents at Re:Invent and Ignite",
+    "descr": "AWS WorkSpaces and Windows 365 add AI agent capabilities, offering managed cloud desktops for enterprise automation.",
+    "data": "2026-12-01",
+    "tema": "Business",
+    "corpo": "At AWS re:Invent 2026, Amazon announced three WorkSpaces updates that target AI agents, including a preview where each desktop hosts a role‑specific agent and a GA service that gives each agent its own cloud desktop.\n\nAdministrators can select Amazon Bedrock models for agents, connect tools like GitHub and Asana, and enforce policies through existing identity and logging mechanisms.\n\nWorkSpaces for AI agents supports on‑behalf‑of sign‑in, session replay with video and transcript stored in S3, and runs on Power bundles or larger in the US East (Ohio) Region on Windows Server 2025.\n\nMicrosoft revealed new Windows 365 for Agents features at Ignite 2026, making Cloud PCs available for AI agents, adding integration with Copilot Studio and Foundry, and enabling agents to access on‑premises apps using their identities.\n\nBoth vendors stress that desktop‑based agents can work with legacy applications lacking APIs, extending automation without costly modernization projects.\n\n## What it means for you\n\nFor enterprises, managed cloud desktops give AI agents the same governance and access controls as human users, simplifying deployment and audit. For users of free or local models, the trend highlights that powerful agents will often run in cloud environments, making it harder to run comparable workloads on personal hardware without similar desktop‑as‑a‑service infrastructure.\n\n## Sources\n\n- [AWS re:Invent 2026: The cloud desktop becomes the control point for AI agents](https://siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents/), SiliconANGLE, 30 Nov 2026\n- [Windows 365 at Ignite 2026: Introducing new Cloud PC capabilities for people, agents and IT](https://techcommunity.microsoft.com/blog/Windows-ITPro-blog/windows-365-at-ignite-2026-introducing-new-cloud-pc-capabilities-for-people-agen/4570006), techcommunity.microsoft.com (official), 17 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-01-aws-and-microsoft-expand-cloud-desktops-for-ai-agents-at-re-invent-and).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-01"
+  },
+  "/blog/news-2026-12-01-cursor-rebranded-as-grok-build-with-faster-memory-lean-agents-window.html": {
+   "post": {
+    "slug": "news-2026-12-01-cursor-rebranded-as-grok-build-with-faster-memory-lean-agents-window",
+    "titolo": "Cursor rebranded as Grok Build with faster, memory‑lean Agents Window",
+    "descr": "SpaceXSI merges Cursor into Grok Build, delivering a rewritten Agents Window that loads 3‑10× faster and uses less memory.",
+    "data": "2026-12-01",
+    "tema": "Software",
+    "corpo": "SpaceXSI completed its acquisition of Cursor in August and announced that the Cursor desktop app will now be released under the Grok Build name.\n\nAccording to the release, the new window loads faster, consumes less memory and is three times more responsive, with instant switching between long agent chats.\n\nHeavy processing has been moved to separate worker threads and the window no longer relies on VS Code internals, allowing it to manage dozens or hundreds of agents in parallel.\n\nAdditional features include multiplayer Projects, hosted Apps, an Agents SDK, and expanded third‑party model support from Anthropic, Google and open‑weight providers.\n\n## What it means for you\n\nDevelopers get a smoother, more scalable coding assistant that can handle larger agent workloads without slowing the IDE. The unchanged core and continued support for free and open models mean users can keep using existing agents while benefiting from the performance boost.\n\n## Sources\n\n- [Cursor becomes Grok Build with a rewritten Agents Window](https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/), TestingCatalog, 30 Nov 2026\n- [Cursor is now Grok Build | Grok](https://grok.com/news/cursor-is-now-grok-build?ref=testingcatalog.com), grok.com (official), 30 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-01-cursor-rebranded-as-grok-build-with-faster-memory-lean-agents-window).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-01"
+  },
+  "/blog/news-2026-12-01-meet-claude-bughunter-an-open-source-bug-bounty-skill-bundle-for-claud.html": {
+   "post": {
+    "slug": "news-2026-12-01-meet-claude-bughunter-an-open-source-bug-bounty-skill-bundle-for-claud",
+    "titolo": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
+    "descr": "Indian engineer Sachin Sharma releases a 85‑skill, 16‑command bundle for bug bounty and red‑team work on Claude Code.",
+    "data": "2026-12-01",
+    "tema": "Software",
+    "corpo": "Sachin Sharma (ElementalSoul) has open‑sourced Claude‑BugHunter, a skill bundle for Claude Code aimed at bug bounty hunting and external red‑team engagements.\n\nVersion 2.1.0 contains 85 skills and 16 slash commands, including 58 hunt‑* skills derived from 681 disclosed‑report patterns across 24 vulnerability classes.\n\nAn internal evaluation on OWASP Juice Shop showed a 3/3 success rate both with and without the skills, though the skills added a higher median cost per turn.\n\nInstallation can be done via the Claude Code plugin marketplace or by cloning the GitHub repo and running provided install scripts, with optional HackerOne API credentials for MCP integration.\n\n## What it means for you\n\nThe bundle lets security teams automate a structured bug‑hunting workflow without writing custom prompts, potentially lowering the expertise barrier for authorized testing. For developers of free or local AI tools, Claude‑BugHunter demonstrates how open‑source skill packs can extend model capabilities while keeping execution on modest hardware.\n\n## Sources\n\n- [Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code](https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/), MarkTechPost, 1 Dec 2026\n- [GitHub - elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vul](https://github.com/elementalsouls/Claude-BugHunter), github.com (official), 1 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-01-meet-claude-bughunter-an-open-source-bug-bounty-skill-bundle-for-claud).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-01"
   }
  },
  "ricostruzione": {

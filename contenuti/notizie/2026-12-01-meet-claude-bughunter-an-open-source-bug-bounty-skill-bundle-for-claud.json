@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-01-meet-claude-bughunter-an-open-source-bug-bounty-skill-bundle-for-claud",
+ "titolo": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
+ "descr": "Indian engineer Sachin Sharma releases a 85‑skill, 16‑command bundle for bug bounty and red‑team work on Claude Code.",
+ "tema": "Software",
+ "paragrafi": [
+  "Sachin Sharma (ElementalSoul) has open‑sourced Claude‑BugHunter, a skill bundle for Claude Code aimed at bug bounty hunting and external red‑team engagements.",
+  "Version 2.1.0 contains 85 skills and 16 slash commands, including 58 hunt‑* skills derived from 681 disclosed‑report patterns across 24 vulnerability classes.",
+  "An internal evaluation on OWASP Juice Shop showed a 3/3 success rate both with and without the skills, though the skills added a higher median cost per turn.",
+  "Installation can be done via the Claude Code plugin marketplace or by cloning the GitHub repo and running provided install scripts, with optional HackerOne API credentials for MCP integration."
+ ],
+ "perche": [
+  "The bundle lets security teams automate a structured bug‑hunting workflow without writing custom prompts, potentially lowering the expertise barrier for authorized testing. For developers of free or local AI tools, Claude‑BugHunter demonstrates how open‑source skill packs can extend model capabilities while keeping execution on modest hardware."
+ ],
+ "pubblicato": "2026-12-01",
+ "titoloFonte": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/",
+   "titolo": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
+   "ufficiale": false,
+   "data": "2026-12-01"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "titolo": "GitHub - elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vul",
+   "ufficiale": true,
+   "data": "2026-12-01"
+  }
+ ],
+ "frasiTolte": 2
+}
