@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-01-tencent-releases-youtu-vl-2-0-a-32-billion-parameter-multimodal-model",
+ "titolo": "Tencent releases Youtu-VL 2.0, a 32‑billion‑parameter multimodal model",
+ "descr": "Youtu-VL 2.0 uses a mixture‑of‑experts decoder, 256K context and scores top on visual math and QA benchmarks.",
+ "tema": "Research",
+ "paragrafi": [
+  "Tencent's new model Youtu-VL 2.0 introduces a native multimodal mixture‑of‑experts architecture where vision and language share a common pool of experts while retaining dedicated branches.",
+  "The first model in the series, Youtu‑VL2.0‑32B‑A4B‑Base, was trained on 15.2 trillion tokens and activates about 4 billion parameters per token.",
+  "It supports a 256 K‑token context window, allowing long‑range reasoning across text and images.",
+  "In three‑shot evaluations, Youtu‑VL 2.0 achieved a score of 50.00 on the WeMath visual‑math benchmark and 79.61 on RealWorldQA, ranking first among five base models tested.",
+  "The model also led the MRCR v2 leaderboard in the 32K–128K and 128K–256K context ranges, demonstrating strong performance in long‑conversation recall."
+ ],
+ "perche": [
+  "Youtu‑VL 2.0 shows that large multimodal models can handle extensive context and complex visual‑language tasks, expanding possibilities for research and applications that need detailed image understanding combined with long text. For users seeking free or locally runnable models, the paper highlights the scale required for top‑tier performance, indicating that such capabilities remain out of reach for most open‑source deployments at present."
+ ],
+ "pubblicato": "2026-12-01",
+ "titoloFonte": "Tencent paper: Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2611.40926",
+   "titolo": "Tencent paper: Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+   "ufficiale": true,
+   "data": "2026-11-29"
+  }
+ ],
+ "frasiTolte": 0
+}

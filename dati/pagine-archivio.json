@@ -26915,6 +26915,42 @@
     "tipo": "News"
    },
    "data": "2026-12-01"
+  },
+  "/blog/news-2026-12-01-google-launches-favorites-to-surface-trusted-sites-in-search-news-and-.html": {
+   "post": {
+    "slug": "news-2026-12-01-google-launches-favorites-to-surface-trusted-sites-in-search-news-and-",
+    "titolo": "Google launches Favorites to surface trusted sites in Search, News and Discover",
+    "descr": "Favorites merges Preferred Sources and Discover follows, showing chosen sites across AI Search, Top Stories and Discover.",
+    "data": "2026-12-01",
+    "tema": "Business",
+    "corpo": "Google rolled out a feature named Favorites on Tuesday. The feature appears in AI Mode, AI Overviews, Top Stories and Discover.\n\nFavorites combines the Preferred Sources option in regular Search with the Follows option in Discover. Any site already marked in those settings becomes a Favorite automatically.\n\nWhen a user runs an AI‑powered search, Favorite sites appear at the top of the results. They also show up in the Top Stories list and the Discover feed.\n\nSearch Console now reports clicks and click‑through rates from AI Overviews and AI Mode. Publishers can see how often their links are used in AI results.\n\nGoogle is also adding query groups that will organize complex searches into topic clusters. This rollout will happen over the next few weeks.\n\n## What it means for you\n\nThe change helps users see information from sites they already trust, reducing reliance on AI‑generated summaries. For creators of free AI models, such as the top‑ranked Gemini 3.8 Flash, the added visibility in AI Search can drive more traffic to their content and community pages.\n\n## On FreeLLMArena\n\nFrom our rankings on 1 Dec 2026, based on Arena's blind votes:\n\n- [Gemini 3.8 Flash (High)](/model/gemini-3-8-flash-high.html): #1 among free chat models\n\n## Sources\n\n- [Google’s new ‘Favorites’ lets you control your Search, News, and Discover sources](https://www.zdnet.com/innovation/google-ai-search-favorites-preferred-sources-discover/), ZDNet, 1 Dec 2026\n- [New Google Search updates for audience and AI insights](https://blog.google/products-and-platforms/products/search/discovery-updates-insights/), blog.google (official), 1 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-01-google-launches-favorites-to-surface-trusted-sites-in-search-news-and-).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-01"
+  },
+  "/blog/news-2026-12-01-nvidia-launches-cuplasma-library-delivering-up-to-60-speedup-for-fusio.html": {
+   "post": {
+    "slug": "news-2026-12-01-nvidia-launches-cuplasma-library-delivering-up-to-60-speedup-for-fusio",
+    "titolo": "NVIDIA launches cuPlasma library, delivering up to 60× speedup for fusion simulations",
+    "descr": "The new CUDA‑X library accelerates 2D plasma calculations and cuts a 3‑D simulation from four months to four days using 60 GPUs.",
+    "data": "2026-12-01",
+    "tema": "Research",
+    "corpo": "NVIDIA announced cuPlasma, a CUDA‑X library designed to speed up plasma simulations for fusion research.\n\nThe library achieves up to 60× acceleration for 2D simulations on a single GPU and a 30× reduction in runtime for a 3D simulation of 2.2 billion cells, dropping from four months to just over four days using 60 NVIDIA Rubin GPUs.\n\ncuPlasma scales across multiple GPUs and nodes with up to 95% efficiency, supporting projects at Pacific Fusion, Lawrence Livermore, Savannah River, and Princeton Plasma Physics laboratories.\n\nThe tool is part of NVIDIA’s Genesis Mission, which has funded more than 160 Phase I projects and supports digital twins, visualizations, and laser‑propagation calculations for the National Ignition Facility.\n\nThrough Phase II, NVIDIA collaborates with Commonwealth Fusion Systems on a digital twin of the SPARC demonstration reactor, extending the library’s impact to experimental planning and operator training.\n\n## What it means for you\n\nResearchers gain faster, higher‑resolution fusion simulations, shortening design cycles and enabling more detailed physics studies. For AI users, the library showcases how accelerated computing can boost scientific workloads, hinting at broader benefits for free or locally hosted models that rely on GPU‑based inference.\n\n## Sources\n\n- [NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources](https://blogs.nvidia.com/blog/genesis-mission-fusion-research/), NVIDIA (official), 1 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-01-nvidia-launches-cuplasma-library-delivering-up-to-60-speedup-for-fusio).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-01"
+  },
+  "/blog/news-2026-12-01-tencent-releases-youtu-vl-2-0-a-32-billion-parameter-multimodal-model.html": {
+   "post": {
+    "slug": "news-2026-12-01-tencent-releases-youtu-vl-2-0-a-32-billion-parameter-multimodal-model",
+    "titolo": "Tencent releases Youtu-VL 2.0, a 32‑billion‑parameter multimodal model",
+    "descr": "Youtu-VL 2.0 uses a mixture‑of‑experts decoder, 256K context and scores top on visual math and QA benchmarks.",
+    "data": "2026-12-01",
+    "tema": "Research",
+    "corpo": "Tencent's new model Youtu-VL 2.0 introduces a native multimodal mixture‑of‑experts architecture where vision and language share a common pool of experts while retaining dedicated branches.\n\nThe first model in the series, Youtu‑VL2.0‑32B‑A4B‑Base, was trained on 15.2 trillion tokens and activates about 4 billion parameters per token.\n\nIt supports a 256 K‑token context window, allowing long‑range reasoning across text and images.\n\nIn three‑shot evaluations, Youtu‑VL 2.0 achieved a score of 50.00 on the WeMath visual‑math benchmark and 79.61 on RealWorldQA, ranking first among five base models tested.\n\nThe model also led the MRCR v2 leaderboard in the 32K–128K and 128K–256K context ranges, demonstrating strong performance in long‑conversation recall.\n\n## What it means for you\n\nYoutu‑VL 2.0 shows that large multimodal models can handle extensive context and complex visual‑language tasks, expanding possibilities for research and applications that need detailed image understanding combined with long text. For users seeking free or locally runnable models, the paper highlights the scale required for top‑tier performance, indicating that such capabilities remain out of reach for most open‑source deployments at present.\n\n## Sources\n\n- [Tencent paper: Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory](https://huggingface.co/papers/2611.40926), Hugging Face Papers (official), 29 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-01-tencent-releases-youtu-vl-2-0-a-32-billion-parameter-multimodal-model).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-01"
   }
  },
  "ricostruzione": {

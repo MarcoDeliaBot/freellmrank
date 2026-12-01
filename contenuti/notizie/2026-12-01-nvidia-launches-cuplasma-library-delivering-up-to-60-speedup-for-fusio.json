@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-01-nvidia-launches-cuplasma-library-delivering-up-to-60-speedup-for-fusio",
+ "titolo": "NVIDIA launches cuPlasma library, delivering up to 60× speedup for fusion simulations",
+ "descr": "The new CUDA‑X library accelerates 2D plasma calculations and cuts a 3‑D simulation from four months to four days using 60 GPUs.",
+ "tema": "Research",
+ "paragrafi": [
+  "NVIDIA announced cuPlasma, a CUDA‑X library designed to speed up plasma simulations for fusion research.",
+  "The library achieves up to 60× acceleration for 2D simulations on a single GPU and a 30× reduction in runtime for a 3D simulation of 2.2 billion cells, dropping from four months to just over four days using 60 NVIDIA Rubin GPUs.",
+  "cuPlasma scales across multiple GPUs and nodes with up to 95% efficiency, supporting projects at Pacific Fusion, Lawrence Livermore, Savannah River, and Princeton Plasma Physics laboratories.",
+  "The tool is part of NVIDIA’s Genesis Mission, which has funded more than 160 Phase I projects and supports digital twins, visualizations, and laser‑propagation calculations for the National Ignition Facility.",
+  "Through Phase II, NVIDIA collaborates with Commonwealth Fusion Systems on a digital twin of the SPARC demonstration reactor, extending the library’s impact to experimental planning and operator training."
+ ],
+ "perche": [
+  "Researchers gain faster, higher‑resolution fusion simulations, shortening design cycles and enabling more detailed physics studies. For AI users, the library showcases how accelerated computing can boost scientific workloads, hinting at broader benefits for free or locally hosted models that rely on GPU‑based inference."
+ ],
+ "pubblicato": "2026-12-01",
+ "titoloFonte": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+ "fonti": [
+  {
+   "nome": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+   "titolo": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+   "ufficiale": true,
+   "data": "2026-12-01"
+  }
+ ],
+ "frasiTolte": 0
+}
