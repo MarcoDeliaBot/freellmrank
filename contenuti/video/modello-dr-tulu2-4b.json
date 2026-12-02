@@ -1,0 +1,155 @@
+{
+ "nome": "modello-dr-tulu2-4b",
+ "titolo": "DR-Tulu2-4B: What's New, Hardware Needed, How to Run It Free",
+ "descrizione": "DR-Tulu2-4B is a free, open-source 4 B-parameter Deep Research agent that outperforms all other open agents on nine of ten benchmarks. It learns to search with a local simulated environment, avoiding live-web limits and fees.\n\nSize: 4.5B parameters · context 256K · memory at 4-bit about 5 GB.\nRTX 3060 12 GB + 32 GB RAM: about 86 tokens/s\nRTX 4090 + 64 GB RAM: about 208 tokens/s\nRTX 5090 + 64 GB RAM: about 318 tokens/s\nMac M4 Max 128 GB: about 95 tokens/s\nNVIDIA DGX Spark 128 GB: about 66 tokens/s\nRyzen AI Max+ 395 128 GB: about 62 tokens/s\nMac Studio M3 Ultra 512 GB: about 122 tokens/s\nModel card: https://huggingface.co/allenai/DR-Tulu2-4B\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "DR-Tulu2-4B",
+  "Allenai"
+ ],
+ "condividi": "DR-Tulu2-4B by Allenai: 4.5B parameters, about 5 GB at 4-bit; smallest home machine that holds it: RTX 4060. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "DR-Tulu2-4B: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "DR-Tulu2-4B: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "DR-Tulu2-4B: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "DR-Tulu2-4B : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "DR-Tulu2-4B: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "DR-Tulu2-4B",
+    "gb": 5,
+    "scheda": {
+     "id": "rtx4060",
+     "nome": "RTX 4060",
+     "gb": 8,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "DR-Tulu2-4B",
+    "vel": 86,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "DR-Tulu2-4B",
+    "vel": 208,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "DR-Tulu2-4B",
+    "vel": 318,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "DR-Tulu2-4B",
+    "vel": 95,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "DR-Tulu2-4B",
+    "vel": 66,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "DR-Tulu2-4B",
+    "vel": 62,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "DR-Tulu2-4B",
+    "vel": 122,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "voce": [
+  "DR-Tulu2-4B tops every open Deep Research agent on nine out of ten benchmarks. It learns to search using a fully local, simulated environment, so you never hit live-web rate limits.",
+  "According to the model card, DR-Tulu2-4B is a dense model with four billion parameters built on top of Qwen3.5-4B. It was released in December 2026 by the Allen Institute for AI and several universities. The model expects a text question together with a search environment or web-search API, and it returns reasoning steps, tool calls, and a final answer or report. It is licensed under Apache 2.0 for research and educational use, and the weights are openly available on Hugging Face. The model runs with a 128-kilotoken context window and can make up to one hundred fifty tool calls in a single rollout.",
+  "The model card says DR-Tulu2-4B is post-trained with reinforcement learning directly on Qwen3.5-4B, without any supervised fine-tuning or teacher distillation. Training used simulated search environments that serve documents from local data stores, making the search process reproducible and eliminating third-party API limits or per-search fees. During inference the agent can issue up to one hundred fifty calls to search or browse tools within a single reasoning rollout, allowing deep multi-turn investigation of a query.",
+  "Evaluation was run on ten Deep Research benchmarks. The average across all ten is 49.3, which the card notes places DR-Tulu2-4B as the strongest open agent, within 0.9 points of a model about one hundred times larger. It achieves the highest single benchmark result on GAIA with 78.7. Compared with its starting model Qwen3.5-4B, it improves by between 5.7 and 28.2 points on every benchmark. The model also beats the open-source Tongyi-DR summarizer by nearly ten points on average.",
+  "According to the card, the agent excels at iteratively issuing searches, reading documents, and reasoning over many turns, which is reflected in its strong benchmark scores. Because search is served locally, the median waiting time for a rollout is 1.34 seconds on General Web, 0.36 seconds on Science, and 0.28 seconds on Finance, far faster than live web calls. Safety testing shows the model stays within one point of the base Qwen3.5-4B on most harmful-request benchmarks, though it drops a few points on XSTest unsafe. The model is specialized for information-seeking tasks and is not intended for open-ended coding or purely parametric answers.",
+  "DR-Tulu2-4B is aimed at people who want a free, open-source Deep Research agent. Researchers can use it to build systems that automatically search and synthesize information across domains like web, science, and finance. Educators can demonstrate multi-turn search reasoning in classroom projects. The model can run on a modest home GPU such as an RTX 4060, making it accessible to hobbyists. Because it is released under Apache 2.0, anyone can download the weights and adapt the model for their own searchable-question use cases.",
+  "What do you need to run it at home? At 4-bit it takes about 5 gigabytes of memory. The smallest home machine that holds it fully is an RTX 40 60. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 86 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 208 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the Apache 2.0 license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare DR Tulu2 4B with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-dr-tulu2-4b",
+ "pubblicato": "2026-12-02"
+}
