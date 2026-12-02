@@ -2341,5 +2341,38 @@
   "contestoMax": 262144,
   "moe": false,
   "attivi": 4539265536
+ },
+ "ibm-granite/granite-4.0-h-tiny": {
+  "strati": 40,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 4,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 131072,
+  "moe": true,
+  "attivi": 1465470528
+ },
+ "zai-org/GLM-Z1-9B-0414": {
+  "strati": 40,
+  "tipo": "GQA",
+  "kvPerStrato": 1024,
+  "pieni": 40,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 32768,
+  "moe": false,
+  "attivi": 9400279040
+ },
+ "allenai/DR-Tulu2-4B": {
+  "strati": 32,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 8,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 4539265536
  }
 }
