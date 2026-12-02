@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-02-reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lp",
+ "titolo": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+ "descr": "Groq 3 LPX delivers 11‑31× lower latency for decision models like Gemma 4 31B, ModernBERT and Clef 27B on NVIDIA Vera Rubin platform.",
+ "tema": "Hardware",
+ "paragrafi": [
+  "NVIDIA announced that its Groq 3 LPX accelerator reduces decision‑model latency for agent watchdog workloads.",
+  "The LPX uses compiler‑scheduled execution across 256 LPUs per rack, achieving P95 latency within 2 % of median latency.",
+  "The accelerator is part of the Vera Rubin platform, which combines Vera CPUs, Rubin GPUs, ConnectX SuperNICs, BlueField‑4 DPUs and Spectrum‑X Ethernet in a five‑rack, seven‑chip system.",
+  "Decision models generate a single decision with probabilities, enabling fast security gating for agentic workflows without slowing down overall sessions."
+ ],
+ "perche": [
+  "Faster decision‑model inference helps enterprises secure AI agents while maintaining responsiveness. For developers of free or local models, the performance gap highlighted by Groq 3 LPX underscores the hardware advantage of large‑scale, specialized accelerators."
+ ],
+ "pubblicato": "2026-12-02",
+ "titoloFonte": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+   "titolo": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+   "ufficiale": true,
+   "data": "2026-12-01"
+  }
+ ],
+ "frasiTolte": 2
+}

@@ -27065,6 +27065,30 @@
     "copertina": "/video/gpu-rtx3090-2026-12-02.jpg"
    },
    "data": "2026-12-02"
+  },
+  "/blog/news-2026-12-02-nvidia-s-rev-lebaredian-america-s-factory-comeback-pairs-humans-with-m.html": {
+   "post": {
+    "slug": "news-2026-12-02-nvidia-s-rev-lebaredian-america-s-factory-comeback-pairs-humans-with-m",
+    "titolo": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "descr": "At GTC Washington, NVIDIA unveiled GR00T 2, Alpamayo 2 Edge, a TÜV‑certified IGX Thor chip and the Agile ONE SN humanoid for early 2027.",
+    "data": "2026-12-02",
+    "tema": "Research",
+    "corpo": "NVIDIA’s vice president of physical AI simulation, Rev Lebaredian, presented new robotics offerings at the GTC conference in Washington, D.C.\n\nThe company introduced GR00T 2, an open model that reaches a 95% success rate after five demonstrations, and Alpamayo 2 Edge, a navigation model for robots and vehicles.\n\nNVIDIA also announced that its IGX Thor robot chip has received safety certification from TÜV Rheinland, marking a first for the company’s hardware line.\n\nA research humanoid called Agile ONE SN, built with Agile Robots, is slated to arrive in early 2027.\n\n## What it means for you\n\nThese releases expand the open‑source stack for physical AI, giving developers access to advanced models and certified hardware for building robots. Users of free or locally run AI can leverage the new models and tools without relying on proprietary cloud services.\n\n## Sources\n\n- [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/), NVIDIA (official), 2 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-02-nvidia-s-rev-lebaredian-america-s-factory-comeback-pairs-humans-with-m).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-02"
+  },
+  "/blog/news-2026-12-02-reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lp.html": {
+   "post": {
+    "slug": "news-2026-12-02-reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lp",
+    "titolo": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+    "descr": "Groq 3 LPX delivers 11‑31× lower latency for decision models like Gemma 4 31B, ModernBERT and Clef 27B on NVIDIA Vera Rubin platform.",
+    "data": "2026-12-02",
+    "tema": "Hardware",
+    "corpo": "NVIDIA announced that its Groq 3 LPX accelerator reduces decision‑model latency for agent watchdog workloads.\n\nThe LPX uses compiler‑scheduled execution across 256 LPUs per rack, achieving P95 latency within 2 % of median latency.\n\nThe accelerator is part of the Vera Rubin platform, which combines Vera CPUs, Rubin GPUs, ConnectX SuperNICs, BlueField‑4 DPUs and Spectrum‑X Ethernet in a five‑rack, seven‑chip system.\n\nDecision models generate a single decision with probabilities, enabling fast security gating for agentic workflows without slowing down overall sessions.\n\n## What it means for you\n\nFaster decision‑model inference helps enterprises secure AI agents while maintaining responsiveness. For developers of free or local models, the performance gap highlighted by Groq 3 LPX underscores the hardware advantage of large‑scale, specialized accelerators.\n\n## Sources\n\n- [Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX](https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/), NVIDIA Developer (official), 1 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-02-reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lp).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-02"
   }
  },
  "ricostruzione": {
