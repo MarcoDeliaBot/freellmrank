@@ -1,11 +1,11 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-02",
  "scartate": [
   {
    "rank": 1,
    "repository": "uxpilot-ai/frontend-design-skill",
    "skill": "ui-design",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "bb66c42c14385784d196b8b5c833946f082957f0",
    "skillPath": "skills/ui-design/SKILL.md",
    "status": "passed",
@@ -23,7 +23,7 @@
    "rank": 2,
    "repository": "beltsh/superpowers",
    "skill": "ai-video-generation",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
    "skillPath": "tools/video/ai-video-generation/SKILL.md",
    "status": "warning",
@@ -40,44 +40,8 @@
   {
    "rank": 3,
    "repository": "beltsh/superpowers",
-   "skill": "ai-avatar-video",
-   "date": "2026-12-01",
-   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
-   "skillPath": "tools/video/ai-avatar-video/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "tools/video/ai-avatar-video/SKILL.md",
-     "line": 1,
-     "reason": "no exact installation command for this repository in README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 4,
-   "repository": "beltsh/superpowers",
-   "skill": "twitter-automation",
-   "date": "2026-12-01",
-   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
-   "skillPath": "tools/social/twitter-automation/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "tools/social/twitter-automation/SKILL.md",
-     "line": 1,
-     "reason": "no exact installation command for this repository in README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 5,
-   "repository": "beltsh/superpowers",
    "skill": "ai-image-generation",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
    "skillPath": "tools/image/ai-image-generation/SKILL.md",
    "status": "warning",
@@ -92,10 +56,46 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 42,
+   "rank": 4,
+   "repository": "beltsh/superpowers",
+   "skill": "ai-avatar-video",
+   "date": "2026-12-02",
+   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+   "skillPath": "tools/video/ai-avatar-video/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "tools/video/ai-avatar-video/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 5,
+   "repository": "beltsh/superpowers",
+   "skill": "twitter-automation",
+   "date": "2026-12-02",
+   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+   "skillPath": "tools/social/twitter-automation/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "tools/social/twitter-automation/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 70,
    "repository": "beltsh/superpowers",
    "skill": "agent-browser",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
    "skillPath": "tools/utilities/agent-browser/SKILL.md",
    "status": "warning",
@@ -112,44 +112,8 @@
   {
    "rank": 103,
    "repository": "beltsh/superpowers",
-   "skill": "python-executor",
-   "date": "2026-12-01",
-   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
-   "skillPath": "tools/utilities/python-executor/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "tools/utilities/python-executor/SKILL.md",
-     "line": 1,
-     "reason": "no exact installation command for this repository in README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 104,
-   "repository": "beltsh/superpowers",
-   "skill": "infsh-cli",
-   "date": "2026-12-01",
-   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
-   "skillPath": "tools/infsh-cli/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "tools/infsh-cli/SKILL.md",
-     "line": 1,
-     "reason": "no exact installation command for this repository in README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 105,
-   "repository": "beltsh/superpowers",
    "skill": "web-search",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
    "skillPath": "tools/llm/web-search/SKILL.md",
    "status": "warning",
@@ -164,10 +128,10 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 106,
+   "rank": 104,
    "repository": "beltsh/superpowers",
    "skill": "remotion-render",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
    "skillPath": "tools/video/remotion-render/SKILL.md",
    "status": "warning",
@@ -182,10 +146,28 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 107,
+   "rank": 105,
+   "repository": "beltsh/superpowers",
+   "skill": "python-executor",
+   "date": "2026-12-02",
+   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+   "skillPath": "tools/utilities/python-executor/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "tools/utilities/python-executor/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 106,
    "repository": "beltsh/superpowers",
    "skill": "agent-tools",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
    "skillPath": "tools/agent-tools/SKILL.md",
    "status": "warning",
@@ -200,70 +182,16 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 221,
+   "rank": 107,
    "repository": "beltsh/superpowers",
-   "skill": "storyboard-creation",
-   "date": "2026-12-01",
+   "skill": "infsh-cli",
+   "date": "2026-12-02",
    "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
-   "skillPath": "guides/video/storyboard-creation/SKILL.md",
+   "skillPath": "tools/infsh-cli/SKILL.md",
    "status": "warning",
    "reasons": [
     {
-     "file": "guides/video/storyboard-creation/SKILL.md",
-     "line": 1,
-     "reason": "no exact installation command for this repository in README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 222,
-   "repository": "beltsh/superpowers",
-   "skill": "product-hunt-launch",
-   "date": "2026-12-01",
-   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
-   "skillPath": "guides/product/product-hunt-launch/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "guides/product/product-hunt-launch/SKILL.md",
-     "line": 1,
-     "reason": "no exact installation command for this repository in README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 223,
-   "repository": "beltsh/superpowers",
-   "skill": "character-design-sheet",
-   "date": "2026-12-01",
-   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
-   "skillPath": "guides/design/character-design-sheet/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "guides/design/character-design-sheet/SKILL.md",
-     "line": 1,
-     "reason": "no exact installation command for this repository in README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 224,
-   "repository": "beltsh/superpowers",
-   "skill": "competitor-teardown",
-   "date": "2026-12-01",
-   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
-   "skillPath": "guides/product/competitor-teardown/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "guides/product/competitor-teardown/SKILL.md",
+     "file": "tools/infsh-cli/SKILL.md",
      "line": 1,
      "reason": "no exact installation command for this repository in README"
     }
@@ -275,7 +203,7 @@
    "rank": 225,
    "repository": "beltsh/superpowers",
    "skill": "video-ad-specs",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
    "skillPath": "guides/video/video-ad-specs/SKILL.md",
    "status": "warning",
@@ -292,14 +220,14 @@
   {
    "rank": 226,
    "repository": "beltsh/superpowers",
-   "skill": "image-to-video",
-   "date": "2026-12-01",
+   "skill": "storyboard-creation",
+   "date": "2026-12-02",
    "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
-   "skillPath": "tools/video/image-to-video/SKILL.md",
+   "skillPath": "guides/video/storyboard-creation/SKILL.md",
    "status": "warning",
    "reasons": [
     {
-     "file": "tools/video/image-to-video/SKILL.md",
+     "file": "guides/video/storyboard-creation/SKILL.md",
      "line": 1,
      "reason": "no exact installation command for this repository in README"
     }
@@ -310,14 +238,14 @@
   {
    "rank": 227,
    "repository": "beltsh/superpowers",
-   "skill": "youtube-thumbnail-design",
-   "date": "2026-12-01",
+   "skill": "character-design-sheet",
+   "date": "2026-12-02",
    "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
-   "skillPath": "guides/design/youtube-thumbnail-design/SKILL.md",
+   "skillPath": "guides/design/character-design-sheet/SKILL.md",
    "status": "warning",
    "reasons": [
     {
-     "file": "guides/design/youtube-thumbnail-design/SKILL.md",
+     "file": "guides/design/character-design-sheet/SKILL.md",
      "line": 1,
      "reason": "no exact installation command for this repository in README"
     }
@@ -328,44 +256,8 @@
   {
    "rank": 228,
    "repository": "beltsh/superpowers",
-   "skill": "landing-page-design",
-   "date": "2026-12-01",
-   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
-   "skillPath": "guides/design/landing-page-design/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "guides/design/landing-page-design/SKILL.md",
-     "line": 1,
-     "reason": "no exact installation command for this repository in README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 229,
-   "repository": "beltsh/superpowers",
-   "skill": "app-store-screenshots",
-   "date": "2026-12-01",
-   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
-   "skillPath": "guides/design/app-store-screenshots/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "guides/design/app-store-screenshots/SKILL.md",
-     "line": 1,
-     "reason": "no exact installation command for this repository in README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 230,
-   "repository": "beltsh/superpowers",
    "skill": "product-photography",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
    "skillPath": "guides/photo/product-photography/SKILL.md",
    "status": "warning",
@@ -380,11 +272,119 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
+   "rank": 229,
+   "repository": "beltsh/superpowers",
+   "skill": "youtube-thumbnail-design",
+   "date": "2026-12-02",
+   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+   "skillPath": "guides/design/youtube-thumbnail-design/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "guides/design/youtube-thumbnail-design/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 230,
+   "repository": "beltsh/superpowers",
+   "skill": "product-hunt-launch",
+   "date": "2026-12-02",
+   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+   "skillPath": "guides/product/product-hunt-launch/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "guides/product/product-hunt-launch/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 231,
+   "repository": "beltsh/superpowers",
+   "skill": "competitor-teardown",
+   "date": "2026-12-02",
+   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+   "skillPath": "guides/product/competitor-teardown/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "guides/product/competitor-teardown/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 232,
+   "repository": "beltsh/superpowers",
+   "skill": "landing-page-design",
+   "date": "2026-12-02",
+   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+   "skillPath": "guides/design/landing-page-design/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "guides/design/landing-page-design/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 233,
+   "repository": "beltsh/superpowers",
+   "skill": "image-to-video",
+   "date": "2026-12-02",
+   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+   "skillPath": "tools/video/image-to-video/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "tools/video/image-to-video/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 234,
+   "repository": "beltsh/superpowers",
+   "skill": "app-store-screenshots",
+   "date": "2026-12-02",
+   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+   "skillPath": "guides/design/app-store-screenshots/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "guides/design/app-store-screenshots/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
    "rank": 6,
    "repository": "designed-by-ai/skills",
    "skill": "design-mobile-apps",
-   "date": "2026-12-01",
-   "commit": "03c20aec6dcedb5fabfb03dc37982eb52ef19ed6",
+   "date": "2026-12-02",
+   "commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
    "skillPath": "skills/design-mobile-apps/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -401,8 +401,8 @@
    "rank": 8,
    "repository": "vercel-labs/skills",
    "skill": "find-skills",
-   "date": "2026-12-01",
-   "commit": "204afa81a6c726b402cf6631a8058af824b96837",
+   "date": "2026-12-02",
+   "commit": "d1f1459f7b0aa5048119884ff6953548a9b35722",
    "skillPath": "skills/find-skills/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -419,7 +419,7 @@
    "rank": 9,
    "repository": "flowkit-labs/skills",
    "skill": "website-builder",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
    "skillPath": "website-builder/SKILL.md",
    "status": "passed",
@@ -437,7 +437,7 @@
    "rank": 13,
    "repository": "flowkit-labs/skills",
    "skill": "reddit-automation",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
    "skillPath": "reddit-automation/SKILL.md",
    "status": "passed",
@@ -454,26 +454,8 @@
   {
    "rank": 10,
    "repository": "gencraft-labs/skills",
-   "skill": "ai-image-generation",
-   "date": "2026-12-01",
-   "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
-   "skillPath": "ai-image-generation/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "ai-image-generation/SKILL.md",
-     "line": 1,
-     "reason": "no exact installation command for this repository in README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 11,
-   "repository": "gencraft-labs/skills",
    "skill": "image-to-video",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
    "skillPath": "image-to-video/SKILL.md",
    "status": "warning",
@@ -488,10 +470,10 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 12,
+   "rank": 11,
    "repository": "gencraft-labs/skills",
    "skill": "ai-video-generation",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
    "skillPath": "ai-video-generation/SKILL.md",
    "status": "warning",
@@ -506,10 +488,28 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
+   "rank": 12,
+   "repository": "gencraft-labs/skills",
+   "skill": "ai-image-generation",
+   "date": "2026-12-02",
+   "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
+   "skillPath": "ai-image-generation/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "ai-image-generation/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
    "rank": 14,
    "repository": "gencraft-labs/skills",
    "skill": "ai-music",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
    "skillPath": "ai-music/SKILL.md",
    "status": "warning",
@@ -527,7 +527,7 @@
    "rank": 15,
    "repository": "gencraft-labs/skills",
    "skill": "video-edit",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
    "skillPath": "video-edit/SKILL.md",
    "status": "warning",
@@ -545,8 +545,8 @@
    "rank": 16,
    "repository": "heygen-com/hyperframes",
    "skill": "hyperframes",
-   "date": "2026-12-01",
-   "commit": "77fd07c41b571ca21a0a92a3ca7c65715d36a211",
+   "date": "2026-12-02",
+   "commit": "b2000dd9c67b87de432ab555637013155fc97409",
    "skillPath": "skills/hyperframes/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -750,27 +750,9 @@
   {
    "rank": 17,
    "repository": "heygen-com/hyperframes",
-   "skill": "hyperframes-cli",
-   "date": "2026-12-01",
-   "commit": "77fd07c41b571ca21a0a92a3ca7c65715d36a211",
-   "skillPath": "skills/hyperframes-cli/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "skills/hyperframes-cli/SKILL.md",
-     "line": 1,
-     "reason": "no actual usage code block in skill or README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
-  },
-  {
-   "rank": 18,
-   "repository": "heygen-com/hyperframes",
    "skill": "media-use",
-   "date": "2026-12-01",
-   "commit": "77fd07c41b571ca21a0a92a3ca7c65715d36a211",
+   "date": "2026-12-02",
+   "commit": "b2000dd9c67b87de432ab555637013155fc97409",
    "skillPath": "skills/media-use/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -917,11 +899,29 @@
    ]
   },
   {
+   "rank": 18,
+   "repository": "heygen-com/hyperframes",
+   "skill": "hyperframes-cli",
+   "date": "2026-12-02",
+   "commit": "b2000dd9c67b87de432ab555637013155fc97409",
+   "skillPath": "skills/hyperframes-cli/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "skills/hyperframes-cli/SKILL.md",
+     "line": 1,
+     "reason": "no actual usage code block in skill or README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no actual usage code block in skill or README"
+  },
+  {
    "rank": 21,
    "repository": "heygen-com/hyperframes",
    "skill": "reverse-any-video",
-   "date": "2026-12-01",
-   "commit": "77fd07c41b571ca21a0a92a3ca7c65715d36a211",
+   "date": "2026-12-02",
+   "commit": "b2000dd9c67b87de432ab555637013155fc97409",
    "skillPath": "skills/reverse-any-video/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -935,11 +935,11 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 46,
+   "rank": 71,
    "repository": "heygen-com/hyperframes",
    "skill": "remotion-to-hyperframes",
-   "date": "2026-12-01",
-   "commit": "77fd07c41b571ca21a0a92a3ca7c65715d36a211",
+   "date": "2026-12-02",
+   "commit": "b2000dd9c67b87de432ab555637013155fc97409",
    "skillPath": "skills/remotion-to-hyperframes/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -966,11 +966,11 @@
    ]
   },
   {
-   "rank": 52,
+   "rank": 74,
    "repository": "heygen-com/hyperframes",
    "skill": "figma",
-   "date": "2026-12-01",
-   "commit": "77fd07c41b571ca21a0a92a3ca7c65715d36a211",
+   "date": "2026-12-02",
+   "commit": "b2000dd9c67b87de432ab555637013155fc97409",
    "skillPath": "skills/figma/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -987,7 +987,7 @@
    "rank": 25,
    "repository": "remotion-dev/skills",
    "skill": "remotion-create",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
    "skillPath": "skills/remotion-create/SKILL.md",
    "status": "passed",
@@ -1005,7 +1005,7 @@
    "rank": 28,
    "repository": "remotion-dev/skills",
    "skill": "remotion-multimedia",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
    "skillPath": "skills/remotion-multimedia/SKILL.md",
    "status": "passed",
@@ -1022,26 +1022,8 @@
   {
    "rank": 31,
    "repository": "remotion-dev/skills",
-   "skill": "remotion-maps",
-   "date": "2026-12-01",
-   "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-   "skillPath": "skills/remotion-maps/SKILL.md",
-   "status": "passed",
-   "reasons": [
-    {
-     "file": "skills/remotion-maps/SKILL.md",
-     "line": 1,
-     "reason": "no actual usage code block in skill or README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
-  },
-  {
-   "rank": 32,
-   "repository": "remotion-dev/skills",
    "skill": "remotion-interactivity",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
    "skillPath": "skills/remotion-interactivity/SKILL.md",
    "status": "passed",
@@ -1056,10 +1038,28 @@
    "contentReason": "name or opening problem has no source evidence"
   },
   {
+   "rank": 32,
+   "repository": "remotion-dev/skills",
+   "skill": "remotion-maps",
+   "date": "2026-12-02",
+   "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+   "skillPath": "skills/remotion-maps/SKILL.md",
+   "status": "passed",
+   "reasons": [
+    {
+     "file": "skills/remotion-maps/SKILL.md",
+     "line": 1,
+     "reason": "no actual usage code block in skill or README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no actual usage code block in skill or README"
+  },
+  {
    "rank": 34,
    "repository": "remotion-dev/skills",
    "skill": "remotion-license",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
    "skillPath": "skills/remotion-license/SKILL.md",
    "status": "passed",
@@ -1077,7 +1077,7 @@
    "rank": 35,
    "repository": "remotion-dev/skills",
    "skill": "remotion-saas",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
    "skillPath": "skills/remotion-saas/SKILL.md",
    "status": "passed",
@@ -1095,8 +1095,8 @@
    "rank": 0,
    "repository": "morluto/rea",
    "skill": "rea-analysis-optimization",
-   "date": "2026-12-01",
-   "commit": "c18e77607a0617527e6d650b47247b2a633cb203",
+   "date": "2026-12-02",
+   "commit": "d8f79e1122360633f91f41a2b378c9a0d107acb0",
    "skillPath": ".agents/skills/rea-analysis-optimization/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -1113,8 +1113,8 @@
    "rank": 0,
    "repository": "morluto/rea",
    "skill": "rea-bug-fix",
-   "date": "2026-12-01",
-   "commit": "c18e77607a0617527e6d650b47247b2a633cb203",
+   "date": "2026-12-02",
+   "commit": "d8f79e1122360633f91f41a2b378c9a0d107acb0",
    "skillPath": ".agents/skills/rea-bug-fix/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -1131,8 +1131,8 @@
    "rank": 0,
    "repository": "morluto/rea",
    "skill": "rea-changelog-update",
-   "date": "2026-12-01",
-   "commit": "c18e77607a0617527e6d650b47247b2a633cb203",
+   "date": "2026-12-02",
+   "commit": "d8f79e1122360633f91f41a2b378c9a0d107acb0",
    "skillPath": ".agents/skills/rea-changelog-update/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -1149,8 +1149,8 @@
    "rank": 0,
    "repository": "morluto/rea",
    "skill": "rea-ci-tests-audit",
-   "date": "2026-12-01",
-   "commit": "c18e77607a0617527e6d650b47247b2a633cb203",
+   "date": "2026-12-02",
+   "commit": "d8f79e1122360633f91f41a2b378c9a0d107acb0",
    "skillPath": ".agents/skills/rea-ci-tests-audit/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -1167,8 +1167,8 @@
    "rank": 0,
    "repository": "morluto/rea",
    "skill": "rea-tool-design",
-   "date": "2026-12-01",
-   "commit": "c18e77607a0617527e6d650b47247b2a633cb203",
+   "date": "2026-12-02",
+   "commit": "d8f79e1122360633f91f41a2b378c9a0d107acb0",
    "skillPath": ".agents/skills/rea-tool-design/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -1185,8 +1185,8 @@
    "rank": 0,
    "repository": "morluto/rea",
    "skill": "reverse-engineer-anything",
-   "date": "2026-12-01",
-   "commit": "c18e77607a0617527e6d650b47247b2a633cb203",
+   "date": "2026-12-02",
+   "commit": "d8f79e1122360633f91f41a2b378c9a0d107acb0",
    "skillPath": ".agents/skills/reverse-engineer-anything/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -1203,8 +1203,8 @@
    "rank": 0,
    "repository": "morluto/rea",
    "skill": "reverse-engineer-anything",
-   "date": "2026-12-01",
-   "commit": "c18e77607a0617527e6d650b47247b2a633cb203",
+   "date": "2026-12-02",
+   "commit": "d8f79e1122360633f91f41a2b378c9a0d107acb0",
    "skillPath": ".agents/skills/reverse-engineer-anything/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -1218,11 +1218,11 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 44,
+   "rank": 75,
    "repository": "anthropics/skills",
    "skill": "frontend-design",
-   "date": "2026-12-01",
-   "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+   "date": "2026-12-02",
+   "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
    "skillPath": "skills/frontend-design/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -1236,11 +1236,29 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 340,
+   "rank": 266,
+   "repository": "anthropics/skills",
+   "skill": "webapp-testing",
+   "date": "2026-12-02",
+   "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+   "skillPath": "skills/webapp-testing/SKILL.md",
+   "status": "passed",
+   "reasons": [
+    {
+     "file": "skills/webapp-testing/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 341,
    "repository": "anthropics/skills",
    "skill": "skill-creator",
-   "date": "2026-12-01",
-   "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+   "date": "2026-12-02",
+   "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
    "skillPath": "skills/skill-creator/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -1282,11 +1300,11 @@
    ]
   },
   {
-   "rank": 349,
+   "rank": 378,
    "repository": "anthropics/skills",
    "skill": "pptx",
-   "date": "2026-12-01",
-   "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+   "date": "2026-12-02",
+   "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
    "skillPath": "skills/pptx/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -1373,11 +1391,11 @@
    ]
   },
   {
-   "rank": 397,
+   "rank": 405,
    "repository": "anthropics/skills",
    "skill": "pdf",
-   "date": "2026-12-01",
-   "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+   "date": "2026-12-02",
+   "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
    "skillPath": "skills/pdf/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -1391,29 +1409,11 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 405,
-   "repository": "anthropics/skills",
-   "skill": "webapp-testing",
-   "date": "2026-12-01",
-   "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-   "skillPath": "skills/webapp-testing/SKILL.md",
-   "status": "passed",
-   "reasons": [
-    {
-     "file": "skills/webapp-testing/SKILL.md",
-     "line": 1,
-     "reason": "no exact installation command for this repository in README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
    "rank": 413,
    "repository": "anthropics/skills",
    "skill": "docx",
-   "date": "2026-12-01",
-   "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+   "date": "2026-12-02",
+   "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
    "skillPath": "skills/docx/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -1500,11 +1500,11 @@
    ]
   },
   {
-   "rank": 419,
+   "rank": 425,
    "repository": "anthropics/skills",
    "skill": "xlsx",
-   "date": "2026-12-01",
-   "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+   "date": "2026-12-02",
+   "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
    "skillPath": "skills/xlsx/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -1591,11 +1591,11 @@
    ]
   },
   {
-   "rank": 434,
+   "rank": 455,
    "repository": "anthropics/skills",
    "skill": "canvas-design",
-   "date": "2026-12-01",
-   "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+   "date": "2026-12-02",
+   "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
    "skillPath": "skills/canvas-design/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -1609,11 +1609,11 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 581,
+   "rank": 521,
    "repository": "anthropics/skills",
    "skill": "mcp-builder",
-   "date": "2026-12-01",
-   "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+   "date": "2026-12-02",
+   "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
    "skillPath": "skills/mcp-builder/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -1630,7 +1630,7 @@
    "rank": 0,
    "repository": "DietrichGebert/ponytail",
    "skill": "ponytail-audit",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
    "skillPath": ".openclaw/skills/ponytail-audit/SKILL.md",
    "status": "passed",
@@ -1648,7 +1648,7 @@
    "rank": 0,
    "repository": "DietrichGebert/ponytail",
    "skill": "ponytail-debt",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
    "skillPath": ".openclaw/skills/ponytail-debt/SKILL.md",
    "status": "passed",
@@ -1666,7 +1666,7 @@
    "rank": 0,
    "repository": "DietrichGebert/ponytail",
    "skill": "ponytail-gain",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
    "skillPath": ".openclaw/skills/ponytail-gain/SKILL.md",
    "status": "passed",
@@ -1684,7 +1684,7 @@
    "rank": 0,
    "repository": "DietrichGebert/ponytail",
    "skill": "ponytail-help",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
    "skillPath": ".openclaw/skills/ponytail-help/SKILL.md",
    "status": "warning",
@@ -1702,7 +1702,7 @@
    "rank": 0,
    "repository": "DietrichGebert/ponytail",
    "skill": "ponytail-review",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
    "skillPath": ".openclaw/skills/ponytail-review/SKILL.md",
    "status": "passed",
@@ -1720,7 +1720,7 @@
    "rank": 0,
    "repository": "DietrichGebert/ponytail",
    "skill": "ponytail",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
    "skillPath": ".openclaw/skills/ponytail/SKILL.md",
    "status": "passed",
@@ -1738,7 +1738,7 @@
    "rank": 0,
    "repository": "DietrichGebert/ponytail",
    "skill": "ponytail-audit",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
    "skillPath": ".openclaw/skills/ponytail-audit/SKILL.md",
    "status": "passed",
@@ -1756,7 +1756,7 @@
    "rank": 0,
    "repository": "DietrichGebert/ponytail",
    "skill": "ponytail-debt",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
    "skillPath": ".openclaw/skills/ponytail-debt/SKILL.md",
    "status": "passed",
@@ -1774,7 +1774,7 @@
    "rank": 0,
    "repository": "DietrichGebert/ponytail",
    "skill": "ponytail-gain",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
    "skillPath": ".openclaw/skills/ponytail-gain/SKILL.md",
    "status": "passed",
@@ -1792,7 +1792,7 @@
    "rank": 0,
    "repository": "DietrichGebert/ponytail",
    "skill": "ponytail-help",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
    "skillPath": ".openclaw/skills/ponytail-help/SKILL.md",
    "status": "warning",
@@ -1810,7 +1810,7 @@
    "rank": 0,
    "repository": "DietrichGebert/ponytail",
    "skill": "ponytail-review",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
    "skillPath": ".openclaw/skills/ponytail-review/SKILL.md",
    "status": "passed",
@@ -1828,7 +1828,7 @@
    "rank": 0,
    "repository": "DietrichGebert/ponytail",
    "skill": "ponytail",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
    "skillPath": ".openclaw/skills/ponytail/SKILL.md",
    "status": "passed",
@@ -1846,7 +1846,7 @@
    "rank": 0,
    "repository": "garrytan/gstack",
    "skill": null,
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -1860,7 +1860,7 @@
    "rank": 0,
    "repository": "Leonxlnx/taste-skill",
    "skill": null,
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -1871,10 +1871,10 @@
    ]
   },
   {
-   "rank": 421,
+   "rank": 494,
    "repository": "addyosmani/agent-skills",
    "skill": "code-review-and-quality",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -1885,10 +1885,10 @@
    ]
   },
   {
-   "rank": 423,
+   "rank": 500,
    "repository": "addyosmani/agent-skills",
    "skill": "security-and-hardening",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -1899,10 +1899,10 @@
    ]
   },
   {
-   "rank": 442,
+   "rank": 504,
    "repository": "addyosmani/agent-skills",
    "skill": "frontend-ui-engineering",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -1913,24 +1913,10 @@
    ]
   },
   {
-   "rank": 456,
-   "repository": "addyosmani/agent-skills",
-   "skill": "code-simplification",
-   "date": "2026-12-01",
-   "status": "blocked",
-   "reasons": [
-    {
-     "file": null,
-     "line": null,
-     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
-    }
-   ]
-  },
-  {
-   "rank": 459,
+   "rank": 512,
    "repository": "addyosmani/agent-skills",
    "skill": "api-and-interface-design",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -1941,10 +1927,10 @@
    ]
   },
   {
-   "rank": 464,
+   "rank": 514,
    "repository": "addyosmani/agent-skills",
    "skill": "performance-optimization",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -1955,24 +1941,10 @@
    ]
   },
   {
-   "rank": 465,
-   "repository": "addyosmani/agent-skills",
-   "skill": "spec-driven-development",
-   "date": "2026-12-01",
-   "status": "blocked",
-   "reasons": [
-    {
-     "file": null,
-     "line": null,
-     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
-    }
-   ]
-  },
-  {
-   "rank": 468,
+   "rank": 515,
    "repository": "addyosmani/agent-skills",
    "skill": "documentation-and-adrs",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -1983,136 +1955,10 @@
    ]
   },
   {
-   "rank": 470,
+   "rank": 516,
    "repository": "addyosmani/agent-skills",
-   "skill": "planning-and-task-breakdown",
-   "date": "2026-12-01",
-   "status": "blocked",
-   "reasons": [
-    {
-     "file": null,
-     "line": null,
-     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
-    }
-   ]
-  },
-  {
-   "rank": 478,
-   "repository": "addyosmani/agent-skills",
-   "skill": "interview-me",
-   "date": "2026-12-01",
-   "status": "blocked",
-   "reasons": [
-    {
-     "file": null,
-     "line": null,
-     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
-    }
-   ]
-  },
-  {
-   "rank": 485,
-   "repository": "addyosmani/agent-skills",
-   "skill": "incremental-implementation",
-   "date": "2026-12-01",
-   "status": "blocked",
-   "reasons": [
-    {
-     "file": null,
-     "line": null,
-     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
-    }
-   ]
-  },
-  {
-   "rank": 486,
-   "repository": "addyosmani/agent-skills",
-   "skill": "context-engineering",
-   "date": "2026-12-01",
-   "status": "blocked",
-   "reasons": [
-    {
-     "file": null,
-     "line": null,
-     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
-    }
-   ]
-  },
-  {
-   "rank": 488,
-   "repository": "addyosmani/agent-skills",
-   "skill": "git-workflow-and-versioning",
-   "date": "2026-12-01",
-   "status": "blocked",
-   "reasons": [
-    {
-     "file": null,
-     "line": null,
-     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
-    }
-   ]
-  },
-  {
-   "rank": 491,
-   "repository": "addyosmani/agent-skills",
-   "skill": "test-driven-development",
-   "date": "2026-12-01",
-   "status": "blocked",
-   "reasons": [
-    {
-     "file": null,
-     "line": null,
-     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
-    }
-   ]
-  },
-  {
-   "rank": 493,
-   "repository": "addyosmani/agent-skills",
-   "skill": "observability-and-instrumentation",
-   "date": "2026-12-01",
-   "status": "blocked",
-   "reasons": [
-    {
-     "file": null,
-     "line": null,
-     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
-    }
-   ]
-  },
-  {
-   "rank": 502,
-   "repository": "addyosmani/agent-skills",
-   "skill": "debugging-and-error-recovery",
-   "date": "2026-12-01",
-   "status": "blocked",
-   "reasons": [
-    {
-     "file": null,
-     "line": null,
-     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
-    }
-   ]
-  },
-  {
-   "rank": 506,
-   "repository": "addyosmani/agent-skills",
-   "skill": "source-driven-development",
-   "date": "2026-12-01",
-   "status": "blocked",
-   "reasons": [
-    {
-     "file": null,
-     "line": null,
-     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
-    }
-   ]
-  },
-  {
-   "rank": 513,
-   "repository": "addyosmani/agent-skills",
-   "skill": "doubt-driven-development",
-   "date": "2026-12-01",
+   "skill": "code-simplification",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -2125,8 +1971,8 @@
   {
    "rank": 517,
    "repository": "addyosmani/agent-skills",
-   "skill": "ci-cd-and-automation",
-   "date": "2026-12-01",
+   "skill": "spec-driven-development",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -2139,8 +1985,8 @@
   {
    "rank": 518,
    "repository": "addyosmani/agent-skills",
-   "skill": "accessibility-engineering",
-   "date": "2026-12-01",
+   "skill": "planning-and-task-breakdown",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -2153,8 +1999,8 @@
   {
    "rank": 519,
    "repository": "addyosmani/agent-skills",
-   "skill": "idea-refine",
-   "date": "2026-12-01",
+   "skill": "debugging-and-error-recovery",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -2165,10 +2011,10 @@
    ]
   },
   {
-   "rank": 523,
+   "rank": 520,
    "repository": "addyosmani/agent-skills",
-   "skill": "constraint-driven-development",
-   "date": "2026-12-01",
+   "skill": "git-workflow-and-versioning",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -2179,10 +2025,10 @@
    ]
   },
   {
-   "rank": 524,
+   "rank": 522,
    "repository": "addyosmani/agent-skills",
-   "skill": "shipping-and-launch",
-   "date": "2026-12-01",
+   "skill": "interview-me",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -2193,10 +2039,10 @@
    ]
   },
   {
-   "rank": 526,
+   "rank": 536,
    "repository": "addyosmani/agent-skills",
-   "skill": "using-agent-skills",
-   "date": "2026-12-01",
+   "skill": "test-driven-development",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -2207,10 +2053,94 @@
    ]
   },
   {
-   "rank": 529,
+   "rank": 538,
+   "repository": "addyosmani/agent-skills",
+   "skill": "incremental-implementation",
+   "date": "2026-12-02",
+   "status": "blocked",
+   "reasons": [
+    {
+     "file": null,
+     "line": null,
+     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
+    }
+   ]
+  },
+  {
+   "rank": 539,
+   "repository": "addyosmani/agent-skills",
+   "skill": "context-engineering",
+   "date": "2026-12-02",
+   "status": "blocked",
+   "reasons": [
+    {
+     "file": null,
+     "line": null,
+     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
+    }
+   ]
+  },
+  {
+   "rank": 540,
+   "repository": "addyosmani/agent-skills",
+   "skill": "observability-and-instrumentation",
+   "date": "2026-12-02",
+   "status": "blocked",
+   "reasons": [
+    {
+     "file": null,
+     "line": null,
+     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
+    }
+   ]
+  },
+  {
+   "rank": 542,
+   "repository": "addyosmani/agent-skills",
+   "skill": "accessibility-engineering",
+   "date": "2026-12-02",
+   "status": "blocked",
+   "reasons": [
+    {
+     "file": null,
+     "line": null,
+     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
+    }
+   ]
+  },
+  {
+   "rank": 543,
+   "repository": "addyosmani/agent-skills",
+   "skill": "doubt-driven-development",
+   "date": "2026-12-02",
+   "status": "blocked",
+   "reasons": [
+    {
+     "file": null,
+     "line": null,
+     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
+    }
+   ]
+  },
+  {
+   "rank": 544,
+   "repository": "addyosmani/agent-skills",
+   "skill": "ci-cd-and-automation",
+   "date": "2026-12-02",
+   "status": "blocked",
+   "reasons": [
+    {
+     "file": null,
+     "line": null,
+     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
+    }
+   ]
+  },
+  {
+   "rank": 545,
    "repository": "addyosmani/agent-skills",
    "skill": "browser-testing-with-devtools",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -2221,10 +2151,66 @@
    ]
   },
   {
-   "rank": 531,
+   "rank": 558,
+   "repository": "addyosmani/agent-skills",
+   "skill": "shipping-and-launch",
+   "date": "2026-12-02",
+   "status": "blocked",
+   "reasons": [
+    {
+     "file": null,
+     "line": null,
+     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
+    }
+   ]
+  },
+  {
+   "rank": 559,
+   "repository": "addyosmani/agent-skills",
+   "skill": "source-driven-development",
+   "date": "2026-12-02",
+   "status": "blocked",
+   "reasons": [
+    {
+     "file": null,
+     "line": null,
+     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
+    }
+   ]
+  },
+  {
+   "rank": 563,
+   "repository": "addyosmani/agent-skills",
+   "skill": "using-agent-skills",
+   "date": "2026-12-02",
+   "status": "blocked",
+   "reasons": [
+    {
+     "file": null,
+     "line": null,
+     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
+    }
+   ]
+  },
+  {
+   "rank": 572,
+   "repository": "addyosmani/agent-skills",
+   "skill": "idea-refine",
+   "date": "2026-12-02",
+   "status": "blocked",
+   "reasons": [
+    {
+     "file": null,
+     "line": null,
+     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
+    }
+   ]
+  },
+  {
+   "rank": 576,
    "repository": "addyosmani/agent-skills",
    "skill": "deprecation-and-migration",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -2235,11 +2221,25 @@
    ]
   },
   {
-   "rank": 147,
+   "rank": 577,
+   "repository": "addyosmani/agent-skills",
+   "skill": "constraint-driven-development",
+   "date": "2026-12-02",
+   "status": "blocked",
+   "reasons": [
+    {
+     "file": null,
+     "line": null,
+     "reason": "incomplete review: HTTP Error 503: Service Unavailable"
+    }
+   ]
+  },
+  {
+   "rank": 146,
    "repository": "pbakaus/impeccable",
    "skill": "impeccable",
-   "date": "2026-12-01",
-   "commit": "d0a9235405a0e7878f6dc674679806d580fd5d8e",
+   "date": "2026-12-02",
+   "commit": "b5394650b94dbf5e6d03baa8765070bff6aa8d86",
    "skillPath": ".agent/skills/impeccable/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -2354,7 +2354,7 @@
    "rank": 0,
    "repository": "paperclipai/paperclip",
    "skill": null,
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "status": "blocked",
    "reasons": [
     {
@@ -2368,8 +2368,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "od-contribute",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": ".claude/skills/od-contribute/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -2386,8 +2386,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "aster-atelier",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/aster-atelier/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -2407,8 +2407,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "audio-jingle",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/audio-jingle/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -2425,8 +2425,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "blog-post",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/blog-post/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -2443,8 +2443,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "clinical-case-report",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/clinical-case-report/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -2461,8 +2461,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "contact-widget",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/contact-widget/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -2477,8 +2477,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "critique",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/critique/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -2495,8 +2495,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "dashboard",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/dashboard/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -2513,8 +2513,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "dating-web",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/dating-web/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -2531,8 +2531,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "dcf-valuation",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/dcf-valuation/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -2549,8 +2549,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "digital-eguide",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/digital-eguide/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -2567,8 +2567,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "docs-page",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/docs-page/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -2588,8 +2588,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "email-marketing",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/email-marketing/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -2606,8 +2606,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "eng-runbook",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/eng-runbook/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -2624,8 +2624,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "finance-report",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/finance-report/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -2642,8 +2642,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "flowai-live-dashboard-template",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/flowai-live-dashboard-template/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -2660,8 +2660,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "gamified-app",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/gamified-app/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -2678,8 +2678,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "github-dashboard",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/github-dashboard/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -2694,8 +2694,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "guizang-ppt",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/guizang-ppt/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -2710,8 +2710,8 @@
    "rank": 0,
    "repository": "nexu-io/open-design",
    "skill": "hr-onboarding",
-   "date": "2026-12-01",
-   "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+   "date": "2026-12-02",
+   "commit": "829d4c6386089cbbbcf18b85220a1848f8409a3c",
    "skillPath": "design-templates/hr-onboarding/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -2725,11 +2725,101 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 584,
+   "rank": 0,
+   "repository": "tt-a1i/archify",
+   "skill": "archify-review",
+   "date": "2026-12-02",
+   "commit": "3dccf81688933b5a019b2487c806ccf2c54e840b",
+   "skillPath": ".agents/skills/archify-review/SKILL.md",
+   "status": "passed",
+   "reasons": [
+    {
+     "file": ".agents/skills/archify-review/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 0,
+   "repository": "tt-a1i/archify",
+   "skill": "archify-tuning",
+   "date": "2026-12-02",
+   "commit": "3dccf81688933b5a019b2487c806ccf2c54e840b",
+   "skillPath": ".agents/skills/archify-tuning/SKILL.md",
+   "status": "passed",
+   "reasons": [
+    {
+     "file": ".agents/skills/archify-tuning/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 0,
+   "repository": "tt-a1i/archify",
+   "skill": "simplify-codebase",
+   "date": "2026-12-02",
+   "commit": "3dccf81688933b5a019b2487c806ccf2c54e840b",
+   "skillPath": ".agents/skills/simplify-codebase/SKILL.md",
+   "status": "passed",
+   "reasons": [
+    {
+     "file": ".agents/skills/simplify-codebase/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 0,
+   "repository": "tt-a1i/archify",
+   "skill": "test-value",
+   "date": "2026-12-02",
+   "commit": "3dccf81688933b5a019b2487c806ccf2c54e840b",
+   "skillPath": ".agents/skills/test-value/SKILL.md",
+   "status": "passed",
+   "reasons": [
+    {
+     "file": ".agents/skills/test-value/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 0,
+   "repository": "tt-a1i/archify",
+   "skill": "archify-pr",
+   "date": "2026-12-02",
+   "commit": "3dccf81688933b5a019b2487c806ccf2c54e840b",
+   "skillPath": "archify-pr/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "archify-pr/SKILL.md",
+     "line": 1,
+     "reason": "no exact installation command for this repository in README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 0,
    "repository": "tt-a1i/archify",
    "skill": "archify",
-   "date": "2026-12-01",
-   "commit": "601d044fcdd86d034e8af0f22807d086e10f3b82",
+   "date": "2026-12-02",
+   "commit": "3dccf81688933b5a019b2487c806ccf2c54e840b",
    "skillPath": "archify/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -3494,8 +3584,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "community-sweep",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": ".claude/skills/community-sweep/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -3512,8 +3602,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "agent-cost-report",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "claude-mem-cursor/skills/agent-cost-report/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -3578,8 +3668,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "install",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "claude-mem-cursor/skills/install/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -3596,8 +3686,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "mem-search",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "claude-mem-cursor/skills/mem-search/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -3614,8 +3704,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "agent-cost-report",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "claude-mem-cursor/skills/agent-cost-report/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -3680,8 +3770,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "host-observer",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "claude-mem-grok-bot/skills/host-observer/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -3698,8 +3788,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "install",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "claude-mem-cursor/skills/install/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -3716,8 +3806,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "mem-search",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "claude-mem-cursor/skills/mem-search/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -3734,8 +3824,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "agent-cost-report",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "claude-mem-cursor/skills/agent-cost-report/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -3800,8 +3890,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "mem-search",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "claude-mem-cursor/skills/mem-search/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -3818,8 +3908,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "mem-setup",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "cowork/skills/mem-setup/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -3836,8 +3926,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "dashboard-chat-best-practices",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "integrations/eve/template/.agents/skills/dashboard-chat-best-practices/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -3854,8 +3944,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "eve-chat-template-eve",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "integrations/eve/template/.agents/skills/eve-chat-template-eve/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -3872,8 +3962,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "openclaw",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "openclaw/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -4093,8 +4183,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "agent-cost-report",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "claude-mem-cursor/skills/agent-cost-report/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -4159,8 +4249,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "do",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "openclaw/skills/do/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -4180,8 +4270,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "make-plan",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "openclaw/skills/make-plan/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -4201,8 +4291,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "agent-cost-report",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "claude-mem-cursor/skills/agent-cost-report/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -4267,8 +4357,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "babysit",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "plugin/skills/babysit/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4285,8 +4375,8 @@
    "rank": 0,
    "repository": "thedotmack/claude-mem",
    "skill": "backup-setup",
-   "date": "2026-12-01",
-   "commit": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+   "date": "2026-12-02",
+   "commit": "cbe257694dbd8a7f1981b9e3d1b3a06001daf0e7",
    "skillPath": "plugin/skills/backup-setup/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4303,7 +4393,7 @@
    "rank": 0,
    "repository": "Egonex-AI/Understand-Anything",
    "skill": "understand-chat",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "b232f356446295e4eaa05b9b285e08ce5cd5e8a0",
    "skillPath": "understand-anything-plugin/skills/understand-chat/SKILL.md",
    "status": "passed",
@@ -4321,7 +4411,7 @@
    "rank": 0,
    "repository": "Egonex-AI/Understand-Anything",
    "skill": "understand-dashboard",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "b232f356446295e4eaa05b9b285e08ce5cd5e8a0",
    "skillPath": "understand-anything-plugin/skills/understand-dashboard/SKILL.md",
    "status": "passed",
@@ -4339,7 +4429,7 @@
    "rank": 0,
    "repository": "Egonex-AI/Understand-Anything",
    "skill": "understand-diff",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "b232f356446295e4eaa05b9b285e08ce5cd5e8a0",
    "skillPath": "understand-anything-plugin/skills/understand-diff/SKILL.md",
    "status": "passed",
@@ -4357,7 +4447,7 @@
    "rank": 0,
    "repository": "Egonex-AI/Understand-Anything",
    "skill": "understand-domain",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "b232f356446295e4eaa05b9b285e08ce5cd5e8a0",
    "skillPath": "understand-anything-plugin/skills/understand-domain/SKILL.md",
    "status": "passed",
@@ -4375,7 +4465,7 @@
    "rank": 0,
    "repository": "Egonex-AI/Understand-Anything",
    "skill": "understand-explain",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "b232f356446295e4eaa05b9b285e08ce5cd5e8a0",
    "skillPath": "understand-anything-plugin/skills/understand-explain/SKILL.md",
    "status": "passed",
@@ -4393,7 +4483,7 @@
    "rank": 0,
    "repository": "Egonex-AI/Understand-Anything",
    "skill": "understand-figma",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "b232f356446295e4eaa05b9b285e08ce5cd5e8a0",
    "skillPath": "understand-anything-plugin/skills/understand-figma/SKILL.md",
    "status": "warning",
@@ -4411,7 +4501,7 @@
    "rank": 0,
    "repository": "Egonex-AI/Understand-Anything",
    "skill": "understand-knowledge",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "b232f356446295e4eaa05b9b285e08ce5cd5e8a0",
    "skillPath": "understand-anything-plugin/skills/understand-knowledge/SKILL.md",
    "status": "passed",
@@ -4429,7 +4519,7 @@
    "rank": 0,
    "repository": "Egonex-AI/Understand-Anything",
    "skill": "understand-onboard",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "b232f356446295e4eaa05b9b285e08ce5cd5e8a0",
    "skillPath": "understand-anything-plugin/skills/understand-onboard/SKILL.md",
    "status": "passed",
@@ -4447,7 +4537,7 @@
    "rank": 0,
    "repository": "Egonex-AI/Understand-Anything",
    "skill": "understand",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "commit": "b232f356446295e4eaa05b9b285e08ce5cd5e8a0",
    "skillPath": "understand-anything-plugin/skills/understand/SKILL.md",
    "status": "passed",
@@ -4465,8 +4555,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "codex-qa",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/codex-qa/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -4491,8 +4581,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "get-unpublished-changes",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/get-unpublished-changes/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4509,8 +4599,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "github-triage",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/github-triage/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4527,8 +4617,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "hyperplan",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/hyperplan/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4545,8 +4635,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "omomomo",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/omomomo/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4563,8 +4653,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "opencode-qa",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/opencode-qa/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -4594,8 +4684,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "pre-publish-review",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/pre-publish-review/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4612,8 +4702,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "publish",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/publish/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4630,8 +4720,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "remove-deadcode",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/remove-deadcode/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4648,8 +4738,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "security-research",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/security-research/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4666,8 +4756,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "senpi-qa",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/senpi-qa/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4684,8 +4774,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "tech-debt-audit",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/tech-debt-audit/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4702,8 +4792,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "work-with-pr",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/work-with-pr/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4720,8 +4810,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "github-triage",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/github-triage/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4738,8 +4828,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "pre-publish-review",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/pre-publish-review/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4756,8 +4846,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "work-with-pr",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": ".agents/skills/work-with-pr/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4774,8 +4864,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "comment-checker",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": "packages/omo-codex/plugin/components/comment-checker/skills/comment-checker/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4792,8 +4882,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "lcx-contribute-bug-fix",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": "packages/omo-codex/plugin/components/lcx/skills/lcx-contribute-bug-fix/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4810,8 +4900,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "lcx-doctor",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": "packages/omo-codex/plugin/components/lcx/skills/lcx-doctor/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -4828,8 +4918,8 @@
    "rank": 0,
    "repository": "code-yeongyu/oh-my-openagent",
    "skill": "lcx-report-bug",
-   "date": "2026-12-01",
-   "commit": "a8724ba952ec37c59dc1443963e5e519ec8afed9",
+   "date": "2026-12-02",
+   "commit": "c5fe2927805ba86ce9b1c84f1d2bb9c630a881e6",
    "skillPath": "packages/omo-codex/plugin/components/lcx/skills/lcx-report-bug/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4843,11 +4933,11 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 266,
+   "rank": 248,
    "repository": "coreyhaines31/marketingskills",
    "skill": "copywriting",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/copywriting/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4861,11 +4951,11 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 294,
+   "rank": 280,
    "repository": "coreyhaines31/marketingskills",
    "skill": "seo-audit",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/seo-audit/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4879,29 +4969,11 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 409,
-   "repository": "coreyhaines31/marketingskills",
-   "skill": "cro",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
-   "skillPath": "skills/cro/SKILL.md",
-   "status": "passed",
-   "reasons": [
-    {
-     "file": "skills/cro/SKILL.md",
-     "line": 1,
-     "reason": "no actual usage code block in skill or README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
-  },
-  {
-   "rank": 411,
+   "rank": 402,
    "repository": "coreyhaines31/marketingskills",
    "skill": "marketing-psychology",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/marketing-psychology/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4915,11 +4987,29 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 417,
+   "rank": 403,
+   "repository": "coreyhaines31/marketingskills",
+   "skill": "cro",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+   "skillPath": "skills/cro/SKILL.md",
+   "status": "passed",
+   "reasons": [
+    {
+     "file": "skills/cro/SKILL.md",
+     "line": 1,
+     "reason": "no actual usage code block in skill or README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no actual usage code block in skill or README"
+  },
+  {
+   "rank": 418,
    "repository": "coreyhaines31/marketingskills",
    "skill": "copy-editing",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/copy-editing/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4933,11 +5023,11 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 418,
+   "rank": 423,
    "repository": "coreyhaines31/marketingskills",
    "skill": "product-marketing",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/product-marketing/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4951,11 +5041,11 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 428,
+   "rank": 434,
    "repository": "coreyhaines31/marketingskills",
    "skill": "pricing",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/pricing/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4969,11 +5059,11 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 450,
+   "rank": 446,
    "repository": "coreyhaines31/marketingskills",
    "skill": "cold-email",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/cold-email/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -4987,29 +5077,11 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 451,
-   "repository": "coreyhaines31/marketingskills",
-   "skill": "launch",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
-   "skillPath": "skills/launch/SKILL.md",
-   "status": "passed",
-   "reasons": [
-    {
-     "file": "skills/launch/SKILL.md",
-     "line": 1,
-     "reason": "no actual usage code block in skill or README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
-  },
-  {
-   "rank": 452,
+   "rank": 448,
    "repository": "coreyhaines31/marketingskills",
    "skill": "programmatic-seo",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/programmatic-seo/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -5023,11 +5095,11 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 458,
+   "rank": 456,
    "repository": "coreyhaines31/marketingskills",
    "skill": "sales-enablement",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/sales-enablement/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -5041,11 +5113,11 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 460,
+   "rank": 459,
    "repository": "coreyhaines31/marketingskills",
    "skill": "marketing-ideas",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/marketing-ideas/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -5059,11 +5131,11 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 461,
+   "rank": 460,
    "repository": "coreyhaines31/marketingskills",
    "skill": "prospecting",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/prospecting/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -5077,9 +5149,27 @@
   {
    "rank": 462,
    "repository": "coreyhaines31/marketingskills",
+   "skill": "launch",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+   "skillPath": "skills/launch/SKILL.md",
+   "status": "passed",
+   "reasons": [
+    {
+     "file": "skills/launch/SKILL.md",
+     "line": 1,
+     "reason": "no actual usage code block in skill or README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no actual usage code block in skill or README"
+  },
+  {
+   "rank": 464,
+   "repository": "coreyhaines31/marketingskills",
    "skill": "conversion-tracking",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/conversion-tracking/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -5421,11 +5511,63 @@
    ]
   },
   {
-   "rank": 474,
+   "rank": 467,
+   "repository": "coreyhaines31/marketingskills",
+   "skill": "competitors",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+   "skillPath": "skills/competitors/SKILL.md",
+   "status": "passed",
+   "reasons": [
+    {
+     "file": "skills/competitors/SKILL.md",
+     "line": 1,
+     "reason": "no actual usage code block in skill or README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no actual usage code block in skill or README"
+  },
+  {
+   "rank": 471,
+   "repository": "coreyhaines31/marketingskills",
+   "skill": "lead-magnets",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+   "skillPath": "skills/lead-magnets/SKILL.md",
+   "status": "blocked",
+   "reasons": [
+    {
+     "file": "skills/lead-magnets/evals/evals.json",
+     "line": 100,
+     "reason": "external-data-send"
+    }
+   ]
+  },
+  {
+   "rank": 483,
+   "repository": "coreyhaines31/marketingskills",
+   "skill": "influencer-marketing",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+   "skillPath": "skills/influencer-marketing/SKILL.md",
+   "status": "passed",
+   "reasons": [
+    {
+     "file": "skills/influencer-marketing/SKILL.md",
+     "line": 1,
+     "reason": "no actual usage code block in skill or README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no actual usage code block in skill or README"
+  },
+  {
+   "rank": 484,
    "repository": "coreyhaines31/marketingskills",
    "skill": "aso",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/aso/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -5442,29 +5584,11 @@
    ]
   },
   {
-   "rank": 494,
-   "repository": "coreyhaines31/marketingskills",
-   "skill": "competitors",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
-   "skillPath": "skills/competitors/SKILL.md",
-   "status": "passed",
-   "reasons": [
-    {
-     "file": "skills/competitors/SKILL.md",
-     "line": 1,
-     "reason": "no actual usage code block in skill or README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
-  },
-  {
-   "rank": 503,
+   "rank": 486,
    "repository": "coreyhaines31/marketingskills",
    "skill": "signup",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/signup/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -5478,45 +5602,11 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 505,
-   "repository": "coreyhaines31/marketingskills",
-   "skill": "influencer-marketing",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
-   "skillPath": "skills/influencer-marketing/SKILL.md",
-   "status": "passed",
-   "reasons": [
-    {
-     "file": "skills/influencer-marketing/SKILL.md",
-     "line": 1,
-     "reason": "no actual usage code block in skill or README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
-  },
-  {
-   "rank": 507,
-   "repository": "coreyhaines31/marketingskills",
-   "skill": "lead-magnets",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
-   "skillPath": "skills/lead-magnets/SKILL.md",
-   "status": "blocked",
-   "reasons": [
-    {
-     "file": "skills/lead-magnets/evals/evals.json",
-     "line": 100,
-     "reason": "external-data-send"
-    }
-   ]
-  },
-  {
-   "rank": 508,
+   "rank": 489,
    "repository": "coreyhaines31/marketingskills",
    "skill": "reverse-engineer-marketing",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/reverse-engineer-marketing/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -5703,65 +5793,11 @@
    ]
   },
   {
-   "rank": 511,
-   "repository": "coreyhaines31/marketingskills",
-   "skill": "marketing-loops",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
-   "skillPath": "skills/marketing-loops/SKILL.md",
-   "status": "passed",
-   "reasons": [
-    {
-     "file": "skills/marketing-loops/SKILL.md",
-     "line": 1,
-     "reason": "no actual usage code block in skill or README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
-  },
-  {
-   "rank": 512,
-   "repository": "coreyhaines31/marketingskills",
-   "skill": "link-building",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
-   "skillPath": "skills/link-building/SKILL.md",
-   "status": "passed",
-   "reasons": [
-    {
-     "file": "skills/link-building/SKILL.md",
-     "line": 1,
-     "reason": "no actual usage code block in skill or README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
-  },
-  {
-   "rank": 515,
-   "repository": "coreyhaines31/marketingskills",
-   "skill": "directory-submissions",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
-   "skillPath": "skills/directory-submissions/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "skills/directory-submissions/SKILL.md",
-     "line": 1,
-     "reason": "no actual usage code block in skill or README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
-  },
-  {
-   "rank": 516,
+   "rank": 490,
    "repository": "coreyhaines31/marketingskills",
    "skill": "public-relations",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/public-relations/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -5775,11 +5811,47 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 520,
+   "rank": 491,
+   "repository": "coreyhaines31/marketingskills",
+   "skill": "marketing-loops",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+   "skillPath": "skills/marketing-loops/SKILL.md",
+   "status": "passed",
+   "reasons": [
+    {
+     "file": "skills/marketing-loops/SKILL.md",
+     "line": 1,
+     "reason": "no actual usage code block in skill or README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no actual usage code block in skill or README"
+  },
+  {
+   "rank": 492,
+   "repository": "coreyhaines31/marketingskills",
+   "skill": "link-building",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+   "skillPath": "skills/link-building/SKILL.md",
+   "status": "passed",
+   "reasons": [
+    {
+     "file": "skills/link-building/SKILL.md",
+     "line": 1,
+     "reason": "no actual usage code block in skill or README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no actual usage code block in skill or README"
+  },
+  {
+   "rank": 493,
    "repository": "coreyhaines31/marketingskills",
    "skill": "free-tools",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/free-tools/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -5793,11 +5865,29 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 521,
+   "rank": 495,
+   "repository": "coreyhaines31/marketingskills",
+   "skill": "directory-submissions",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+   "skillPath": "skills/directory-submissions/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "skills/directory-submissions/SKILL.md",
+     "line": 1,
+     "reason": "no actual usage code block in skill or README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no actual usage code block in skill or README"
+  },
+  {
+   "rank": 497,
    "repository": "coreyhaines31/marketingskills",
    "skill": "revops",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/revops/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -5811,11 +5901,11 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 522,
+   "rank": 498,
    "repository": "coreyhaines31/marketingskills",
    "skill": "popups",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/popups/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -5829,29 +5919,11 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 525,
-   "repository": "coreyhaines31/marketingskills",
-   "skill": "sms",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
-   "skillPath": "skills/sms/SKILL.md",
-   "status": "passed",
-   "reasons": [
-    {
-     "file": "skills/sms/SKILL.md",
-     "line": 1,
-     "reason": "no actual usage code block in skill or README"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
-  },
-  {
-   "rank": 527,
+   "rank": 499,
    "repository": "coreyhaines31/marketingskills",
    "skill": "events",
-   "date": "2026-12-01",
-   "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
    "skillPath": "skills/events/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -5865,11 +5937,29 @@
    "contentReason": "no actual usage code block in skill or README"
   },
   {
+   "rank": 502,
+   "repository": "coreyhaines31/marketingskills",
+   "skill": "sms",
+   "date": "2026-12-02",
+   "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+   "skillPath": "skills/sms/SKILL.md",
+   "status": "passed",
+   "reasons": [
+    {
+     "file": "skills/sms/SKILL.md",
+     "line": 1,
+     "reason": "no actual usage code block in skill or README"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no actual usage code block in skill or README"
+  },
+  {
    "rank": 0,
    "repository": "ayghri/i-have-adhd",
    "skill": "i-have-adhd",
-   "date": "2026-12-01",
-   "commit": "e2b7b78789e132c286d11f104dcb2bb7038bd403",
+   "date": "2026-12-02",
+   "commit": "08ef2113990e2578f5f3097763211f0d53dc0f87",
    "skillPath": ".cursor/skills/i-have-adhd/SKILL.md",
    "status": "passed",
    "reasons": [
@@ -5886,8 +5976,8 @@
    "rank": 0,
    "repository": "ayghri/i-have-adhd",
    "skill": "i-have-adhd",
-   "date": "2026-12-01",
-   "commit": "e2b7b78789e132c286d11f104dcb2bb7038bd403",
+   "date": "2026-12-02",
+   "commit": "08ef2113990e2578f5f3097763211f0d53dc0f87",
    "skillPath": ".cursor/skills/i-have-adhd/SKILL.md",
    "status": "passed",
    "reasons": [
