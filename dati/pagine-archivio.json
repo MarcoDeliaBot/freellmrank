@@ -27218,6 +27218,42 @@
     "tipo": "News"
    },
    "data": "2026-12-02"
+  },
+  "/blog/news-2026-12-02-alibaba-qwen-releases-qwen-audio-3-1-live-a-full-duplex-voice-model-th.html": {
+   "post": {
+    "slug": "news-2026-12-02-alibaba-qwen-releases-qwen-audio-3-1-live-a-full-duplex-voice-model-th",
+    "titolo": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
+    "descr": "Alibaba's Qwen team introduces Qwen-Audio-3.1-Live, a hosted service that can listen, speak and hand off work to a backend model simultaneously.",
+    "data": "2026-12-02",
+    "tema": "Business",
+    "corpo": "The service operates as a hosted voice solution that can listen, generate speech and forward work to a custom backend model at the same time.\n\nAccording to the launch post on X, the model supports integration with existing business agent systems and allows developers to plug in their own backend models.\n\nA companion research paper, Qwen-Audio-3.1-Realtime, reports that the new version improves overall task success to 82.0% and reduces background‑speech response rate to 13.0% on benchmark tests.\n\nThe paper also describes new components called Think, Act, Speak and Coordinate, which together enable the model to reason, use tools, manage conversation flow and handle full‑duplex interaction.\n\n## What it means for you\n\nFor AI users, the live‑call capability means faster, more natural voice assistants that can handle tasks without pausing. For those seeking free or locally run models, the release highlights Alibaba's focus on hosted solutions rather than a model that fits on a single machine.\n\n## Sources\n\n- [Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work](https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/), MarkTechPost, 2 Dec 2026\n- [\\[2609.25176\\] Qwen-Audio-3.1-Realtime: Towards Reliable Agentic Voice Interaction](https://arxiv.org/abs/2609.25176), arxiv.org (official), 2 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-02-alibaba-qwen-releases-qwen-audio-3-1-live-a-full-duplex-voice-model-th).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-02"
+  },
+  "/blog/news-2026-12-02-nvidia-groq-3-lpx-delivers-faster-more-accurate-quantum-error-correcti.html": {
+   "post": {
+    "slug": "news-2026-12-02-nvidia-groq-3-lpx-delivers-faster-more-accurate-quantum-error-correcti",
+    "titolo": "NVIDIA Groq 3 LPX delivers faster, more accurate quantum error‑correction decoding",
+    "descr": "The rack‑scale Groq 3 LPX system achieves up to 5× higher accuracy and nearly 14× faster QEC decoding, cutting required physical qubits by over 20%.",
+    "data": "2026-12-02",
+    "tema": "Hardware",
+    "corpo": "NVIDIA announced the Groq 3 LPX, a rack‑scale platform with 256 Groq 3 language processing units (LPUs) aimed at low‑latency AI inference and quantum error‑correction (QEC) decoding.\n\nEach 2U compute tray holds 16 LPUs, a host CPU, a BlueField‑4 DPU and two 400 Gb/s Ethernet links; sixteen trays fill a rack, linking all 256 LPUs in a low‑diameter chip‑to‑chip network.\n\nLPUs run at 1.5 GHz with 500 MB of on‑chip SRAM per chip, giving each tray 8 GB of SRAM and deterministic, microsecond‑level latency for QEC tasks such as belief‑propagation and union‑find decoders.\n\nNVIDIA claims the system can reduce the number of physical qubits needed for useful quantum applications by more than 20%, supporting the U.S.\n\n## What it means for you\n\nFor AI researchers, the deterministic execution model of LPUs offers predictable performance for QEC workloads, enabling faster experimentation without custom hardware changes. Users of free or locally hosted models benefit indirectly, as advances in quantum error correction could accelerate the development of quantum‑enhanced AI services that may eventually be offered through cloud or edge platforms.\n\n## Sources\n\n- [Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX](https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/), NVIDIA Developer (official), 2 Dec 2026\n- [NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction](https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/), NVIDIA (official), 1 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-02-nvidia-groq-3-lpx-delivers-faster-more-accurate-quantum-error-correcti).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-02"
+  },
+  "/blog/news-2026-12-02-openai-cuts-dots-price-by-80-adds-them-to-chatgpt-plus-20-plan.html": {
+   "post": {
+    "slug": "news-2026-12-02-openai-cuts-dots-price-by-80-adds-them-to-chatgpt-plus-20-plan",
+    "titolo": "OpenAI cuts Dots price by $80, adds them to ChatGPT Plus $20 plan",
+    "descr": "Dots AI assistants now cost $20 per month on ChatGPT Plus, $80 cheaper than the previous Pro tier.",
+    "data": "2026-12-02",
+    "tema": "Business",
+    "corpo": "OpenAI announced that its Dots personal AI assistants are now included in the ChatGPT Plus subscription, which costs $20 per month.\n\nDots were first launched in September for ChatGPT Pro users, whose plans start at $100 per month, as well as for Business Premium and Enterprise customers.\n\nThe price reduction means Dots are $80 cheaper for Plus subscribers compared with the earlier Pro tier.\n\nOpenAI also previewed upcoming features such as an activity tracker and email addresses for Dots, though no timeline was given for free‑tier users.\n\n## What it means for you\n\nFor users, the move makes proactive AI assistants more affordable, bringing capabilities like bill monitoring and task automation to a broader audience. Those seeking free or locally hosted models still rely on alternatives, as OpenAI’s Dots remain a cloud service tied to subscription plans.\n\n## Sources\n\n- [OpenAI just dropped the cost of Dots by $80 a month](https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign), The Verge, 2 Dec 2026\n- [Bringing dots to more people in ChatGPT | OpenAI](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/), openai.com (official), 2 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-02-openai-cuts-dots-price-by-80-adds-them-to-chatgpt-plus-20-plan).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-02"
   }
  },
  "ricostruzione": {

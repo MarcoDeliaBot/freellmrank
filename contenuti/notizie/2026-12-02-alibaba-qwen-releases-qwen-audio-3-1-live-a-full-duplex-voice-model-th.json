@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-02-alibaba-qwen-releases-qwen-audio-3-1-live-a-full-duplex-voice-model-th",
+ "titolo": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
+ "descr": "Alibaba's Qwen team introduces Qwen-Audio-3.1-Live, a hosted service that can listen, speak and hand off work to a backend model simultaneously.",
+ "tema": "Business",
+ "paragrafi": [
+  "The service operates as a hosted voice solution that can listen, generate speech and forward work to a custom backend model at the same time.",
+  "According to the launch post on X, the model supports integration with existing business agent systems and allows developers to plug in their own backend models.",
+  "A companion research paper, Qwen-Audio-3.1-Realtime, reports that the new version improves overall task success to 82.0% and reduces background‑speech response rate to 13.0% on benchmark tests.",
+  "The paper also describes new components called Think, Act, Speak and Coordinate, which together enable the model to reason, use tools, manage conversation flow and handle full‑duplex interaction."
+ ],
+ "perche": [
+  "For AI users, the live‑call capability means faster, more natural voice assistants that can handle tasks without pausing. For those seeking free or locally run models, the release highlights Alibaba's focus on hosted solutions rather than a model that fits on a single machine."
+ ],
+ "pubblicato": "2026-12-02",
+ "titoloFonte": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
+   "titolo": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
+   "ufficiale": false,
+   "data": "2026-12-02"
+  },
+  {
+   "nome": "arxiv.org",
+   "url": "https://arxiv.org/abs/2609.25176",
+   "titolo": "[2609.25176] Qwen-Audio-3.1-Realtime: Towards Reliable Agentic Voice Interaction",
+   "ufficiale": true,
+   "data": "2026-12-02"
+  }
+ ],
+ "frasiTolte": 2
+}

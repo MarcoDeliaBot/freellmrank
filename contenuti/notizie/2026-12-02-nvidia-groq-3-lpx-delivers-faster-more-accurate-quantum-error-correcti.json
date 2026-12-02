@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-02-nvidia-groq-3-lpx-delivers-faster-more-accurate-quantum-error-correcti",
+ "titolo": "NVIDIA Groq 3 LPX delivers faster, more accurate quantum error‑correction decoding",
+ "descr": "The rack‑scale Groq 3 LPX system achieves up to 5× higher accuracy and nearly 14× faster QEC decoding, cutting required physical qubits by over 20%.",
+ "tema": "Hardware",
+ "paragrafi": [
+  "NVIDIA announced the Groq 3 LPX, a rack‑scale platform with 256 Groq 3 language processing units (LPUs) aimed at low‑latency AI inference and quantum error‑correction (QEC) decoding.",
+  "Each 2U compute tray holds 16 LPUs, a host CPU, a BlueField‑4 DPU and two 400 Gb/s Ethernet links; sixteen trays fill a rack, linking all 256 LPUs in a low‑diameter chip‑to‑chip network.",
+  "LPUs run at 1.5 GHz with 500 MB of on‑chip SRAM per chip, giving each tray 8 GB of SRAM and deterministic, microsecond‑level latency for QEC tasks such as belief‑propagation and union‑find decoders.",
+  "NVIDIA claims the system can reduce the number of physical qubits needed for useful quantum applications by more than 20%, supporting the U.S."
+ ],
+ "perche": [
+  "For AI researchers, the deterministic execution model of LPUs offers predictable performance for QEC workloads, enabling faster experimentation without custom hardware changes. Users of free or locally hosted models benefit indirectly, as advances in quantum error correction could accelerate the development of quantum‑enhanced AI services that may eventually be offered through cloud or edge platforms."
+ ],
+ "pubblicato": "2026-12-02",
+ "titoloFonte": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+   "titolo": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+   "ufficiale": true,
+   "data": "2026-12-02"
+  },
+  {
+   "nome": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+   "titolo": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+   "ufficiale": true,
+   "data": "2026-12-01"
+  }
+ ],
+ "frasiTolte": 2
+}
