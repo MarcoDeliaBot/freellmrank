@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-02-meta-releases-dominoplanner-for-programmable-physical-dynamics-in-vide",
+ "titolo": "Meta releases DominoPlanner for programmable physical dynamics in video generation",
+ "descr": "DominoPlanner learns to compose code tools into executable plans, improving physical realism in video synthesis across multiple benchmarks.",
+ "tema": "Research",
+ "paragrafi": [
+  "The system uses PhyHarness to verify causal event ordering in simulations, routing numerical and structural controls into frozen video generators.",
+  "Training relies on a curated dataset called DominoPlanner-100K, which contains verified code tool trajectories and routing decisions.",
+  "Supervised finetuning bootstraps tool composition, while reinforcement learning refines decisions using solver feedback and selective video rollouts.",
+  "Experiments show consistent improvements on PhyGenBench, VideoPhy-2, VBench-2.0 physics suite, and the new DominoChainBench for multistage event chains."
+ ],
+ "perche": [
+  "DominoPlanner offers a more reliable way to embed physical reasoning into video generation, which could benefit creators requiring accurate dynamics. For developers of free or local models, the approach highlights the value of combining symbolic planning with neural generators to enhance realism without needing massive data."
+ ],
+ "pubblicato": "2026-12-02",
+ "titoloFonte": "Meta paper: DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.02403",
+   "titolo": "Meta paper: DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+   "ufficiale": true,
+   "data": "2026-11-30"
+  }
+ ],
+ "frasiTolte": 1
+}

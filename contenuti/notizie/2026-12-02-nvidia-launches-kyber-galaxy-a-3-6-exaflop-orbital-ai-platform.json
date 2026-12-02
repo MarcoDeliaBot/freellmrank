@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-02-nvidia-launches-kyber-galaxy-a-3-6-exaflop-orbital-ai-platform",
+ "titolo": "NVIDIA launches Kyber Galaxy, a 3.6 exaflop orbital AI platform",
+ "descr": "Kyber Galaxy brings Vera Rubin NVL72 performance to satellites, enabling high‑throughput geospatial AI in orbit.",
+ "tema": "Hardware",
+ "paragrafi": [
+  "NVIDIA announced the Kyber Galaxy system as part of its Space Computing platform. The design fits a Vera Rubin NVL72 rack‑scale module into a space‑qualified package.",
+  "The system uses a cableless NVLink midplane to connect 72 Rubin GPUs and 36 Vera CPUs, targeting one‑third the mass and volume of comparable terrestrial hardware.",
+  "Power comes from solar panels and heat is managed by radiative cooling, allowing continuous operation in orbit.",
+  "Planet Labs will use the accompanying GeoNeMo software toolkit on Jetson AGX Orin satellites now and plans Jetson Thor for future Owl satellites to accelerate image preprocessing and embedding generation."
+ ],
+ "perche": [
+  "For developers, Kyber Galaxy offers data‑center‑class AI compute directly where sensor data is captured, reducing latency for geospatial analytics. Users of free or local models may see new cloud services that offload heavy inference to orbit, potentially lowering token costs for large‑scale AI workloads."
+ ],
+ "pubblicato": "2026-12-02",
+ "titoloFonte": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+   "titolo": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+   "ufficiale": true,
+   "data": "2026-12-01"
+  }
+ ],
+ "frasiTolte": 1
+}
