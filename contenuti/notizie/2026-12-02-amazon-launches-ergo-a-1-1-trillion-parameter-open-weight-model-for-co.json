@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-02-amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-model-for-co",
+ "titolo": "Amazon launches Ergo, a 1.1‑trillion‑parameter open‑weight model for coding agents",
+ "descr": "Ergo, a mixture‑of‑experts transformer, offers 400‑token/sec output on Bedrock for $1 M input tokens and $3 M output tokens, with a turbo mode reaching 2,200 tokens/sec.",
+ "tema": "LLMs",
+ "paragrafi": [
+  "Amazon announced Ergo, its first internally built open‑weight model, at AWS re:Invent. The model is a 1.1 trillion‑parameter mixture‑of‑experts transformer with 55 billion active parameters per token, a 1 million‑token context window, and up to 128 K output tokens.",
+  "Ergo is positioned for software‑engineering and agentic workloads. Amazon says it outperforms other U.S. open‑weight models on seven coding benchmarks, ranking first on DeepSWE (74.2%), FrontierSWE v2 (31.5%) and Terminal‑Bench 4.0 (46.2%).",
+  "A turbo mode on Trainium3SR claims 2,200 tokens per second.",
+  "The model’s weights are released under the Amazon Ergo Open‑Weights License on Hugging Face, allowing fine‑tuning, modification and commercial use. It runs on SGLang and vLLM for self‑hosting, but Amazon notes zero data retention only on Bedrock.",
+  "Amazon highlights that Ergo can reduce cost and latency for long‑horizon tasks compared to proprietary models such as Claude and GPT, and that enterprises can keep prompts private by self‑hosting."
+ ],
+ "perche": [
+  "Ergo gives developers a fast, low‑cost open model for coding and agentic tasks, with the ability to run on private infrastructure for data privacy. For users of free or locally hosted models, it adds a high‑performance alternative that can be fine‑tuned without vendor lock‑in."
+ ],
+ "pubblicato": "2026-12-02",
+ "titoloFonte": "Amazon releases Ergo open-weights model for coding agents",
+ "fonti": [
+  {
+   "nome": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/amazon-releases-ergo-open-weights-model-for-coding-agents/",
+   "titolo": "Amazon releases Ergo open-weights model for coding agents",
+   "ufficiale": false,
+   "data": "2026-12-01"
+  },
+  {
+   "nome": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "titolo": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust'",
+   "ufficiale": false,
+   "data": "2026-12-01"
+  }
+ ],
+ "frasiTolte": 1
+}

@@ -27015,6 +27015,42 @@
     "tipo": "News"
    },
    "data": "2026-12-01"
+  },
+  "/blog/news-2026-12-02-amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-model-for-co.html": {
+   "post": {
+    "slug": "news-2026-12-02-amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-model-for-co",
+    "titolo": "Amazon launches Ergo, a 1.1‑trillion‑parameter open‑weight model for coding agents",
+    "descr": "Ergo, a mixture‑of‑experts transformer, offers 400‑token/sec output on Bedrock for $1 M input tokens and $3 M output tokens, with a turbo mode reaching 2,200 tokens/sec.",
+    "data": "2026-12-02",
+    "tema": "LLMs",
+    "corpo": "Amazon announced Ergo, its first internally built open‑weight model, at AWS re:Invent. The model is a 1.1 trillion‑parameter mixture‑of‑experts transformer with 55 billion active parameters per token, a 1 million‑token context window, and up to 128 K output tokens.\n\nErgo is positioned for software‑engineering and agentic workloads. Amazon says it outperforms other U.S. open‑weight models on seven coding benchmarks, ranking first on DeepSWE (74.2%), FrontierSWE v2 (31.5%) and Terminal‑Bench 4.0 (46.2%).\n\nA turbo mode on Trainium3SR claims 2,200 tokens per second.\n\nThe model’s weights are released under the Amazon Ergo Open‑Weights License on Hugging Face, allowing fine‑tuning, modification and commercial use. It runs on SGLang and vLLM for self‑hosting, but Amazon notes zero data retention only on Bedrock.\n\nAmazon highlights that Ergo can reduce cost and latency for long‑horizon tasks compared to proprietary models such as Claude and GPT, and that enterprises can keep prompts private by self‑hosting.\n\n## What it means for you\n\nErgo gives developers a fast, low‑cost open model for coding and agentic tasks, with the ability to run on private infrastructure for data privacy. For users of free or locally hosted models, it adds a high‑performance alternative that can be fine‑tuned without vendor lock‑in.\n\n## Sources\n\n- [Amazon releases Ergo open-weights model for coding agents](https://www.testingcatalog.com/amazon-releases-ergo-open-weights-model-for-coding-agents/), TestingCatalog, 1 Dec 2026\n- [Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust'](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/), TechCrunch, 1 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-02-amazon-launches-ergo-a-1-1-trillion-parameter-open-weight-model-for-co).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-01"
+  },
+  "/blog/news-2026-12-02-meta-launches-muse-charm-ai-gadget-for-299.html": {
+   "post": {
+    "slug": "news-2026-12-02-meta-launches-muse-charm-ai-gadget-for-299",
+    "titolo": "Meta launches Muse Charm AI gadget for $299",
+    "descr": "The wearable Muse Charm, a stopwatch-sized AI device, goes on sale Dec 1 with 5G service and 24‑hour battery.",
+    "data": "2026-12-02",
+    "tema": "Hardware",
+    "corpo": "Meta announced that its Muse Charm AI gadget is now for sale at $299. The device resembles a tiny stopwatch and pairs with the Muse AI assistant launched earlier this year.\n\nCustomers can order the Charm through Meta’s stores starting Thursday or ask the Muse assistant in the app to place an order. The gadget works with both iPhone and Android phones.\n\nEach unit includes a year of Verizon 5G service at no extra cost, a front and back camera, and a battery that lasts up to 24 hours. It also carries an IP54 rating for splash and dust resistance.\n\nMuse, the companion AI system, reports over 10 million monthly active users since its summer debut. The Charm aims to let users interact with Muse without pulling out a phone or using smart glasses.\n\nThe launch adds a dedicated AI hardware product to a market where many startups have failed, marking Meta’s first standalone AI wearable beyond its smart‑glasses line.\n\n## What it means for you\n\nFor AI users, the Charm offers a portable way to access Muse’s conversational features, especially when away from Wi‑Fi. Those who prefer free or locally hosted models may see the device as a reminder that major platforms continue to push proprietary AI ecosystems, potentially limiting opportunities for open‑source alternatives.\n\n## Sources\n\n- [Meta's Muse Charm is officially on sale](https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/), TechCrunch, 1 Dec 2026\n- [Muse Charm launches this week, and it’s going on sale today](https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date), The Verge, 1 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-02-meta-launches-muse-charm-ai-gadget-for-299).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-01"
+  },
+  "/blog/news-2026-12-02-nvidia-says-open-models-are-reshaping-software-development-at-gtc-2026.html": {
+   "post": {
+    "slug": "news-2026-12-02-nvidia-says-open-models-are-reshaping-software-development-at-gtc-2026",
+    "titolo": "NVIDIA says open models are reshaping software development at GTC 2026",
+    "descr": "Vice‑president Kari Briski highlighted open‑model families, new agents and risk tools, noting a shift from coded logic to reasoning AI.",
+    "data": "2026-12-02",
+    "tema": "Business",
+    "corpo": "At NVIDIA’s GTC session in Washington, D.C., vice‑president of open models and software Kari Briski described a fundamental change in how software is built.\n\nShe said developers have moved from programming explicit instructions to using models that can reason, think and act toward goals.\n\nNVIDIA showcased open families such as Earth‑2, Alpamayo, GR00T, BioNeMo and Cosmos, and announced the BioNeMo RFD4‑Proteina protein‑design model and Nemotron 4 for long‑running coding agents, with Nemotron 4 Super slated for early 2027.\n\nBriski introduced new agent‑related tools, including Nemotron Retriever, Kumo Transaction for structured data, open speech models, and Nemotron 3.5 Decision for fast choices, all aimed at building “super agents.”\n\nTo address safety, NVIDIA unveiled Model Risk Bench, a taxonomy‑based evaluation suite with 65+ contributions, and highlighted the NVIDIA Agent Toolkit that combines custom models, secure runtimes and expert knowledge.\n\n## What it means for you\n\nFor AI users, the expanded open‑model ecosystem promises more adaptable, domain‑specific tools that can be fine‑tuned after deployment. For those seeking free or locally run models, NVIDIA’s approach underscores the growing importance of post‑training and risk evaluation in making open models reliable for on‑premise use.\n\n## Sources\n\n- [NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’](https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/), NVIDIA (official), 1 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-02-nvidia-says-open-models-are-reshaping-software-development-at-gtc-2026).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-01"
   }
  },
  "ricostruzione": {
