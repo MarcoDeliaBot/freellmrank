@@ -1,25 +1,13 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "https://skills.sh/trending",
- "observedAt": "2026-12-02T04:43:13.896Z",
+ "observedAt": "2026-12-03T04:42:56.646Z",
  "entries": [
   {
    "rank": 1,
-   "repository": "uxpilot-ai/frontend-design-skill",
-   "skill": "ui-design",
-   "date": "2026-12-02",
-   "commit": "bb66c42c14385784d196b8b5c833946f082957f0",
-   "skillPath": "skills/ui-design/SKILL.md",
-   "status": "passed",
-   "reasons": [],
-   "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
-  },
-  {
-   "rank": 2,
    "repository": "beltsh/superpowers",
    "skill": "ai-video-generation",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
    "skillPath": "tools/video/ai-video-generation/SKILL.md",
    "status": "warning",
@@ -84,10 +72,53 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
+   "rank": 2,
+   "repository": "beltsh/superpowers",
+   "skill": "twitter-automation",
+   "date": "2026-12-03",
+   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+   "skillPath": "tools/social/twitter-automation/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "tools/social/twitter-automation/SKILL.md",
+     "line": 7,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "tools/social/twitter-automation/SKILL.md",
+     "line": 17,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "tools/social/twitter-automation/SKILL.md",
+     "line": 137,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "tools/social/twitter-automation/SKILL.md",
+     "line": 140,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "tools/social/twitter-automation/SKILL.md",
+     "line": 143,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "tools/social/twitter-automation/SKILL.md",
+     "line": 146,
+     "reason": "documented-installer"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
    "rank": 3,
    "repository": "beltsh/superpowers",
    "skill": "ai-image-generation",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
    "skillPath": "tools/image/ai-image-generation/SKILL.md",
    "status": "warning",
@@ -150,7 +181,7 @@
    "rank": 4,
    "repository": "beltsh/superpowers",
    "skill": "ai-avatar-video",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
    "skillPath": "tools/video/ai-avatar-video/SKILL.md",
    "status": "warning",
@@ -201,52 +232,9 @@
   },
   {
    "rank": 5,
-   "repository": "beltsh/superpowers",
-   "skill": "twitter-automation",
-   "date": "2026-12-02",
-   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
-   "skillPath": "tools/social/twitter-automation/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "tools/social/twitter-automation/SKILL.md",
-     "line": 7,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "tools/social/twitter-automation/SKILL.md",
-     "line": 17,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "tools/social/twitter-automation/SKILL.md",
-     "line": 137,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "tools/social/twitter-automation/SKILL.md",
-     "line": 140,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "tools/social/twitter-automation/SKILL.md",
-     "line": 143,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "tools/social/twitter-automation/SKILL.md",
-     "line": 146,
-     "reason": "documented-installer"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 6,
    "repository": "designed-by-ai/skills",
    "skill": "design-mobile-apps",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
    "skillPath": "skills/design-mobile-apps/SKILL.md",
    "status": "warning",
@@ -286,11 +274,23 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
+   "rank": 6,
+   "repository": "uxpilot-ai/frontend-design-skill",
+   "skill": "ui-design",
+   "date": "2026-12-03",
+   "commit": "bb66c42c14385784d196b8b5c833946f082957f0",
+   "skillPath": "skills/ui-design/SKILL.md",
+   "status": "passed",
+   "reasons": [],
+   "publishable": false,
+   "contentReason": "no actual usage code block in skill or README"
+  },
+  {
    "rank": 7,
    "repository": "vercel-labs/agent-browser",
    "skill": "agent-browser",
-   "date": "2026-12-02",
-   "commit": "c38b566281fcf37b822d90c7af985c10d5ee544e",
+   "date": "2026-12-03",
+   "commit": "6b86f23e8e453a7a4cc1a773824f32f628812881",
    "skillPath": "skills/agent-browser/SKILL.md",
    "status": "passed",
    "reasons": [],
@@ -300,8 +300,8 @@
    "rank": 8,
    "repository": "vercel-labs/skills",
    "skill": "find-skills",
-   "date": "2026-12-02",
-   "commit": "d1f1459f7b0aa5048119884ff6953548a9b35722",
+   "date": "2026-12-03",
+   "commit": "5c1615eadbde088d8498ae3c36525d27746be006",
    "skillPath": "skills/find-skills/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -326,21 +326,27 @@
   },
   {
    "rank": 9,
-   "repository": "flowkit-labs/skills",
-   "skill": "website-builder",
-   "date": "2026-12-02",
-   "commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
-   "skillPath": "website-builder/SKILL.md",
-   "status": "passed",
-   "reasons": [],
+   "repository": "gencraft-labs/skills",
+   "skill": "ai-video-generation",
+   "date": "2026-12-03",
+   "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
+   "skillPath": "ai-video-generation/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "ai-video-generation/SKILL.md",
+     "line": 50,
+     "reason": "documented-installer"
+    }
+   ],
    "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
+   "contentReason": "no exact installation command for this repository in README"
   },
   {
    "rank": 10,
    "repository": "gencraft-labs/skills",
    "skill": "image-to-video",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
    "skillPath": "image-to-video/SKILL.md",
    "status": "warning",
@@ -357,26 +363,8 @@
   {
    "rank": 11,
    "repository": "gencraft-labs/skills",
-   "skill": "ai-video-generation",
-   "date": "2026-12-02",
-   "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
-   "skillPath": "ai-video-generation/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "ai-video-generation/SKILL.md",
-     "line": 50,
-     "reason": "documented-installer"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 12,
-   "repository": "gencraft-labs/skills",
    "skill": "ai-image-generation",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
    "skillPath": "ai-image-generation/SKILL.md",
    "status": "warning",
@@ -396,40 +384,22 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 13,
+   "rank": 12,
    "repository": "flowkit-labs/skills",
-   "skill": "reddit-automation",
-   "date": "2026-12-02",
+   "skill": "website-builder",
+   "date": "2026-12-03",
    "commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
-   "skillPath": "reddit-automation/SKILL.md",
+   "skillPath": "website-builder/SKILL.md",
    "status": "passed",
    "reasons": [],
    "publishable": false,
    "contentReason": "no actual usage code block in skill or README"
   },
   {
-   "rank": 14,
-   "repository": "gencraft-labs/skills",
-   "skill": "ai-music",
-   "date": "2026-12-02",
-   "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
-   "skillPath": "ai-music/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "ai-music/SKILL.md",
-     "line": 35,
-     "reason": "documented-installer"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 15,
+   "rank": 13,
    "repository": "gencraft-labs/skills",
    "skill": "video-edit",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
    "skillPath": "video-edit/SKILL.md",
    "status": "warning",
@@ -444,11 +414,41 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
+   "rank": 14,
+   "repository": "flowkit-labs/skills",
+   "skill": "reddit-automation",
+   "date": "2026-12-03",
+   "commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
+   "skillPath": "reddit-automation/SKILL.md",
+   "status": "passed",
+   "reasons": [],
+   "publishable": false,
+   "contentReason": "no actual usage code block in skill or README"
+  },
+  {
+   "rank": 15,
+   "repository": "gencraft-labs/skills",
+   "skill": "ai-music",
+   "date": "2026-12-03",
+   "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
+   "skillPath": "ai-music/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "ai-music/SKILL.md",
+     "line": 35,
+     "reason": "documented-installer"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
    "rank": 16,
    "repository": "heygen-com/hyperframes",
    "skill": "hyperframes",
-   "date": "2026-12-02",
-   "commit": "b2000dd9c67b87de432ab555637013155fc97409",
+   "date": "2026-12-03",
+   "commit": "989605d037e9e35351c0d95db73929a66b53d95d",
    "skillPath": "skills/hyperframes/SKILL.md",
    "status": "blocked",
    "reasons": [
@@ -672,12 +672,45 @@
   {
    "rank": 17,
    "repository": "heygen-com/hyperframes",
+   "skill": "hyperframes-cli",
+   "date": "2026-12-03",
+   "commit": "989605d037e9e35351c0d95db73929a66b53d95d",
+   "skillPath": "skills/hyperframes-cli/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "skills/hyperframes-cli/references/cloud.md",
+     "line": 21,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/hyperframes-cli/references/cloud.md",
+     "line": 25,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/hyperframes-cli/references/unattended.md",
+     "line": 15,
+     "reason": "documented-installer"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no actual usage code block in skill or README"
+  },
+  {
+   "rank": 18,
+   "repository": "heygen-com/hyperframes",
    "skill": "media-use",
-   "date": "2026-12-02",
-   "commit": "b2000dd9c67b87de432ab555637013155fc97409",
+   "date": "2026-12-03",
+   "commit": "989605d037e9e35351c0d95db73929a66b53d95d",
    "skillPath": "skills/media-use/SKILL.md",
    "status": "blocked",
    "reasons": [
+    {
+     "file": "skills/media-use/audio/scripts/heygen-tts.mjs",
+     "line": 41,
+     "reason": "environment-secret-read"
+    },
     {
      "file": "skills/media-use/audio/scripts/lib/bgm.mjs",
      "line": 24,
@@ -735,22 +768,27 @@
     },
     {
      "file": "skills/media-use/audio/scripts/lib/heygen.mjs",
-     "line": 96,
+     "line": 51,
      "reason": "sensitive-read"
     },
     {
      "file": "skills/media-use/audio/scripts/lib/heygen.mjs",
-     "line": 163,
+     "line": 98,
      "reason": "sensitive-read"
     },
     {
      "file": "skills/media-use/audio/scripts/lib/heygen.mjs",
-     "line": 258,
+     "line": 274,
      "reason": "sensitive-read"
     },
     {
      "file": "skills/media-use/audio/scripts/lib/heygen.mjs",
-     "line": 353,
+     "line": 323,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/media-use/audio/scripts/lib/heygen.mjs",
+     "line": 374,
      "reason": "environment-secret-read"
     },
     {
@@ -760,7 +798,7 @@
     },
     {
      "file": "skills/media-use/audio/scripts/lib/heygen.mjs",
-     "line": 202,
+     "line": 214,
      "reason": "undocumented-network-host"
     },
     {
@@ -914,76 +952,53 @@
      "reason": "environment-secret-read"
     },
     {
-     "file": "skills/media-use/references/operations.md",
-     "line": 45,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/media-use/references/operations.md",
-     "line": 46,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/media-use/references/operations.md",
-     "line": 119,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/media-use/references/setup-providers.md",
-     "line": 5,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/media-use/references/setup-providers.md",
-     "line": 80,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/media-use/references/setup-providers.md",
-     "line": 82,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/media-use/references/setup-providers.md",
-     "line": 84,
-     "reason": "documented-installer"
-    }
-   ]
-  },
-  {
-   "rank": 18,
-   "repository": "heygen-com/hyperframes",
-   "skill": "hyperframes-cli",
-   "date": "2026-12-02",
-   "commit": "b2000dd9c67b87de432ab555637013155fc97409",
-   "skillPath": "skills/hyperframes-cli/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "skills/hyperframes-cli/references/cloud.md",
-     "line": 21,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/hyperframes-cli/references/cloud.md",
-     "line": 25,
+     "file": "skills/media-use/references/audio.md",
+     "line": 18,
      "reason": "environment-secret-read"
     },
     {
-     "file": "skills/hyperframes-cli/references/unattended.md",
-     "line": 15,
+     "file": "skills/media-use/references/operations.md",
+     "line": 47,
      "reason": "documented-installer"
+    },
+    {
+     "file": "skills/media-use/references/operations.md",
+     "line": 48,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/media-use/references/operations.md",
+     "line": 123,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/media-use/references/setup-providers.md",
+     "line": 103,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/media-use/references/setup-providers.md",
+     "line": 105,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/media-use/references/setup-providers.md",
+     "line": 107,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/media-use/references/setup-providers.md",
+     "line": 57,
+     "reason": "environment-secret-read"
     }
-   ],
-   "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
+   ]
   },
   {
    "rank": 19,
    "repository": "heygen-com/hyperframes",
    "skill": "hyperframes-registry",
-   "date": "2026-12-02",
-   "commit": "b2000dd9c67b87de432ab555637013155fc97409",
+   "date": "2026-12-03",
+   "commit": "989605d037e9e35351c0d95db73929a66b53d95d",
    "skillPath": "skills/hyperframes-registry/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -1019,8 +1034,8 @@
    "rank": 20,
    "repository": "heygen-com/hyperframes",
    "skill": "style-sampling",
-   "date": "2026-12-02",
-   "commit": "b2000dd9c67b87de432ab555637013155fc97409",
+   "date": "2026-12-03",
+   "commit": "989605d037e9e35351c0d95db73929a66b53d95d",
    "skillPath": "skills/style-sampling/SKILL.md",
    "status": "passed",
    "reasons": [],
