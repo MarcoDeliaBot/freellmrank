@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-03-cuda-13-5-preview-lets-tile-kernels-call-simt-library-functions-in-a-s",
+ "titolo": "CUDA 13.5 preview lets tile kernels call SIMT library functions in a single kernel",
+ "descr": "NVIDIA introduces Tile‑SIMT interoperability, letting tile code invoke cuFFTDx, cuBLASDx and other library calls without global‑memory transfers.",
+ "tema": "Software",
+ "paragrafi": [
+  "CUDA 13.5 adds a preview feature that merges tile programming with SIMT library calls. Tile kernels can now directly invoke device functions from supported NVIDIA libraries, eliminating the need for separate kernels and intermediate global memory copies.",
+  "It selects implementations that match tile shapes, data types and the target GPU, then embeds the SIMT code into the tile kernel at compile time.",
+  "A surface‑reconstruction demo fuses Tensor‑Core matrix multiplies, Warp ray‑casting, MathDx triangular solves and Cholesky factorization in one kernel, cutting runtimes by 1.5× to 2.8× when using TF32 versus FP32.",
+  "Developers can call these functions in Python via cuTile modules like nvmath.tile.fft or in C++ by including Tile headers and using __tile_global__ kernels."
+ ],
+ "perche": [
+  "The new interoperability reduces data movement and kernel launch overhead, which can speed up AI training and inference pipelines that rely on FFTs, linear algebra or custom physics kernels. Users of free or locally hosted models benefit from lower latency and higher throughput on the same hardware, making powerful AI workloads more accessible without extra cloud resources."
+ ],
+ "pubblicato": "2026-12-03",
+ "titoloFonte": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+   "titolo": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+   "ufficiale": true,
+   "data": "2026-12-03"
+  }
+ ],
+ "frasiTolte": 2
+}
