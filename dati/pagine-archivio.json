@@ -27318,6 +27318,42 @@
     "tipo": "News"
    },
    "data": "2026-12-02"
+  },
+  "/blog/news-2026-12-03-business-use-of-openai-frontier-models-jumps-3-5x-as-gpt-5-5-5-6-and-6.html": {
+   "post": {
+    "slug": "news-2026-12-03-business-use-of-openai-frontier-models-jumps-3-5x-as-gpt-5-5-5-6-and-6",
+    "titolo": "Business use of OpenAI frontier models jumps 3.5x as GPT‑5.5, 5.6 and 6 roll out",
+    "descr": "Weekly requests to large reasoning models grew 3.5 times faster than overall AI use, driven by technical teams and benchmark gains.",
+    "data": "2026-12-03",
+    "tema": "Business",
+    "corpo": "OpenAI’s latest economic research shows a sharp rise in frontier‑model usage among business customers after the April, July and September releases of GPT‑5.5, GPT‑5.6 and GPT‑6.\n\nFrom 20 April to 22 November, weekly requests to large reasoning models per active business user increased 3.5 ×, while total model requests rose only 1.4 ×.\n\nTechnical departments such as engineering and IT sent a higher share of messages to frontier models than administration or sales, with research users sending 1.18 × the average share.\n\nImprovements on the GDPval benchmark correlated with usage growth; departments that saw larger score gains on GPT‑5.6 experienced faster increases in frontier‑model requests (correlation 0.34).\n\nThe findings suggest that benchmark advances help explain, but do not fully predict, the expanding role of high‑capability AI in professional workflows.\n\n## What it means for you\n\nEnterprises are turning to more capable models for complex tasks, indicating a market shift toward premium AI services. Meanwhile, free‑and‑local alternatives remain important for users who cannot access or afford frontier models; the top free chat models such as Gemini 3.8 Flash and Kimi K3 still lead community rankings.\n\n## Sources\n\n- [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence), OpenAI (official), 2 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-03-business-use-of-openai-frontier-models-jumps-3-5x-as-gpt-5-5-5-6-and-6).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-02"
+  },
+  "/blog/news-2026-12-03-doe-genesis-mission-launches-2-5-b-ai-partnership-to-accelerate-fusion.html": {
+   "post": {
+    "slug": "news-2026-12-03-doe-genesis-mission-launches-2-5-b-ai-partnership-to-accelerate-fusion",
+    "titolo": "DOE Genesis Mission launches $2.5 B AI partnership to accelerate fusion and quantum research",
+    "descr": "The Department of Energy and NVIDIA mobilize billions in compute and open models to speed fusion, materials and quantum breakthroughs.",
+    "data": "2026-12-03",
+    "tema": "Research",
+    "corpo": "In its first year, the U.S. Department of Energy’s Genesis Mission moved from an executive order to hundreds of projects across fusion, critical materials and quantum computing.\n\nA 70‑partner consortium, including NVIDIA, has pledged $2.5 billion in compute, model access and related resources, while NVIDIA alone contributes $1 billion over five years.\n\nOpen AI models are central, with an estimate that about 75 % of token usage by the labs’ 40,000 scientists will rely on hosted open models to control costs.\n\nEarly results show tuned open models improving domain‑specific tasks such as fusion simulations and molecular dynamics, and AI agents helping scientists run dozens of sub‑tasks automatically.\n\nPhase‑two work includes a digital twin of the SPARC fusion reactor, aiming for energy gain by 2028, and a Quantum Genesis competition targeting a fault‑tolerant quantum computer by the same year.\n\n## What it means for you\n\nResearchers gain access to massive compute and specialized AI tools without building their own frontier models, lowering barriers to advanced science. For AI users, the focus on open models may keep costs manageable and encourage the growth of free, community‑driven alternatives such as Gemini 3.8 Flash, which currently leads free chat rankings.\n\n## On FreeLLMArena\n\nFrom our rankings on 2 Dec 2026, based on Arena's blind votes:\n\n- [Gemini 3.8 Flash (High)](/model/gemini-3-8-flash-high.html): #1 among free chat models\n\n## Sources\n\n- [‘What Matters Is Doing It': US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year](https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/), NVIDIA (official), 2 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-03-doe-genesis-mission-launches-2-5-b-ai-partnership-to-accelerate-fusion).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-02"
+  },
+  "/blog/news-2026-12-03-molmoweb-2-visual-web-agents-released-with-4b-27b-models-and-rl-improv.html": {
+   "post": {
+    "slug": "news-2026-12-03-molmoweb-2-visual-web-agents-released-with-4b-27b-models-and-rl-improv",
+    "titolo": "MolmoWeb 2 visual web agents released with 4B‑27B models and RL improvements",
+    "descr": "AllenAI launches MolmoWeb 2, an open visual web agent family that outperforms prior agents on complex browsing benchmarks.",
+    "data": "2026-12-03",
+    "tema": "Research",
+    "corpo": "The family includes three model sizes: a compact 4 billion‑parameter version, a mid‑size model, and a 27 billion‑parameter model, all built on Qwen3.5.\n\nUsing reinforcement learning, the 27 B model raises perfect task completion on the Odysseys benchmark to 46.0%, surpassing Claude Opus 4.6’s 44.5%, and improves success on Online‑Mind2Web from 64.8% to 75.3%.\n\nSafety testing shows the 27 B model refuses 95.5% of harmful requests on WebTailBench‑Refusals.\n\nMolmoWeb 2 releases model weights, training data, code and evaluation harness, allowing developers to run the agents on their own machines.\n\n## What it means for you\n\nThe open release lets researchers and developers experiment with high‑performing visual agents without relying on proprietary services. It also provides a free baseline for those building local AI tools, complementing existing free chat models on FreeLLMArena.\n\n## Sources\n\n- [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2), Hugging Face (official), 2 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-03-molmoweb-2-visual-web-agents-released-with-4b-27b-models-and-rl-improv).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-02"
   }
  },
  "ricostruzione": {

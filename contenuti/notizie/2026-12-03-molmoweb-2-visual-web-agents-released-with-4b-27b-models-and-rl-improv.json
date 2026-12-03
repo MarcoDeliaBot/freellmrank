@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-03-molmoweb-2-visual-web-agents-released-with-4b-27b-models-and-rl-improv",
+ "titolo": "MolmoWeb 2 visual web agents released with 4B‑27B models and RL improvements",
+ "descr": "AllenAI launches MolmoWeb 2, an open visual web agent family that outperforms prior agents on complex browsing benchmarks.",
+ "tema": "Research",
+ "paragrafi": [
+  "The family includes three model sizes: a compact 4 billion‑parameter version, a mid‑size model, and a 27 billion‑parameter model, all built on Qwen3.5.",
+  "Using reinforcement learning, the 27 B model raises perfect task completion on the Odysseys benchmark to 46.0%, surpassing Claude Opus 4.6’s 44.5%, and improves success on Online‑Mind2Web from 64.8% to 75.3%.",
+  "Safety testing shows the 27 B model refuses 95.5% of harmful requests on WebTailBench‑Refusals.",
+  "MolmoWeb 2 releases model weights, training data, code and evaluation harness, allowing developers to run the agents on their own machines."
+ ],
+ "perche": [
+  "The open release lets researchers and developers experiment with high‑performing visual agents without relying on proprietary services. It also provides a free baseline for those building local AI tools, complementing existing free chat models on FreeLLMArena."
+ ],
+ "pubblicato": "2026-12-03",
+ "titoloFonte": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+ "fonti": [
+  {
+   "nome": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "titolo": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "ufficiale": true,
+   "data": "2026-12-02"
+  }
+ ],
+ "frasiTolte": 1
+}
