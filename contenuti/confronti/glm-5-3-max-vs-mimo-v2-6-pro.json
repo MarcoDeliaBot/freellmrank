@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "GLM-5.3 (Max)",
+    "MiMo-V2.6-Pro"
+  ],
+  "descr": "MiMo-V2.6-Pro vs GLM-5.3: about even scores, similar size and free use.",
+  "risposta": "The two models are about even in Arena votes. Their chat scores are identical. Neither model clearly outperforms the other.",
+  "dimensioni": "GLM-5.3 weighs 753.3 B with 50.2 B active parameters. The 4 bit download is about 458 GB. MiMo-V2.6-Pro weighs 1024.2 B with 43.9 B active parameters. Its 4 bit download is about 622 GB. Both models require a large amount of storage.",
+  "velocita": "In a 4 bit setup with 8K context and 64 GB RAM the models do not fit any of the listed home GPUs or CPUs. RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB and Ryzen AI Max+ 395 128 GB all report that the model cannot fit. This means you need a larger machine or a different configuration to run them locally.",
+  "gratisA": "You can obtain GLM-5.3 by downloading the weights and running the model on your own hardware. The repository uses an MIT license. No free API is offered, but the model can be run offline after download.",
+  "gratisB": "You can obtain MiMo-V2.6-Pro by downloading the weights and running the model on your own hardware. The repository uses an MIT license. No free API is offered, but the model can be run offline after download.",
+  "sceglieA": "Choose GLM-5.3 if you prefer a smaller overall file size and a slightly higher active parameter count. The model also carries the same chat score as its competitor. It may suit users who value the zai brand.",
+  "sceglieB": "Pick MiMo-V2.6-Pro if you prefer the xiaomi offering or need the larger model size for specific tasks. It matches the chat score of GLM-5.3. It may fit users who favor the MiMo line.",
+  "categorie": {
+    "Chat": "Both models received a chat score of 1481 in Arena. The scores are identical, indicating comparable performance in conversational tasks. The ranking shows them as about even in this category.",
+    "WebDev (coding)": "In the coding category GLM-5.3 scored 1623 while MiMo-V2.6-Pro scored 1622. The difference is one point, which the arena treats as about even. Both models perform similarly for code generation."
+  },
+  "scritto": "2026-12-03",
+  "aggiornato": "2026-12-03",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "download and run at home · MIT license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1481,
+    "puntiB": 1481,
+    "dataArena": "2026-11-22"
+  }
+}

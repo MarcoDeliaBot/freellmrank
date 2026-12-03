@@ -1,0 +1,31 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3.6 Flash (High)",
+    "MiMo-V2.6-Pro"
+  ],
+  "descr": "Gemini 3.6 Flash vs MiMo-V2.6-Pro: scores differ by 1 point, making them about even.",
+  "risposta": "The two models are essentially tied. Their chat scores differ by only one point, and blind votes split almost evenly. Neither model shows a clear advantage overall.",
+  "dimensioni": "Gemini 3.6 Flash does not disclose its size. MiMo-V2.6-Pro reports a total size of 1024.2 B, with 43.9 B active, and requires about 622 GB to download in a 4-bit format.",
+  "velocita": "Both models need hardware beyond the listed home machines. The speed estimate shows they do not fit on RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, or Ryzen AI Max+ 395 128 GB, so neither can be run locally on typical consumer rigs.",
+  "gratisA": "Gemini 3.6 Flash can be accessed for free through Google’s Gemini API free tier. The API is provided under a proprietary license, and the model cannot be downloaded for home use.",
+  "gratisB": "MiMo-V2.6-Pro is available for free download and can be run at home under an MIT license. Users must handle the 622 GB download and have suitable hardware to load the model.",
+  "sceglieA": "Choose Gemini 3.6 Flash if you prefer a cloud-based solution with no need to manage large downloads. It is suitable for users who want quick access via Google’s free API and do not require local execution.",
+  "sceglieB": "Pick MiMo-V2.6-Pro when you need an open-weight model that you can run locally and modify under an MIT license. It is ideal for developers comfortable handling large model files and who want full control over the inference environment.",
+  "categorie": {
+    "Chat": "In the Chat category Gemini 3.6 Flash scores 1482 and MiMo-V2.6-Pro scores 1481, making them about even.",
+    "WebDev (coding)": "MiMo-V2.6-Pro leads with a score of 1622 against Gemini 3.6 Flash’s 1538, indicating a stronger performance for coding tasks.",
+    "Vision": "Gemini 3.6 Flash scores 1280 while MiMo-V2.6-Pro scores 1247, giving Gemini the edge in vision-related evaluations."
+  },
+  "scritto": "2026-12-03",
+  "aggiornato": "2026-12-03",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1482,
+    "puntiB": 1481,
+    "dataArena": "2026-11-22"
+  }
+}
