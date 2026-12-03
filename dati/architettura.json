@@ -2385,5 +2385,27 @@
   "contestoMax": 262144,
   "moe": true,
   "attivi": 2515488544
+ },
+ "tencent/WeMM-Ecom-2B": {
+  "strati": 24,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 6,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 2213241664
+ },
+ "openbmb/MiniCPM5-15B-A2.5B": {
+  "strati": 28,
+  "tipo": "GQA",
+  "kvPerStrato": 1024,
+  "pieni": 28,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 524288,
+  "moe": true,
+  "attivi": 2500000000
  }
 }
