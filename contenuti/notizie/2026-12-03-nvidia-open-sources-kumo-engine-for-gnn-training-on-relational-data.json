@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-03-nvidia-open-sources-kumo-engine-for-gnn-training-on-relational-data",
+ "titolo": "NVIDIA open‑sources Kumo Engine for GNN training on relational data",
+ "descr": "The new Apache‑2.0 Kumo Engine stores linked tables as an on‑disk graph and speeds neighborhood retrieval for graph neural networks.",
+ "tema": "Software",
+ "paragrafi": [
+  "NVIDIA released Kumo Engine under Apache 2.0, an accelerator that converts relational tables into a disk‑based graph for graph neural network (GNN) training.",
+  "The engine’s Rust core, DiskGraph, reads time‑correct neighborhoods from local NVMe SSDs, avoiding RAM limits; a 50 B‑node commerce graph with 175.5 B edges built a 2.6 TiB index on a machine with 1 TiB RAM.",
+  "Benchmarks show 2‑hop warm retrieval at 5.3 seconds per million seeds, compared with 46.9 seconds for prepared DuckDB 2.0.0, and training on a 111 M‑node citation graph completed in 41 minutes versus 64 minutes for an in‑memory PyG setup.",
+  "The package includes a built‑in temporal GNN, end‑to‑end workflow tools, and a bundled agent skill that teaches coding agents the API."
+ ],
+ "perche": [
+  "For AI practitioners, Kumo Engine enables large‑scale graph‑based feature generation without needing massive RAM, making GNN pipelines faster and cheaper. Users of free or local models can benefit from the CPU and Apple silicon support, allowing experimentation without expensive GPU hardware."
+ ],
+ "pubblicato": "2026-12-03",
+ "titoloFonte": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
+   "titolo": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+   "ufficiale": false,
+   "data": "2026-12-03"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/NVIDIA/kumo-engine",
+   "titolo": "GitHub - NVIDIA/kumo-engine: Kumo Engine is an accelerator for context generation over structured data, designed for teams building and running predictive models in production at scale. · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-03"
+  }
+ ],
+ "frasiTolte": 1
+}

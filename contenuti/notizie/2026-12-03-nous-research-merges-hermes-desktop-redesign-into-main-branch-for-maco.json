@@ -1,0 +1,33 @@
+{
+ "nome": "2026-12-03-nous-research-merges-hermes-desktop-redesign-into-main-branch-for-maco",
+ "titolo": "Nous Research merges Hermes Desktop redesign into main branch for macOS",
+ "descr": "The new Hermes Desktop UI is now the default in the development channel, with a toggle to revert to the classic layout.",
+ "tema": "Software",
+ "paragrafi": [
+  "The redesign replaces the previous stable UI (v0.23.6) and adds a single toggle in Settings → Appearance to switch back to the classic shell, preserving sessions, projects and settings across both modes.",
+  "Additional features such as routine templates, new layout options (Focus, Terminal Deck, Quad), a Bot Screen with takeover controls, an interactive Memory Graph, and customizable themes are now part of the default experience.",
+  "The redesign is not yet part of any stable installer; users on the Microsoft Store or with .exe/.dmg packages must wait for an official release, while early adopters can test via the development channel or by running “hermes update --set-channel main”."
+ ],
+ "perche": [
+  "Early testers can explore the new UI and provide feedback through Nous Research’s Discord, helping shape the final release. The redesign does not affect the availability of free or local AI models, but it may improve workflow for users who interact with Hermes‑hosted agents on macOS."
+ ],
+ "pubblicato": "2026-12-03",
+ "titoloFonte": "Nous Research releases Hermes Desktop redesign for macOS",
+ "fonti": [
+  {
+   "nome": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/nous-research-releases-hermes-desktop-redesign-for-macos/",
+   "titolo": "Nous Research releases Hermes Desktop redesign for macOS",
+   "ufficiale": false,
+   "data": "2026-12-03"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/NousResearch/hermes-agent/pull/152168?ref=testingcatalog.com",
+   "titolo": "feat(desktop): introduce redesigned agent workspace with classic recovery by ghgoodreau · Pull Request #152168 · NousResearch/hermes-agent · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-02"
+  }
+ ],
+ "frasiTolte": 2
+}
