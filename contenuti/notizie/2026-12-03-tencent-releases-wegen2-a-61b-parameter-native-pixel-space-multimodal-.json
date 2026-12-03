@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-03-tencent-releases-wegen2-a-61b-parameter-native-pixel-space-multimodal-",
+ "titolo": "Tencent releases WeGen2, a 61B‑parameter native pixel‑space multimodal model",
+ "descr": "WeGen2 generates, edits and composes images directly in pixel space, achieving top‑tier results on 11 benchmarks.",
+ "tema": "Research",
+ "paragrafi": [
+  "Tencent's WeGen2 model was announced on 1 December 2026. It targets unified multimodal creation with text, images and context.",
+  "The architecture combines an Asymmetrical Mixture‑of‑Transformer (A‑MoT) and a Mixture‑of‑Experts (A‑MoE) design, using 61 billion total parameters but activating about 7 billion per generation token.",
+  "WeGen2 operates directly in native pixel space, removing the need for a VAE or separate vision encoder during inference.",
+  "The model was trained with a Progressive Heterogeneous Training (PHT) paradigm that mixes task types and visual resolutions across compositional stages."
+ ],
+ "perche": [
+  "For creators, WeGen2 offers a single model that can produce and modify images without extra encoding steps, simplifying workflows. Researchers and developers can explore a large‑scale pixel‑space architecture through the released code and weights, while the open‑source nature keeps it accessible for those preferring free or locally hosted solutions."
+ ],
+ "pubblicato": "2026-12-03",
+ "titoloFonte": "Tencent paper: WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.01618",
+   "titolo": "Tencent paper: WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+   "ufficiale": true,
+   "data": "2026-11-30"
+  }
+ ],
+ "frasiTolte": 1
+}

@@ -27627,6 +27627,30 @@
     "tipo": "News"
    },
    "data": "2026-12-03"
+  },
+  "/blog/news-2026-12-03-minimax-launches-3-trillion-parameter-m4-model-on-api-and-code-plans.html": {
+   "post": {
+    "slug": "news-2026-12-03-minimax-launches-3-trillion-parameter-m4-model-on-api-and-code-plans",
+    "titolo": "MiniMax launches 3‑trillion‑parameter M4 model on API and Code plans",
+    "descr": "MiniMax's new M4 model offers 3 T total parameters, a 1 M‑token context window and near‑Flash inference, priced at $0.80/$3.10 per million tokens.",
+    "data": "2026-12-03",
+    "tema": "LLMs",
+    "corpo": "The model features a 1 M‑token context window and is described as natively multimodal, handling coding, cybersecurity, finance, 3D modeling, games and video production tasks.\n\nM4 uses a new \"effort\" parameter to control reasoning depth, defaulting to the highest level (max); attempts to disable thinking return an error.\n\nModel weights are not yet released, but MiniMax lists MiniMax‑M3.1‑Flash and MiniMax‑M3 as still available alongside M4.\n\n## What it means for you\n\nFor developers, M4 provides a powerful option for long‑horizon coding and multimodal generation, though higher costs may limit casual use. Users seeking free or locally runnable models will still rely on smaller open models, as M4 requires cloud access and its weights are pending release.\n\n## Sources\n\n- [MiniMax rolls out 3T-parameter M4 model on APIs and Code](https://www.testingcatalog.com/minimax-rolls-out-3t-parameter-m4-model-on-apis-and-code/), TestingCatalog, 3 Dec 2026\n- [Model Invocation - MiniMax API Docs](https://platform.minimax.io/docs/guides/text-generation?ref=testingcatalog.com), platform.minimax.io (official), 3 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-03-minimax-launches-3-trillion-parameter-m4-model-on-api-and-code-plans).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-03"
+  },
+  "/blog/news-2026-12-03-tencent-releases-wegen2-a-61b-parameter-native-pixel-space-multimodal-.html": {
+   "post": {
+    "slug": "news-2026-12-03-tencent-releases-wegen2-a-61b-parameter-native-pixel-space-multimodal-",
+    "titolo": "Tencent releases WeGen2, a 61B‑parameter native pixel‑space multimodal model",
+    "descr": "WeGen2 generates, edits and composes images directly in pixel space, achieving top‑tier results on 11 benchmarks.",
+    "data": "2026-12-03",
+    "tema": "Research",
+    "corpo": "Tencent's WeGen2 model was announced on 1 December 2026. It targets unified multimodal creation with text, images and context.\n\nThe architecture combines an Asymmetrical Mixture‑of‑Transformer (A‑MoT) and a Mixture‑of‑Experts (A‑MoE) design, using 61 billion total parameters but activating about 7 billion per generation token.\n\nWeGen2 operates directly in native pixel space, removing the need for a VAE or separate vision encoder during inference.\n\nThe model was trained with a Progressive Heterogeneous Training (PHT) paradigm that mixes task types and visual resolutions across compositional stages.\n\n## What it means for you\n\nFor creators, WeGen2 offers a single model that can produce and modify images without extra encoding steps, simplifying workflows. Researchers and developers can explore a large‑scale pixel‑space architecture through the released code and weights, while the open‑source nature keeps it accessible for those preferring free or locally hosted solutions.\n\n## Sources\n\n- [Tencent paper: WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://huggingface.co/papers/2612.01618), Hugging Face Papers (official), 30 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-03-tencent-releases-wegen2-a-61b-parameter-native-pixel-space-multimodal-).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-03"
   }
  },
  "ricostruzione": {

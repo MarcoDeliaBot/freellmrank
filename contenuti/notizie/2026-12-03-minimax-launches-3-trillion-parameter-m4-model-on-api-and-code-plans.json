@@ -1,0 +1,33 @@
+{
+ "nome": "2026-12-03-minimax-launches-3-trillion-parameter-m4-model-on-api-and-code-plans",
+ "titolo": "MiniMax launches 3‑trillion‑parameter M4 model on API and Code plans",
+ "descr": "MiniMax's new M4 model offers 3 T total parameters, a 1 M‑token context window and near‑Flash inference, priced at $0.80/$3.10 per million tokens.",
+ "tema": "LLMs",
+ "paragrafi": [
+  "The model features a 1 M‑token context window and is described as natively multimodal, handling coding, cybersecurity, finance, 3D modeling, games and video production tasks.",
+  "M4 uses a new \"effort\" parameter to control reasoning depth, defaulting to the highest level (max); attempts to disable thinking return an error.",
+  "Model weights are not yet released, but MiniMax lists MiniMax‑M3.1‑Flash and MiniMax‑M3 as still available alongside M4."
+ ],
+ "perche": [
+  "For developers, M4 provides a powerful option for long‑horizon coding and multimodal generation, though higher costs may limit casual use. Users seeking free or locally runnable models will still rely on smaller open models, as M4 requires cloud access and its weights are pending release."
+ ],
+ "pubblicato": "2026-12-03",
+ "titoloFonte": "MiniMax rolls out 3T-parameter M4 model on APIs and Code",
+ "fonti": [
+  {
+   "nome": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/minimax-rolls-out-3t-parameter-m4-model-on-apis-and-code/",
+   "titolo": "MiniMax rolls out 3T-parameter M4 model on APIs and Code",
+   "ufficiale": false,
+   "data": "2026-12-03"
+  },
+  {
+   "nome": "platform.minimax.io",
+   "url": "https://platform.minimax.io/docs/guides/text-generation?ref=testingcatalog.com",
+   "titolo": "Model Invocation - MiniMax API Docs",
+   "ufficiale": true,
+   "data": "2026-12-03"
+  }
+ ],
+ "frasiTolte": 2
+}
