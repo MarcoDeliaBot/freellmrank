@@ -1,0 +1,155 @@
+{
+ "nome": "modello-flint-1.1",
+ "titolo": "Flint 1.1: What's New, Hardware Needed, How to Run It Free",
+ "descrizione": "Learn its new features, benchmark scores, and who can get the most out of it.\n\nSize: 39.8B parameters (2.5B active) · context 256K · memory at 4-bit about 27 GB.\nRTX 3060 12 GB + 32 GB RAM: about 59 tokens/s\nRTX 4090 + 64 GB RAM: about 172 tokens/s\nRTX 5090 + 64 GB RAM: about 245 tokens/s\nMac M4 Max 128 GB: about 93 tokens/s\nNVIDIA DGX Spark 128 GB: about 89 tokens/s\nRyzen AI Max+ 395 128 GB: about 85 tokens/s\nMac Studio M3 Ultra 512 GB: about 108 tokens/s\nModel card: https://huggingface.co/RecursiveSI/flint-v1.1\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "Flint 1.1",
+  "RecursiveSI"
+ ],
+ "condividi": "Flint 1.1 by RecursiveSI: 39.8B parameters, about 27 GB at 4-bit; smallest home machine that holds it: RTX 5090. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "Flint 1.1: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "Flint 1.1: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "Flint 1.1: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "Flint 1.1 : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "Flint 1.1: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "Flint 1.1",
+    "gb": 27,
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "Flint 1.1",
+    "vel": 59,
+    "dove": "ram"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Flint 1.1",
+    "vel": 172,
+    "dove": "ram"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Flint 1.1",
+    "vel": 245,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Flint 1.1",
+    "vel": 93,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Flint 1.1",
+    "vel": 89,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Flint 1.1",
+    "vel": 85,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Flint 1.1",
+    "vel": 108,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "voce": [
+  "Flint 1.1 packs 39.8 billion parameters but only activates about 2.5 billion per token.",
+  "Flint 1.1 is Recursive's latest mixture-of-experts language model aimed at coding agents. The model has 39.8 billion total parameters, but thanks to the MoE design only about 2.5 billion are active for each token. Input and output are plain text, and the model supports OpenAI-compatible tool calls.",
+  "According to the model card, Flint 1.1 improves on the original Flint in three key areas: agentic coding, tool use, and cross-harness generalization. It also preserves accuracy when run in 4-bit quantization, showing only a 1.2-point drop in solve rate compared with a 3.4-point drop for the older version. These upgrades make it more reliable for multi-turn tool interactions and for running on lower-precision hardware.",
+  "The model card lists several benchmark scores measured with temperature 1.0, top-p 0.95, and top-k 20. Flint 1.1 reaches 64.5 percent on Terminal-Bench 2.1, 91.5 percent on SWE-bench Pro version 2, 76.6 percent on SWE-bench Verified, 66.8 percent on MCP-Atlas filtered, 66.6 percent on WideSearch, and 96.2 percent on IFEval. Across six coding-agent harnesses, solve rates stay between 91.0 % and 93.5 % while tool-call errors stay at or below 0.4 %.",
+  "Flint 1.1’s strengths include consistently high solve rates across many coding benchmarks and an exceptionally low tool-call error rate, even after 4-bit quantization. However, the model card warns that long reasoning may increase latency and use up the output token budget before an answer finishes. Accuracy can also vary with checkpoint precision and runtime, so users should test the specific setup they plan to deploy.",
+  "If you are building a coding assistant, experimenting with tool-calling, or need a free model that can handle large codebases, Flint 1.1 is a solid choice. It runs at about 172 tokens per second on an RTX 4090 with 64 GB RAM, and fully fits in GPU memory on an RTX 5090. The model is released under Apache 2.0, so you can use it without licensing hurdles, but you should still verify generated code before execution.",
+  "What do you need to run it at home? At 4-bit it takes about 27 gigabytes of memory. The smallest home machine that holds it fully is an RTX 50 90. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 59 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 172 tokens per second.",
+  "You can try it for free through OpenRouter, without a GPU. The weights are open: you can download them from Hugging Face under the Apache 2.0 license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare Flint 1.1 with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-flint-1.1",
+ "pubblicato": "2026-12-03"
+}

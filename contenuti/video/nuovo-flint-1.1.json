@@ -1,0 +1,79 @@
+{
+ "nome": "nuovo-flint-1.1",
+ "titolo": "Flint 1.1: 40B parameters, free to download #Shorts",
+ "descrizione": "Flint 1.1 by RecursiveSI came out on 2 Dec 2026, with open weights on Hugging Face. At 4-bit it needs about 27 GB of memory.\nCompare it with every free model: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "Flint 1.1"
+ ],
+ "condividi": "Flint 1.1 is out: 40B parameters and open weights. At 4-bit it needs about 27 GB, so the smallest card that holds it fully is the RTX 5090. https://freellmarena.com",
+ "lingua": "en",
+ "localizzazioni": {
+  "it": {
+   "titolo": "Flint 1.1: 40 miliardi di parametri, gratis #Shorts",
+   "descrizione": "Flint 1.1 di RecursiveSI è uscito il 2 dicembre 2026, con i pesi aperti su Hugging Face. A 4 bit servono circa 27 GB di memoria.\nConfrontalo con tutti i modelli gratis: https://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "Flint 1.1: 40 mil millones de parámetros, gratis #Shorts",
+   "descrizione": "Flint 1.1 de RecursiveSI salió el 2 de diciembre de 2026, con pesos abiertos en Hugging Face. A 4 bits necesita unos 27 GB de memoria.\nCompáralo con todos los modelos gratis: https://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "Flint 1.1: 40 Mrd. Parameter, kostenlos #Shorts",
+   "descrizione": "Flint 1.1 von RecursiveSI ist am 2. Dezember 2026 erschienen, mit offenen Gewichten auf Hugging Face. Mit 4 Bit braucht es etwa 27 GB Speicher.\nVergleiche es mit allen kostenlosen Modellen: https://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "Flint 1.1 : 40 milliards de paramètres, gratuit #Shorts",
+   "descrizione": "Flint 1.1 de RecursiveSI est sorti le 2 décembre 2026, avec des poids ouverts sur Hugging Face. En 4 bits, il faut environ 27 Go de mémoire.\nComparez-le à tous les modèles gratuits : https://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "Flint 1.1: 40 bilhões de parâmetros, grátis #Shorts",
+   "descrizione": "Flint 1.1 da RecursiveSI saiu em 2 de dezembro de 2026, com pesos abertos no Hugging Face. Em 4 bits precisa de cerca de 27 GB de memória.\nCompare com todos os modelos grátis: https://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "Flint 1.1",
+    "gb": 27,
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    }
+   }
+  ],
+  "schede": [
+   {
+    "id": "rtx4090",
+    "nome": "RTX 4090",
+    "gb": 24,
+    "tiene": false
+   },
+   {
+    "id": "rx7900xtx",
+    "nome": "RX 7900 XTX",
+    "gb": 24,
+    "tiene": false
+   },
+   {
+    "id": "rtx5090",
+    "nome": "RTX 5090",
+    "gb": 32,
+    "tiene": true
+   }
+  ]
+ },
+ "voce": [
+  "A new free AI model with 40 billion parameters.",
+  "It comes from RecursiveSI, with open weights.",
+  "Can your PC run it? At 4-bit it needs about 27 gigabytes. You need at least an RTX 50 90.",
+  "It reads up to 256 thousand tokens at once.",
+  "Compare it with every free model.",
+  "Find it all on FreeLLMArena. Link in bio."
+ ],
+ "release": "video-nuovo-flint-1.1",
+ "pubblicato": "2026-12-03"
+}
