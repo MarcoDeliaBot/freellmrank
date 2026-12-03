@@ -27459,6 +27459,42 @@
     "copertina": "/video/nuovo-flint-1.1.jpg"
    },
    "data": "2026-12-03"
+  },
+  "/blog/news-2026-12-03-meta-paper-introduces-memrsi-a-self-improving-memory-agent-framework.html": {
+   "post": {
+    "slug": "news-2026-12-03-meta-paper-introduces-memrsi-a-self-improving-memory-agent-framework",
+    "titolo": "Meta paper introduces MemRSI, a self‑improving memory agent framework",
+    "descr": "MemRSI lets a memory manager revise its own harness, achieving up to 11.3 judge‑score gains on multimodal benchmarks.",
+    "data": "2026-12-03",
+    "tema": "Research",
+    "corpo": "Researchers from Meta released MemRSI, a memory agent that can identify its own bottlenecks and rewrite its harness without external guidance.\n\nWhen training saturates, the manager proposes revisions to any part of its harness; only revisions that improve memory utility are kept.\n\nA policy trained solely on the Mem‑Gallery benchmark improves on all seven unseen settings, gaining up to 11.3 points, and the gains hold for 4B, 9B and 27B managers as well as for GPT and Claude answer agents.\n\n## What it means for you\n\nFor AI developers, MemRSI shows that dynamic harness evolution can unlock further performance from existing memory managers, reducing the need for fixed‑design pipelines. Users of free or local models may benefit as the approach could be applied to open‑source agents, potentially improving long‑term memory without larger model upgrades.\n\n## Sources\n\n- [Meta paper: MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://huggingface.co/papers/2611.36706), Hugging Face Papers (official), 25 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-03-meta-paper-introduces-memrsi-a-self-improving-memory-agent-framework).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-03"
+  },
+  "/blog/news-2026-12-03-mistral-adds-default-output-marking-and-detection-to-vibe-optional-for.html": {
+   "post": {
+    "slug": "news-2026-12-03-mistral-adds-default-output-marking-and-detection-to-vibe-optional-for",
+    "titolo": "Mistral adds default output marking and detection to Vibe, optional for API and Studio",
+    "descr": "Mistral launches watermarking and C2PA metadata for AI‑generated content, enabled by default in Vibe and selectable via API/Studio.",
+    "data": "2026-12-03",
+    "tema": "Policy",
+    "corpo": "Mistral announced new generative output marking and detection features across its product suite.\n\nThe system combines an imperceptible watermark embedded in model tokens with C2PA‑standard metadata that includes a digital signature and timestamp.\n\nVibe users receive the marking automatically, while API and Studio customers can enable or disable it per request.\n\nDetection tools include an API endpoint and a public verification page at mistral.ai/verify, allowing users to confirm provenance of files that support metadata.\n\nThe rollout applies to all Mistral and third‑party models in Vibe except OCR and speech transcription models; private‑cloud and self‑hosted deployments will receive the tools as the rollout continues.\n\n## What it means for you\n\nThe marking helps businesses and individuals meet regulations such as the EU AI Act by making AI‑generated content identifiable. For users of free or locally hosted models, the optional nature of the feature means they can adopt similar provenance practices without mandatory changes to their workflows.\n\n## Sources\n\n- [Content authenticity and detection tools for generative AI transparency](https://mistral.ai/news/content-authenticity/), Mistral (official), 2 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-03-mistral-adds-default-output-marking-and-detection-to-vibe-optional-for).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-03"
+  },
+  "/blog/news-2026-12-03-tech-giants-back-u-s-push-for-post-quantum-cryptography-migration.html": {
+   "post": {
+    "slug": "news-2026-12-03-tech-giants-back-u-s-push-for-post-quantum-cryptography-migration",
+    "titolo": "Tech giants back U.S. push for post‑quantum cryptography migration",
+    "descr": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle urge rapid adoption of NIST PQC standards.",
+    "data": "2026-12-03",
+    "tema": "Policy",
+    "corpo": "Eight leading technology companies released a joint statement on December 2, 2026.\n\nThe companies expressed strong support for the U.S. government’s guidance urging organizations to adopt NIST post‑quantum cryptography (PQC) standards.\n\nThey called for an accelerated migration to the new algorithms across the internet.\n\nAll signatories said they are working to help organizations and governments implement the transition.\n\nThe statement aligns with broader efforts to strengthen cybersecurity in the face of emerging quantum threats.\n\n## What it means for you\n\nAccelerating PQC adoption reduces risk of future quantum attacks on data and communications. For AI users, faster migration means more secure model deployment, while developers of free or local models must ensure compatibility with the upcoming standards.\n\n## Sources\n\n- [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography), OpenAI (official), 2 Dec 2026\n- [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography), Anthropic (official), 2 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-03-tech-giants-back-u-s-push-for-post-quantum-cryptography-migration).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-03"
   }
  },
  "ricostruzione": {

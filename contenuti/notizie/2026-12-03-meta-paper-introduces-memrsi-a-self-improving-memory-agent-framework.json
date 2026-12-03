@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-03-meta-paper-introduces-memrsi-a-self-improving-memory-agent-framework",
+ "titolo": "Meta paper introduces MemRSI, a self‑improving memory agent framework",
+ "descr": "MemRSI lets a memory manager revise its own harness, achieving up to 11.3 judge‑score gains on multimodal benchmarks.",
+ "tema": "Research",
+ "paragrafi": [
+  "Researchers from Meta released MemRSI, a memory agent that can identify its own bottlenecks and rewrite its harness without external guidance.",
+  "When training saturates, the manager proposes revisions to any part of its harness; only revisions that improve memory utility are kept.",
+  "A policy trained solely on the Mem‑Gallery benchmark improves on all seven unseen settings, gaining up to 11.3 points, and the gains hold for 4B, 9B and 27B managers as well as for GPT and Claude answer agents."
+ ],
+ "perche": [
+  "For AI developers, MemRSI shows that dynamic harness evolution can unlock further performance from existing memory managers, reducing the need for fixed‑design pipelines. Users of free or local models may benefit as the approach could be applied to open‑source agents, potentially improving long‑term memory without larger model upgrades."
+ ],
+ "pubblicato": "2026-12-03",
+ "titoloFonte": "Meta paper: MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2611.36706",
+   "titolo": "Meta paper: MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+   "ufficiale": true,
+   "data": "2026-11-25"
+  }
+ ],
+ "frasiTolte": 2
+}

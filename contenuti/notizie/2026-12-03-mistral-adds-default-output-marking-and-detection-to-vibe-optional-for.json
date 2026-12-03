@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-03-mistral-adds-default-output-marking-and-detection-to-vibe-optional-for",
+ "titolo": "Mistral adds default output marking and detection to Vibe, optional for API and Studio",
+ "descr": "Mistral launches watermarking and C2PA metadata for AI‑generated content, enabled by default in Vibe and selectable via API/Studio.",
+ "tema": "Policy",
+ "paragrafi": [
+  "Mistral announced new generative output marking and detection features across its product suite.",
+  "The system combines an imperceptible watermark embedded in model tokens with C2PA‑standard metadata that includes a digital signature and timestamp.",
+  "Vibe users receive the marking automatically, while API and Studio customers can enable or disable it per request.",
+  "Detection tools include an API endpoint and a public verification page at mistral.ai/verify, allowing users to confirm provenance of files that support metadata.",
+  "The rollout applies to all Mistral and third‑party models in Vibe except OCR and speech transcription models; private‑cloud and self‑hosted deployments will receive the tools as the rollout continues."
+ ],
+ "perche": [
+  "The marking helps businesses and individuals meet regulations such as the EU AI Act by making AI‑generated content identifiable. For users of free or locally hosted models, the optional nature of the feature means they can adopt similar provenance practices without mandatory changes to their workflows."
+ ],
+ "pubblicato": "2026-12-03",
+ "titoloFonte": "Content authenticity and detection tools for generative AI transparency",
+ "fonti": [
+  {
+   "nome": "Mistral",
+   "url": "https://mistral.ai/news/content-authenticity/",
+   "titolo": "Content authenticity and detection tools for generative AI transparency",
+   "ufficiale": true,
+   "data": "2026-12-02"
+  }
+ ],
+ "frasiTolte": 0
+}
