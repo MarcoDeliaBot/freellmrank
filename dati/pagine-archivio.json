@@ -27687,6 +27687,42 @@
     "tipo": "News"
    },
    "data": "2026-12-03"
+  },
+  "/blog/news-2026-12-04-google-launches-medgemma-2-open-source-healthcare-ai-for-offline-use.html": {
+   "post": {
+    "slug": "news-2026-12-04-google-launches-medgemma-2-open-source-healthcare-ai-for-offline-use",
+    "titolo": "Google launches MedGemma 2, open-source healthcare AI for offline use",
+    "descr": "Google announced MedGemma 2, an open‑source AI model built on Gemma 4 for healthcare applications that operate under medical supervision.",
+    "data": "2026-12-04",
+    "tema": "LLMs",
+    "corpo": "Google announced MedGemma 2, an open‑source AI model built on Gemma 4 for healthcare applications that operate under medical supervision.\n\nTwo variants are offered: MedGemma 2 26B, which runs on servers or local computers and processes 4 billion parameters per query, and MedGemma 2 E4B, a lightweight version that works entirely offline on phones, tablets or laptops.\n\nThe models can spot missing data, call tools, analyse electronic health records, generate medical code, search literature and cite sources, and they outperform their Gemma 4 equivalents on four medical benchmarks.\n\nBenchmarks show MedGemma 2 E4B improving success rate on MedAgentBench from 48.7% to 53.3% and accuracy on MedCalc‑Bench‑Verified from 37.9% to 59.1%; the 26B version reaches 86.3% success and 72.8% accuracy respectively.\n\nBoth versions are released under Apache 2.0 with a Health Addendum, available on Hugging Face, Ollama and Google Cloud, and can be fine‑tuned by developers who must secure regulatory approvals.\n\n## What it means for you\n\nMedGemma 2 gives clinicians and developers a privacy‑preserving option for medical AI that can run locally, reducing reliance on cloud services. For users seeking free or on‑device models, the E4B variant offers a fully offline solution while still providing higher performance than prior open models.\n\n## Sources\n\n- [Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers](https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/), The Decoder, 3 Dec 2026\n- [Google releases medgemma-2-26B-A4B-it on Hugging Face](https://huggingface.co/google/medgemma-2-26B-A4B-it), Hugging Face trending (official), 1 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-04-google-launches-medgemma-2-open-source-healthcare-ai-for-offline-use).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-03"
+  },
+  "/blog/news-2026-12-04-nvidia-mokka-lets-teams-test-gpu-stacks-without-physical-gpus.html": {
+   "post": {
+    "slug": "news-2026-12-04-nvidia-mokka-lets-teams-test-gpu-stacks-without-physical-gpus",
+    "titolo": "NVIDIA Mokka lets teams test GPU stacks without physical GPUs",
+    "descr": "NVIDIA Mokka is an open‑source project that emulates GPU interfaces on ordinary CPU nodes, allowing the Kubernetes GPU stack to be exercised without any NVIDIA ",
+    "data": "2026-12-04",
+    "tema": "Guides",
+    "corpo": "NVIDIA Mokka is an open‑source project that emulates GPU interfaces on ordinary CPU nodes, allowing the Kubernetes GPU stack to be exercised without any NVIDIA hardware.\n\nEight GPU profiles ship with the Helm chart, and the nvml‑mock‑ctl utility can modify GPU state on a running node without redeployment, supporting CI pipelines and shared labs.\n\nMokka does not execute CUDA kernels; it only simulates the interfaces, so workloads still need real GPUs for execution.\n\n## What it means for you\n\nFor AI operators, Mokka offers a way to validate GPU‑related software and configurations early, reducing risk when hardware is delivered. Developers of free or locally run models can use the simulation to test integration with NVIDIA tooling without needing expensive GPUs.\n\n## Sources\n\n- [How to Validate an AI Factory Software Stack Ahead of Hardware Delivery](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/), NVIDIA Developer (official), 3 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-04-nvidia-mokka-lets-teams-test-gpu-stacks-without-physical-gpus).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-03"
+  },
+  "/blog/news-2026-12-04-nvidia-unveils-five-networking-layers-to-turn-server-farms-into-a-sing.html": {
+   "post": {
+    "slug": "news-2026-12-04-nvidia-unveils-five-networking-layers-to-turn-server-farms-into-a-sing",
+    "titolo": "NVIDIA unveils five networking layers to turn server farms into a single supercomputer",
+    "descr": "Gilad Shainer details five specialized networks and co‑packaged optics that link GPUs, storage and DPUs into one large‑scale compute unit.",
+    "data": "2026-12-04",
+    "tema": "Hardware",
+    "corpo": "NVIDIA has created five networks: Scale‑up (NVLink, 72 GPUs now, future >1,000), Scale‑out (Spectrum‑X Ethernet and InfiniBand for hundreds of thousands of GPUs), Scale‑across (Spectrum‑XGS linking distant data centers), Context scale (BlueField DPU storage tier) and Scale‑in (front‑end network and secure traffic).\n\nThe company is also testing co‑packaged optics that integrate the optical engine with the switch chip, reducing power use and heat. In a Lambda data center with over 10,000 Blackwell Ultra GPUs, latency fell 10% and optics ran 15 °C cooler than pluggable modules.\n\nEach switch converted to co‑packaged optics is projected to generate about $100,000 in revenue over three years through power savings that enable more GPUs, while also improving reliability.\n\n## What it means for you\n\nThe networking advances lower latency and power costs for large AI workloads, making massive GPU clusters more affordable for enterprises. For users of free or locally run models, the improvements could reduce the barrier to accessing high‑performance inference, though the technology remains focused on large‑scale data‑center deployments.\n\n## Sources\n\n- [NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’](https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/), NVIDIA (official), 3 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-04-nvidia-unveils-five-networking-layers-to-turn-server-farms-into-a-sing).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-03"
   }
  },
  "ricostruzione": {

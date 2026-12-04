@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-04-nvidia-unveils-five-networking-layers-to-turn-server-farms-into-a-sing",
+ "titolo": "NVIDIA unveils five networking layers to turn server farms into a single supercomputer",
+ "descr": "Gilad Shainer details five specialized networks and co‑packaged optics that link GPUs, storage and DPUs into one large‑scale compute unit.",
+ "tema": "Hardware",
+ "paragrafi": [
+  "NVIDIA has created five networks: Scale‑up (NVLink, 72 GPUs now, future >1,000), Scale‑out (Spectrum‑X Ethernet and InfiniBand for hundreds of thousands of GPUs), Scale‑across (Spectrum‑XGS linking distant data centers), Context scale (BlueField DPU storage tier) and Scale‑in (front‑end network and secure traffic).",
+  "The company is also testing co‑packaged optics that integrate the optical engine with the switch chip, reducing power use and heat. In a Lambda data center with over 10,000 Blackwell Ultra GPUs, latency fell 10% and optics ran 15 °C cooler than pluggable modules.",
+  "Each switch converted to co‑packaged optics is projected to generate about $100,000 in revenue over three years through power savings that enable more GPUs, while also improving reliability."
+ ],
+ "perche": [
+  "The networking advances lower latency and power costs for large AI workloads, making massive GPU clusters more affordable for enterprises. For users of free or locally run models, the improvements could reduce the barrier to accessing high‑performance inference, though the technology remains focused on large‑scale data‑center deployments."
+ ],
+ "pubblicato": "2026-12-04",
+ "titoloFonte": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+ "fonti": [
+  {
+   "nome": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "titolo": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "ufficiale": true,
+   "data": "2026-12-03"
+  }
+ ],
+ "frasiTolte": 2
+}

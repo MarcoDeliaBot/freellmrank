@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-04-nvidia-mokka-lets-teams-test-gpu-stacks-without-physical-gpus",
+ "titolo": "NVIDIA Mokka lets teams test GPU stacks without physical GPUs",
+ "descr": "NVIDIA Mokka is an open‑source project that emulates GPU interfaces on ordinary CPU nodes, allowing the Kubernetes GPU stack to be exercised without any NVIDIA ",
+ "tema": "Guides",
+ "paragrafi": [
+  "NVIDIA Mokka is an open‑source project that emulates GPU interfaces on ordinary CPU nodes, allowing the Kubernetes GPU stack to be exercised without any NVIDIA hardware.",
+  "Eight GPU profiles ship with the Helm chart, and the nvml‑mock‑ctl utility can modify GPU state on a running node without redeployment, supporting CI pipelines and shared labs.",
+  "Mokka does not execute CUDA kernels; it only simulates the interfaces, so workloads still need real GPUs for execution."
+ ],
+ "perche": [
+  "For AI operators, Mokka offers a way to validate GPU‑related software and configurations early, reducing risk when hardware is delivered. Developers of free or locally run models can use the simulation to test integration with NVIDIA tooling without needing expensive GPUs."
+ ],
+ "pubblicato": "2026-12-04",
+ "titoloFonte": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+   "titolo": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+   "ufficiale": true,
+   "data": "2026-12-03"
+  }
+ ],
+ "frasiTolte": 3
+}

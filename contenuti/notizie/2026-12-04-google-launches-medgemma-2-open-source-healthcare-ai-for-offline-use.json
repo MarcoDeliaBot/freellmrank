@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-04-google-launches-medgemma-2-open-source-healthcare-ai-for-offline-use",
+ "titolo": "Google launches MedGemma 2, open-source healthcare AI for offline use",
+ "descr": "Google announced MedGemma 2, an open‑source AI model built on Gemma 4 for healthcare applications that operate under medical supervision.",
+ "tema": "LLMs",
+ "paragrafi": [
+  "Google announced MedGemma 2, an open‑source AI model built on Gemma 4 for healthcare applications that operate under medical supervision.",
+  "Two variants are offered: MedGemma 2 26B, which runs on servers or local computers and processes 4 billion parameters per query, and MedGemma 2 E4B, a lightweight version that works entirely offline on phones, tablets or laptops.",
+  "The models can spot missing data, call tools, analyse electronic health records, generate medical code, search literature and cite sources, and they outperform their Gemma 4 equivalents on four medical benchmarks.",
+  "Benchmarks show MedGemma 2 E4B improving success rate on MedAgentBench from 48.7% to 53.3% and accuracy on MedCalc‑Bench‑Verified from 37.9% to 59.1%; the 26B version reaches 86.3% success and 72.8% accuracy respectively.",
+  "Both versions are released under Apache 2.0 with a Health Addendum, available on Hugging Face, Ollama and Google Cloud, and can be fine‑tuned by developers who must secure regulatory approvals."
+ ],
+ "perche": [
+  "MedGemma 2 gives clinicians and developers a privacy‑preserving option for medical AI that can run locally, reducing reliance on cloud services. For users seeking free or on‑device models, the E4B variant offers a fully offline solution while still providing higher performance than prior open models."
+ ],
+ "pubblicato": "2026-12-04",
+ "titoloFonte": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+ "fonti": [
+  {
+   "nome": "The Decoder",
+   "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+   "titolo": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+   "ufficiale": false,
+   "data": "2026-12-03"
+  },
+  {
+   "nome": "Hugging Face trending",
+   "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+   "titolo": "Google releases medgemma-2-26B-A4B-it on Hugging Face",
+   "ufficiale": true,
+   "data": "2026-12-01"
+  }
+ ],
+ "frasiTolte": 1
+}
