@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { conFissi } from './fissi.mjs';
+import { accorcia } from './corto.mjs';
 
 const PREFERENZA = ['numero', 'numeri', 'barre', 'nome', 'mappa', 'confronto', 'punti', 'lista', 'titolo'];
 
@@ -32,7 +33,8 @@ export function pianoBreve(lungo) {
     formato: 'verticale',
     copertina: 0,
     notizia: lungo.notizia,
-    scene: [...contenuto, { stampo: 'chiusura', etichetta: 'FreeLLMArena', dati: { invito: 'canale' } }],
+    // 4/12/2026: circa 20 secondi (corto.mjs): gancio, la scena più forte, chiusura
+    scene: accorcia([...contenuto, { stampo: 'chiusura', etichetta: 'FreeLLMArena', dati: { invito: 'canale' } }]),
   };
 }
 

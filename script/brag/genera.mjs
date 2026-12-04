@@ -13,6 +13,7 @@ import { simula, daScheda } from '../../sorgente/calc.mjs';
 import { MOTORE, STILE_VERTICALE } from './motore.mjs';
 // 26/10/2026 (yt-package): «#Shorts» si aggiunge dopo il taglio, così non si taglia mai (prima .slice(0, 100) lo tagliava)
 import { titoloYT } from './controllo-yt.mjs';
+import { accorcia } from '../video-hf/corto.mjs';
 const SHORT = { shorts: true, max: 100 - 8 };
 
 const QUI = path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1'));
@@ -304,7 +305,7 @@ for (const [tipo, fai] of Object.entries(VIDEO)) {
     const { html, scene } = fai(l);
     fs.writeFileSync(path.join(OUT, `scena-${tipo}${coda}.html`), html);
     fs.writeFileSync(path.join(OUT, `info-${tipo}${coda}.json`), JSON.stringify({ ...INFO[tipo](l), lingua: l, ...(l === 'en' ? { localizzazioni: localizzazioni(tipo) } : {}), hardware: HARDWARE[tipo](), scene }, null, 1));
-    if (l === 'en') fs.writeFileSync(path.join(OUT, `piano-${tipo}.json`), JSON.stringify({ formato: 'verticale', copertina: 0, scene: PIANI[tipo](scene) }, null, 1));
+    if (l === 'en') fs.writeFileSync(path.join(OUT, `piano-${tipo}.json`), JSON.stringify({ formato: 'verticale', copertina: 0, scene: accorcia(PIANI[tipo](scene)) }, null, 1));
   }
 }
 console.log('ok', { distacco, contaGratis, top5: top5.map((m) => m.nome), pagato: pagato.nome, nuovo: nuovo.nome, gb4, chiTiene: chiTiene?.nome, gpu: gpu.nome, sullaScheda: sullaScheda.map((x) => `${x.m.nome} ${fmtVel(x.r.vel)} ${x.r.dove}`) });
