@@ -28035,6 +28035,30 @@
     "tipo": "News"
    },
    "data": "2026-12-04"
+  },
+  "/blog/news-2026-12-04-chrome-will-drop-trust-for-ecdsa-p-256-certificates-by-march-15-2027.html": {
+   "post": {
+    "slug": "news-2026-12-04-chrome-will-drop-trust-for-ecdsa-p-256-certificates-by-march-15-2027",
+    "titolo": "Chrome will drop trust for ECDSA P-256 certificates by March 15, 2027",
+    "descr": "Google's Chrome will stop trusting certificate chains using ECDSA P-256 keys, showing full-page warnings unless sites switch to quantum‑safe certificates.",
+    "data": "2026-12-04",
+    "tema": "Policy",
+    "corpo": "Starting March 15, 2027, Chrome will no longer trust any certificate chain that includes an ECDSA P-256 root or intermediate key.\n\nSites using such chains must obtain a new certificate, preferably one that meets the CNSA 1.0 standard, to avoid a full‑page interstitial warning for Chrome users.\n\nThe change aims to accelerate the shift to post‑quantum cryptography after AI models demonstrated the ability to solve complex mathematical problems that threaten current encryption.\n\nOther browsers plan similar support for Merkle Tree Certificates, and agencies such as the NSA, CISA, ONCD, and Germany's BSI have warned of AI‑related encryption risks.\n\n## What it means for you\n\nAI developers and users will need to ensure their services run on sites with quantum‑safe certificates to avoid Chrome warnings. For those hosting free or locally run models, updating TLS configurations now can prevent future access disruptions.\n\n## Sources\n\n- [Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings](https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/), The Decoder, 4 Dec 2026\n- [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/), blog.google (official), 3 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-04-chrome-will-drop-trust-for-ecdsa-p-256-certificates-by-march-15-2027).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-04"
+  },
+  "/blog/news-2026-12-04-multiverse-computing-releases-ash-a-60-smaller-vla-for-edge-robots.html": {
+   "post": {
+    "slug": "news-2026-12-04-multiverse-computing-releases-ash-a-60-smaller-vla-for-edge-robots",
+    "titolo": "Multiverse Computing releases Ash, a 60% smaller VLA for edge robots",
+    "descr": "Multiverse Computing announced Ash, a compact vision‑language‑action (VLA) model built from the open‑source π0.5 robot model.",
+    "data": "2026-12-04",
+    "tema": "Research",
+    "corpo": "Multiverse Computing announced Ash, a compact vision‑language‑action (VLA) model built from the open‑source π0.5 robot model.\n\nBenchmarks show Ash‑Droid achieving 30.8% success on MolmoSpaces tasks versus 20.5% for the original π0.5, while Ash‑Libero reaches 41.8% on LIBERO‑PRO compared with 53.7% for the larger model.\n\nLatency drops to 17.1 ms (H200) and 25.7 ms (RTX 5080) for Ash‑Droid, and the models fit on a Jetson Orin Nano (8 GB) where the original could not.\n\nThe compression used CompactifAI, followed by teacher‑student retraining and fine‑tuning on task‑specific data.\n\n## What it means for you\n\nFor developers of edge robots, Ash delivers comparable or better task performance while staying within the memory limits of common embedded platforms, reducing reliance on cloud inference. Users seeking free or locally‑run AI can now run a capable VLA without expensive GPUs, expanding the range of on‑device AI applications.\n\n## Sources\n\n- [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model), Hugging Face (official), 4 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-04-multiverse-computing-releases-ash-a-60-smaller-vla-for-edge-robots).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-04"
   }
  },
  "ricostruzione": {

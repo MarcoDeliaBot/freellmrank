@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-04-multiverse-computing-releases-ash-a-60-smaller-vla-for-edge-robots",
+ "titolo": "Multiverse Computing releases Ash, a 60% smaller VLA for edge robots",
+ "descr": "Multiverse Computing announced Ash, a compact vision‑language‑action (VLA) model built from the open‑source π0.5 robot model.",
+ "tema": "Research",
+ "paragrafi": [
+  "Multiverse Computing announced Ash, a compact vision‑language‑action (VLA) model built from the open‑source π0.5 robot model.",
+  "Benchmarks show Ash‑Droid achieving 30.8% success on MolmoSpaces tasks versus 20.5% for the original π0.5, while Ash‑Libero reaches 41.8% on LIBERO‑PRO compared with 53.7% for the larger model.",
+  "Latency drops to 17.1 ms (H200) and 25.7 ms (RTX 5080) for Ash‑Droid, and the models fit on a Jetson Orin Nano (8 GB) where the original could not.",
+  "The compression used CompactifAI, followed by teacher‑student retraining and fine‑tuning on task‑specific data."
+ ],
+ "perche": [
+  "For developers of edge robots, Ash delivers comparable or better task performance while staying within the memory limits of common embedded platforms, reducing reliance on cloud inference. Users seeking free or locally‑run AI can now run a capable VLA without expensive GPUs, expanding the range of on‑device AI applications."
+ ],
+ "pubblicato": "2026-12-04",
+ "titoloFonte": "Ash: a leading Physical AI model built for the edge",
+ "fonti": [
+  {
+   "nome": "Hugging Face",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "titolo": "Ash: a leading Physical AI model built for the edge",
+   "ufficiale": true,
+   "data": "2026-12-04"
+  }
+ ],
+ "frasiTolte": 2
+}

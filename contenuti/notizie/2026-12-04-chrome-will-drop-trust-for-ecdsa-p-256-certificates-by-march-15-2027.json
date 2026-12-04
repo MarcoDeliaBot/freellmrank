@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-04-chrome-will-drop-trust-for-ecdsa-p-256-certificates-by-march-15-2027",
+ "titolo": "Chrome will drop trust for ECDSA P-256 certificates by March 15, 2027",
+ "descr": "Google's Chrome will stop trusting certificate chains using ECDSA P-256 keys, showing full-page warnings unless sites switch to quantum‑safe certificates.",
+ "tema": "Policy",
+ "paragrafi": [
+  "Starting March 15, 2027, Chrome will no longer trust any certificate chain that includes an ECDSA P-256 root or intermediate key.",
+  "Sites using such chains must obtain a new certificate, preferably one that meets the CNSA 1.0 standard, to avoid a full‑page interstitial warning for Chrome users.",
+  "The change aims to accelerate the shift to post‑quantum cryptography after AI models demonstrated the ability to solve complex mathematical problems that threaten current encryption.",
+  "Other browsers plan similar support for Merkle Tree Certificates, and agencies such as the NSA, CISA, ONCD, and Germany's BSI have warned of AI‑related encryption risks."
+ ],
+ "perche": [
+  "AI developers and users will need to ensure their services run on sites with quantum‑safe certificates to avoid Chrome warnings. For those hosting free or locally run models, updating TLS configurations now can prevent future access disruptions."
+ ],
+ "pubblicato": "2026-12-04",
+ "titoloFonte": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+ "fonti": [
+  {
+   "nome": "The Decoder",
+   "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+   "titolo": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+   "ufficiale": false,
+   "data": "2026-12-04"
+  },
+  {
+   "nome": "blog.google",
+   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "titolo": "Keeping HTTPS Connections Safe in Chrome",
+   "ufficiale": true,
+   "data": "2026-12-03"
+  }
+ ],
+ "frasiTolte": 1
+}
