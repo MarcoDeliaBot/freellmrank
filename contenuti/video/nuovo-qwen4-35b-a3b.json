@@ -1,0 +1,79 @@
+{
+ "nome": "nuovo-qwen4-35b-a3b",
+ "titolo": "Qwen4-35B-A3B: 57B parameters, free to download #Shorts",
+ "descrizione": "Qwen4-35B-A3B by Qwen came out on 3 Dec 2026, with open weights on Hugging Face. At 4-bit it needs about 37 GB of memory.\nCompare it with every free model: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "Qwen4-35B-A3B"
+ ],
+ "condividi": "Qwen4-35B-A3B is out: 57B parameters and open weights. At 4-bit it needs about 37 GB, so the smallest card that holds it fully is the RTX A6000. https://freellmarena.com",
+ "lingua": "en",
+ "localizzazioni": {
+  "it": {
+   "titolo": "Qwen4-35B-A3B: 57 miliardi di parametri, gratis #Shorts",
+   "descrizione": "Qwen4-35B-A3B di Qwen è uscito il 3 dicembre 2026, con i pesi aperti su Hugging Face. A 4 bit servono circa 37 GB di memoria.\nConfrontalo con tutti i modelli gratis: https://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "Qwen4-35B-A3B: 57 mil millones de parámetros, gratis #Shorts",
+   "descrizione": "Qwen4-35B-A3B de Qwen salió el 3 de diciembre de 2026, con pesos abiertos en Hugging Face. A 4 bits necesita unos 37 GB de memoria.\nCompáralo con todos los modelos gratis: https://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "Qwen4-35B-A3B: 57 Mrd. Parameter, kostenlos #Shorts",
+   "descrizione": "Qwen4-35B-A3B von Qwen ist am 3. Dezember 2026 erschienen, mit offenen Gewichten auf Hugging Face. Mit 4 Bit braucht es etwa 37 GB Speicher.\nVergleiche es mit allen kostenlosen Modellen: https://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "Qwen4-35B-A3B : 57 milliards de paramètres, gratuit #Shorts",
+   "descrizione": "Qwen4-35B-A3B de Qwen est sorti le 3 décembre 2026, avec des poids ouverts sur Hugging Face. En 4 bits, il faut environ 37 Go de mémoire.\nComparez-le à tous les modèles gratuits : https://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "Qwen4-35B-A3B: 57 bilhões de parâmetros, grátis #Shorts",
+   "descrizione": "Qwen4-35B-A3B da Qwen saiu em 3 de dezembro de 2026, com pesos abertos no Hugging Face. Em 4 bits precisa de cerca de 37 GB de memória.\nCompare com todos os modelos grátis: https://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "Qwen4-35B-A3B",
+    "gb": 37,
+    "scheda": {
+     "id": "rtxa6000",
+     "nome": "RTX A6000",
+     "gb": 48,
+     "tiene": true
+    }
+   }
+  ],
+  "schede": [
+   {
+    "id": "rx7900xtx",
+    "nome": "RX 7900 XTX",
+    "gb": 24,
+    "tiene": false
+   },
+   {
+    "id": "rtx5090",
+    "nome": "RTX 5090",
+    "gb": 32,
+    "tiene": false
+   },
+   {
+    "id": "rtxa6000",
+    "nome": "RTX A6000",
+    "gb": 48,
+    "tiene": true
+   }
+  ]
+ },
+ "voce": [
+  "A new free AI model with 57 billion parameters.",
+  "It comes from Qwen, with open weights.",
+  "Can your PC run it? At 4-bit it needs about 37 gigabytes. You need at least an RTX A6000.",
+  "It reads up to 1 million tokens at once.",
+  "Compare it with every free model.",
+  "Find it all on FreeLLMArena. Link in bio."
+ ],
+ "release": "video-nuovo-qwen4-35b-a3b",
+ "pubblicato": "2026-12-04"
+}

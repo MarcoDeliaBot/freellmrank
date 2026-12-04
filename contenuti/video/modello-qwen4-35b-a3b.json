@@ -1,0 +1,155 @@
+{
+ "nome": "modello-qwen4-35b-a3b",
+ "titolo": "Qwen4-35B-A3B: Hardware Needed and How to Run It Free",
+ "descrizione": "Qwen4-35B-A3B is a 35 B parameter model with only three billion active per token, supporting a native one-million token context. Ideal for long-form reasoning, vision-text tasks, and developers with a high-end GPU.\n\nSize: 56.8B parameters (3B active) · context 1 million · memory at 4-bit about 37 GB.\nRTX 3060 12 GB + 32 GB RAM: about 47 tokens/s\nRTX 4090 + 64 GB RAM: about 82 tokens/s\nRTX 5090 + 64 GB RAM: about 159 tokens/s\nMac M4 Max 128 GB: about 90 tokens/s\nNVIDIA DGX Spark 128 GB: about 82 tokens/s\nRyzen AI Max+ 395 128 GB: about 78 tokens/s\nMac Studio M3 Ultra 512 GB: about 104 tokens/s\nModel card: https://huggingface.co/Qwen/Qwen4-35B-A3B\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "Qwen4-35B-A3B",
+  "Qwen"
+ ],
+ "condividi": "Qwen4-35B-A3B by Qwen: 56.8B parameters, about 37 GB at 4-bit; smallest home machine that holds it: RTX A6000. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "Qwen4-35B-A3B: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "Qwen4-35B-A3B: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "Qwen4-35B-A3B: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "Qwen4-35B-A3B : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "Qwen4-35B-A3B: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "Qwen4-35B-A3B",
+    "gb": 37,
+    "scheda": {
+     "id": "rtxa6000",
+     "nome": "RTX A6000",
+     "gb": 48,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "Qwen4-35B-A3B",
+    "vel": 47,
+    "dove": "ram"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Qwen4-35B-A3B",
+    "vel": 82,
+    "dove": "ram"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Qwen4-35B-A3B",
+    "vel": 159,
+    "dove": "ram"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Qwen4-35B-A3B",
+    "vel": 90,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Qwen4-35B-A3B",
+    "vel": 82,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Qwen4-35B-A3B",
+    "vel": 78,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Qwen4-35B-A3B",
+    "vel": 104,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "voce": [
+  "Qwen4-35B-A3B packs 35 billion parameters but only activates 3 billion per token, and it can handle a native one-million-token context window.",
+  "Qwen4-35B-A3B is a causal language model with a vision encoder. It has 35 billion total parameters, but thanks to a mixture-of-experts design only three billion are active for each token. The architecture blends linear attention with sparse attention, giving it a native one-million token context window. It also includes a ten-million n-gram embedding and a dedicated MTP layer. All of this is packaged for Hugging Face Transformers and works with common serving engines like vLLM and SGLang.",
+  "According to the model card, Qwen4 builds on a hybrid of linear and sparse attention, which reduces cache usage and speeds up long-sequence inference. It adds ten-million bigram and trigram embeddings at the second layer, improving quality without extra compute. The design supports a one-million token context natively, a drastic increase over typical models. Qwen4 also claims better token efficiency, meaning fewer interaction rounds are needed to finish a task.",
+  "The data shows how Qwen4-35B-A3B runs on various consumer-grade machines. On an RTX 3060 with 12 GB VRAM and 32 GB system RAM, it generates about forty-seven tokens per second, using part of the system memory. A high-end RTX 4090 with 64 GB RAM reaches roughly eighty-two tokens per second, while the newer RTX 5090 pushes that to about one hundred fifty-nine tokens per second. On Apple silicon, the M4 Max with 128 GB delivers around ninety tokens per second when the model fits entirely in GPU memory.",
+  "Qwen4-35B-A3B shines when you need very long context windows or sustained, multi-turn reasoning, thanks to its hybrid attention and token efficiency. However, to run it at full speed you still need a powerful GPU; the smallest machine that can hold the model fully is an RTX A6000. On lower-end cards the model spills into system RAM, reducing throughput. Also, there is currently no free public API, so you must download the weights and run them locally or via the upcoming Qwen Cloud service.",
+  "If you are experimenting with long-horizon agentic tasks, building applications that need a million-token context, or combining vision and language, Qwen4-35B-A3B offers a free, open alternative. It is best suited for users who have access to a high-end GPU, such as an RTX 4090 or better, or to Apple silicon with ample memory. Developers who want to run the model locally, without relying on a paid API, will find the open weights on Hugging Face useful.",
+  "What do you need to run it at home? At 4-bit it takes about 37 gigabytes of memory. The smallest home machine that holds it fully is an RTX A6000. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 47 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 82 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the Apache 2.0 license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare Qwen4 35B A3B with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-qwen4-35b-a3b",
+ "pubblicato": "2026-12-04"
+}

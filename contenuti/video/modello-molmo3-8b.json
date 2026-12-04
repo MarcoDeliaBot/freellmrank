@@ -1,0 +1,155 @@
+{
+ "nome": "modello-molmo3-8b",
+ "titolo": "Molmo3-8B: What's New, Hardware Needed, How to Run It Free",
+ "descrizione": "Molmo3-8B is a free, open vision-language model that adds 3D perception and grounding. Learn what it can do, how it works, and who can benefit from it.\n\nSize: 8.7B parameters · context 16K · memory at 4-bit about 8 GB.\nRTX 3060 12 GB + 32 GB RAM: about 42 tokens/s\nRTX 4090 + 64 GB RAM: about 108 tokens/s\nRTX 5090 + 64 GB RAM: about 177 tokens/s\nMac M4 Max 128 GB: about 53 tokens/s\nNVIDIA DGX Spark 128 GB: about 32 tokens/s\nRyzen AI Max+ 395 128 GB: about 30 tokens/s\nMac Studio M3 Ultra 512 GB: about 73 tokens/s\nModel card: https://huggingface.co/allenai/Molmo3-8B\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "Molmo3-8B",
+  "Allenai"
+ ],
+ "condividi": "Molmo3-8B by Allenai: 8.7B parameters, about 8 GB at 4-bit; smallest home machine that holds it: RTX 4060. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "Molmo3-8B: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "Molmo3-8B: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "Molmo3-8B: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "Molmo3-8B : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "Molmo3-8B: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "Molmo3-8B",
+    "gb": 8,
+    "scheda": {
+     "id": "rtx4060",
+     "nome": "RTX 4060",
+     "gb": 8,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "Molmo3-8B",
+    "vel": 42,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Molmo3-8B",
+    "vel": 108,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Molmo3-8B",
+    "vel": 177,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Molmo3-8B",
+    "vel": 53,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Molmo3-8B",
+    "vel": 32,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Molmo3-8B",
+    "vel": 30,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Molmo3-8B",
+    "vel": 73,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "voce": [
+  "Molmo3-8B brings 3D perception to a free vision-language model. It can point, segment, and estimate depth right from an image.",
+  "Molmo3-8B is a fully open vision-language model from the Allen Institute for AI. It has 8.7 billion parameters and a context window of 16 K tokens. The model can process single images, video frames, and sets of images, delivering question answering, captioning, counting, and more. All weights are freely downloadable from Hugging Face under an Apache 2.0 license, so you can run it on any compatible hardware.",
+  "According to the model card, Molmo3-8B adds geometric perception that earlier models lacked. It can estimate low-level 3D properties such as camera field of view, metric depth at a point, and surface normals. It also grounds 2D and 3D elements, points, segmentation masks, and 3D bounding boxes, from free-form referring expressions. Finally, it supports spatial and embodied reasoning, like step-by-step instructions tied to points and motion directions, called DoPoints.",
+  "Molmo3-8B uses dedicated heads for pointing and segmentation instead of writing coordinates as text. When you call generate with return_dict_in_generate, the model returns a grounding field that contains location IDs. The processor then combines these IDs with the generated tokens to produce a structured JSON document. Each grounding element includes a type, label, confidence score between zero and one, and coordinates or mask data as appropriate.",
+  "The model shines at tasks that need spatial understanding, such as depth estimation, surface-normal prediction, and multi-view point correspondence. It can handle up to eight image crops by default, and you can increase that to twenty-four for finer detail. A limitation noted in the card is that Molmo3-8B does not support flash attention, so you must use the default attention implementations.",
+  "If you are experimenting with visual grounding, 3D perception, or embodied instruction following, Molmo3-8B offers a free, open alternative. It runs on a modest RTX 4060, and even on an RTX 3060 you can generate about forty tokens per second. Because the weights are openly licensed, you can fine-tune or extend the model for custom projects without any commercial restrictions.",
+  "What do you need to run it at home? At 4-bit it takes about 8 gigabytes of memory. The smallest home machine that holds it fully is an RTX 40 60. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 42 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 108 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the Apache 2.0 license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare Molmo3 8B with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-molmo3-8b",
+ "pubblicato": "2026-12-04"
+}
