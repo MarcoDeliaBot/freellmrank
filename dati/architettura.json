@@ -2407,5 +2407,38 @@
   "contestoMax": 524288,
   "moe": true,
   "attivi": 2500000000
+ },
+ "Qwen/Qwen4-35B-A3B": {
+  "strati": 40,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 10,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 1048576,
+  "moe": true,
+  "attivi": 3000000000
+ },
+ "allenai/Molmo3-8B": {
+  "strati": 36,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 36,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 16384,
+  "moe": false,
+  "attivi": 8695178240
+ },
+ "allenai/Molmo3-4B": {
+  "strati": 36,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 36,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 16384,
+  "moe": false,
+  "attivi": 4876182016
  }
 }
