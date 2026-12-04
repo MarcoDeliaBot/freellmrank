@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-04-nvidia-showcases-groq-3-lpx-for-faster-quantum-error-correction-at-gtc",
+ "titolo": "NVIDIA showcases Groq 3 LPX for faster quantum error correction at GTC",
+ "descr": "At GTC in Washington, D.C., NVIDIA director of quantum product Sam Stanwyck presented progress on quantum hardware and software.",
+ "tema": "Research",
+ "paragrafi": [
+  "At GTC in Washington, D.C., NVIDIA director of quantum product Sam Stanwyck presented progress on quantum hardware and software.",
+  "He announced that NVIDIA Groq 3 LPX systems are being used for quantum error correction decoding, a task that must run within microseconds.",
+  "Initial benchmarks show the LPUs beat leading field‑programmable gate arrays on both Gross code and surface code decoding tasks.",
+  "The programmable nature of the LPUs allows software updates to improve decoders without redesigning hardware.",
+  "Stanwyck also noted that NVIDIA CUDA‑Q QEC software on a Blackwell GPU delivered six times the decoding throughput of a competing solution."
+ ],
+ "perche": [
+  "Faster, software‑updatable decoding can reduce the classical overhead needed for reliable quantum calculations, helping researchers run longer simulations. For AI developers, the demonstration highlights how specialized AI hardware can accelerate niche workloads beyond traditional deep‑learning tasks."
+ ],
+ "pubblicato": "2026-12-04",
+ "titoloFonte": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+ "fonti": [
+  {
+   "nome": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "titolo": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "ufficiale": true,
+   "data": "2026-12-03"
+  }
+ ],
+ "frasiTolte": 1
+}

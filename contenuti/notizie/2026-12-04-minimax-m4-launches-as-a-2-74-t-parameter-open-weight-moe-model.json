@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-04-minimax-m4-launches-as-a-2-74-t-parameter-open-weight-moe-model",
+ "titolo": "MiniMax M4 launches as a 2.74 T‑parameter open‑weight MoE model",
+ "descr": "The new MiniMax M4 offers 66 B active parameters, 1 M‑token context and SSD‑offloaded KV cache at $0.80‑$3.10 per million tokens.",
+ "tema": "LLMs",
+ "paragrafi": [
+  "MiniMax released M4, an open‑weight mixture‑of‑experts model with a total of 2.74 trillion parameters.",
+  "Only 66 billion parameters are active at inference time, and the model supports a 1 million token context window.",
+  "The service is priced at $0.80 per 1 M tokens for the first tier and $3.10 per 1 M tokens for higher usage.",
+  "In benchmark testing, M4 outperformed other open‑weight models on 27 of 30 evaluated tasks."
+ ],
+ "perche": [
+  "However, its commercial pricing may steer cost‑conscious users toward free alternatives like Gemini 3.8 Flash or Qwen3.8‑Max, which rank top in the FreeLLMArena blind‑vote list."
+ ],
+ "pubblicato": "2026-12-04",
+ "titoloFonte": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+   "titolo": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+   "ufficiale": false,
+   "data": "2026-12-04"
+  },
+  {
+   "nome": "huggingface.co",
+   "url": "https://huggingface.co/zai-org/GLM-5.3",
+   "titolo": "zai-org/GLM-5.3 · Hugging Face",
+   "ufficiale": true,
+   "data": "2026-12-03"
+  }
+ ],
+ "frasiTolte": 2
+}
