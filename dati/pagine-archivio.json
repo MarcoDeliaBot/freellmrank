@@ -27909,6 +27909,30 @@
     "copertina": "/video/nuovo-qwen4-35b-a3b.jpg"
    },
    "data": "2026-12-04"
+  },
+  "/blog/news-2026-12-04-light-switch-to-dimmer-nvidia-s-vladimir-troy-and-warren-barkley-on-da.html": {
+   "post": {
+    "slug": "news-2026-12-04-light-switch-to-dimmer-nvidia-s-vladimir-troy-and-warren-barkley-on-da",
+    "titolo": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+    "descr": "At GTC 2026, NVIDIA executives Vladimir Troy and Warren Barkley described the DSX AI Factory Platform as a way for data centers to modulate power like a dimmer ",
+    "data": "2026-12-04",
+    "tema": "Business",
+    "corpo": "At GTC 2026, NVIDIA executives Vladimir Troy and Warren Barkley described the DSX AI Factory Platform as a way for data centers to modulate power like a dimmer rather than a simple on/off switch.\n\nThe system connects energy‑management hardware to workload controls, allowing operators to pause or slow non‑critical inference when the grid is stressed and ramp up training when power is abundant.\n\nPartners such as GE Vernova, Hitachi Energy, and numerous infrastructure developers are testing DSX signal exchanges, while cooling innovations using 45 °C coolant aim to eliminate evaporative systems and cut water use.\n\n## What it means for you\n\nFor AI users, DSX promises more reliable compute access by aligning workloads with real‑time grid conditions, reducing downtime during peak demand. For developers of free or locally hosted models, the technology highlights how flexible power management can lower operating costs and environmental impact, encouraging greener AI deployments.\n\n## Sources\n\n- [Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid](https://blogs.nvidia.com/blog/grid-data-centers/), NVIDIA (official), 3 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-04-light-switch-to-dimmer-nvidia-s-vladimir-troy-and-warren-barkley-on-da).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-04"
+  },
+  "/blog/news-2026-12-04-qwen-releases-qwen4-35b-a3b-multimodal-model-on-hugging-face.html": {
+   "post": {
+    "slug": "news-2026-12-04-qwen-releases-qwen4-35b-a3b-multimodal-model-on-hugging-face",
+    "titolo": "Qwen releases Qwen4-35B-A3B multimodal model on Hugging Face",
+    "descr": "Qwen4-35B-A3B, a 35‑billion‑parameter image‑text model with sparse‑attention architecture, is now available for download.",
+    "data": "2026-12-04",
+    "tema": "LLMs",
+    "corpo": "On 3 December 2026 Qwen posted the Qwen4-35B-A3B model to Hugging Face.\n\nQwen4-35B-A3B is a causal language model with a vision encoder, built on a hybrid linear‑attention and sparse‑attention design that supports a 1,000,000‑token context window.\n\nThe model uses a mixture‑of‑experts architecture with 256 experts, eight of which are activated per token, and includes 20 billion n‑gram embeddings for improved token efficiency.\n\nIt is tagged for image‑text‑to‑text tasks, compatible with Transformers, vLLM, SGLang and TokenSpeed, and can be accessed via Qwen Cloud’s managed API.\n\n## What it means for you\n\nThe release adds a powerful, locally hostable multimodal option for developers seeking free, open‑source models. While Qwen3.8‑Max currently ranks among the top free chat models, Qwen4‑35B‑A3B expands the ecosystem with higher‑capacity vision capabilities, offering an alternative for users who prefer self‑hosting over paid services.\n\n## On FreeLLMArena\n\nFrom our rankings on 4 Dec 2026, based on Arena's blind votes:\n\n- [Qwen4-35B-A3B](/model/qwen4-35b-a3b.html): on our model list\n\n## Sources\n\n- [Qwen releases Qwen4-35B-A3B on Hugging Face](https://huggingface.co/Qwen/Qwen4-35B-A3B), Hugging Face trending (official), 3 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-04-qwen-releases-qwen4-35b-a3b-multimodal-model-on-hugging-face).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-04"
   }
  },
  "ricostruzione": {

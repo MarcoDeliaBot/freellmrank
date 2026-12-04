@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-04-qwen-releases-qwen4-35b-a3b-multimodal-model-on-hugging-face",
+ "titolo": "Qwen releases Qwen4-35B-A3B multimodal model on Hugging Face",
+ "descr": "Qwen4-35B-A3B, a 35‑billion‑parameter image‑text model with sparse‑attention architecture, is now available for download.",
+ "tema": "LLMs",
+ "paragrafi": [
+  "On 3 December 2026 Qwen posted the Qwen4-35B-A3B model to Hugging Face.",
+  "Qwen4-35B-A3B is a causal language model with a vision encoder, built on a hybrid linear‑attention and sparse‑attention design that supports a 1,000,000‑token context window.",
+  "The model uses a mixture‑of‑experts architecture with 256 experts, eight of which are activated per token, and includes 20 billion n‑gram embeddings for improved token efficiency.",
+  "It is tagged for image‑text‑to‑text tasks, compatible with Transformers, vLLM, SGLang and TokenSpeed, and can be accessed via Qwen Cloud’s managed API."
+ ],
+ "perche": [
+  "The release adds a powerful, locally hostable multimodal option for developers seeking free, open‑source models. While Qwen3.8‑Max currently ranks among the top free chat models, Qwen4‑35B‑A3B expands the ecosystem with higher‑capacity vision capabilities, offering an alternative for users who prefer self‑hosting over paid services."
+ ],
+ "pubblicato": "2026-12-04",
+ "titoloFonte": "Qwen releases Qwen4-35B-A3B on Hugging Face",
+ "fonti": [
+  {
+   "nome": "Hugging Face trending",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "titolo": "Qwen releases Qwen4-35B-A3B on Hugging Face",
+   "ufficiale": true,
+   "data": "2026-12-03"
+  }
+ ],
+ "frasiTolte": 1
+}
