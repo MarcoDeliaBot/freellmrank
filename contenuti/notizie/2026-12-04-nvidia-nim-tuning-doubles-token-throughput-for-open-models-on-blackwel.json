@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-04-nvidia-nim-tuning-doubles-token-throughput-for-open-models-on-blackwel",
+ "titolo": "NVIDIA NIM tuning doubles token throughput for open models on Blackwell and Hopper GPUs",
+ "descr": "Automated tuning boosts output-token throughput up to 2x on NVIDIA Blackwell and Hopper GPUs across 37 open models.",
+ "tema": "Hardware",
+ "paragrafi": [
+  "NVIDIA announced that its NIM microservices can deliver up to twice the output-token throughput per GPU compared with default open-source engines.",
+  "Benchmarks across 37 open models showed a geometric mean improvement of 1.39×, with Gemma 4 26B reaching 2.01× on an H200 and Llama‑3.1‑8B‑Instruct achieving 1.96× on a GB300 NVL72 system.",
+  "Some small models already operate near their efficient frontier."
+ ],
+ "perche": [
+  "The performance boost shortens inference latency and reduces hardware costs for teams deploying open models, making high‑throughput serving more accessible. For users of free or locally hosted models, the improvements highlight the advantage of NVIDIA’s tuned stacks over default engines, though the gains apply only on compatible Blackwell and Hopper GPUs."
+ ],
+ "pubblicato": "2026-12-04",
+ "titoloFonte": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+   "titolo": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+   "ufficiale": true,
+   "data": "2026-12-04"
+  }
+ ],
+ "frasiTolte": 3
+}
