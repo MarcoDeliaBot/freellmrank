@@ -66,12 +66,40 @@ const prepara = (info, memoria = {}) => esegui('Prepara la descrizione', { nodi:
 test('link di iscrizione in prima riga, una volta sola', () => {
   const d = prepara({ titolo: 'T', descrizione: 'Prima riga\nSeconda' }).descrizione;
   assert.equal(d.split('\n')[0], LINK);
-  assert.equal(d, `${LINK}\nPrima riga\nSeconda`);
+  assert.equal(d, `${LINK}\nPrima riga\nSeconda\n\n#FreeAI #LLM #AI`);
   // già presente (anche non in cima): resta uno solo, in cima
   const due = prepara({ titolo: 'T', descrizione: `Prima riga\n${LINK}` }).descrizione;
-  assert.equal(due, `${LINK}\nPrima riga`);
+  assert.equal(due, `${LINK}\nPrima riga\n\n#FreeAI #LLM #AI`);
   // lo Short tiene anche il rimando al video lungo
   const s = prepara({ titolo: 'S', descrizione: 'Testo\nFull story: https://freellmarena.com/x', lungo: 'video-modello-x' }, { ids: { 'video-modello-x': 'ABC' } }).descrizione;
   assert.equal(s.split('\n')[0], LINK);
   assert.match(s, /^Full video: https:\/\/youtu\.be\/ABC$/m);
+});
+
+// 4/12/2026: proposte del 30/11 approvate da Marco
+test('Short: niente #Shorts nel titolo, ma resta riconosciuto come Short', () => {
+  const v = prepara({ titolo: 'Qwen4 runs on one GPU #Shorts', descrizione: 'X' });
+  assert.equal(v.titolo, 'Qwen4 runs on one GPU');
+  assert.equal(v.short, true);
+  assert.equal(prepara({ titolo: 'Lungo', descrizione: 'X' }).short, false);
+  // la miniatura non va agli Short
+  assert.deepEqual(esegui('Serve la miniatura?', { nodi: { 'Prepara la descrizione': { ...v, jpg: 'j' }, 'Segna come caricato': { id: 'A' } } }), []);
+});
+
+test('3 hashtag in fondo alla descrizione, senza doppioni', () => {
+  const d = prepara({ titolo: 'T', descrizione: 'Testo', tag: ['Qwen4 35B', 'x'] }).descrizione;
+  assert.match(d, /\n\n#Qwen435B #FreeAI #LLM$/);
+  const gia = prepara({ titolo: 'T', descrizione: 'Testo #LLM #AI', tag: [] }).descrizione;
+  assert.equal(gia.match(/#[A-Za-z]\w*/g).length, 3);
+  assert.match(gia, /\n\n#FreeAI$/);
+});
+
+test('tag in 3 gruppi, entro 15 e 500 caratteri', () => {
+  const p = prepara({ titolo: 'T', descrizione: 'D', tag: ['qwen4', 'Qwen4', 'free AI'] }).parole.split(',');
+  assert.deepEqual(p, ['qwen4', 'free AI', 'free LLM', 'open source AI', 'AI', 'LLM', 'artificial intelligence']);
+  const lunghi = Array.from({ length: 20 }, (_, i) => `a very long video tag number ${i} here`);
+  const q = prepara({ titolo: 'T', descrizione: 'D', tag: lunghi }).parole.split(',');
+  assert.ok(q.length <= 15);
+  assert.ok(q.reduce((s, t) => s + t.length + 2, 0) + q.length - 1 <= 500);
+  for (const t of ['free LLM', 'artificial intelligence']) assert.ok(q.includes(t));
 });
