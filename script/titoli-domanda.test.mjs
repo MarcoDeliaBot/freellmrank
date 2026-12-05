@@ -45,3 +45,18 @@ test('il commento di n8n usa la domanda del video', () => {
   // controllo positivo: senza la riga resta la domanda generica di prima
   assert.match(testoCommento('Old', 'Meta launched it.\n\nFull story: https://freellmarena.com/blog/x'), /\nWhich AI story should we cover next\?$/);
 });
+
+test('riserva: il nome intero del prodotto, non l\'ultima parola maiuscola (video del 4-5/12/2026)', () => {
+  const casi = {
+    'Qwen releases Qwen4-35B-A3B multimodal model on Hugging Face': 'Qwen4-35B-A3B',
+    'Google launches Gemini 4 Live Translate with 1.83 second latency': 'Gemini 4 Live Translate',
+    'Anthropic publishes pretraining loss curve alongside Claude Code update': 'Claude Code',
+    'MiniMax M4 launches as a 2.74 T-parameter open-weight model': 'MiniMax M4',
+    'Black Forest Labs launches flung-8b on Hugging Face': 'flung-8b',
+  };
+  for (const [titolo, prodotto] of Object.entries(casi)) {
+    assert.equal(domandaDiRiserva([], false, titolo), `Would you use ${prodotto}? Why or why not?`, titolo);
+  }
+  const r = metaYoutube({ ...base, n: { titolo: 'Qwen releases Qwen4-35B-A3B multimodal model on Hugging Face', descr: 'x' }, nomi: ['Qwen', 'Hugging', 'Face'], yt: {} });
+  assert.equal(r.domanda, 'Would you use Qwen4-35B-A3B? Why or why not?');
+});

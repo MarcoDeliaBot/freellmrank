@@ -44,7 +44,7 @@ export function metaYoutube({ n, yt = {}, regge: reggeFatti, punti = [], nomi = 
   // 13/11 sera: nei primi video la domanda era sempre quella di riserva, senza sapere perché: ora quella scartata va nel registro
   const propria = domandaValida(yt.domanda, regge);
   if (!propria) tolti.push(`domanda: ${pulito(yt.domanda) || '(il modello non l\'ha scritta)'}`);
-  const domanda = propria || domandaDiRiserva(nomi, guida);
+  const domanda = propria || domandaDiRiserva(nomi, guida, n.titolo);
   const apertura = prova(yt.apertura, MAX_APERTURA) || pulito(n.descr);
   const elenco = [...new Set(punti.map(pulito).filter((p) => p && p !== apertura))].slice(0, 6);
   const descrizione = [
@@ -75,9 +75,29 @@ export function domandaValida(d, regge = () => true) {
   if (!s || s.length > 90 || !s.endsWith('?') || /[0-9]/.test(s) || !regge(s)) return '';
   return s;
 }
-export const domandaDiRiserva = (nomi = [], guida = false) => (guida ? 'Which tool should we try next?'
-  // l'ultimo nome del titolo è il prodotto («Meta launches Muse Ember» → Muse Ember), il primo è il laboratorio
-  : nomi.length ? `Would you use ${nomi.at(-1)}? Why or why not?` : 'Would you use this? Why or why not?');
+// 5/12/2026: la riserva prendeva l'ultima parola maiuscola del titolo e su YouTube uscirono «Would you use Face?»
+// (Hugging Face), «…Code?» (Claude Code), «…Translate?» (Gemini 4 Live Translate). Ora i nomi si leggono interi dal titolo
+// (parole maiuscole o con cifre una dopo l'altra) e vince il prodotto: prima un nome con una cifra (Qwen4-35B-A3B, MiniMax M4),
+// poi l'ultimo che non è solo un laboratorio o una piattaforma (Hugging Face, GitHub), poi il primo.
+const PIATTAFORME = /^(Hugging Face|GitHub|arXiv|Google|Meta|Microsoft|Amazon|Apple|NVIDIA|Alibaba|Tencent|ByteDance|OpenAI|Anthropic|DeepMind|Mistral AI)$/i;
+const PAROLE_VUOTE = /^(The|A|An|How|Why|What|New|This|Its|Our|Your|And|With|For|On|In|Of|To|By|At|From)$/;
+export function nomiInteri(titolo) {
+  const pezzo = String.raw`(?:[A-Z][\w.\-]*[A-Za-z0-9]|[A-Z]|[a-z][a-z.\-]*\d[\w.\-]*|\d[\w.\-]*)`;
+  const catene = [...String(titolo || '').matchAll(new RegExp(String.raw`\b${pezzo}(?:\s+${pezzo})*`, 'g'))].map((m) => m[0]);
+  return catene.map((c) => c.split(/\s+/).filter((w, i, a) => !(PAROLE_VUOTE.test(w) && (i === 0 || i === a.length - 1))).join(' '))
+    .map((c) => c.replace(/\s+\d[\w.\-]*$/, (x) => (/[A-Za-z]/.test(x) ? x : '')).trim())
+    .filter((c) => c.length >= 3 && /[A-Za-z]/.test(c[0]));
+}
+export function prodottoDelTitolo(titolo, nomi = []) {
+  const interi = nomiInteri(titolo);
+  const lista = interi.length ? interi : nomi;
+  return lista.find((x) => /\d/.test(x)) || [...lista].reverse().find((x) => !PIATTAFORME.test(x)) || lista[0] || '';
+}
+export const domandaDiRiserva = (nomi = [], guida = false, titolo = '') => {
+  if (guida) return 'Which tool should we try next?';
+  const p = prodottoDelTitolo(titolo, nomi);
+  return p ? `Would you use ${p}? Why or why not?` : 'Would you use this? Why or why not?';
+};
 
 // la parte da chiedere a Workers AI, dentro il JSON che il generatore già chiede
 export const RICHIESTA_YT = `"yt": {"titolo": "YouTube title, max 60 characters, starting with the main name (lab, product or model) people would search for, then the most surprising concrete fact from ARTICLE (a number, free, or a comparison such as cheaper or faster); plain words, no clickbait, no emojis, no ALL CAPS", "apertura": "first sentence of the YouTube description, max 155 characters, with the main names", "tag": ["8 to 12 YouTube search tags: the names in ARTICLE and short topic phrases"], "domanda": "one short question that invites viewers to comment with their opinion or experience, max 80 characters, ending with ?, no numbers, only names from ARTICLE, e.g. Would you switch to Muse Ember for agent tasks?"}`;
