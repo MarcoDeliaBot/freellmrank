@@ -28555,7 +28555,8 @@
   "lingua": "de",
   "primaVista": "2026-10-26",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/de/model/apertus-v1-1-1-5b-instruct.html",
@@ -28563,7 +28564,8 @@
   "lingua": "de",
   "primaVista": "2026-10-26",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/de/model/apertus-v1-1-4b-instruct",
@@ -28751,7 +28753,7 @@
   "ultimaVista": "2026-11-24",
   "stato": "rinominata",
   "fuoriDal": "2026-11-24",
-  "nuovoURL": "/de/model/ernie-5-5-flash-preview-bf16",
+  "nuovoURL": "/de/model/ernie-5-5-flash-preview-baidu",
   "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
@@ -28762,7 +28764,7 @@
   "ultimaVista": "2026-11-24",
   "stato": "rinominata",
   "fuoriDal": "2026-11-24",
-  "nuovoURL": "/de/model/ernie-5-5-flash-preview-bf16.html",
+  "nuovoURL": "/de/model/ernie-5-5-flash-preview-baidu.html",
   "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
@@ -29946,18 +29948,56 @@
   "stato": "attiva"
  },
  {
+  "url": "/de/model/ernie-5-5-flash-preview",
+  "tipo": "modello",
+  "lingua": "de",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/de/model/ernie-5-5-flash-preview-baidu",
+  "tipo": "modello",
+  "lingua": "de",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/de/model/ernie-5-5-flash-preview-baidu.html",
+  "tipo": "modello",
+  "lingua": "de",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
   "url": "/de/model/ernie-5-5-flash-preview-bf16",
   "tipo": "modello",
   "lingua": "de",
   "primaVista": "2026-11-24",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "rinominata",
+  "fuoriDal": "2026-12-05",
+  "nuovoURL": "/de/model/ernie-5-5-flash-preview-baidu",
+  "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
   "url": "/de/model/ernie-5-5-flash-preview-bf16.html",
   "tipo": "modello",
   "lingua": "de",
   "primaVista": "2026-11-24",
+  "ultimaVista": "2026-12-05",
+  "stato": "rinominata",
+  "fuoriDal": "2026-12-05",
+  "nuovoURL": "/de/model/ernie-5-5-flash-preview-baidu.html",
+  "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
+ },
+ {
+  "url": "/de/model/ernie-5-5-flash-preview.html",
+  "tipo": "modello",
+  "lingua": "de",
+  "primaVista": "2026-12-05",
   "ultimaVista": "2026-12-05",
   "stato": "attiva"
  },
@@ -31178,6 +31218,22 @@
   "stato": "attiva"
  },
  {
+  "url": "/de/model/granite-4-0-h-micro",
+  "tipo": "modello",
+  "lingua": "de",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/de/model/granite-4-0-h-micro.html",
+  "tipo": "modello",
+  "lingua": "de",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
   "url": "/de/model/granite-4-0-h-small",
   "tipo": "modello",
   "lingua": "de",
@@ -31383,7 +31439,8 @@
   "lingua": "de",
   "primaVista": "2026-10-18",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/de/model/granite-vision-4-1-4b.html",
@@ -31391,7 +31448,8 @@
   "lingua": "de",
   "primaVista": "2026-10-18",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/de/model/granite-vision-5-0-4b",
@@ -51469,7 +51527,8 @@
   "lingua": "es",
   "primaVista": "2026-10-26",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/es/model/apertus-v1-1-1-5b-instruct.html",
@@ -51477,7 +51536,8 @@
   "lingua": "es",
   "primaVista": "2026-10-26",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/es/model/apertus-v1-1-4b-instruct",
@@ -51665,7 +51725,7 @@
   "ultimaVista": "2026-11-24",
   "stato": "rinominata",
   "fuoriDal": "2026-11-24",
-  "nuovoURL": "/es/model/ernie-5-5-flash-preview-bf16",
+  "nuovoURL": "/es/model/ernie-5-5-flash-preview-baidu",
   "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
@@ -51676,7 +51736,7 @@
   "ultimaVista": "2026-11-24",
   "stato": "rinominata",
   "fuoriDal": "2026-11-24",
-  "nuovoURL": "/es/model/ernie-5-5-flash-preview-bf16.html",
+  "nuovoURL": "/es/model/ernie-5-5-flash-preview-baidu.html",
   "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
@@ -52860,18 +52920,56 @@
   "stato": "attiva"
  },
  {
+  "url": "/es/model/ernie-5-5-flash-preview",
+  "tipo": "modello",
+  "lingua": "es",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/es/model/ernie-5-5-flash-preview-baidu",
+  "tipo": "modello",
+  "lingua": "es",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/es/model/ernie-5-5-flash-preview-baidu.html",
+  "tipo": "modello",
+  "lingua": "es",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
   "url": "/es/model/ernie-5-5-flash-preview-bf16",
   "tipo": "modello",
   "lingua": "es",
   "primaVista": "2026-11-24",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "rinominata",
+  "fuoriDal": "2026-12-05",
+  "nuovoURL": "/es/model/ernie-5-5-flash-preview-baidu",
+  "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
   "url": "/es/model/ernie-5-5-flash-preview-bf16.html",
   "tipo": "modello",
   "lingua": "es",
   "primaVista": "2026-11-24",
+  "ultimaVista": "2026-12-05",
+  "stato": "rinominata",
+  "fuoriDal": "2026-12-05",
+  "nuovoURL": "/es/model/ernie-5-5-flash-preview-baidu.html",
+  "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
+ },
+ {
+  "url": "/es/model/ernie-5-5-flash-preview.html",
+  "tipo": "modello",
+  "lingua": "es",
+  "primaVista": "2026-12-05",
   "ultimaVista": "2026-12-05",
   "stato": "attiva"
  },
@@ -54092,6 +54190,22 @@
   "stato": "attiva"
  },
  {
+  "url": "/es/model/granite-4-0-h-micro",
+  "tipo": "modello",
+  "lingua": "es",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/es/model/granite-4-0-h-micro.html",
+  "tipo": "modello",
+  "lingua": "es",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
   "url": "/es/model/granite-4-0-h-small",
   "tipo": "modello",
   "lingua": "es",
@@ -54297,7 +54411,8 @@
   "lingua": "es",
   "primaVista": "2026-10-18",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/es/model/granite-vision-4-1-4b.html",
@@ -54305,7 +54420,8 @@
   "lingua": "es",
   "primaVista": "2026-10-18",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/es/model/granite-vision-5-0-4b",
@@ -74383,7 +74499,8 @@
   "lingua": "fr",
   "primaVista": "2026-10-26",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/fr/model/apertus-v1-1-1-5b-instruct.html",
@@ -74391,7 +74508,8 @@
   "lingua": "fr",
   "primaVista": "2026-10-26",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/fr/model/apertus-v1-1-4b-instruct",
@@ -74579,7 +74697,7 @@
   "ultimaVista": "2026-11-24",
   "stato": "rinominata",
   "fuoriDal": "2026-11-24",
-  "nuovoURL": "/fr/model/ernie-5-5-flash-preview-bf16",
+  "nuovoURL": "/fr/model/ernie-5-5-flash-preview-baidu",
   "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
@@ -74590,7 +74708,7 @@
   "ultimaVista": "2026-11-24",
   "stato": "rinominata",
   "fuoriDal": "2026-11-24",
-  "nuovoURL": "/fr/model/ernie-5-5-flash-preview-bf16.html",
+  "nuovoURL": "/fr/model/ernie-5-5-flash-preview-baidu.html",
   "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
@@ -75774,18 +75892,56 @@
   "stato": "attiva"
  },
  {
+  "url": "/fr/model/ernie-5-5-flash-preview",
+  "tipo": "modello",
+  "lingua": "fr",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/fr/model/ernie-5-5-flash-preview-baidu",
+  "tipo": "modello",
+  "lingua": "fr",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/fr/model/ernie-5-5-flash-preview-baidu.html",
+  "tipo": "modello",
+  "lingua": "fr",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
   "url": "/fr/model/ernie-5-5-flash-preview-bf16",
   "tipo": "modello",
   "lingua": "fr",
   "primaVista": "2026-11-24",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "rinominata",
+  "fuoriDal": "2026-12-05",
+  "nuovoURL": "/fr/model/ernie-5-5-flash-preview-baidu",
+  "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
   "url": "/fr/model/ernie-5-5-flash-preview-bf16.html",
   "tipo": "modello",
   "lingua": "fr",
   "primaVista": "2026-11-24",
+  "ultimaVista": "2026-12-05",
+  "stato": "rinominata",
+  "fuoriDal": "2026-12-05",
+  "nuovoURL": "/fr/model/ernie-5-5-flash-preview-baidu.html",
+  "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
+ },
+ {
+  "url": "/fr/model/ernie-5-5-flash-preview.html",
+  "tipo": "modello",
+  "lingua": "fr",
+  "primaVista": "2026-12-05",
   "ultimaVista": "2026-12-05",
   "stato": "attiva"
  },
@@ -77006,6 +77162,22 @@
   "stato": "attiva"
  },
  {
+  "url": "/fr/model/granite-4-0-h-micro",
+  "tipo": "modello",
+  "lingua": "fr",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/fr/model/granite-4-0-h-micro.html",
+  "tipo": "modello",
+  "lingua": "fr",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
   "url": "/fr/model/granite-4-0-h-small",
   "tipo": "modello",
   "lingua": "fr",
@@ -77211,7 +77383,8 @@
   "lingua": "fr",
   "primaVista": "2026-10-18",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/fr/model/granite-vision-4-1-4b.html",
@@ -77219,7 +77392,8 @@
   "lingua": "fr",
   "primaVista": "2026-10-18",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/fr/model/granite-vision-5-0-4b",
@@ -97297,7 +97471,8 @@
   "lingua": "it",
   "primaVista": "2026-10-26",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/it/model/apertus-v1-1-1-5b-instruct.html",
@@ -97305,7 +97480,8 @@
   "lingua": "it",
   "primaVista": "2026-10-26",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/it/model/apertus-v1-1-4b-instruct",
@@ -97493,7 +97669,7 @@
   "ultimaVista": "2026-11-24",
   "stato": "rinominata",
   "fuoriDal": "2026-11-24",
-  "nuovoURL": "/it/model/ernie-5-5-flash-preview-bf16",
+  "nuovoURL": "/it/model/ernie-5-5-flash-preview-baidu",
   "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
@@ -97504,7 +97680,7 @@
   "ultimaVista": "2026-11-24",
   "stato": "rinominata",
   "fuoriDal": "2026-11-24",
-  "nuovoURL": "/it/model/ernie-5-5-flash-preview-bf16.html",
+  "nuovoURL": "/it/model/ernie-5-5-flash-preview-baidu.html",
   "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
@@ -98688,18 +98864,56 @@
   "stato": "attiva"
  },
  {
+  "url": "/it/model/ernie-5-5-flash-preview",
+  "tipo": "modello",
+  "lingua": "it",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/it/model/ernie-5-5-flash-preview-baidu",
+  "tipo": "modello",
+  "lingua": "it",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/it/model/ernie-5-5-flash-preview-baidu.html",
+  "tipo": "modello",
+  "lingua": "it",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
   "url": "/it/model/ernie-5-5-flash-preview-bf16",
   "tipo": "modello",
   "lingua": "it",
   "primaVista": "2026-11-24",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "rinominata",
+  "fuoriDal": "2026-12-05",
+  "nuovoURL": "/it/model/ernie-5-5-flash-preview-baidu",
+  "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
   "url": "/it/model/ernie-5-5-flash-preview-bf16.html",
   "tipo": "modello",
   "lingua": "it",
   "primaVista": "2026-11-24",
+  "ultimaVista": "2026-12-05",
+  "stato": "rinominata",
+  "fuoriDal": "2026-12-05",
+  "nuovoURL": "/it/model/ernie-5-5-flash-preview-baidu.html",
+  "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
+ },
+ {
+  "url": "/it/model/ernie-5-5-flash-preview.html",
+  "tipo": "modello",
+  "lingua": "it",
+  "primaVista": "2026-12-05",
   "ultimaVista": "2026-12-05",
   "stato": "attiva"
  },
@@ -99920,6 +100134,22 @@
   "stato": "attiva"
  },
  {
+  "url": "/it/model/granite-4-0-h-micro",
+  "tipo": "modello",
+  "lingua": "it",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/it/model/granite-4-0-h-micro.html",
+  "tipo": "modello",
+  "lingua": "it",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
   "url": "/it/model/granite-4-0-h-small",
   "tipo": "modello",
   "lingua": "it",
@@ -100125,7 +100355,8 @@
   "lingua": "it",
   "primaVista": "2026-10-18",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/it/model/granite-vision-4-1-4b.html",
@@ -100133,7 +100364,8 @@
   "lingua": "it",
   "primaVista": "2026-10-18",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/it/model/granite-vision-5-0-4b",
@@ -120211,7 +120443,8 @@
   "lingua": "ja",
   "primaVista": "2026-10-26",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/ja/model/apertus-v1-1-1-5b-instruct.html",
@@ -120219,7 +120452,8 @@
   "lingua": "ja",
   "primaVista": "2026-10-26",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/ja/model/apertus-v1-1-4b-instruct",
@@ -120407,7 +120641,7 @@
   "ultimaVista": "2026-11-24",
   "stato": "rinominata",
   "fuoriDal": "2026-11-24",
-  "nuovoURL": "/ja/model/ernie-5-5-flash-preview-bf16",
+  "nuovoURL": "/ja/model/ernie-5-5-flash-preview-baidu",
   "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
@@ -120418,7 +120652,7 @@
   "ultimaVista": "2026-11-24",
   "stato": "rinominata",
   "fuoriDal": "2026-11-24",
-  "nuovoURL": "/ja/model/ernie-5-5-flash-preview-bf16.html",
+  "nuovoURL": "/ja/model/ernie-5-5-flash-preview-baidu.html",
   "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
@@ -121602,18 +121836,56 @@
   "stato": "attiva"
  },
  {
+  "url": "/ja/model/ernie-5-5-flash-preview",
+  "tipo": "modello",
+  "lingua": "ja",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/ja/model/ernie-5-5-flash-preview-baidu",
+  "tipo": "modello",
+  "lingua": "ja",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/ja/model/ernie-5-5-flash-preview-baidu.html",
+  "tipo": "modello",
+  "lingua": "ja",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
   "url": "/ja/model/ernie-5-5-flash-preview-bf16",
   "tipo": "modello",
   "lingua": "ja",
   "primaVista": "2026-11-24",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "rinominata",
+  "fuoriDal": "2026-12-05",
+  "nuovoURL": "/ja/model/ernie-5-5-flash-preview-baidu",
+  "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
   "url": "/ja/model/ernie-5-5-flash-preview-bf16.html",
   "tipo": "modello",
   "lingua": "ja",
   "primaVista": "2026-11-24",
+  "ultimaVista": "2026-12-05",
+  "stato": "rinominata",
+  "fuoriDal": "2026-12-05",
+  "nuovoURL": "/ja/model/ernie-5-5-flash-preview-baidu.html",
+  "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
+ },
+ {
+  "url": "/ja/model/ernie-5-5-flash-preview.html",
+  "tipo": "modello",
+  "lingua": "ja",
+  "primaVista": "2026-12-05",
   "ultimaVista": "2026-12-05",
   "stato": "attiva"
  },
@@ -122834,6 +123106,22 @@
   "stato": "attiva"
  },
  {
+  "url": "/ja/model/granite-4-0-h-micro",
+  "tipo": "modello",
+  "lingua": "ja",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/ja/model/granite-4-0-h-micro.html",
+  "tipo": "modello",
+  "lingua": "ja",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
   "url": "/ja/model/granite-4-0-h-small",
   "tipo": "modello",
   "lingua": "ja",
@@ -123039,7 +123327,8 @@
   "lingua": "ja",
   "primaVista": "2026-10-18",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/ja/model/granite-vision-4-1-4b.html",
@@ -123047,7 +123336,8 @@
   "lingua": "ja",
   "primaVista": "2026-10-18",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/ja/model/granite-vision-5-0-4b",
@@ -128901,7 +129191,8 @@
   "lingua": "en",
   "primaVista": "2026-10-26",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/model/apertus-v1-1-1-5b-instruct.html",
@@ -128909,7 +129200,8 @@
   "lingua": "en",
   "primaVista": "2026-10-26",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/model/apertus-v1-1-4b-instruct",
@@ -129097,7 +129389,7 @@
   "ultimaVista": "2026-11-24",
   "stato": "rinominata",
   "fuoriDal": "2026-11-24",
-  "nuovoURL": "/model/ernie-5-5-flash-preview-bf16",
+  "nuovoURL": "/model/ernie-5-5-flash-preview-baidu",
   "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
@@ -129108,7 +129400,7 @@
   "ultimaVista": "2026-11-24",
   "stato": "rinominata",
   "fuoriDal": "2026-11-24",
-  "nuovoURL": "/model/ernie-5-5-flash-preview-bf16.html",
+  "nuovoURL": "/model/ernie-5-5-flash-preview-baidu.html",
   "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
@@ -130292,18 +130584,56 @@
   "stato": "attiva"
  },
  {
+  "url": "/model/ernie-5-5-flash-preview",
+  "tipo": "modello",
+  "lingua": "en",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/model/ernie-5-5-flash-preview-baidu",
+  "tipo": "modello",
+  "lingua": "en",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/model/ernie-5-5-flash-preview-baidu.html",
+  "tipo": "modello",
+  "lingua": "en",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
   "url": "/model/ernie-5-5-flash-preview-bf16",
   "tipo": "modello",
   "lingua": "en",
   "primaVista": "2026-11-24",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "rinominata",
+  "fuoriDal": "2026-12-05",
+  "nuovoURL": "/model/ernie-5-5-flash-preview-baidu",
+  "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
   "url": "/model/ernie-5-5-flash-preview-bf16.html",
   "tipo": "modello",
   "lingua": "en",
   "primaVista": "2026-11-24",
+  "ultimaVista": "2026-12-05",
+  "stato": "rinominata",
+  "fuoriDal": "2026-12-05",
+  "nuovoURL": "/model/ernie-5-5-flash-preview-baidu.html",
+  "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
+ },
+ {
+  "url": "/model/ernie-5-5-flash-preview.html",
+  "tipo": "modello",
+  "lingua": "en",
+  "primaVista": "2026-12-05",
   "ultimaVista": "2026-12-05",
   "stato": "attiva"
  },
@@ -131524,6 +131854,22 @@
   "stato": "attiva"
  },
  {
+  "url": "/model/granite-4-0-h-micro",
+  "tipo": "modello",
+  "lingua": "en",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/model/granite-4-0-h-micro.html",
+  "tipo": "modello",
+  "lingua": "en",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
   "url": "/model/granite-4-0-h-small",
   "tipo": "modello",
   "lingua": "en",
@@ -131729,7 +132075,8 @@
   "lingua": "en",
   "primaVista": "2026-10-18",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/model/granite-vision-4-1-4b.html",
@@ -131737,7 +132084,8 @@
   "lingua": "en",
   "primaVista": "2026-10-18",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/model/granite-vision-5-0-4b",
@@ -151815,7 +152163,8 @@
   "lingua": "pt",
   "primaVista": "2026-10-26",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/pt/model/apertus-v1-1-1-5b-instruct.html",
@@ -151823,7 +152172,8 @@
   "lingua": "pt",
   "primaVista": "2026-10-26",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/pt/model/apertus-v1-1-4b-instruct",
@@ -152011,7 +152361,7 @@
   "ultimaVista": "2026-11-24",
   "stato": "rinominata",
   "fuoriDal": "2026-11-24",
-  "nuovoURL": "/pt/model/ernie-5-5-flash-preview-bf16",
+  "nuovoURL": "/pt/model/ernie-5-5-flash-preview-baidu",
   "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
@@ -152022,7 +152372,7 @@
   "ultimaVista": "2026-11-24",
   "stato": "rinominata",
   "fuoriDal": "2026-11-24",
-  "nuovoURL": "/pt/model/ernie-5-5-flash-preview-bf16.html",
+  "nuovoURL": "/pt/model/ernie-5-5-flash-preview-baidu.html",
   "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
@@ -153206,18 +153556,56 @@
   "stato": "attiva"
  },
  {
+  "url": "/pt/model/ernie-5-5-flash-preview",
+  "tipo": "modello",
+  "lingua": "pt",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/pt/model/ernie-5-5-flash-preview-baidu",
+  "tipo": "modello",
+  "lingua": "pt",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/pt/model/ernie-5-5-flash-preview-baidu.html",
+  "tipo": "modello",
+  "lingua": "pt",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
   "url": "/pt/model/ernie-5-5-flash-preview-bf16",
   "tipo": "modello",
   "lingua": "pt",
   "primaVista": "2026-11-24",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "rinominata",
+  "fuoriDal": "2026-12-05",
+  "nuovoURL": "/pt/model/ernie-5-5-flash-preview-baidu",
+  "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
  },
  {
   "url": "/pt/model/ernie-5-5-flash-preview-bf16.html",
   "tipo": "modello",
   "lingua": "pt",
   "primaVista": "2026-11-24",
+  "ultimaVista": "2026-12-05",
+  "stato": "rinominata",
+  "fuoriDal": "2026-12-05",
+  "nuovoURL": "/pt/model/ernie-5-5-flash-preview-baidu.html",
+  "prova": "openrouter:baidu/ernie-5.5-flash-preview:free"
+ },
+ {
+  "url": "/pt/model/ernie-5-5-flash-preview.html",
+  "tipo": "modello",
+  "lingua": "pt",
+  "primaVista": "2026-12-05",
   "ultimaVista": "2026-12-05",
   "stato": "attiva"
  },
@@ -154438,6 +154826,22 @@
   "stato": "attiva"
  },
  {
+  "url": "/pt/model/granite-4-0-h-micro",
+  "tipo": "modello",
+  "lingua": "pt",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
+  "url": "/pt/model/granite-4-0-h-micro.html",
+  "tipo": "modello",
+  "lingua": "pt",
+  "primaVista": "2026-12-05",
+  "ultimaVista": "2026-12-05",
+  "stato": "attiva"
+ },
+ {
   "url": "/pt/model/granite-4-0-h-small",
   "tipo": "modello",
   "lingua": "pt",
@@ -154643,7 +155047,8 @@
   "lingua": "pt",
   "primaVista": "2026-10-18",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/pt/model/granite-vision-4-1-4b.html",
@@ -154651,7 +155056,8 @@
   "lingua": "pt",
   "primaVista": "2026-10-18",
   "ultimaVista": "2026-12-05",
-  "stato": "attiva"
+  "stato": "fuori-classifica",
+  "fuoriDal": "2026-12-05"
  },
  {
   "url": "/pt/model/granite-vision-5-0-4b",
