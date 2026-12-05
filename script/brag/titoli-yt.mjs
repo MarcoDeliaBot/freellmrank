@@ -14,7 +14,9 @@ const MAX_TITOLO = 60;
 const MAX_APERTURA = 160;
 const MAX_TAG = 450; // YouTube accetta 500 caratteri di tag in tutto
 
-const pulito = (t) => String(t || '').replace(/\s+/g, ' ').trim();
+// 5/12/2026: i trattini che non vanno a capo (U+2010/U+2011) scritti dal modello diventano trattini normali: in 5 titoli su 40
+// («61‑billion‑parameter») chi cerca «61-billion» non trovava la stessa parola
+const pulito = (t) => String(t || '').replace(/[\u2010\u2011]/g, '-').replace(/\s+/g, ' ').trim();
 
 // il titolo del post accorciato: prima della prima virgola se basta, se no a parola intera
 export function titoloCorto(titolo) {
@@ -65,7 +67,14 @@ export function metaYoutube({ n, yt = {}, regge: reggeFatti, punti = [], nomi = 
     if (lung + x.length + 1 > MAX_TAG) break;
     tag.push(x); lung += x.length + 1;
   }
-  return { titolo, descrizione, tag: tag.slice(0, 15), apertura, tolti, domanda };
+  // 5/12/2026: parole della copertina (script/video-hf/miniatura.mjs sceglie la prima senza parole del titolo): quella del
+  // modello se regge, poi un numero dei punti già controllati
+  const propostaCopertina = pulito(yt.miniatura);
+  const miniatura = [
+    ...(propostaCopertina && propostaCopertina.split(' ').length <= 3 && regge(propostaCopertina) ? [propostaCopertina] : []),
+    ...elenco.map((p) => (p.match(/\$?\d[\d.,]*\s?(?:%|x|×|[KMBT]\b|GB|MB|billion|million|seconds|tokens?)?/i) || [''])[0].trim()).filter((x) => /\d/.test(x) && x.length >= 2),
+  ];
+  return { titolo, descrizione, tag: tag.slice(0, 15), apertura, tolti, domanda, miniatura };
 }
 
 // la domanda per i commenti: una domanda vera (finisce con «?»), corta, senza numeri (un numero non controllabile in una domanda
@@ -100,4 +109,4 @@ export const domandaDiRiserva = (nomi = [], guida = false, titolo = '') => {
 };
 
 // la parte da chiedere a Workers AI, dentro il JSON che il generatore già chiede
-export const RICHIESTA_YT = `"yt": {"titolo": "YouTube title, max 60 characters, starting with the main name (lab, product or model) people would search for, then the most surprising concrete fact from ARTICLE (a number, free, or a comparison such as cheaper or faster); plain words, no clickbait, no emojis, no ALL CAPS", "apertura": "first sentence of the YouTube description, max 155 characters, with the main names", "tag": ["8 to 12 YouTube search tags: the names in ARTICLE and short topic phrases"], "domanda": "one short question that invites viewers to comment with their opinion or experience, max 80 characters, ending with ?, no numbers, only names from ARTICLE, e.g. Would you switch to Muse Ember for agent tasks?"}`;
+export const RICHIESTA_YT = `"yt": {"titolo": "YouTube title, max 60 characters, starting with the main name (lab, product or model) people would search for, then the most surprising concrete fact from ARTICLE (a number, free, or a comparison such as cheaper or faster); plain words, no clickbait, no emojis, no ALL CAPS", "apertura": "first sentence of the YouTube description, max 155 characters, with the main names", "tag": ["8 to 12 YouTube search tags: the names in ARTICLE and short topic phrases"], "miniatura": "thumbnail text, 1 to 3 words, NOT using any word of the title, a concrete fact or number from ARTICLE, e.g. 6 GB memory", "domanda": "one short question that invites viewers to comment with their opinion or experience, max 80 characters, ending with ?, no numbers, only names from ARTICLE, e.g. Would you switch to Muse Ember for agent tasks?"}`;
