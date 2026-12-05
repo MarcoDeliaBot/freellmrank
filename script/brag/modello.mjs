@@ -153,6 +153,8 @@ const LOC = {
 };
 const info = {
   nome: nomeVideo(m), titolo,
+  // 5/12/2026: parole della copertina (script/video-hf/miniatura.mjs), diverse dal titolo
+  miniatura: [`~${gb4} GB memory`, `${miliardi}B parameters`],
   descrizione: `${descrizioneAI || `${m.nome} by ${lab} is a new open model.`}\n\nSize: ${miliardi}B parameters${moe ? ` (${attivi}B active)` : ''} · context ${ctxTesto} · memory at 4-bit about ${gb4} GB.\n${casa.map((x) => `${x.s.nome}${x.ram ? ` + ${x.ram} GB RAM` : ''}: about ${fmtVel(x.r.vel)} tokens/s`).join('\n')}\nModel card: https://huggingface.co/${m.hf.repo}\nEvery free model, compared: https://freellmarena.com`,
   tag: ['free AI', 'open source AI', 'local LLM', m.nome, lab],
   condividi: `${m.nome} by ${lab}: ${miliardi}B parameters, about ${gb4} GB at 4-bit${piccola ? `; smallest home machine that holds it: ${piccola.nome}` : ''}. https://freellmarena.com`,

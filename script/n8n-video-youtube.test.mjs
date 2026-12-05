@@ -121,3 +121,12 @@ test("la lingua si imposta senza cancellare i tag, anche se l'API non li ha anco
   assert.deepEqual(r.snippet.tags, ['Qwen4', 'free AI', 'LLM']);
   assert.equal(r.snippet.defaultLanguage, 'en');
 });
+
+// 5/12/2026: 5 titoli su 40 avevano il trattino che non va a capo (U+2011): chi cerca «61-billion» non li trovava
+test('trattini normali in titolo, descrizione e tag', () => {
+  const v = prepara({ titolo: 'WeGen2 61‑billion‑parameter model', descrizione: '1,000,000‐token context', tag: ['61‑billion'] });
+  assert.equal(v.titolo, 'WeGen2 61-billion-parameter model');
+  assert.ok(v.descrizione.includes('1,000,000-token'));
+  assert.ok(v.parole.split(',').includes('61-billion'));
+  assert.ok(!/[‐‑]/.test(JSON.stringify(v)));
+});

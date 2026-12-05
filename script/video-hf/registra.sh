@@ -20,6 +20,8 @@ node script/video-hf/monta.mjs "$piano" "$lavoro" || vecchio
 mkdir -p "$out"
 cp "$lavoro/video.mp4" "$out/brag.mp4"
 cp "$lavoro/copertina.jpg" "$out/brag.jpg"
+# 5/12/2026: copertina vera (3 parole, diverse dal titolo) sui video lunghi; se non riesce resta il fotogramma
+[ -f "video/brag/info-$v.json" ] && { node script/video-hf/miniatura.mjs "$out/brag.jpg" "video/brag/info-$v.json" || true; }
 cp "$lavoro/video.srt" "$out/brag.srt"
 cp "$lavoro/tempi.json" "$out/tempi.json"
 node -p "require('./video/brag/info-$v.json').condividi" > "$out/share-copy.txt"

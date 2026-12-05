@@ -64,7 +64,7 @@ jobs:
       # installazioni (testi fissi delle guide, gancio dei video, domanda per i commenti, immagini della fonte). Se uno non regge
       # la corsa si ferma in pochi secondi e nessun video va in release
       - name: Test della pipeline video (senza rete né chiavi)
-        run: node --test script/guide-testi-fissi.test.mjs script/piano-gancio.test.mjs script/titoli-domanda.test.mjs script/skill/media-fonte.test.mjs script/brag/notizia-filtro.test.mjs script/n8n-video-youtube.test.mjs script/video-hf/iscrizione.test.mjs
+        run: node --test script/guide-testi-fissi.test.mjs script/piano-gancio.test.mjs script/titoli-domanda.test.mjs script/skill/media-fonte.test.mjs script/brag/notizia-filtro.test.mjs script/n8n-video-youtube.test.mjs script/video-hf/iscrizione.test.mjs script/video-hf/miniatura.test.mjs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -141,6 +141,8 @@ jobs:
             cp video/brag/info-notizia.json "$d/$nome.json"; cp "video/hf/piano-$nome.json" "$d/piano.json"
             # 26/10/2026: capitoli di YouTube nella descrizione, dai tempi veri delle scene (script/brag/capitoli-yt.mjs)
             node script/brag/capitoli-yt.mjs "$d/$nome.json" "video/hf/$nome/tempi.json" || true
+            # 5/12/2026: copertina vera (3 parole, diverse dal titolo); se non riesce resta il fotogramma
+            node script/video-hf/miniatura.mjs "$d/$nome.jpg" "$d/$nome.json" || true
             node -p "require('./video/brag/info-notizia.json').condividi" > "$d/share-copy.txt"
             fatti=$((fatti + 1))
             # lo Short collegato, verticale a stampi dal piano del video lungo (script/video-hf/breve.mjs); se non riesce,

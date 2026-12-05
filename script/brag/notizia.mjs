@@ -119,6 +119,7 @@ const info = {
   nome, titolo: yt.titolo, notizia: n.nome, post: GUIDA ? url.replace(/^.*\/blog\//, '') : `news-${n.nome}`,
   descrizione: yt.descrizione,
   tag: yt.tag,
+  miniatura: yt.miniatura,
   condividi: `${n.titolo} ${url}`,
   lingua: 'en', formato: { w: 1920, h: 1080 }, fps: 24, copertina: 0,
   scene: scene.map((s) => ({ min: s.min, voce: s.voce })),

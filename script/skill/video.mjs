@@ -4,6 +4,7 @@ import { spawnSync } from 'node:child_process';
 import { STAMPI } from '../video-hf/stampi/index.mjs';
 import { monta } from '../video-hf/monta.mjs';
 import { conIscrizione } from '../video-hf/iscrizione.mjs';
+import { copertina } from '../video-hf/miniatura.mjs';
 import { titoloYT, capitoliYT, conCapitoli, controlli } from '../brag/controllo-yt.mjs';
 import { approvedText, validateCard, digest } from './verifica.mjs';
 import { ROOT, plain } from './fonti.mjs';
@@ -11,6 +12,22 @@ import { screenSentence } from './fatti.mjs';
 import { lessonFor, textIssues, duplicateIssues, FORBIDDEN } from './copione.mjs';
 
 const words=(s,n)=>String(s).split(/\s+/).slice(0,n).join(' ');
+// 5/12/2026: «onboarding: Agent Skill» said nothing a viewer would search for. The title now says what the skill does,
+// from the first sentence of its description, unless that sentence is trigger wording for the model («When the user…»).
+export function titoliSkill(card){
+  if(card.tipo!=='skill')return [card.titolo,card.name];
+  const cosa=String(card.descr||'').split(/(?<=[.!?])\s+/)[0].replace(/[.!?]+$/,'').replace(/\s+/g,' ').trim();
+  const buona=cosa&&!/^(?:When |Use (?:this|when|it)|You |Your |Router for|This skill)/i.test(cosa)&&cosa.toLowerCase()!==String(card.name).toLowerCase();
+  // a shorter version at a whole word, when the full sentence does not fit in 60 characters
+  const parole=cosa.split(' '),corta=[];
+  for(const w of parole){if(`${card.name}: ${[...corta,w].join(' ')}`.length>60)break;corta.push(w);}
+  while(corta.length&&/^(?:a|an|the|of|to|in|on|for|and|or|with|by|from|-|–)$/i.test(corta.at(-1)))corta.pop();
+  // only at a natural break: after a comma or before a word that starts a new part («or», «with», «for»…)
+  const dopo=parole[corta.length]||'';
+  const pausa=/[,;:]$/.test(corta.at(-1)||'')||/^(?:or|and|with|for|to|in|on|from|using|via|-|–)$/i.test(dopo);
+  const taglio=corta.length>=3&&corta.length<parole.length&&pausa?[`${card.name}: ${corta.join(' ').replace(/[,;:]$/,'')}`]:[];
+  return [...(buona?[`${card.name}: ${cosa} | Agent Skill`,`${card.name}: ${cosa}`,...taglio]:[]),card.titolo,card.name];
+}
 export function examplePanel(card,feature){return feature?.example||card.example;}
 export function warningText(card){return lessonFor(card).limits;}
 // 5/12/2026 (Marco: «Sì, accorcialo»): the Short lasted 45 s in 7 scenes (hook, identity, three features, install, link).
@@ -110,12 +127,14 @@ export async function render(card,folder) {
     if(!qa.passed) throw Error(`Frame/layout gate failed: ${JSON.stringify(qa.errors)}`);
     const nome=`${short?'breve-':''}${card.tipo}-${card.slug}`;
     const page=`https://freellmarena.com/${card.tipo==='skill'?'skills':'tutorials'}/${card.slug}`;
-    const info={nome,sourceHash:digest(JSON.stringify(card)),titolo:titoloYT([card.titolo,card.name],{shorts:short}),descrizione:`${words(card.descr,20).slice(0,155)}\n\nFull story: ${page}\nSources: ${card.fonti.map(s=>s.url).join('\n')}`,tag:[card.tipo==='skill'?'Agent Skills':'AI tutorial',card.name,'FreeLLMArena','AI tools'],lingua:'en',formato:{w:short?1080:1920,h:short?1920:1080},...(short?{lungo:`video-${card.tipo}-${card.slug}`}:{})};
+    const info={nome,sourceHash:digest(JSON.stringify(card)),titolo:titoloYT(titoliSkill(card),{shorts:short}),descrizione:`${words(card.descr,20).slice(0,155)}\n\nFull story: ${page}\nSources: ${card.fonti.map(s=>s.url).join('\n')}`,tag:[card.tipo==='skill'?'Agent Skills':'AI tutorial',card.name,'FreeLLMArena','AI tools'],lingua:'en',formato:{w:short?1080:1920,h:short?1920:1080},...(short?{lungo:`video-${card.tipo}-${card.slug}`}:{})};
     const times=JSON.parse(fs.readFileSync(path.join(dir,'tempi.json'),'utf8'));
     if(!short) info.descrizione=conCapitoli(info.descrizione,capitoliYT(times.scene.map(s=>({inizio:s.inizio,titolo:s.capitolo})),times.totale));
     const ytErrors=controlli({...info,durata:times.totale}).filter(e=>['titolo-100','descrizione-5000','tag','shorts-rotto','senza-capitoli','capitoli-errati'].includes(e.codice));
     if(ytErrors.length) throw Error(JSON.stringify(ytErrors));
     for(const [source,ext] of [['video.mp4','mp4'],['copertina.jpg','jpg'],['video.srt','srt']])fs.copyFileSync(path.join(dir,source),path.join(dir,`${nome}.${ext}`));
+    // 5/12/2026: a real thumbnail on the long video (3 words, none from the title); the Short keeps its frame
+    if(!short)copertina(path.join(dir,`${nome}.jpg`),{titolo:info.titolo,miniatura:['Teach your agent','Free to install','One command install']});
     fs.writeFileSync(path.join(dir,`${nome}.json`),JSON.stringify(info,null,1));
     const files=['mp4','jpg','srt','json'].map(ext=>path.join(dir,`${nome}.${ext}`));
     evidence.push({nome,release:`video-${nome}`,dir,qa,seconds:times.totale,files,hashes:Object.fromEntries(files.map(f=>[path.basename(f),digest(fs.readFileSync(f))]))});
