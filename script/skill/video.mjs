@@ -13,10 +13,20 @@ import { lessonFor, textIssues, duplicateIssues, FORBIDDEN } from './copione.mjs
 const words=(s,n)=>String(s).split(/\s+/).slice(0,n).join(' ');
 export function examplePanel(card,feature){return feature?.example||card.example;}
 export function warningText(card){return lessonFor(card).limits;}
+// 5/12/2026 (Marco: «Sì, accorcialo»): the Short lasted 45 s in 7 scenes (hook, identity, three features, install, link).
+// Now about 20 s, like the news Shorts (script/video-hf/corto.mjs): hook 3 s, identity 7 s, the first and strongest
+// feature 7 s, link 3 s. The install command stays in the long video. Explanations keep the lesson index (short:<i>).
+export const SHORT_TIMING=[3,7,7,3];
+export function shortBeats(short) {
+  const at=role=>short.findIndex(s=>s.role===role);
+  const picked=[at('problem'),at('identity'),at('feature'),short.length-1];
+  if(picked.some(i=>i<0)||short.at(-1)?.role!=='link')throw Error('Short lesson needs hook, identity, feature and link scenes');
+  return picked.map((i,k)=>({s:{...short[i],duration:SHORT_TIMING[k]},i}));
+}
 export function plan(card,short=false) {
   const errors=validateCard(card);if(errors.length)throw Error(errors.join('; '));
   const lesson=lessonFor(card);
-  const scenes=(short?lesson.short:lesson.long).map((s,i)=>{
+  const scenes=(short?shortBeats(lesson.short):lesson.long.map((s,i)=>({s,i}))).map(({s,i})=>{
     const explanation=card.explanations?.[`${short?'short':'long'}:${i}`];
     const speech=explanation?explanation.sentences.map(s=>s.text):[s.voice];
     const data={titolo:s.title,testo:s.text,...(s.code?{comando:s.code,risultato:s.result}:{}),...(s.nodes?{nodi:s.nodes,ordine:!!s.order}:{}),...(s.elements?{elementi:s.elements}:{}),...(s.role==='problem'?{apertura:true}:{}),...(s.role==='link'?{link:true}:{})};
@@ -53,11 +63,11 @@ export function validatePlan(card,piano) {
   }
   const total=piano.scene?.reduce((a,s)=>a+s.durata,0);
   if(short){
-    if(total!==45||piano.scene.length!==7||piano.scene.map(s=>s.durata).join(',')!=='3,7,7,7,8,8,5')errors.push('Short timing does not match 0-3 / 3-10 / 10-32 / 32-40 / 40-45');
+    if(total!==20||piano.scene.length!==4||piano.scene.map(s=>s.durata).join(',')!==SHORT_TIMING.join(','))errors.push('Short timing does not match 0-3 / 3-10 / 10-17 / 17-20');
     if(piano.scene[0]?.dati.titolo.split(/\s+/).length>6)errors.push('hook exceeds six words');
     if(piano.scene[1]?.etichetta!=='What it is'||piano.scene[1]?.role!=='identity')errors.push('Short identity scene required');
-    if(piano.scene.slice(2,5).some(s=>s.role!=='feature'))errors.push('Short needs exactly three features or documented steps');
-    if(piano.scene[5]?.dati.comando!==card.install||piano.scene[6]?.dati.testo!==`github.com/${card.repository}`||piano.scene[6]?.voce!=='Link in the description.')errors.push('exact command or repository missing');
+    if(piano.scene[2]?.role!=='feature')errors.push('Short needs one feature or documented step');
+    if(piano.scene[3]?.dati.testo!==`github.com/${card.repository}`||piano.scene[3]?.voce!=='Link in the description.')errors.push('repository link missing');
   }else{
     if(!(total>=90&&total<=240))errors.push(`long video outside 90 seconds to 4 minutes: ${total}`);
     // Source-backed quotation panels are valid when there is no real enumeration.

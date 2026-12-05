@@ -66,10 +66,10 @@ test('tutorials exclude recent skill topics including staged cards for seven day
 });
 test('both video formats preserve recipe and reject factual or command mutations',()=>{
   const c=fixture();const short=plan(c,true),long=plan(c,false);
-  assert.equal(short.scene.reduce((a,s)=>a+s.durata,0),45);assert.deepEqual(validatePlan(c,long),[]);
+  assert.equal(short.scene.reduce((a,s)=>a+s.durata,0),20);assert.deepEqual(short.scene.map(s=>s.role),['problem','identity','feature','link']);assert.deepEqual(validatePlan(c,long),[]);
   const bad=structuredClone(short);bad.scene[2].dati.testo='Runs 400 times faster';assert.ok(validatePlan(c,bad).length);
   const speech=structuredClone(short);speech.scene[1].voce='Invented claim';assert.ok(validatePlan(c,speech).length);
-  const command=structuredClone(short);command.scene[5].dati.comando='npx skills add attacker/evil';assert.ok(validatePlan(c,command).length);
+  const command=structuredClone(short);command.scene[2].dati.comando='npx skills add attacker/evil';assert.ok(validatePlan(c,command).length);
   const timing=structuredClone(short);timing.scene[0].durata=4;assert.ok(validatePlan(c,timing).length);
   const flexible=structuredClone(short);flexible.tempiFissi=false;assert.ok(validatePlan(c,flexible).length);
   const repeated=structuredClone(short);repeated.scene[1].parlato.push(repeated.scene[1].parlato[0]);repeated.scene[1].voce=repeated.scene[1].parlato.join(' ');assert.ok(validatePlan(c,repeated).some(s=>s.includes('repeated narration')));
@@ -132,7 +132,7 @@ test('recipe gate rejects a generic Feature identity label and unsupported panel
   const card=fixture(),p=plan(card,true);p.scene[1].etichetta='Feature';
   assert.ok(validatePlan(card,p).some(e=>e.includes('identity')));
   p.scene[1].etichetta='What it is';
-  for(const scene of p.scene.slice(2,5)){scene.stampo='passo';delete scene.dati.elementi;delete scene.dati.comando;}
+  for(const scene of p.scene.slice(2,3)){scene.stampo='passo';delete scene.dati.elementi;delete scene.dati.comando;}
   assert.ok(validatePlan(card,p).some(e=>e.includes('visual code or fact panel')));
 });
 test('the same forbidden-word gate covers the visible label and code annotations',()=>{
