@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-05-openai-publishes-mcp-filesystem-tools-for-linux-fuse-and-virtio-fs",
+ "titolo": "OpenAI publishes MCP Filesystem Tools for Linux FUSE and virtio-fs",
+ "descr": "OpenAI releases mcpfs, a Rust‑based demo that mounts MCP servers as read‑only filesystems via FUSE or virtio‑fs.",
+ "tema": "Software",
+ "paragrafi": [
+  "OpenAI's GitHub repository openai/mcpfs now hosts MCP Filesystem Tools, a developer demo written in Rust.",
+  "The project provides three binaries: mcpfs-fusefs for local FUSE mounts, mcpfs-virtiofs for VM backends, and a guest helper binary.",
+  "Users can mount MCP servers read‑only, access resources, skills and tools with standard Unix commands, and run tools via shell or JSON input.",
+  "The README notes that the tool is not production ready and should only be used with trusted MCP servers; mounting processes catalog servers immediately, which may delay startup if a server is slow.",
+  "Building requires a Linux environment, Cargo, a C compiler, pkg‑config and OpenSSL headers. Examples show single‑server and multi‑server mounts, as well as virtio‑fs integration with QEMU."
+ ],
+ "perche": [
+  "While the demo is experimental, it offers a low‑cost way to prototype with OpenAI services, complementing free chat models such as Gemini 3.8 Flash and Kimi K3 that dominate the FreeLLMArena rankings."
+ ],
+ "pubblicato": "2026-12-05",
+ "titoloFonte": "openai/mcpfs: MCP Filesystem Tools",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/openai/mcpfs",
+   "titolo": "openai/mcpfs: MCP Filesystem Tools",
+   "ufficiale": true,
+   "data": "2026-12-01"
+  }
+ ],
+ "frasiTolte": 1
+}

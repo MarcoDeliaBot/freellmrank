@@ -28462,6 +28462,18 @@
     "tipo": "News"
    },
    "data": "2026-12-05"
+  },
+  "/blog/news-2026-12-05-openai-publishes-mcp-filesystem-tools-for-linux-fuse-and-virtio-fs.html": {
+   "post": {
+    "slug": "news-2026-12-05-openai-publishes-mcp-filesystem-tools-for-linux-fuse-and-virtio-fs",
+    "titolo": "OpenAI publishes MCP Filesystem Tools for Linux FUSE and virtio-fs",
+    "descr": "OpenAI releases mcpfs, a Rust‑based demo that mounts MCP servers as read‑only filesystems via FUSE or virtio‑fs.",
+    "data": "2026-12-05",
+    "tema": "Software",
+    "corpo": "OpenAI's GitHub repository openai/mcpfs now hosts MCP Filesystem Tools, a developer demo written in Rust.\n\nThe project provides three binaries: mcpfs-fusefs for local FUSE mounts, mcpfs-virtiofs for VM backends, and a guest helper binary.\n\nUsers can mount MCP servers read‑only, access resources, skills and tools with standard Unix commands, and run tools via shell or JSON input.\n\nThe README notes that the tool is not production ready and should only be used with trusted MCP servers; mounting processes catalog servers immediately, which may delay startup if a server is slow.\n\nBuilding requires a Linux environment, Cargo, a C compiler, pkg‑config and OpenSSL headers. Examples show single‑server and multi‑server mounts, as well as virtio‑fs integration with QEMU.\n\n## What it means for you\n\nWhile the demo is experimental, it offers a low‑cost way to prototype with OpenAI services, complementing free chat models such as Gemini 3.8 Flash and Kimi K3 that dominate the FreeLLMArena rankings.\n\n## On FreeLLMArena\n\nFrom our rankings on 5 Dec 2026, based on Arena's blind votes:\n\n- [Gemini 3.8 Flash (High)](/model/gemini-3-8-flash-high.html): #1 among free chat models\n- [Kimi K3 (Max)](/model/kimi-k3-max.html): #2 among free chat models\n\n## Sources\n\n- [openai/mcpfs: MCP Filesystem Tools](https://github.com/openai/mcpfs), GitHub trending (official), 1 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-05-openai-publishes-mcp-filesystem-tools-for-linux-fuse-and-virtio-fs).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-05"
   }
  },
  "ricostruzione": {
