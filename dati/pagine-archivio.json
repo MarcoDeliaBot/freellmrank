@@ -6333,15 +6333,12 @@
   },
   "/model/mixtral-8x22b-instruct-v0-1.html": {
    "modello": {
-    "chiave": "mistralai/mixtral-8x22b-instruct",
+    "chiave": "mixtral-8x22b-instruct-v0-1",
     "nome": "Mixtral 8x22B Instruct v0.1",
     "org": "mistral",
     "licenza": "Apache 2.0",
     "aperto": true,
-    "or": {
-     "id": "mistralai/mixtral-8x22b-instruct",
-     "gratis": false
-    },
+    "or": null,
     "hf": null,
     "cat": {
      "chat": {
