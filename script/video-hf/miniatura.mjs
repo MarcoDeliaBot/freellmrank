@@ -86,6 +86,9 @@ export function copertina(file, info) {
 
 if (process.argv[1] && import.meta.url.endsWith(path.basename(process.argv[1]))) {
   const [file, fileInfo] = process.argv.slice(2);
-  const testo = copertina(file, JSON.parse(fs.readFileSync(fileInfo, 'utf8')));
+  const info = JSON.parse(fs.readFileSync(fileInfo, 'utf8'));
+  const testo = info.miniaturaFatta ? '' : copertina(file, info);
+  // il segno «miniaturaFatta» evita che controlla-release.mjs la disegni una seconda volta sopra la prima
+  if (testo) fs.writeFileSync(fileInfo, JSON.stringify({ ...info, miniaturaFatta: testo }, null, 1));
   console.log(testo ? `Copertina: «${testo}»` : 'Copertina: fotogramma (Short o nessuna proposta valida)');
 }
