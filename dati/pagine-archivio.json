@@ -28291,6 +28291,42 @@
     "copertina": "/video/nuovo-sico-gui-4b.jpg"
    },
    "data": "2026-12-05"
+  },
+  "/blog/news-2026-12-05-anthropic-publishes-pretraining-loss-curve-alongside-openai-and-mai.html": {
+   "post": {
+    "slug": "news-2026-12-05-anthropic-publishes-pretraining-loss-curve-alongside-openai-and-mai",
+    "titolo": "Anthropic publishes pretraining loss curve alongside OpenAI and MAI",
+    "descr": "Anthropic releases its pretraining loss data, comparing internal models to OpenAI's, highlighting similar loss but differing capability scores.",
+    "data": "2026-12-05",
+    "tema": "Research",
+    "corpo": "Anthropic has added its pretraining‑loss curve to the public set that already includes OpenAI and MAI, according to a Latent Space post dated December 4, 2026.\n\nThe company measured loss on its own codebase, so the curve cannot be placed on the same scale as OpenAI’s, but the shapes are described as “close enough”.\n\nAnthropic’s internal Sonnet 3.5, 3.6 and 3.7 models show nearly identical loss values, yet their Epoch Capabilities Index scores rise from 130 to 133 and 140, indicating post‑training improvements despite stable loss.\n\nThe release follows a broader discussion on using pretraining loss as a pacing metric for AI development, highlighted in an Anthropic blog that references Jakub Pachocki’s OpenAI loss trend and outlines three drawbacks of relying solely on loss.\n\nAnthropic also notes that limiting training by FLOP count would be ineffective for most 2026 Claude models, many of which fall below the previously proposed SB‑53 threshold.\n\n## What it means for you\n\nFor AI users, the new data clarifies that lower loss does not automatically translate to higher real‑world performance, underscoring the need to look at composite metrics like the ECI. Developers of free or locally‑run models can use the loss curves to benchmark pretraining efficiency, but must combine them with task‑specific evaluations to gauge usefulness.\n\n## Sources\n\n- [\\[AINews\\] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.](https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/), Latent Space, 5 Dec 2026\n- [Measuring model capabilities for pacing the frontier \\ Anthropic](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv), anthropic.com (official), 4 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-05-anthropic-publishes-pretraining-loss-curve-alongside-openai-and-mai).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-05"
+  },
+  "/blog/news-2026-12-05-sierra-cuts-three-month-project-to-two-days-using-openai-codex.html": {
+   "post": {
+    "slug": "news-2026-12-05-sierra-cuts-three-month-project-to-two-days-using-openai-codex",
+    "titolo": "Sierra cuts three‑month project to two days using OpenAI Codex",
+    "descr": "Sierra’s AI team built an internal platform and role‑based access control in days, not months, with OpenAI Codex.",
+    "data": "2026-12-05",
+    "tema": "Business",
+    "corpo": "Startup Sierra used OpenAI’s Codex to create an internal AI platform named Pinecone that assists employees with answers, meeting prep, code reviews and more.\n\nThe team launched an end‑to‑end cloud agent in one week by connecting Pinecone to Codex’s app server, a task that normally takes weeks of engineering effort.\n\nThree months after Pinecone’s internal launch, over 90% of Sierra’s staff were using the platform.\n\nAllen Chen, engineer on Sierra’s AI Acceleration team, said Codex handled planning, implementation and verification, allowing rapid parallel development.\n\n## What it means for you\n\nFor AI users, Codex shows how a powerful code‑generation model can accelerate internal tooling, reducing development cycles dramatically. For those seeking free or locally hosted models, the result highlights the productivity gap between open‑source options and commercial services like Codex.\n\n## Sources\n\n- [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex), OpenAI (official), 4 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-05-sierra-cuts-three-month-project-to-two-days-using-openai-codex).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-05"
+  },
+  "/blog/news-2026-12-05-simon-willison-launches-november-sponsors-only-newsletter-on-dec-4-202.html": {
+   "post": {
+    "slug": "news-2026-12-05-simon-willison-launches-november-sponsors-only-newsletter-on-dec-4-202",
+    "titolo": "Simon Willison launches November sponsors‑only newsletter on Dec 4 2026",
+    "descr": "The newsletter offers curated LLM updates for $10/month and highlights recent model releases and research.",
+    "data": "2026-12-05",
+    "tema": "Business",
+    "corpo": "Simon Willison published his November sponsors‑only newsletter on 4 December 2026.\n\nThe edition covers LLM inflection points at the AIE Code Summit, the impact of LLMs on Lenny's Podcast, and a month‑long focus on Claude.\n\nIt also lists recent model releases, including a claim that Claude helped solve the Riemann hypothesis.\n\nWillison’s GitHub Sponsors page confirms the $10/month tier and lists the projects supported by sponsorships, such as Datasette and the LLM command‑line tool.\n\n## What it means for you\n\nFor AI users, the newsletter provides a concise source of LLM news, saving time on research. For those seeking free or local models, the FreeLLMArena rankings show Gemini 3.8 Flash leading free chat models, while the paid Gemini 4 Carbon tops paid options.\n\n## On FreeLLMArena\n\nFrom our rankings on 5 Dec 2026, based on Arena's blind votes:\n\n- [Gemini 3.8 Flash (High)](/model/gemini-3-8-flash-high.html): #1 among free chat models\n\n## Sources\n\n- [November sponsors-only newsletter](https://simonwillison.net/2026/Dec/4/november/), Simon Willison, 4 Dec 2026\n- [Sponsor @simonw on GitHub Sponsors · GitHub](https://github.com/sponsors/simonw/), github.com (official), 4 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-05-simon-willison-launches-november-sponsors-only-newsletter-on-dec-4-202).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-05"
   }
  },
  "ricostruzione": {

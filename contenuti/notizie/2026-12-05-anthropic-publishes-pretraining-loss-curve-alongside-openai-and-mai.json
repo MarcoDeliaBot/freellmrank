@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-05-anthropic-publishes-pretraining-loss-curve-alongside-openai-and-mai",
+ "titolo": "Anthropic publishes pretraining loss curve alongside OpenAI and MAI",
+ "descr": "Anthropic releases its pretraining loss data, comparing internal models to OpenAI's, highlighting similar loss but differing capability scores.",
+ "tema": "Research",
+ "paragrafi": [
+  "Anthropic has added its pretraining‑loss curve to the public set that already includes OpenAI and MAI, according to a Latent Space post dated December 4, 2026.",
+  "The company measured loss on its own codebase, so the curve cannot be placed on the same scale as OpenAI’s, but the shapes are described as “close enough”.",
+  "Anthropic’s internal Sonnet 3.5, 3.6 and 3.7 models show nearly identical loss values, yet their Epoch Capabilities Index scores rise from 130 to 133 and 140, indicating post‑training improvements despite stable loss.",
+  "The release follows a broader discussion on using pretraining loss as a pacing metric for AI development, highlighted in an Anthropic blog that references Jakub Pachocki’s OpenAI loss trend and outlines three drawbacks of relying solely on loss.",
+  "Anthropic also notes that limiting training by FLOP count would be ineffective for most 2026 Claude models, many of which fall below the previously proposed SB‑53 threshold."
+ ],
+ "perche": [
+  "For AI users, the new data clarifies that lower loss does not automatically translate to higher real‑world performance, underscoring the need to look at composite metrics like the ECI. Developers of free or locally‑run models can use the loss curves to benchmark pretraining efficiency, but must combine them with task‑specific evaluations to gauge usefulness."
+ ],
+ "pubblicato": "2026-12-05",
+ "titoloFonte": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+ "fonti": [
+  {
+   "nome": "Latent Space",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+   "titolo": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+   "ufficiale": false,
+   "data": "2026-12-05"
+  },
+  {
+   "nome": "anthropic.com",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv",
+   "titolo": "Measuring model capabilities for pacing the frontier \\ Anthropic",
+   "ufficiale": true,
+   "data": "2026-12-04"
+  }
+ ],
+ "frasiTolte": 0
+}
