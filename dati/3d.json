@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04",
+ "aggiornato": "2026-12-05",
  "licenze": {
   "mit": {
    "nome": "MIT",
@@ -22,27 +22,27 @@
  },
  "modelli": [
   {
-   "repo": "microsoft/TRELLIS-image-large",
-   "nome": "TRELLIS (image)",
-   "lab": "Microsoft",
-   "da": "Image",
-   "licenza": "mit",
-   "demo": "microsoft/TRELLIS",
-   "download": 2415072,
-   "like": 714,
-   "creato": "2024-12-02",
-   "b": null
-  },
-  {
    "repo": "microsoft/TRELLIS.2-4B",
    "nome": "TRELLIS.2",
    "lab": "Microsoft",
    "da": "Image",
    "licenza": "mit",
    "demo": "microsoft/TRELLIS.2",
-   "download": 2403400,
-   "like": 1577,
+   "download": 2482691,
+   "like": 1578,
    "creato": "2025-12-01",
+   "b": null
+  },
+  {
+   "repo": "microsoft/TRELLIS-image-large",
+   "nome": "TRELLIS (image)",
+   "lab": "Microsoft",
+   "da": "Image",
+   "licenza": "mit",
+   "demo": "microsoft/TRELLIS",
+   "download": 2447785,
+   "like": 714,
+   "creato": "2024-12-02",
    "b": null
   },
   {
@@ -52,10 +52,22 @@
    "da": "Image",
    "licenza": "apache",
    "demo": "TencentARC/InstantMesh",
-   "download": 548272,
+   "download": 548896,
    "like": 350,
    "creato": "2024-04-10",
    "b": null
+  },
+  {
+   "repo": "stabilityai/stable-fast-3d",
+   "nome": "Stable Fast 3D",
+   "lab": "Stability AI",
+   "da": "Image",
+   "licenza": "stability",
+   "demo": "stabilityai/stable-fast-3d",
+   "download": 411981,
+   "like": 1689,
+   "creato": "2024-07-17",
+   "b": 1
   },
   {
    "repo": "stabilityai/TripoSR",
@@ -64,7 +76,7 @@
    "da": "Image",
    "licenza": "mit",
    "demo": "stabilityai/TripoSR",
-   "download": 377284,
+   "download": 380045,
    "like": 703,
    "creato": "2024-02-29",
    "b": null
@@ -76,22 +88,10 @@
    "da": "Image",
    "licenza": "tencent",
    "demo": "tencent/Hunyuan3D-2",
-   "download": 347786,
-   "like": 1873,
+   "download": 350357,
+   "like": 1874,
    "creato": "2025-01-20",
    "b": null
-  },
-  {
-   "repo": "stabilityai/stable-fast-3d",
-   "nome": "Stable Fast 3D",
-   "lab": "Stability AI",
-   "da": "Image",
-   "licenza": "stability",
-   "demo": "stabilityai/stable-fast-3d",
-   "download": 280823,
-   "like": 1689,
-   "creato": "2024-07-17",
-   "b": 1
   },
   {
    "repo": "tencent/Hunyuan3D-2.1",
@@ -100,8 +100,8 @@
    "da": "Image",
    "licenza": "tencent",
    "demo": "tencent/Hunyuan3D-2.1",
-   "download": 146235,
-   "like": 1425,
+   "download": 149632,
+   "like": 1428,
    "creato": "2025-06-13",
    "b": null
   },
@@ -112,7 +112,7 @@
    "da": "Image",
    "licenza": "tencent",
    "demo": "tencent/Hunyuan3D-2mini-Turbo",
-   "download": 76594,
+   "download": 73828,
    "like": 161,
    "creato": "2025-03-12",
    "b": null
@@ -124,7 +124,7 @@
    "da": "Several photos",
    "licenza": "tencent",
    "demo": "tencent/Hunyuan3D-2mv",
-   "download": 34692,
+   "download": 35706,
    "like": 342,
    "creato": "2025-03-12",
    "b": null
@@ -136,7 +136,7 @@
    "da": "Image",
    "licenza": "mit",
    "demo": "VAST-AI/TripoSG",
-   "download": 14866,
+   "download": 15297,
    "like": 155,
    "creato": "2025-03-24",
    "b": 1.4
@@ -148,7 +148,7 @@
    "da": "Text",
    "licenza": "mit",
    "demo": null,
-   "download": 11188,
+   "download": 12246,
    "like": 88,
    "creato": "2025-03-24",
    "b": null
@@ -160,7 +160,7 @@
    "da": "Text or image",
    "licenza": "mit",
    "demo": null,
-   "download": 4932,
+   "download": 4997,
    "like": 290,
    "creato": "2023-07-04",
    "b": null
@@ -172,7 +172,7 @@
    "da": "Image",
    "licenza": "stability",
    "demo": "stabilityai/stable-point-aware-3d",
-   "download": 3976,
+   "download": 4191,
    "like": 480,
    "creato": "2024-12-28",
    "b": 2
