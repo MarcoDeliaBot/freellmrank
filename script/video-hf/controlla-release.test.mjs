@@ -69,3 +69,11 @@ test('nessuna scheda vera esce con «nome: Agent Skill»', async () => {
     assert.ok(!titoloVuoto(t) && t.length <= 60, `${f}: ${t}`);
   }
 });
+
+test('il soggetto si cerca a parole intere nel nome della release', () => {
+  const info = { nome: 'notizia-elephant-goldfish-modelli-gratis-2026-12-01', titolo: 'Elephant-Goldfish on Free AI: Do Reviewers Help?', tag: ['Elephant-Goldfish Model', 'Elephant-Goldfish'] };
+  assert.deepEqual(soggetti(info, 'video-notizia-elephant-goldfish-modelli-gratis-2026-12-01'), ['Elephant-Goldfish']);
+  assert.deepEqual(sistemaInfo(info, { tag: 'video-notizia-elephant-goldfish-modelli-gratis-2026-12-01' }).cambi, []);
+  // senza un tag che sia davvero il nome, il titolo non si tocca
+  assert.deepEqual(soggetti({ ...info, tag: ['Elephant-Goldfish Model'] }, 'video-notizia-elephant-goldfish-modelli-gratis-2026-12-01'), []);
+});

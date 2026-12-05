@@ -40,9 +40,10 @@ export const eShort = (tag, info) => /^video-(breve|nuovo|settimana|gpu|corto)-/
 
 // i tag che sono il soggetto del video: compaiono anche nel nome della release (video-modello-ernie-5.5-… → «ERNIE-5.5-…»)
 export function soggetti(info, tag) {
-  const nome = pezzo(info.nome || tag.replace(/^video-/, ''));
+  // a parole intere: «elephant-goldfish-model» non sta in «…-elephant-goldfish-modelli-gratis-…»
+  const nome = `-${pezzo(info.nome || tag.replace(/^video-/, ''))}-`;
   return [...new Set((info.tag || []).map((t) => String(t).trim()))]
-    .filter((t) => { const p = pezzo(t); return p.length >= 3 && !GENERICI.has(p) && !/^[\d.-]+$/.test(p) && nome.includes(p); })
+    .filter((t) => { const p = pezzo(t); return p.length >= 3 && !GENERICI.has(p) && !/^[\d.-]+$/.test(p) && nome.includes(`-${p}-`); })
     .sort((a, b) => b.length - a.length);
 }
 
