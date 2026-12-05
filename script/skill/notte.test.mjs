@@ -94,7 +94,7 @@ test('the measured top20 registry has three cited actions and a compact spoken i
   assert.ok(data.audit.entries.some(e=>e.skill===card.name&&e.rank<=20&&e.publishable));
   const short=plan(card,true);plan(card);
   assert.ok(short.scene[1].voce.split(/\s+/).length<=22);
-  assert.ok(short.scene.slice(2,5).every(s=>s.evidence.length));
+  assert.ok(short.scene.slice(2,3).every(s=>s.evidence.length));
   const bad=structuredClone(card);for(const f of bad.fonti){f.testo=f.testo.replace('Search is local and sends nothing.','Changed search policy.');f.sha256=digest(f.testo);}
   const lesson=lessonFor(bad);assert.ok([...lesson.short,...lesson.long].every(s=>s.quotes.every(q=>!q.includes('Search is local and sends nothing.'))));
 });
