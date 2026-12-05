@@ -42,7 +42,8 @@ export function paginaAgenti(dati, blog) {
   const file = path.join(RADICE, 'dati', 'agenti-always-on.json');
   if (!fs.existsSync(file)) return;
   const { agenti, verificato } = JSON.parse(fs.readFileSync(file, 'utf8'));
-  for (const a of agenti) a.indice = affidabilita(a, verificato);
+  // un agente aggiunto dopo (es. FreeDuet, 5/12/2026) ha la sua data di misura in «misurato»
+  for (const a of agenti) a.indice = affidabilita(a, a.misurato || verificato);
   const quanti = agenti.length, aperti = agenti.filter((a) => a.tipo === 'open'), lab = agenti.filter((a) => a.tipo !== 'open');
   const inItalia = agenti.filter((a) => a.italia === 'yes').length;
   const piuAffidabile = [...agenti].sort((x, y) => y.indice.totale - x.indice.totale)[0];
@@ -67,7 +68,7 @@ export function paginaAgenti(dati, blog) {
   const indice = (a) => {
     const i = a.indice;
     const dett = a.tipo === 'open'
-      ? `${num(a.stelle)} GitHub stars · ${a.commit30 >= 100 ? '100+' : a.commit30} commits in the last 30 days · ${a.rilasci90} releases in the last 90 days`
+      ? `${num(a.stelle)} GitHub stars · ${a.commit30 >= 100 ? '100+' : a.commit30} commits in the last 30 days · ${a.rilasci90} releases in the last 90 days${a.misurato ? ` (measured ${fmtData(a.misurato)})` : ''}`
       : `Last official update ${fmtData(a.aggiornato)}${a.incidenti.length ? '' : ' · no security incident found'}`;
     return `<div class="agente-indice"><div class="agente-indice-testa"><span class="small muted">Reliability index</span><b>${i.totale}<span class="small muted">/100</span></b></div>
 <span class="aff-barra"><span style="width:${i.totale}%"></span></span>
@@ -78,7 +79,8 @@ ${(a.incidenti || []).map(([t, u]) => `<span class="small agente-incidente">Inci
   const scheda = (a) => `<article class="agente" id="${esc(a.id)}" data-gratis="${a.gratis}" data-italia="${esc(a.italia)}" data-browser="${esc(a.browserLive)}" data-mcp="${esc(a.mcp)}" data-tipo="${esc(a.tipo)}">
 <div class="agente-testa"><h3>${esc(a.nome)}</h3><span class="small muted">${esc(a.azienda)}</span>${a.gratis ? '<span class="tag free">Free</span>' : '<span class="tag web">Paid plan</span>'}</div>
 <p class="small">${esc(a.punti)}.</p>
-${indice(a)}
+${a.autore ? `<p class="small agente-autore"><b>Disclosure:</b> ${esc(a.autore)}</p>
+` : ''}${indice(a)}
 <div class="agente-righe">
 ${riga('In Italy / EU now', a.italia, a.italiaNota)}
 ${riga('Own computer, works with your PC off', a.computer, a.computerNota)}
@@ -133,7 +135,7 @@ ${grafico}
 <div class="faq-griglia">
 <div class="faq-voce"><h3>You are in Italy or the EU</h3><p>Today the safe choices are the free, self-hosted ones. Claude Duet and Muse are not available here yet; ChatGPT dots and Google’s Gemini agent do not say clearly which countries they cover.</p></div>
 <div class="faq-voce"><h3>You want the most mature free one</h3><p>OpenClaw and Hermes Agent have the longest track record and the most active upkeep. ZeroClaw asks for approval before medium-risk actions by default.</p></div>
-<div class="faq-voce"><h3>You want a team of bots</h3><p>Grok Bot runs several bots that talk to each other in group chats, and you can watch and take over its browser. Free: NanoClaw and AnyModelBot also run several bots.</p></div>
+<div class="faq-voce"><h3>You want a team of bots</h3><p>Grok Bot runs several bots that talk to each other in group chats, and you can watch and take over its browser. Free: NanoClaw and AnyModelBot also run several bots, and <a href="#freeduet">FreeDuet</a> gives you a ready-made team with a right hand that hands work to specialists (made by the same author as FreeLLMArena).</p></div>
 <div class="faq-voce"><h3>You live in ChatGPT, Slack or Teams</h3><p>ChatGPT dots answer in ChatGPT, Slack and Teams and keep the context across them. The first dot is included in Pro and Business Premium.</p></div>
 </div></div>`,
   });

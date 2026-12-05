@@ -473,6 +473,48 @@
       "commit30": 1,
       "rilasci90": 0,
       "modelloPagato": true
+    },
+    {
+      "id": "freeduet",
+      "nome": "FreeDuet",
+      "azienda": "FreeDuet (open source, MIT)",
+      "autore": "FreeDuet is made by the same author as FreeLLMArena, so this card is not an independent review.",
+      "gratis": true,
+      "prezzo": "Free software with no paid tier, but it runs on your own paid Claude subscription through the official Claude Code app; no API key",
+      "modello": "Claude, through Claude Code; a second engine and a local model are built but off by default",
+      "lancio": "14 November 2026 (v0.1)",
+      "italia": "yes",
+      "italiaNota": "Runs on your own computer; tested on Windows with WSL2 and on Linux",
+      "computer": "partial",
+      "computerNota": "Each member works in its own isolated computer and browser, on your machine",
+      "browserLive": "yes",
+      "browserNota": "A live browser view: you type passwords and codes there yourself",
+      "mcp": "unclear",
+      "mcpNota": "Not described in the README",
+      "approvazioni": "yes",
+      "approvazioniNota": "Payments, passwords and security settings always come to you; a reviewer model checks sends, signatures, bookings and deletions against what you typed",
+      "canali": "Its own web app, Slack, Teams and SMS; phone in progress",
+      "punti": "A right hand, Iris, splits your request among fifteen specialists (mail, contracts, invoices, bookings, writing, repairs, meals), each with its own browser; Gmail and Google Calendar",
+      "fonti": [
+        [
+          "MarcoDeliaBot/freeduet on GitHub",
+          "https://github.com/MarcoDeliaBot/freeduet"
+        ],
+        [
+          "FreeDuet website",
+          "https://freeduet.com"
+        ]
+      ],
+      "tipo": "open",
+      "stadio": "early",
+      "stadioNota": "Latest release v0.2.3 of 26 November 2026; its README says some team tests were below their bars",
+      "dal": "2026-11-14",
+      "repo": "MarcoDeliaBot/freeduet",
+      "stelle": 2,
+      "commit30": 100,
+      "rilasci90": 5,
+      "misurato": "2026-12-05",
+      "modelloPagato": true
     }
   ]
 }
