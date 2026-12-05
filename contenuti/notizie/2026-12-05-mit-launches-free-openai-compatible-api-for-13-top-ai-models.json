@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-05-mit-launches-free-openai-compatible-api-for-13-top-ai-models",
+ "titolo": "MIT launches free OpenAI‑compatible API for 13 top AI models",
+ "descr": "MIT’s Institute of AI offers unrestricted, no‑cost access to Claude, GPT and GLM models via a single OpenAI‑compatible endpoint.",
+ "tema": "Software",
+ "paragrafi": [
+  "The Massachusetts Institute of Technology’s Institute of AI released a public API that aggregates 13 leading language models, including Claude, GPT and GLM families.",
+  "The service uses standard OpenAI‑compatible endpoints, allowing tools like OpenCode, Codex CLI and PowerShell scripts to connect without modification.",
+  "All models are free forever; MIT funds the operation and there is no subscription, credit‑card requirement or token billing.",
+  "Before the first request, users must accept a brief lawful‑use agreement, after which access remains active for 24 hours per API key.",
+  "The catalog can be retrieved via GET /v1/models, and example calls show typical JSON payloads for chat completions."
+ ],
+ "perche": [
+  "Developers and researchers gain immediate, cost‑free access to state‑of‑the‑art models, removing financial barriers to experimentation. The open, OpenAI‑compatible interface also simplifies integration with existing workflows, encouraging broader use of advanced AI without needing local hardware."
+ ],
+ "pubblicato": "2026-12-05",
+ "titoloFonte": "rinbayconra1977/mit-institute-free-ai-api: Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+   "titolo": "rinbayconra1977/mit-institute-free-ai-api: Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+   "ufficiale": false,
+   "data": "2026-12-04"
+  }
+ ],
+ "frasiTolte": 0
+}

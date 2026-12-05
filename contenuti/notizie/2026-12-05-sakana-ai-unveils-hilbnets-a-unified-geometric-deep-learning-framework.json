@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-05-sakana-ai-unveils-hilbnets-a-unified-geometric-deep-learning-framework",
+ "titolo": "Sakana AI unveils HilbNets, a unified geometric deep learning framework",
+ "descr": "HilbNets, an open‑source framework that merges graph, sheaf and gauge‑equivariant networks, appears in a NeurIPS 2026 spotlight paper.",
+ "tema": "Research",
+ "paragrafi": [
+  "Sakana AI released HilbNets as a NeurIPS 2026 spotlight paper. The work involved researchers from the University of Pennsylvania, Northeastern, Harvard and Brown.",
+  "The framework treats each point in a domain as carrying a full function. Convolution uses the bundle's connection Laplacian, extending the Laplace‑Beltrami operator to infinite‑dimensional data.",
+  "In traffic‑forecasting tests on METR‑LA (207 sensors) and PEMS‑BAY (325 sensors), HilbNets with free transport achieved a 3.938 MAE at the 60‑minute horizon on METR‑LA, a 14.5% drop versus a frozen‑identity baseline.",
+  "Models ranged from 5,756 to 119,036 parameters and used 12 input time steps. A circulant‑transport version used about one‑tenth of the parameters while retaining most of the accuracy gain.",
+  "The code is released under the MIT license and runs on Python 3.11 with PyTorch 2.2.2."
+ ],
+ "perche": [
+  "HilbNets provides a single mathematical basis for many geometric deep‑learning models, lowering the need to design separate architectures for each domain. Because the framework is open source, developers of free or locally hosted models can adopt it without licensing fees and benefit from the convergence guarantees and transferability demonstrated on real‑world data."
+ ],
+ "pubblicato": "2026-12-05",
+ "titoloFonte": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+   "titolo": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+   "ufficiale": false,
+   "data": "2026-12-05"
+  },
+  {
+   "nome": "pub.sakana.ai",
+   "url": "https://pub.sakana.ai/hilbnets/",
+   "titolo": "HilbNets: A Missing Framework for Geometric Deep Learning",
+   "ufficiale": true,
+   "data": "2026-12-05"
+  }
+ ],
+ "frasiTolte": 0
+}
