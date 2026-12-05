@@ -1,0 +1,155 @@
+{
+ "nome": "modello-flung-8b",
+ "titolo": "flung-8b: What's New, Hardware Needed, How to Run It Free",
+ "descrizione": "FLUNG-8B brings parallel token generation to language models, decoding up to 6.5 tokens per pass. It’s a research-grade, open-source model trained on a trillion tokens, ideal for non-commercial experimentation.\n\nSize: 9B parameters · context 0K · memory at 4-bit about 8 GB.\nRTX 3060 12 GB + 32 GB RAM: about 47 tokens/s\nRTX 4090 + 64 GB RAM: about 120 tokens/s\nRTX 5090 + 64 GB RAM: about 196 tokens/s\nMac M4 Max 128 GB: about 59 tokens/s\nNVIDIA DGX Spark 128 GB: about 36 tokens/s\nRyzen AI Max+ 395 128 GB: about 34 tokens/s\nMac Studio M3 Ultra 512 GB: about 80 tokens/s\nModel card: https://huggingface.co/black-forest-labs/flung-8b\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "flung-8b",
+  "Black-forest"
+ ],
+ "condividi": "flung-8b by Black-forest: 9B parameters, about 8 GB at 4-bit; smallest home machine that holds it: RTX 4060. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "flung-8b: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "flung-8b: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "flung-8b: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "flung-8b : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "flung-8b: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "flung-8b",
+    "gb": 8,
+    "scheda": {
+     "id": "rtx4060",
+     "nome": "RTX 4060",
+     "gb": 8,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "flung-8b",
+    "vel": 47,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "flung-8b",
+    "vel": 120,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "flung-8b",
+    "vel": 196,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "flung-8b",
+    "vel": 59,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "flung-8b",
+    "vel": 36,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "flung-8b",
+    "vel": 34,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "flung-8b",
+    "vel": 80,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "voce": [
+  "FLUNG-8B drafts 128 tokens at once, refining them in parallel. It can decode up to 6.5 tokens per forward pass, a first for a flow-based language model.",
+  "FLUNG-8B is a language flow transformer built by Black-forest Labs. The model has 7.9 billion parameters, or 9 billion when you count the embedding layer. It was trained on roughly one trillion tokens, all drawn from open-source datasets. The weights are released under a CC BY-NC 4.0 license, meaning you can use them for research but not for commercial products.",
+  "Unlike traditional autoregressive models that generate one token at a time, FLUNG drafts a whole block of 128 tokens as noise and refines them together. With the default sampler it produces 4.8 tokens per forward pass, and with early-stop it reaches 6.5 tokens per pass, staying within two points of a full 64-step denoising run. The model can run on a single GPU, making it accessible for home setups.",
+  "The paper reports zero-shot results on several generative benchmarks. With the default 64-step plus early-stop setting, FLUNG scores 87.9 on GSM8K, 70.7 on MATH, 60.8 on HumanEval, and a 5.68 rating on MT-Bench. These numbers are averages over three random seeds and use a temperature of 0.3 with top-p 0.9.",
+  "FLUNG’s parallel decoding gives it a speed edge for tasks like code generation or math problem solving, where it matches other open-source diffusion models. However, like other models of its size, it can generate statements that sound correct but are factually wrong. It was trained mainly on English text and code, so performance in other languages is not evaluated.",
+  "If you are a researcher curious about language flow architectures, FLUNG offers a ready-to-use example. Home users with a GPU like an RTX 4060 can load the model fully in memory. Its fast parallel decoding is useful for anyone needing quick generation of code, math solutions, or instruction following, as long as the use is non-commercial and includes human review of outputs.",
+  "What do you need to run it at home? At 4-bit it takes about 8 gigabytes of memory. The smallest home machine that holds it fully is an RTX 40 60. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 47 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 120 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the CC BY-NC 4.0 license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare flung 8b with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-flung-8b",
+ "pubblicato": "2026-12-05"
+}

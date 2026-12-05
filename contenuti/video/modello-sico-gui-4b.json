@@ -1,0 +1,155 @@
+{
+ "nome": "modello-sico-gui-4b",
+ "titolo": "Sico-GUI-4B: What's New, Hardware Needed, How to Run It Free",
+ "descrizione": "Sico-GUI-4B is a free, open-source Android GUI agent that learns through a data-model co-evolution loop. It offers a 54.3 percent success rate on AndroidWorld and runs on consumer-grade GPUs.\n\nSize: 4.5B parameters · context 256K · memory at 4-bit about 5 GB.\nRTX 3060 12 GB + 32 GB RAM: about 86 tokens/s\nRTX 4090 + 64 GB RAM: about 208 tokens/s\nRTX 5090 + 64 GB RAM: about 318 tokens/s\nMac M4 Max 128 GB: about 95 tokens/s\nNVIDIA DGX Spark 128 GB: about 66 tokens/s\nRyzen AI Max+ 395 128 GB: about 62 tokens/s\nMac Studio M3 Ultra 512 GB: about 122 tokens/s\nModel card: https://huggingface.co/microsoft/Sico-GUI-4B\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "Sico-GUI-4B",
+  "Microsoft"
+ ],
+ "condividi": "Sico-GUI-4B by Microsoft: 4.5B parameters, about 5 GB at 4-bit; smallest home machine that holds it: RTX 4060. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "Sico-GUI-4B: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "Sico-GUI-4B: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "Sico-GUI-4B: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "Sico-GUI-4B : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "Sico-GUI-4B: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "Sico-GUI-4B",
+    "gb": 5,
+    "scheda": {
+     "id": "rtx4060",
+     "nome": "RTX 4060",
+     "gb": 8,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "Sico-GUI-4B",
+    "vel": 86,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Sico-GUI-4B",
+    "vel": 208,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Sico-GUI-4B",
+    "vel": 318,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Sico-GUI-4B",
+    "vel": 95,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Sico-GUI-4B",
+    "vel": 66,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Sico-GUI-4B",
+    "vel": 62,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Sico-GUI-4B",
+    "vel": 122,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "voce": [
+  "Microsoft’s new Sico-GUI-4B learns by watching its own actions on Android screens. It uses a closed-loop data-model co-evolution to improve each generation.",
+  "Sico-GUI-4B is a multimodal decoder-only language model that takes a user’s natural-language request, a current Android screenshot, and a short summary of previous steps. It then produces a reasoning block, a step summary, and a single JSON-formatted action such as tap, type, scroll, navigate, or answer. The model was fine-tuned from Qwen3.5-4B and runs with a context length of 262,144 tokens, which lets it keep a long history of the interaction. It is released under an MIT license and can be downloaded from Hugging Face.",
+  "According to the model card, Sico-GUI-4B is built using a data-model co-evolution approach. In each of seven rounds the model runs tasks on Android emulators, collects trajectories, and then extracts training examples. Those examples expand each app’s State Machine Graph, which in turn generates new correction and coverage tasks for the next round. The vision encoder stays frozen while LoRA adapters are applied to all linear layers of the language model. This closed-loop process lets the data and the model improve together, a technique highlighted as the core novelty of the Sico project.",
+  "The model card reports evaluation on AndroidWorld, a suite of 116 tasks. Sico-GUI-4B achieved a mean success rate of 54.3 percent across three runs, which is 17.0 percentage points higher than the Qwen3.5-4B base model’s 37.4 percent. For comparison, the 2 billion version reached 41.1 percent and the 9 billion version reached 61.5 percent. The numbers are averages of three evaluation runs, and the report notes that run-to-run variance on multi-step tasks is non-trivial.",
+  "Sico-GUI-4B shines at automating Android app interactions from natural-language commands, as shown by its 54.3 percent success rate. However, the model is explicitly scoped to Android; it does not support desktop, web, or other mobile platforms. The evaluation was performed only on AndroidWorld, so performance on unseen apps or real devices is untested. The authors also note non-trivial variance between runs, especially for longer multi-step tasks, and that errors can accumulate, leading the model to misread screens or prematurely declare a task complete.",
+  "If you run AI models at home and have a GPU that can hold a 4 billion-parameter model, Sico-GUI-4B is a good fit. It runs on a RTX 4060 with 5 GB memory at 4-bit precision, and on a RTX 3060 it reaches about 86 tokens per second. Researchers exploring GUI agents, digital worker pipelines, or data-model co-evolution will find the open-source code and MIT license useful. Hobbyists who want to experiment with Android task automation without paying for an API can also download the weights from Hugging Face and serve them locally.",
+  "What do you need to run it at home? At 4-bit it takes about 5 gigabytes of memory. The smallest home machine that holds it fully is an RTX 40 60. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 86 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 208 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the MIT license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare Sico GUI 4B with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-sico-gui-4b",
+ "pubblicato": "2026-12-05"
+}
