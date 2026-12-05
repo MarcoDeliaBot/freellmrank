@@ -15,7 +15,36 @@ export const FORZA = ['barre', 'numeri', 'numero', 'confronto', 'mappa', 'immagi
 export const parole = (t) => String(t || '').split(/\s+/).filter(Boolean).length;
 const voceDi = (s) => (s.stampo === 'chiusura' ? chiusura.voceFissa(s.dati || {}, 'verticale') : s.voce || '');
 
-export function accorcia(scene, max = MAX_PAROLE_SHORT) {
+// 5/12/2026: gli Short delle notizie del 4-5/12 duravano 31-50 s (56-91 parole): la prima scena e la scena più forte
+// restavano intere anche oltre il budget. Ora, se si sfora, la voce si taglia a frasi intere: prima quella della scena forte,
+// poi quella della prima scena (almeno una frase ciascuna). Con «intatte» (guide con testi fissi) le voci non si toccano.
+const frasi = (t) => String(t || '').split(/(?<=[.!?])\s+/).filter(Boolean);
+function taglia(scena, budget) {
+  const f = frasi(scena.voce);
+  if (f.length <= 1 || parole(scena.voce) <= budget) return scena;
+  let voce = f[0];
+  for (const x of f.slice(1)) { if (parole(`${voce} ${x}`) > budget) break; voce = `${voce} ${x}`; }
+  return { ...scena, voce };
+}
+
+export function accorcia(scene, max = MAX_PAROLE_SHORT, { intatte = false } = {}) {
+  const r = scelte(scene, max);
+  if (intatte) return r;
+  const tot = (xs) => xs.reduce((n, s) => n + parole(voceDi(s)), 0);
+  const corpo = r.filter((s) => s.stampo !== 'chiusura');
+  if (corpo.length < 2 || tot(r) <= max) return r;
+  const forza = (s) => { const i = FORZA.indexOf(s.stampo); return i < 0 ? FORZA.length : i; };
+  const ordine = corpo.slice(1).map((s, i) => ({ s, i: i + 1 })).sort((a, b) => forza(a.s) - forza(b.s) || a.i - b.i);
+  const out = [...r];
+  for (const k of [...ordine.map((x) => x.i), 0]) {
+    const sfora = tot(out) - max;
+    if (sfora <= 0) break;
+    out[k] = taglia(out[k], parole(out[k].voce) - sfora);
+  }
+  return out;
+}
+
+function scelte(scene, max) {
   const fine = scene.filter((s) => s.stampo === 'chiusura');
   const corpo = scene.filter((s) => s.stampo !== 'chiusura');
   if (corpo.length <= 1) return scene;

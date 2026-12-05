@@ -66,10 +66,10 @@ const prepara = (info, memoria = {}) => esegui('Prepara la descrizione', { nodi:
 test('link di iscrizione in prima riga, una volta sola', () => {
   const d = prepara({ titolo: 'T', descrizione: 'Prima riga\nSeconda' }).descrizione;
   assert.equal(d.split('\n')[0], LINK);
-  assert.equal(d, `${LINK}\nPrima riga\nSeconda\n\n#FreeAI #LLM #AI`);
+  assert.equal(d, `${LINK}\n💬 What should we test next on free AI models? Tell us in the comments.\nPrima riga\nSeconda\n\n#FreeAI #LLM #AI`);
   // già presente (anche non in cima): resta uno solo, in cima
   const due = prepara({ titolo: 'T', descrizione: `Prima riga\n${LINK}` }).descrizione;
-  assert.equal(due, `${LINK}\nPrima riga\n\n#FreeAI #LLM #AI`);
+  assert.equal(due, `${LINK}\n💬 What should we test next on free AI models? Tell us in the comments.\nPrima riga\n\n#FreeAI #LLM #AI`);
   // lo Short tiene anche il rimando al video lungo
   const s = prepara({ titolo: 'S', descrizione: 'Testo\nFull story: https://freellmarena.com/x', lungo: 'video-modello-x' }, { ids: { 'video-modello-x': 'ABC' } }).descrizione;
   assert.equal(s.split('\n')[0], LINK);
@@ -102,4 +102,22 @@ test('tag in 3 gruppi, entro 15 e 500 caratteri', () => {
   assert.ok(q.length <= 15);
   assert.ok(q.reduce((s, t) => s + t.length + 2, 0) + q.length - 1 <= 500);
   for (const t of ['free LLM', 'artificial intelligence']) assert.ok(q.includes(t));
+});
+
+// 5/12/2026: il 4-5/12 la domanda mancava in 14 video su 24 e nelle notizie stava sotto i capitoli; 7 video su 24 senza tag
+test("domanda per i commenti in seconda riga: spostata se c'è, secondo il tipo di video se manca", () => {
+  const conTag = (tag, info) => esegui('Prepara la descrizione', { nodi: { 'Solo sul canale FreeLLMArena': { tag }, 'Leggi i video già sul canale': {} }, json: info, memoria: {} })[0].json.descrizione.split(String.fromCharCode(10));
+  const notizia = conTag('video-notizia-x', { titolo: 'T', descrizione: ['Apertura', '', 'Chapters:', '0:00 Intro', '', '💬 Would you use Qwen4? Why or why not? Tell us in the comments.', '', 'Key facts:'].join(String.fromCharCode(10)) });
+  assert.equal(notizia[1], '💬 Would you use Qwen4? Why or why not? Tell us in the comments.');
+  assert.equal(notizia[2], 'Apertura');
+  assert.equal(notizia.filter((r) => r.startsWith('💬')).length, 1);
+  assert.equal(conTag('video-modello-sico-gui-4b', { titolo: "Sico-GUI-4B: What's New, Hardware Needed", descrizione: 'A' })[1], '💬 Would you run Sico-GUI-4B on your own PC? Tell us in the comments.');
+  assert.equal(conTag('video-breve-skill-x-referrals', { titolo: 'referrals: Agent Skill', descrizione: 'A' })[1], '💬 Which skill should we test next on free AI models? Tell us in the comments.');
+});
+
+test("la lingua si imposta senza cancellare i tag, anche se l'API non li ha ancora", () => {
+  const r = esegui('Aggiungi la lingua', { nodi: { 'Segna come caricato': { lingua: 'en' }, 'Prepara la descrizione': { parole: 'Qwen4,free AI,LLM' } },
+    json: { items: [{ id: 'V', snippet: { title: 'T', description: 'D', categoryId: '28' } }] } })[0].json;
+  assert.deepEqual(r.snippet.tags, ['Qwen4', 'free AI', 'LLM']);
+  assert.equal(r.snippet.defaultLanguage, 'en');
 });

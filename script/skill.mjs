@@ -8,6 +8,7 @@ import { render } from './skill/video.mjs';
 import { explain } from './skill/spiega.mjs';
 import { read, write, ROOT } from './skill/fonti.mjs';
 import { digest, topicExists, releasedTopics } from './skill/verifica.mjs';
+import { inTema } from './skill/tema.mjs';
 import { plan } from './skill/video.mjs';
 import { prepareArchive } from './skill/archivio.mjs';
 import { runCandidates, finishNight } from './skill/notte.mjs';
@@ -32,7 +33,8 @@ const args=process.argv.slice(2);
 const prova=args.includes('--prova') || process.env.PROVA==='true' || process.env.GITHUB_REF!=='refs/heads/main';
 const offline=args.includes('--offline'); // reuse a dated, reviewed local catalogue for tests
 if(prova&&process.env.SCRIVI_URL&&!/^https:\/\/[a-z0-9-]+\.freellmrank\.pages\.dev$/.test(process.env.SCRIVI_URL))throw Error('Trial Workers endpoint must be this project\'s Cloudflare Pages preview');
-const count=prova?1:Math.max(1,Math.min(2,Number(process.env.MAX_SKILL || 2)));
+// 5/12/2026: one skill a night by default (skill video-virali: non-news videos come out as drafts, one pair a day)
+const count=prova?1:Math.max(1,Math.min(2,Number(process.env.MAX_SKILL || 1)));
 const folder=path.join(ROOT,'video/skill-tutorial');
 fs.mkdirSync(folder,{recursive:true});
 if(args.includes('--pubblica')) {
@@ -53,7 +55,9 @@ if(args.includes('--pubblica')) {
       continue;
     }
     const info=JSON.parse(fs.readFileSync(video.files.find(f=>f.endsWith('.json')),'utf8'));
-    run('gh',['release','create',video.release,...video.files,'--target',process.env.GITHUB_SHA || run('git',['rev-parse','HEAD']).trim(),'--title',info.titolo,'--notes',`Full story: https://freellmarena.com/${result.tipo==='skill'?'skills':'tutorials'}/${result.slug}`,'--latest=false']);
+    // 5/12/2026 (Marco: «correggili»): drafts, like every non-news video (skill video-virali, point 3). n8n reads releases
+    // without a token, so a draft stays out of the upload queue until Marco publishes it after review.
+    run('gh',['release','create',video.release,...video.files,'--target',process.env.GITHUB_SHA || run('git',['rev-parse','HEAD']).trim(),'--title',info.titolo,'--notes',`Full story: https://freellmarena.com/${result.tipo==='skill'?'skills':'tutorials'}/${result.slug}`,'--latest=false','--draft']);
   }
   console.log(`Published ${delivery.completed.length*2} verified releases`);
   process.exit(0);
@@ -74,7 +78,8 @@ try {
     else existing.push(...releasedTopics(tags));
   }
   const wanted=prova?process.env.PROVA_SKILL:null;
-  const eligible=catalogue.skills.filter(c=>!topicExists(c,existing)&&(!wanted||c.name===wanted));
+  // 5/12/2026: only AI and developer skills; marketing skills (onboarding, referrals) brought the wrong audience
+  const eligible=catalogue.skills.filter(c=>!topicExists(c,existing)&&inTema(c)&&(!wanted||c.name===wanted));
   if(wanted&&!catalogue.audit.entries.some(e=>e.skill===wanted&&['passed','warning'].includes(e.status)))throw Error('Requested trial skill is not eligible in the measured top20');
   const requestedTutorial=prova?process.env.PROVA_TUTORIAL:null;
   const staged=[];

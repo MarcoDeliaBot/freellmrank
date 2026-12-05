@@ -34,7 +34,8 @@ export function pianoBreve(lungo) {
     copertina: 0,
     notizia: lungo.notizia,
     // 4/12/2026: circa 20 secondi (corto.mjs): gancio, la scena più forte, chiusura
-    scene: accorcia([...contenuto, { stampo: 'chiusura', etichetta: 'FreeLLMArena', dati: { invito: 'canale' } }]),
+    // 5/12/2026: se si sfora, le voci si tagliano a frasi intere; non nelle guide con testi fissi
+    scene: accorcia([...contenuto, { stampo: 'chiusura', etichetta: 'FreeLLMArena', dati: { invito: 'canale' } }], undefined, { intatte: !!f }),
   };
 }
 
