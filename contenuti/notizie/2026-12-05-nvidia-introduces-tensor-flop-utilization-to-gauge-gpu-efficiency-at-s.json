@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-05-nvidia-introduces-tensor-flop-utilization-to-gauge-gpu-efficiency-at-s",
+ "titolo": "NVIDIA introduces Tensor Flop Utilization to gauge GPU efficiency at scale",
+ "descr": "Tensor Flop Utilization (TFU) offers a telemetry‑based proxy for Model FLOPs Utilization, enabling fleet‑wide efficiency tracking on NVIDIA GPUs.",
+ "tema": "Research",
+ "paragrafi": [
+  "NVIDIA's technical blog announced Tensor Flop Utilization (TFU) as a new metric for measuring the share of peak Tensor Core throughput achieved by a job.",
+  "TFU derives from GPU telemetry, using tensor pipe activity and SM clock ratio, and avoids the per‑model FLOPs calculations required by Model FLOPs Utilization (MFU).",
+  "Fleet measurements covering 54.8 million GPU‑hours reported an average TFU of 17.2 % for LLM training, while the best‑tuned runs reached 30–40 % TFU."
+ ],
+ "perche": [
+  "TFU gives operators a low‑overhead way to monitor GPU utilization across large clusters, helping to identify under‑used resources and improve training cost efficiency."
+ ],
+ "pubblicato": "2026-12-05",
+ "titoloFonte": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+   "titolo": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+   "ufficiale": true,
+   "data": "2026-12-04"
+  }
+ ],
+ "frasiTolte": 3
+}

@@ -28111,6 +28111,42 @@
     "tipo": "News"
    },
    "data": "2026-12-04"
+  },
+  "/blog/news-2026-12-05-black-forest-labs-launches-flung-8b-on-hugging-face.html": {
+   "post": {
+    "slug": "news-2026-12-05-black-forest-labs-launches-flung-8b-on-hugging-face",
+    "titolo": "Black Forest Labs launches flung-8b on Hugging Face",
+    "descr": "The 8‑billion‑parameter flung-8b model is now available on Hugging Face with a CC‑BY‑NC‑4.0 license.",
+    "data": "2026-12-05",
+    "tema": "LLMs",
+    "corpo": "Black Forest Labs added its flung-8b model to the Hugging Face hub on 2026‑12‑04.\n\nThe repository (black-forest-labs/flung-8b) lists the model as a text‑generation and conversational model built with Transformers and safetensors.\n\nThe model contains 9,032,087,168 BF16 parameters and a total file size of 18,064,204,440 bytes. It is not quantized and has no single‑home machine requirement listed.\n\nTags include \"flung\", \"feature-extraction\", \"language-flow\", and a reference to arXiv paper 2612.06003 on training language flow models from scratch.\n\n## What it means for you\n\nThe open release lets developers experiment with an 8B‑parameter model without cost, supporting research and hobbyist projects. For users seeking free or locally runnable AI, flung-8b adds another option to the growing pool of accessible large language models.\n\n## Sources\n\n- [Black Forest Labs releases flung-8b on Hugging Face](https://huggingface.co/black-forest-labs/flung-8b), Hugging Face trending (official), 4 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-05-black-forest-labs-launches-flung-8b-on-hugging-face).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-04"
+  },
+  "/blog/news-2026-12-05-nvidia-introduces-tensor-flop-utilization-to-gauge-gpu-efficiency-at-s.html": {
+   "post": {
+    "slug": "news-2026-12-05-nvidia-introduces-tensor-flop-utilization-to-gauge-gpu-efficiency-at-s",
+    "titolo": "NVIDIA introduces Tensor Flop Utilization to gauge GPU efficiency at scale",
+    "descr": "Tensor Flop Utilization (TFU) offers a telemetry‑based proxy for Model FLOPs Utilization, enabling fleet‑wide efficiency tracking on NVIDIA GPUs.",
+    "data": "2026-12-05",
+    "tema": "Research",
+    "corpo": "NVIDIA's technical blog announced Tensor Flop Utilization (TFU) as a new metric for measuring the share of peak Tensor Core throughput achieved by a job.\n\nTFU derives from GPU telemetry, using tensor pipe activity and SM clock ratio, and avoids the per‑model FLOPs calculations required by Model FLOPs Utilization (MFU).\n\nFleet measurements covering 54.8 million GPU‑hours reported an average TFU of 17.2 % for LLM training, while the best‑tuned runs reached 30–40 % TFU.\n\n## What it means for you\n\nTFU gives operators a low‑overhead way to monitor GPU utilization across large clusters, helping to identify under‑used resources and improve training cost efficiency.\n\n## Sources\n\n- [Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/), NVIDIA Developer (official), 4 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-05-nvidia-introduces-tensor-flop-utilization-to-gauge-gpu-efficiency-at-s).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-04"
+  },
+  "/blog/news-2026-12-05-openai-limits-apollo-research-s-access-in-embedded-safety-assessment.html": {
+   "post": {
+    "slug": "news-2026-12-05-openai-limits-apollo-research-s-access-in-embedded-safety-assessment",
+    "titolo": "OpenAI limits Apollo Research’s access in embedded safety assessment",
+    "descr": "OpenAI reduced the scope of data and model access for Apollo, sparking criticism over transparency and evaluation credibility.",
+    "data": "2026-12-05",
+    "tema": "Policy",
+    "corpo": "OpenAI announced a first phase of embedded assessments with four independent assessors, including Apollo Research, on November 16, 2026.\n\nApollo’s head of research, Alex Meinke, later said the lab’s access fell short of promised “employee‑like” access, restricting evaluation to only part of one model’s training.\n\nOpenAI responded that the access provided includes selected public and unreleased models, training checkpoints, relevant data, monitoring systems, and researcher support, and that Apollo can request additional access.\n\nOther assessors – METR, Goodfire and Transluce – received similar deep‑access resources, though each engagement differs in scope and duration.\n\n## What it means for you\n\nLimited evaluator access may hinder independent verification of model alignment, affecting trust among regulators and users. For developers of free or local models, the episode highlights the importance of transparent, comprehensive safety audits to ensure reliable deployment.\n\n## Sources\n\n- [OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/), TechCrunch, 4 Dec 2026\n- [Our first phase of embedded assessments | OpenAI](https://openai.com/index/our-first-phase-of-embedded-assessments/), openai.com (official), 16 Nov 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-05-openai-limits-apollo-research-s-access-in-embedded-safety-assessment).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-04"
   }
  },
  "ricostruzione": {
