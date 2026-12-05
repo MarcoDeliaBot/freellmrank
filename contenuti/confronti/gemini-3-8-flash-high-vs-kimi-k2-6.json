@@ -1,0 +1,32 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3.8 Flash (High)",
+    "Kimi K2.6"
+  ],
+  "descr": "Kimi K2.6 vs Gemini 3.8 Flash: Gemini 3.8 Flash leads in Arena scores and wins the blind vote.",
+  "risposta": "Gemini 3.8 Flash is the better model in the direct comparison. It scores 1498 points versus 1461 for Kimi K2.6, a 37-point gap. In blind human votes Gemini wins about 55 % of the time. The lead is consistent across all four Arena categories.",
+  "dimensioni": "Gemini 3.8 Flash does not disclose its model size, so the download size is unknown. Kimi K2.6 is 1 026.9 B total, with 32.2 B active parameters, and requires roughly a 624 GB download when using 4-bit quantisation.",
+  "velocita": "Both models run only through an online service on current consumer GPUs. Gemini 3.8 Flash is listed as “online only” for RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB. Kimi K2.6 also does not fit on any of those home machines, so neither can be run locally at full speed with the tested hardware.",
+  "gratisA": "Gemini 3.8 Flash can be accessed for free via Google’s Gemini API free tier. The model is proprietary but the API allows unlimited trial queries within the free quota.",
+  "gratisB": "Kimi K2.6 is released under a Modified MIT license, so you can download the weights and run the model on your own hardware at no cost. The download is large, but once obtained the model can be used offline.",
+  "sceglieA": "Choose Gemini 3.8 Flash if you want the highest overall performance in chat, coding, vision, and document tasks. It consistently outperforms Kimi K2.6 in every Arena category. The model is also convenient to use through a free cloud API, avoiding the need for massive storage.",
+  "sceglieB": "Pick Kimi K2.6 when open weights and local control are important. The model can be run on your own machine after downloading, giving you full ownership of the data and inference pipeline. It may suit developers who prefer self-hosted solutions despite the large download size.",
+  "categorie": {
+    "Chat": "Gemini 3.8 Flash leads with a chat score of 1498, while Kimi K2.6 scores 1461. The margin shows a clear preference for Gemini in conversational quality.",
+    "WebDev (coding)": "In coding tasks Gemini 3.8 Flash scores 1583 compared to Kimi K2.6’s 1509. The higher score indicates better assistance for programming queries.",
+    "Vision": "Gemini 3.8 Flash achieves 1292 points versus 1265 for Kimi K2.6, giving it a modest edge in image-related tasks.",
+    "Documents": "For document handling Gemini 3.8 Flash records 1471 points, outpacing Kimi K2.6’s 1450. The lead suggests stronger performance on summarisation and analysis."
+  },
+  "scritto": "2026-12-05",
+  "aggiornato": "2026-12-05",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "Gemini 3.8 Flash (High)",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "download and run at home · Modified MIT license",
+    "puntiA": 1498,
+    "puntiB": 1461,
+    "dataArena": "2026-11-22"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3.8 Flash (High)",
+    "MiMo-V2.5-Pro"
+  ],
+  "descr": "Gemini 3.8 Flash leads MiMo-V2.5-Pro in Arena scores and speed, both free via API or download.",
+  "risposta": "Gemini 3.8 Flash is the better model. In the blind Arena vote it wins about 55% of the time, a 32-point lead. It also scores higher in both chat and coding categories. MiMo-V2.5-Pro trails on all measured fronts.",
+  "dimensioni": "MiMo-V2.5-Pro reports a size of 1023.2 B with 42.9 B active and a 4-bit download of roughly 621 GB. Gemini 3.8 Flash does not disclose its model size, so no download estimate is available.",
+  "velocita": "Both models require online access only; none fit on a home machine with 64 GB RAM and a 4-bit offload. RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB all list the models as online-only.",
+  "gratisA": "Gemini 3.8 Flash can be accessed for free through Google’s Gemini API free tier. The model is under a proprietary license, so you cannot download the weights.",
+  "gratisB": "MiMo-V2.5-Pro is available under an MIT license. You can download the weights and run the model at home without paying any fees.",
+  "sceglieA": "Pick Gemini 3.8 Flash if you want the higher Arena scores in chat and coding. It is ideal when you can rely on an online API and prefer a proprietary solution. The model also benefits from Google’s infrastructure for consistent performance.",
+  "sceglieB": "Choose MiMo-V2.5-Pro when open weights are important and you are prepared to handle a large download. The MIT license lets you modify and host the model yourself. It is a good fit for projects that need full control over the model code.",
+  "categorie": {
+    "Chat": "In the Chat arena Gemini 3.8 Flash scores 1498, beating MiMo-V2.5-Pro’s 1466. The margin reflects a clear preference among voters.",
+    "WebDev (coding)": "For coding tasks Gemini 3.8 Flash leads with 1583 points versus MiMo-V2.5-Pro’s 1479. The advantage suggests stronger performance on programming prompts."
+  },
+  "scritto": "2026-12-05",
+  "aggiornato": "2026-12-05",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "Gemini 3.8 Flash (High)",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1498,
+    "puntiB": 1466,
+    "dataArena": "2026-11-22"
+  }
+}

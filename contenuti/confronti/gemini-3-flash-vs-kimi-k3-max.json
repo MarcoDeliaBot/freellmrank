@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3 Flash",
+    "Kimi K3 (Max)"
+  ],
+  "descr": "Kimi K3 leads Gemini 3 Flash in Arena chat scores and coding benchmarks.",
+  "risposta": "Kimi K3 is better than Gemini 3 Flash. In the Arena blind vote it earned 1488 points while Gemini 3 Flash got 1473, a 15-point lead. Voters preferred Kimi K3 about 52 % of the time. The lead also appears in the coding category.",
+  "dimensioni": "Gemini 3 Flash does not disclose its model size. Kimi K3 weighs 2779.9 B in total, with 104.6 B active parameters, and requires roughly 1686 GB to download in 4-bit format.",
+  "velocita": "Both models are listed as online-only for all tested hardware. Neither Gemini 3 Flash nor Kimi K3 fits on RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, or Ryzen AI Max+ 395 128 GB. They must be accessed through a cloud service.",
+  "gratisA": "Gemini 3 Flash can be used for free via Google’s Gemini API free tier. The model is under a proprietary license and cannot be tried directly on FreeLLMArena.",
+  "gratisB": "Kimi K3 is available as open weights that you can download and run at home. It is distributed under the Kimi K3 license and does not require a cloud subscription.",
+  "sceglieA": "Pick Gemini 3 Flash if you prefer a managed cloud API and do not want to handle large model files. It is suitable for users who need quick access without local storage constraints. The proprietary license may be acceptable for commercial projects that rely on Google’s infrastructure.",
+  "sceglieB": "Choose Kimi K3 when you want full control over the model and the ability to run it locally. Its open weights let you integrate it into custom pipelines. The large download size is justified for users who need the best coding performance in the Arena rankings.",
+  "categorie": {
+    "Chat": "In the Chat arena category Kimi K3 scores 1488 points, ahead of Gemini 3 Flash’s 1473. The margin reflects a modest but consistent preference for Kimi K3 in conversational tasks.",
+    "WebDev (coding)": "For coding tasks Kimi K3 leads strongly with 1660 points versus Gemini 3 Flash’s 1441. This makes Kimi K3 the clearer choice for developers seeking higher code generation quality."
+  },
+  "scritto": "2026-12-05",
+  "aggiornato": "2026-12-05",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "Kimi K3 (Max)",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "download and run at home · Kimi K3 license",
+    "puntiA": 1473,
+    "puntiB": 1488,
+    "dataArena": "2026-11-22"
+  }
+}
