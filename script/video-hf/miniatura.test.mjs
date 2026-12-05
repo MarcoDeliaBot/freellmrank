@@ -31,11 +31,13 @@ test('notizie: la proposta del modello se regge, poi i numeri dei punti, trattin
 test('skill: il titolo dice cosa fa, non solo «Agent Skill»', () => {
   const t = (c) => titoloYT(titoliSkill({ tipo: 'skill', titolo: `${c.name}: Agent Skill`, ...c }));
   assert.equal(t({ name: 'agent-browser', descr: 'Browser automation CLI for AI agents.' }), 'agent-browser: Browser automation CLI for AI agents');
-  // le frasi scritte per il modello non diventano titolo
-  assert.equal(t({ name: 'referrals', descr: 'When the user wants to create a referral program.' }), 'referrals: Agent Skill');
+  // dalle frasi scritte per il modello («When the user wants…») si prende il cosa
+  assert.equal(t({ name: 'referrals', descr: 'When the user wants to create a referral program.' }), 'referrals: Create a referral program | Agent Skill');
+  assert.equal(t({ name: 'x', descr: 'You are an expert marketer.' }), 'x: Agent Skill');
   // troppo lunga: si taglia solo a una pausa naturale
   assert.equal(t({ name: 'remotion-render', descr: 'Export a Remotion video, still image, or editable OpenTimelineIO timeline' }), 'remotion-render: Export a Remotion video, still image');
-  assert.equal(t({ name: 'remotion-captions', descr: 'Transcribing, displaying and animating captions' }), 'remotion-captions: Agent Skill');
+  // senza pausa naturale: tagliata a parola intera, mai «Agent Skill» da solo
+  assert.equal(t({ name: 'remotion-captions', descr: 'Transcribing, displaying and animating captions' }), 'remotion-captions: Transcribing, displaying and animating');
 });
 
 const ffmpeg = spawnSync('ffmpeg', ['-version']).status === 0;

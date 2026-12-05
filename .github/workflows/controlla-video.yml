@@ -1,0 +1,50 @@
+# Ogni video passa da qui prima di YouTube (Marco, 5/12/2026: copertina, titolo delle skill, nome nel titolo e trattini
+# su TUTTI i video, anche quelli fatti a mano). script/video-hf/controlla-release.mjs sistema i file della release e la
+# segna con «controllato.txt»; il flusso n8n (n8n/video-youtube.json) carica solo le release segnate.
+# Parte quando esce una release, ogni 15 minuti (le release create dalle altre corse con GITHUB_TOKEN non fanno
+# partire questo file) e a mano. Il repository è pubblico: i minuti di Actions non si pagano.
+name: Controlla i video prima di YouTube
+
+on:
+  release:
+    types: [published]
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+    inputs:
+      release:
+        description: 'Una release sola (es. video-modello-x). Vuoto = tutte quelle in attesa'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: controlla-video
+  cancel-in-progress: false
+
+jobs:
+  controlla:
+    if: github.event_name != 'release' || startsWith(github.event.release.tag_name, 'video-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+      - name: ffmpeg
+        run: command -v ffmpeg >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q ffmpeg; }
+      - name: Prove
+        run: node --test --test-timeout=120000 script/video-hf/controlla-release.test.mjs
+      - name: Controlla e sistema
+        env:
+          UNA: ${{ github.event_name == 'release' && github.event.release.tag_name || inputs.release }}
+        run: |
+          if [ -n "$UNA" ]; then node script/video-hf/controlla-release.mjs --release "$UNA"
+          else node script/video-hf/controlla-release.mjs --in-attesa; fi

@@ -12,7 +12,7 @@ const esegui = (nome, { nodi = {}, json = {}, memoria = {} }) => {
 };
 const ora = Date.now();
 const fa = (giorni) => new Date(ora - giorni * 864e5).toISOString();
-const rel = (tag, giorni) => ({ tag_name: tag, created_at: fa(giorni), assets: [{ name: 'v.mp4', browser_download_url: 'm' }, { name: 'v.json', browser_download_url: 'j' }] });
+const rel = (tag, giorni) => ({ tag_name: tag, created_at: fa(giorni), assets: [{ name: 'v.mp4', browser_download_url: 'm' }, { name: 'v.json', browser_download_url: 'j' }, { name: 'controllato.txt', browser_download_url: 'c' }] });
 // sceglie un video alla volta, segnandolo come fatto, finché la coda è vuota
 function ordine(release) {
   const memoria = {}, fuori = [];
@@ -129,4 +129,12 @@ test('trattini normali in titolo, descrizione e tag', () => {
   assert.ok(v.descrizione.includes('1,000,000-token'));
   assert.ok(v.parole.split(',').includes('61-billion'));
   assert.ok(!/[‐‑]/.test(JSON.stringify(v)));
+});
+
+test('n8n carica solo le release segnate da controlla-video.yml («controllato.txt»)', () => {
+  const senza = rel('video-modello-x', 1);
+  senza.assets = senza.assets.filter((a) => a.name !== 'controllato.txt');
+  const scegli = (lista) => esegui('Scegli il video da caricare', { nodi: { 'Leggi i video pronti su GitHub': lista, 'Leggi i video già sul canale': {} }, memoria: {} });
+  assert.deepEqual(scegli([senza]), []);
+  assert.equal(scegli([senza, rel('video-modello-y', 2)])[0].json.tag, 'video-modello-y');
 });
