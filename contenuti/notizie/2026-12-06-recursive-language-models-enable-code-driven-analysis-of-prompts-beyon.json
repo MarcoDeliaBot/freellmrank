@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-06-recursive-language-models-enable-code-driven-analysis-of-prompts-beyon",
+ "titolo": "Recursive Language Models enable code‑driven analysis of prompts beyond context windows",
+ "descr": "MIT researchers propose a model that uses code to break up long inputs, improving performance on information‑dense tasks.",
+ "tema": "Research",
+ "paragrafi": [
+  "At NeurIPS 2026, the paper \"Recursive Language Models\" was highlighted as a top pick by multiple reviewers.",
+  "The work, authored by Alex Zhang, Tim Kraska and Omar Khattab, shows how language models can employ code to inspect and recursively analyze prompts that exceed their native context limits.",
+  "By partitioning a long prompt and allocating extra compute to the harder sections, the approach boosts accuracy on tasks that require dense information processing.",
+  "It joins other highlighted works such as \"Finetuning with Sampling\" and \"Generative Modeling via Drifting\" in the conference preview."
+ ],
+ "perche": [
+  "For AI users, the technique offers a way to handle longer documents without expanding model size, potentially reducing latency and cost."
+ ],
+ "pubblicato": "2026-12-06",
+ "titoloFonte": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+ "fonti": [
+  {
+   "nome": "Latent Space",
+   "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+   "titolo": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+   "ufficiale": false,
+   "data": "2026-12-06"
+  },
+  {
+   "nome": "alphaxiv.org",
+   "url": "https://www.alphaxiv.org/conferences/neurips/2026",
+   "titolo": "NeurIPS 2026 papers | alphaXiv",
+   "ufficiale": true,
+   "data": "2026-12-06"
+  }
+ ],
+ "frasiTolte": 2
+}

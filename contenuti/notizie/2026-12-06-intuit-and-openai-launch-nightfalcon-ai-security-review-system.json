@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-06-intuit-and-openai-launch-nightfalcon-ai-security-review-system",
+ "titolo": "Intuit and OpenAI launch NightFalcon AI security‑review system",
+ "descr": "NightFalcon uses OpenAI models to map business workflows, find vulnerabilities and guide remediation, with 87% of findings confirmed as fixes.",
+ "tema": "Business",
+ "paragrafi": [
+  "Intuit and OpenAI announced NightFalcon, an AI‑powered security‑review platform that combines Intuit’s business context with OpenAI’s cyber models accessed through Daybreak Red and Daybreak Blue.",
+  "The system maps services, data and workflows into a code graph, applies supplied policies, and uses agents to investigate potential authorization gaps, excessive permissions and missing authentication.",
+  "Findings are reviewed by separate agents that challenge evidence before a final report is generated, showing affected code, reproduction steps and suggested fixes.",
+  "Intuit reports that 87% of NightFalcon’s findings were confirmed vulnerabilities that were fixed, while the remainder were deemed benign."
+ ],
+ "perche": [
+  "NightFalcon automates the tracing of security flaws across complex, multi‑service workflows, reducing manual effort for security engineers. For organizations relying on AI‑generated code, it offers a way to keep vulnerability exposure low without needing extensive in‑house expertise."
+ ],
+ "pubblicato": "2026-12-06",
+ "titoloFonte": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+ "fonti": [
+  {
+   "nome": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "titolo": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "ufficiale": true,
+   "data": "2026-12-03"
+  }
+ ],
+ "frasiTolte": 1
+}

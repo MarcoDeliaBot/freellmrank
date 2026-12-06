@@ -28561,6 +28561,30 @@
     "copertina": "/video/settimana-2026-12-06.jpg"
    },
    "data": "2026-12-06"
+  },
+  "/blog/news-2026-12-06-intuit-and-openai-launch-nightfalcon-ai-security-review-system.html": {
+   "post": {
+    "slug": "news-2026-12-06-intuit-and-openai-launch-nightfalcon-ai-security-review-system",
+    "titolo": "Intuit and OpenAI launch NightFalcon AI security‑review system",
+    "descr": "NightFalcon uses OpenAI models to map business workflows, find vulnerabilities and guide remediation, with 87% of findings confirmed as fixes.",
+    "data": "2026-12-06",
+    "tema": "Business",
+    "corpo": "Intuit and OpenAI announced NightFalcon, an AI‑powered security‑review platform that combines Intuit’s business context with OpenAI’s cyber models accessed through Daybreak Red and Daybreak Blue.\n\nThe system maps services, data and workflows into a code graph, applies supplied policies, and uses agents to investigate potential authorization gaps, excessive permissions and missing authentication.\n\nFindings are reviewed by separate agents that challenge evidence before a final report is generated, showing affected code, reproduction steps and suggested fixes.\n\nIntuit reports that 87% of NightFalcon’s findings were confirmed vulnerabilities that were fixed, while the remainder were deemed benign.\n\n## What it means for you\n\nNightFalcon automates the tracing of security flaws across complex, multi‑service workflows, reducing manual effort for security engineers. For organizations relying on AI‑generated code, it offers a way to keep vulnerability exposure low without needing extensive in‑house expertise.\n\n## Sources\n\n- [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit), OpenAI (official), 3 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-06-intuit-and-openai-launch-nightfalcon-ai-security-review-system).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-06"
+  },
+  "/blog/news-2026-12-06-recursive-language-models-enable-code-driven-analysis-of-prompts-beyon.html": {
+   "post": {
+    "slug": "news-2026-12-06-recursive-language-models-enable-code-driven-analysis-of-prompts-beyon",
+    "titolo": "Recursive Language Models enable code‑driven analysis of prompts beyond context windows",
+    "descr": "MIT researchers propose a model that uses code to break up long inputs, improving performance on information‑dense tasks.",
+    "data": "2026-12-06",
+    "tema": "Research",
+    "corpo": "At NeurIPS 2026, the paper \"Recursive Language Models\" was highlighted as a top pick by multiple reviewers.\n\nThe work, authored by Alex Zhang, Tim Kraska and Omar Khattab, shows how language models can employ code to inspect and recursively analyze prompts that exceed their native context limits.\n\nBy partitioning a long prompt and allocating extra compute to the harder sections, the approach boosts accuracy on tasks that require dense information processing.\n\nIt joins other highlighted works such as \"Finetuning with Sampling\" and \"Generative Modeling via Drifting\" in the conference preview.\n\n## What it means for you\n\nFor AI users, the technique offers a way to handle longer documents without expanding model size, potentially reducing latency and cost.\n\n## Sources\n\n- [Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv](https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/), Latent Space, 6 Dec 2026\n- [NeurIPS 2026 papers | alphaXiv](https://www.alphaxiv.org/conferences/neurips/2026), alphaxiv.org (official), 6 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-06-recursive-language-models-enable-code-driven-analysis-of-prompts-beyon).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-06"
   }
  },
  "ricostruzione": {
