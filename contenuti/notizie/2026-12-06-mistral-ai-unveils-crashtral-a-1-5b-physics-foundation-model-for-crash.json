@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-06-mistral-ai-unveils-crashtral-a-1-5b-physics-foundation-model-for-crash",
+ "titolo": "Mistral AI unveils Crashtral, a 1.5B physics foundation model for crash simulation",
+ "descr": "Mistral releases Crashtral, a 1.5‑billion‑parameter model that predicts full‑vehicle frontal crash deformation in seconds, with open weights slated for January 2027.",
+ "tema": "Research",
+ "paragrafi": [
+  "Mistral AI announced Crashtral, a 1.5 billion‑parameter physics foundation model designed to predict vehicle deformation, stress and plastic strain in frontal crashes.",
+  "The model was trained on 40,000 full‑vehicle finite element simulations covering eight vehicles and can output predictions in seconds with millimeter‑scale accuracy.",
+  "Fine‑tuning requires 6.8‑to‑27× fewer simulations than training from scratch, and adapting to finer meshes needed 18 times less data than a new model would.",
+  "Crashtral’s architecture supports production‑vehicle meshes of over 20 million nodes and scales across multiple NVIDIA GPUs.",
+  "Mistral will release the open‑weight version on Hugging Face in January 2027, offering an early preview for partners and allowing custom fine‑tuning via Mistral Forge."
+ ],
+ "perche": [
+  "For engineers, Crashtral could replace costly high‑performance‑computing runs with fast AI predictions, accelerating design cycles. For the broader AI community, the forthcoming open weights provide a rare large‑scale physics model that can be explored, fine‑tuned, and integrated into free or local AI workflows."
+ ],
+ "pubblicato": "2026-12-06",
+ "titoloFonte": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+   "titolo": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+   "ufficiale": false,
+   "data": "2026-12-04"
+  },
+  {
+   "nome": "mistral.ai",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "titolo": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+   "ufficiale": true,
+   "data": "2026-12-04"
+  }
+ ],
+ "frasiTolte": 0
+}
