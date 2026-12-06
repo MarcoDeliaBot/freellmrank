@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-06-poseljacob-releases-inkling-2-mini-tweet-v5-on-hugging-face",
+ "titolo": "poseljacob releases Inkling-2-Mini-tweet-v5 on Hugging Face",
+ "descr": "Inkling-2-Mini-tweet-v5, a Tinker‑trained tweet writer, is now publicly available with detailed methodology and evaluation results.",
+ "tema": "Research",
+ "paragrafi": [
+  "The model is a $0 Tinker‑trained checkpoint for generating tweets, accompanied by training scripts and a full methodology document.",
+  "Evaluation shows the model scores 68.0% human‑like on Blind Arena v5, outperforming Claude Opus 5.5’s 13.9% mean score across three adversarial OSS human metrics.",
+  "A three‑architecture local MPS Human‑vs‑AI Speech Detector ensemble (ModernBERT‑base, DeBERTa‑v3‑large, RoBERTa‑base) achieved 92.6% ROC‑AUC on unseen authors.",
+  "Additional components include a deterministic voice_gate_v5 anti‑AI‑slop verifier and a $0 Hit Predictor LoRA with 86.2% overall accuracy."
+ ],
+ "perche": [
+  "The release provides a free, openly accessible tweet‑generation model with strong human‑like performance, useful for developers experimenting with social‑media content creation. Its accompanying detector and verifier tools help ensure output quality, supporting the broader push for transparent, locally runnable AI solutions."
+ ],
+ "pubblicato": "2026-12-06",
+ "titoloFonte": "poseljacob releases Inkling-2-Mini-tweet-v5 on Hugging Face",
+ "fonti": [
+  {
+   "nome": "Hugging Face trending",
+   "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+   "titolo": "poseljacob releases Inkling-2-Mini-tweet-v5 on Hugging Face",
+   "ufficiale": true,
+   "data": "2026-11-30"
+  }
+ ],
+ "frasiTolte": 2
+}

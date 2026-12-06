@@ -1,0 +1,33 @@
+{
+ "nome": "2026-12-06-ai2-trains-4b-parameter-dr-tulu-2-in-a-17-52-simulated-web-beating-lar",
+ "titolo": "Ai2 trains 4B‑parameter DR Tulu 2 in a $17.52 simulated web, beating larger rivals",
+ "descr": "The Allen Institute built a cheap mini‑internet for under $20, letting its DR Tulu 2 agent outperform much larger open models on real‑world benchmarks.",
+ "tema": "Research",
+ "paragrafi": [
+  "When evaluated on three real‑web benchmarks, the simulation‑trained agents averaged 38.2 points, surpassing live‑web trained agents that scored 35.4 points, while search latency dropped from 186 seconds to 0.8 seconds per run.",
+  "DR Tulu 2 beat every open research agent it was compared with on nine of ten tests, including Alibaba’s 30‑billion‑parameter Tongyi DeepResearch, and came within 0.9 points of the 397‑billion‑parameter Qwen 3.5‑397B despite being 100‑times smaller.",
+  "The team also built specialized finance and science environments with just 100 practice questions each, improving performance both inside and outside those domains."
+ ],
+ "perche": [
+  "The cheap simulated web shows that high‑quality research agents can be trained without expensive API fees, lowering barriers for labs and developers. For users of free or locally run models, the approach promises more capable, cost‑effective tools that can be customized with their own document collections."
+ ],
+ "pubblicato": "2026-12-06",
+ "titoloFonte": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+ "fonti": [
+  {
+   "nome": "The Decoder",
+   "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+   "titolo": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+   "ufficiale": false,
+   "data": "2026-12-06"
+  },
+  {
+   "nome": "huggingface.co",
+   "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+   "titolo": "allenai/DR-Tulu2-4B · Hugging Face",
+   "ufficiale": true,
+   "data": "2026-12-06"
+  }
+ ],
+ "frasiTolte": 2
+}
