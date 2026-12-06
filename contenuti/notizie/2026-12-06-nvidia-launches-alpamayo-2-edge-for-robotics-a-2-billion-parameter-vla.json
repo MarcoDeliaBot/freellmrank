@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-06-nvidia-launches-alpamayo-2-edge-for-robotics-a-2-billion-parameter-vla",
+ "titolo": "NVIDIA launches Alpamayo 2 Edge for robotics, a 2‑billion‑parameter VLA model",
+ "descr": "The new Alpamayo 2 Edge for robotics predicts waypoints from camera feeds and language commands, achieving top success rates on navigation benchmarks.",
+ "tema": "Research",
+ "paragrafi": [
+  "NVIDIA announced Alpamayo 2 Edge for robotics, a 2‑billion‑parameter vision‑language‑action model designed for embodied navigation in indoor and outdoor settings.",
+  "The model predicts waypoints (x, y, yaw) from up to four camera views and natural‑language instructions, enabling real‑time inference on NVIDIA Jetson Thor.",
+  "NVIDIA provides a supervised fine‑tuning recipe for adapting the checkpoint to humanoid robots using Unitree G1 demonstrations, and a mixture‑of‑experts recipe that blends an off‑road expert fine‑tuned on TartanDrive."
+ ],
+ "perche": [
+  "The release gives developers a compact, high‑performing model that can run on edge devices, lowering hardware costs for robot navigation. Free‑or‑local AI users can leverage the provided fine‑tuning recipes to adapt the model to new robot platforms without relying on large cloud services."
+ ],
+ "pubblicato": "2026-12-06",
+ "titoloFonte": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+   "titolo": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+   "ufficiale": true,
+   "data": "2026-12-03"
+  }
+ ],
+ "frasiTolte": 2
+}

@@ -28523,6 +28523,30 @@
     "tipo": "News"
    },
    "data": "2026-12-05"
+  },
+  "/blog/news-2026-12-06-datasette-llm-0-2a0-adds-llm-sub-command-and-opentelemetry-support.html": {
+   "post": {
+    "slug": "news-2026-12-06-datasette-llm-0-2a0-adds-llm-sub-command-and-opentelemetry-support",
+    "titolo": "Datasette-llm 0.2a0 adds LLM sub‑command and OpenTelemetry support",
+    "descr": "The new pre‑release lets Datasette run LLM commands internally and adds token usage and tracing metrics.",
+    "data": "2026-12-06",
+    "tema": "Software",
+    "corpo": "Simon Willison announced the 0.2a0 pre‑release of the datasette-llm plugin on 5 December 2026.\n\nThe update introduces a new 'datasette llm' sub‑command, allowing standard LLM commands to run inside Datasette without needing the llm binary on the system path.\n\nConfiguration of API keys works directly via 'datasette llm keys set openai', even when Datasette is installed with Homebrew, uv, or pipx.\n\nOpenTelemetry integration now records spans for each prompt and chain call, tracking model ID, purpose, and outcomes while omitting raw text and actor details.\n\nAdditional telemetry includes a token usage histogram and a revised llm.models() ordering that shows the most recent models first.\n\n## What it means for you\n\nThese changes make it easier for developers to embed LLM functionality in Datasette projects without extra setup, and provide performance insights without exposing sensitive data. Users seeking free or locally hosted models benefit from tighter integration and observability while keeping their workflows simple.\n\n## Sources\n\n- [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/), Simon Willison, 5 Dec 2026\n- [Release 0.2a0 · datasette/datasette-llm · GitHub](https://github.com/datasette/datasette-llm/releases/tag/0.2a0), github.com (official), 5 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-06-datasette-llm-0-2a0-adds-llm-sub-command-and-opentelemetry-support).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-05"
+  },
+  "/blog/news-2026-12-06-nvidia-launches-alpamayo-2-edge-for-robotics-a-2-billion-parameter-vla.html": {
+   "post": {
+    "slug": "news-2026-12-06-nvidia-launches-alpamayo-2-edge-for-robotics-a-2-billion-parameter-vla",
+    "titolo": "NVIDIA launches Alpamayo 2 Edge for robotics, a 2‑billion‑parameter VLA model",
+    "descr": "The new Alpamayo 2 Edge for robotics predicts waypoints from camera feeds and language commands, achieving top success rates on navigation benchmarks.",
+    "data": "2026-12-06",
+    "tema": "Research",
+    "corpo": "NVIDIA announced Alpamayo 2 Edge for robotics, a 2‑billion‑parameter vision‑language‑action model designed for embodied navigation in indoor and outdoor settings.\n\nThe model predicts waypoints (x, y, yaw) from up to four camera views and natural‑language instructions, enabling real‑time inference on NVIDIA Jetson Thor.\n\nNVIDIA provides a supervised fine‑tuning recipe for adapting the checkpoint to humanoid robots using Unitree G1 demonstrations, and a mixture‑of‑experts recipe that blends an off‑road expert fine‑tuned on TartanDrive.\n\n## What it means for you\n\nThe release gives developers a compact, high‑performing model that can run on edge devices, lowering hardware costs for robot navigation. Free‑or‑local AI users can leverage the provided fine‑tuning recipes to adapt the model to new robot platforms without relying on large cloud services.\n\n## Sources\n\n- [Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/), NVIDIA Developer (official), 3 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-06-nvidia-launches-alpamayo-2-edge-for-robotics-a-2-billion-parameter-vla).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-05"
   }
  },
  "ricostruzione": {

@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-06-datasette-llm-0-2a0-adds-llm-sub-command-and-opentelemetry-support",
+ "titolo": "Datasette-llm 0.2a0 adds LLM sub‑command and OpenTelemetry support",
+ "descr": "The new pre‑release lets Datasette run LLM commands internally and adds token usage and tracing metrics.",
+ "tema": "Software",
+ "paragrafi": [
+  "Simon Willison announced the 0.2a0 pre‑release of the datasette-llm plugin on 5 December 2026.",
+  "The update introduces a new 'datasette llm' sub‑command, allowing standard LLM commands to run inside Datasette without needing the llm binary on the system path.",
+  "Configuration of API keys works directly via 'datasette llm keys set openai', even when Datasette is installed with Homebrew, uv, or pipx.",
+  "OpenTelemetry integration now records spans for each prompt and chain call, tracking model ID, purpose, and outcomes while omitting raw text and actor details.",
+  "Additional telemetry includes a token usage histogram and a revised llm.models() ordering that shows the most recent models first."
+ ],
+ "perche": [
+  "These changes make it easier for developers to embed LLM functionality in Datasette projects without extra setup, and provide performance insights without exposing sensitive data. Users seeking free or locally hosted models benefit from tighter integration and observability while keeping their workflows simple."
+ ],
+ "pubblicato": "2026-12-06",
+ "titoloFonte": "datasette-llm 0.2a0",
+ "fonti": [
+  {
+   "nome": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "titolo": "datasette-llm 0.2a0",
+   "ufficiale": false,
+   "data": "2026-12-05"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
+   "titolo": "Release 0.2a0 · datasette/datasette-llm · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-05"
+  }
+ ],
+ "frasiTolte": 0
+}
