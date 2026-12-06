@@ -108,7 +108,8 @@ function scheda(a, oggi) {
 ${a.migliore ? `<p class="small">Best model here on our Arena: <a href="${a.migliore.u.href}"><b>${esc(a.migliore.u.nome)}</b></a>, chat score ${a.migliore.u.cat.chat.punti}.</p>` : ''}
 <dl class="agente-dati small">
 ${riga('Rate limit', l.minuto)}${riga('Daily limit', l.giorno)}${riga('Free credit', l.crediti ? `${l.crediti}${l.durata ? ` (${l.durata})` : ''}` : null)}
-<dt>Free models</dt><dd>${a.modelli.length}${a.modelliPubblici ? ` · ${a.modelliPubblici} in its public list` : ''}</dd>
+<dt>Free models</dt><dd>${a.modelli.length}</dd>
+${a.modelliPubblici > a.modelli.length ? `<dt>All models</dt><dd>${a.modelliPubblici}, free and paid</dd>` : ''}
 </dl>
 ${modelliTesto ? `<div class="radar-modelli">${modelliTesto}${piu > 0 ? `<span class="small muted">+${piu} more</span>` : ''}</div>` : ''}
 ${a.baseUrl ? `<div class="radar-url"><code>${esc(a.baseUrl)}</code><button type="button" class="btn copia" data-copia="${esc(a.baseUrl)}" aria-label="Copy the base URL of ${esc(a.nome)}">Copy</button></div>` : ''}
