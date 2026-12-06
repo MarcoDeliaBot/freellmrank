@@ -122,7 +122,7 @@ export async function render(card,folder) {
     if(ytErrors.length) throw Error(JSON.stringify(ytErrors));
     for(const [source,ext] of [['video.mp4','mp4'],['copertina.jpg','jpg'],['video.srt','srt']])fs.copyFileSync(path.join(dir,source),path.join(dir,`${nome}.${ext}`));
     // 5/12/2026: a real thumbnail on the long video (3 words, none from the title); the Short keeps its frame
-    if(!short){const testo=copertina(path.join(dir,`${nome}.jpg`),{titolo:info.titolo,miniatura:['Teach your agent','Free to install','One command install']});if(testo)info.miniaturaFatta=testo;}
+    if(!short){const testo=copertina(path.join(dir,`${nome}.jpg`),{nome,titolo:info.titolo,descrizione:info.descrizione});if(testo)info.miniaturaFatta=testo;}
     fs.writeFileSync(path.join(dir,`${nome}.json`),JSON.stringify(info,null,1));
     const files=['mp4','jpg','srt','json'].map(ext=>path.join(dir,`${nome}.${ext}`));
     evidence.push({nome,release:`video-${nome}`,dir,qa,seconds:times.totale,files,hashes:Object.fromEntries(files.map(f=>[path.basename(f),digest(fs.readFileSync(f))]))});

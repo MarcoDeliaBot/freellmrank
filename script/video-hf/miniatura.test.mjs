@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { scegli, righe, copertina, RISERVA } from './miniatura.mjs';
+import { scegli, righe, copertina, RISERVA, RISERVA_SKILL, dalTesto, codaDescr, ruota } from './miniatura.mjs';
 import { metaYoutube } from '../brag/titoli-yt.mjs';
 import { titoliSkill } from '../skill/video.mjs';
 import { titoloYT } from '../brag/controllo-yt.mjs';
@@ -48,8 +48,27 @@ test('la copertina si disegna sui video orizzontali e non sugli Short', { skip: 
   spawnSync('ffmpeg', ['-v', 'error', '-f', 'lavfi', '-i', 'color=c=0xEEEEEE:s=720x1280', '-frames:v', '1', alto]);
   const prima = fs.statSync(largo).size, primaAlto = fs.readFileSync(alto);
   assert.equal(copertina(largo, { titolo: 'Molmo3-4B: Hardware Needed', miniatura: ['~6 GB memory'] }), '~6 GB memory');
+  // 6/12/2026: «12.8% wrong» fermava ffmpeg (il % in drawtext è un codice)
+  assert.equal(copertina(largo, { titolo: 'VibeVoice', miniatura: ['12.8% wrong'] }), '12.8% wrong');
   assert.ok(fs.statSync(largo).size > prima * 2, 'la copertina disegnata pesa più del fondo uniforme');
   assert.equal(copertina(alto, { titolo: 'S', miniatura: ['x y'] }), '');
   assert.deepEqual(fs.readFileSync(alto), primaAlto);
   fs.rmSync(d, { recursive: true, force: true });
+});
+
+// 6/12/2026 (Marco: «rifai le copertine con una parola diversa per video»): 20 copertine su 21 avevano le stesse frasi di riserva
+test('dalla descrizione: confronti e numeri con l\'unità, mai numeri nudi, date o numeri del titolo', () => {
+  const d = 'MiniMax M4 has 2.74 trillion total parameters and 66 billion active at inference.\nChapters:\n0:00 Intro\n1:02 Key specs\nTested on 4 Dec 2026 in 1280x720, 3 runs.';
+  assert.deepEqual(dalTesto(d, 'MiniMax M4 boasts 2.74 trillion parameters'), ['66B active']);
+  assert.deepEqual(dalTesto('Qwen 3.8 took the state\'s side in 23 of 40 answers, Arete in 1.'), ['23 of 40']);
+  assert.deepEqual(dalTesto('It got 12.8% of words wrong. Price: $40 output.'), ['$40 output', '12.8%']);
+  assert.deepEqual(dalTesto('Published on 4 December 2026, 3 runs each.'), []);
+});
+
+test('skill e guide: la fine della descrizione che il titolo non dice; riserva diversa da video a video', () => {
+  assert.deepEqual(codaDescr('Creates specs before coding.', 'How to install and use spec-driven-development'), ['Specs before coding', 'Before coding', 'Coding']);
+  assert.equal(scegli(codaDescr('Creates specs before coding.', 'How to install and use spec-driven-development'), 'How to install and use spec-driven-development', RISERVA_SKILL), 'Specs before coding');
+  const prime = new Set(['skill-a', 'skill-b', 'skill-c', 'skill-d', 'skill-e', 'skill-f'].map((n) => ruota(RISERVA_SKILL, n)[0]));
+  assert.ok(prime.size >= 3, `riserva sempre uguale: ${[...prime]}`);
+  assert.deepEqual([...ruota(RISERVA, 'x')].sort(), [...RISERVA].sort());
 });
