@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "GLM-5.3-Flash",
+    "Kimi K3.1 Pro (Max)"
+  ],
+  "descr": "GLM-5.3-Flash vs Kimi K3.1 Pro: about even in Arena scores and similar hardware needs.",
+  "risposta": "The two models are about even in the Arena chat test, with scores of 1476 and 1483. Neither model shows a clear advantage in the blind vote. Their performance differences are within a few points, so the result is essentially a tie.",
+  "dimensioni": "GLM-5.3-Flash weighs 321.3 B total, with 24.7 B active, and needs about 196 GB for a 4-bit download. Kimi K3.1 Pro is larger at 2780.1 B total, 104.8 B active, and requires roughly 1686 GB for a 4-bit download.",
+  "velocita": "Both models exceed the memory limits of all listed home GPUs and CPUs, including RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB. Neither can run fully on any of these machines in 4-bit mode with an 8K context.",
+  "gratisA": "GLM-5.3-Flash can be downloaded and run at home under an MIT license. It is also listed on FreeLLMArena’s Try & Compare page, so you can test it for free directly on the site.",
+  "gratisB": "Kimi K3.1 Pro is available for free download and can be run at home under its own Kimi K3.1 Pro License. It is not listed on FreeLLMArena’s Try & Compare page, so you must set it up locally to use it.",
+  "sceglieA": "Choose GLM-5.3-Flash if you prefer a smaller model that fits in a 196 GB download and carries an MIT license. It may be easier to store and move due to its lower size.",
+  "sceglieB": "Pick Kimi K3.1 Pro when you need higher scores in the WebDev (coding) category, where it leads with 1681 points. It also offers a larger active parameter count for more complex tasks.",
+  "categorie": {
+    "Chat": "GLM-5.3-Flash scored 1476 and Kimi K3.1 Pro scored 1483, making them about even in the Chat category.",
+    "WebDev (coding)": "In WebDev (coding) GLM-5.3-Flash earned 1613 points while Kimi K3.1 Pro earned 1681 points, giving Kimi K3.1 Pro the edge."
+  },
+  "scritto": "2026-12-06",
+  "aggiornato": "2026-12-06",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "download and run at home · MIT license",
+    "gratisB": "download and run at home · Kimi K3.1 Pro License",
+    "puntiA": 1476,
+    "puntiB": 1483,
+    "dataArena": "2026-11-22"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "GLM-5.2 (Max)",
+    "Qwen3.8-Max"
+  ],
+  "descr": "GLM-5.2 vs Qwen3.8-Max: about even performance in Arena chat scores.",
+  "risposta": "The blind Arena vote shows the two models are essentially tied. GLM-5.2 scores 1475 while Qwen3.8-Max scores 1484, a difference of only nine points. Neither model clearly outperforms the other across the board.",
+  "dimensioni": "GLM-5.2 weighs in at 753.3 B total, with 50.3 B active parameters, and its 4-bit version requires about 458 GB to download. Qwen3.8-Max does not publish its size, so a direct comparison of download size is not possible.",
+  "velocita": "Both models exceed the memory limits of common home GPUs and high-end CPUs. GLM-5.2 does not fit on RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, or Ryzen AI Max+ 395 128 GB. Qwen3.8-Max also cannot run on any of these devices and is only available via online services.",
+  "gratisA": "GLM-5.2 can be used for free by downloading the open weights and running the model at home under an MIT license. The model is not listed on FreeLLMArena’s try-and-compare page, but the weights are publicly available.",
+  "gratisB": "Qwen3.8-Max offers a free trial quota on Alibaba Cloud for 90 days under a proprietary license. Like GLM-5.2, it is not available on FreeLLMArena’s try-and-compare page, but the trial allows limited free access.",
+  "sceglieA": "Choose GLM-5.2 if you need an open-weight model that you can host yourself and you are comfortable managing a large 458 GB download. Its MIT license gives flexibility for personal projects and research.",
+  "sceglieB": "Pick Qwen3.8-Max when you prefer a proprietary solution with a short-term free cloud trial and do not need to run the model locally. The trial can be useful for quick experiments without handling massive downloads.",
+  "categorie": {
+    "Chat": "In the Arena chat category GLM-5.2 scores 1475 and Qwen3.8-Max scores 1484, making the results essentially even. Neither model shows a decisive advantage for general conversation.",
+    "WebDev (coding)": "For coding tasks Qwen3.8-Max leads with a score of 1671 versus GLM-5.2’s 1608. If code generation is a priority, Qwen3.8-Max has the edge."
+  },
+  "scritto": "2026-12-06",
+  "aggiornato": "2026-12-06",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "download and run at home · MIT license",
+    "gratisB": "free trial quota on Alibaba Cloud (90 days) · Proprietary license",
+    "puntiA": 1475,
+    "puntiB": 1484,
+    "dataArena": "2026-11-22"
+  }
+}
