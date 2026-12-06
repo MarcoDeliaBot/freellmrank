@@ -7,7 +7,7 @@
   "licenza": "MIT",
   "aggiornata": "2026-12-05T14:31:01+01:00"
  },
- "controllato": null,
+ "controllato": "2026-12-06T16:02:52.073Z",
  "api": [
   {
    "id": "agnes-ai",
@@ -52,7 +52,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 482
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -115,11 +122,21 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
-   "senzaChiave": null,
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "ok",
+     "codice": 200,
+     "ms": 21874
+    }
+   ],
+   "senzaChiave": {
+    "data": "2026-12-06",
+    "modello": "koboldcpp/gemma-4-E4B-it"
+   },
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 16
   },
   {
    "id": "aihubmix",
@@ -199,11 +216,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 482
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 661
   },
   {
    "id": "aion-labs",
@@ -248,11 +272,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 105
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 6
   },
   {
    "id": "amd-radeon-cloud-china",
@@ -325,7 +356,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 251
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -395,7 +433,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 296
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -451,7 +496,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 914
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -521,7 +573,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 960
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -598,7 +657,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 167
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -654,11 +720,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 441
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 141
   },
   {
    "id": "bytez",
@@ -681,7 +754,14 @@
    "ue": null,
    "modelli": [],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 106
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -723,7 +803,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 102
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -750,7 +837,14 @@
    "ue": null,
    "modelli": [],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 404,
+     "ms": 428
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -785,11 +879,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 166
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 1
   },
   {
    "id": "cloudflare-workers-ai",
@@ -927,7 +1028,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "np",
+     "codice": null,
+     "ms": null
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -1025,7 +1133,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 51
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -1074,11 +1189,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 187
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 3
   },
   {
    "id": "fireworks-ai",
@@ -1151,7 +1273,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 77
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -1200,11 +1329,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 103
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 4
   },
   {
    "id": "friendli-ai",
@@ -1249,7 +1385,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 404,
+     "ms": 113
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -1298,11 +1441,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 225
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 4
   },
   {
    "id": "google-ai-studio",
@@ -1382,7 +1532,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 400,
+     "ms": 122
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -1445,7 +1602,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 404,
+     "ms": 372
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -1515,7 +1679,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 77
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -1578,11 +1749,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 78
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 545
   },
   {
    "id": "hetzner-inference",
@@ -1620,7 +1798,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 493
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -1655,7 +1840,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 773
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -1718,7 +1910,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 243
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -1781,7 +1980,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 405,
+     "ms": 170
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -1816,7 +2022,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 680
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -1865,11 +2078,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 46
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 2
   },
   {
    "id": "inferbase",
@@ -1921,11 +2141,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 100
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 155
   },
   {
    "id": "inpherio",
@@ -1984,11 +2211,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 205
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 174
   },
   {
    "id": "jina-ai",
@@ -2047,11 +2281,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 85
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 30
   },
   {
    "id": "kado",
@@ -2089,11 +2330,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 293
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 2
   },
   {
    "id": "kilo-gateway",
@@ -2194,11 +2442,21 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
-   "senzaChiave": null,
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "ok",
+     "codice": 200,
+     "ms": 486
+    }
+   ],
+   "senzaChiave": {
+    "data": "2026-12-06",
+    "modello": "nvidia/nemotron-3.5-lightning:free"
+   },
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 460
   },
   {
    "id": "kiosapi",
@@ -2243,11 +2501,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 43
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 131
   },
   {
    "id": "llm-kiwi",
@@ -2306,7 +2571,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 403,
+     "ms": 151
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -2397,11 +2669,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 182
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 425
   },
   {
    "id": "meganova",
@@ -2495,11 +2774,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 574
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 160
   },
   {
    "id": "mixlayer",
@@ -2530,7 +2816,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 91
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -2579,11 +2872,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 309
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 189
   },
   {
    "id": "modal",
@@ -2642,7 +2942,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "np",
+     "codice": null,
+     "ms": null
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -2817,11 +3124,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 1098
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 40
   },
   {
    "id": "nlp-cloud",
@@ -2866,7 +3180,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 404,
+     "ms": 170
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -2929,11 +3250,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 404,
+     "ms": 55
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 404
   },
   {
    "id": "novita-ai",
@@ -2978,11 +3306,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 403,
+     "ms": 141
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 47
   },
   {
    "id": "nvidia-nim",
@@ -3118,11 +3453,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 135
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 32
   },
   {
    "id": "openrouter",
@@ -3244,11 +3586,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 17
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 464
   },
   {
    "id": "opentyphoon",
@@ -3286,7 +3635,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 235
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -3349,11 +3705,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 59
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 215
   },
   {
    "id": "ovh-ai",
@@ -3559,11 +3922,21 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
-   "senzaChiave": null,
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "ok",
+     "codice": 200,
+     "ms": 1258
+    }
+   ],
+   "senzaChiave": {
+    "data": "2026-12-06",
+    "modello": "gpt-oss-120b"
+   },
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 33
   },
   {
    "id": "plugsky",
@@ -3601,11 +3974,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 172
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 46
   },
   {
    "id": "pollinations-ai",
@@ -3664,11 +4044,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 403
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 483
   },
   {
    "id": "qwen-alibaba",
@@ -3720,7 +4107,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 235
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -3790,11 +4184,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 639
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 18
   },
   {
    "id": "replicate",
@@ -3817,7 +4218,14 @@
    "ue": null,
    "modelli": [],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 132
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -3901,11 +4309,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 205
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 799
   },
   {
    "id": "routeway",
@@ -3936,11 +4351,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 403,
+     "ms": 21
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 272
   },
   {
    "id": "runcrate",
@@ -3999,11 +4421,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 36
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 116
   },
   {
    "id": "sail-research",
@@ -4069,7 +4498,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 144
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -4111,11 +4547,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 403,
+     "ms": 728
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 2
   },
   {
    "id": "scaleway",
@@ -4272,7 +4715,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 762
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -4328,7 +4778,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 373
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -4363,7 +4820,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 2900
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -4440,7 +4904,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 505
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -4482,7 +4953,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 947
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -4509,7 +4987,14 @@
    "ue": null,
    "modelli": [],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 525
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -4558,7 +5043,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 253
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -4642,11 +5134,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 50
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 9
   },
   {
    "id": "upstage",
@@ -4669,7 +5168,14 @@
    "ue": null,
    "modelli": [],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 454
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -4767,11 +5273,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 83
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 531
   },
   {
    "id": "vlm-run",
@@ -4830,11 +5343,18 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 62
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": null
+   "modelliPubblici": 33
   },
   {
    "id": "volcengine-ark",
@@ -4879,7 +5399,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 659
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -4949,7 +5476,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 404,
+     "ms": 142
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -4998,7 +5532,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 231
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -5068,7 +5609,14 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 220
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -5103,12 +5651,38 @@
     }
    ],
    "primaVista": "2026-12-06",
-   "controlli": [],
+   "controlli": [
+    {
+     "data": "2026-12-06",
+     "esito": "su",
+     "codice": 401,
+     "ms": 271
+    }
+   ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
    "modelliPubblici": null
   }
  ],
- "cambi": []
+ "cambi": [
+  {
+   "data": "2026-12-06",
+   "id": "ovh-ai",
+   "nome": "OVH AI Endpoints",
+   "cosa": "senza-chiave"
+  },
+  {
+   "data": "2026-12-06",
+   "id": "kilo-gateway",
+   "nome": "Kilo AI Gateway",
+   "cosa": "senza-chiave"
+  },
+  {
+   "data": "2026-12-06",
+   "id": "ai-horde",
+   "nome": "AI Horde (OpenAI-compatible front)",
+   "cosa": "senza-chiave"
+  }
+ ]
 }
