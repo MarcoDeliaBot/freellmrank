@@ -1,0 +1,41 @@
+# Ogni mattina: radar delle API gratuite (pagina /free-ai-api, script/radar-api.mjs).
+# Legge l'elenco aperto di Free-LLM, prova ogni API senza chiave dai server di GitHub, nasconde quelle che non
+# rispondono da 3 giorni e quelle che non sono più gratis. Se i dati cambiano fa un commit: Cloudflare Pages ripubblica.
+name: Radar API gratuite
+
+on:
+  schedule:
+    - cron: '41 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar-api
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+      - run: node --test script/radar-api.test.mjs
+      - run: node script/radar-api.mjs
+      - name: Commit se il radar è cambiato
+        run: |
+          git add dati/api-gratuite.json
+          if git diff --cached --quiet; then echo "Nessun cambiamento"; exit 0; fi
+          git config user.name "freellmarena-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Radar API gratuite $(date -u +%F)"
+          for i in 1 2 3 4 5; do
+            git push && break
+            [ "$i" = 5 ] && exit 1
+            sleep $((i * 10))
+            git pull --rebase -X theirs origin main
+          done
