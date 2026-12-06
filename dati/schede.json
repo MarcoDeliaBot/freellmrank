@@ -1,7 +1,16 @@
 {
  "nota": "Memoria (GB) e banda di memoria (GB/s) dai dati di targa dei produttori; banda = larghezza del bus / 8 x velocita' dei chip. 'unificata' = memoria condivisa con il sistema: se ne usa circa il 75% per il modello.",
  "schede": [
+  {"id":"gtx1650","nome":"GTX 1650","marca":"NVIDIA","gb":4,"banda":128},
+  {"id":"gtx1660s","nome":"GTX 1660 Super","marca":"NVIDIA","gb":6,"banda":336},
+  {"id":"rtx2060","nome":"RTX 2060","marca":"NVIDIA","gb":6,"banda":336},
+  {"id":"rtx3050-8","nome":"RTX 3050 8 GB","marca":"NVIDIA","gb":8,"banda":224},
+  {"id":"rtx3050-6","nome":"RTX 3050 6 GB","marca":"NVIDIA","gb":6,"banda":168},
+  {"id":"rtx3050-laptop","nome":"RTX 3050 Laptop","marca":"NVIDIA","gb":4,"banda":192},
   {"id":"rtx3060-12","nome":"RTX 3060 12 GB","marca":"NVIDIA","gb":12,"banda":360},
+  {"id":"rtx3060-8","nome":"RTX 3060 8 GB","marca":"NVIDIA","gb":8,"banda":240},
+  {"id":"rtx3060ti","nome":"RTX 3060 Ti","marca":"NVIDIA","gb":8,"banda":448},
+  {"id":"rtx3070","nome":"RTX 3070","marca":"NVIDIA","gb":8,"banda":448},
   {"id":"rtx3080-10","nome":"RTX 3080 10 GB","marca":"NVIDIA","gb":10,"banda":760},
   {"id":"rtx3090","nome":"RTX 3090","marca":"NVIDIA","gb":24,"banda":936},
   {"id":"rtx3090ti","nome":"RTX 3090 Ti","marca":"NVIDIA","gb":24,"banda":1008},

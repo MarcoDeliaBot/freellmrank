@@ -280,8 +280,10 @@ function nomeGpu() {
 const norma = (s) => s.toLowerCase().replace(/geforce|radeon|nvidia|amd|intel|\(tm\)|graphics/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
 function trovaScheda(nome) {
   const n = ' ' + norma(nome) + ' ';
+  // «RTX 3050 Laptop GPU»: la versione da portatile ha memoria e banda sue
+  const portatile = /\b(laptop|mobile)\b/.test(n);
   const codici = [
-    /\b(rtx\s?(?:pro\s)?\d{4}(?:\s?ti)?(?:\s?super)?(?:\sada)?)\b/, /\b(rtx\s?a\d{4})\b/, /\b(rx\s?\d{4}(?:\s?(?:xtx|xt|gre))?)\b/,
+    /\b(rtx\s?(?:pro\s)?\d{4}(?:\s?ti)?(?:\s?super)?(?:\sada)?)\b/, /\b(gtx\s?\d{4}(?:\s?ti)?(?:\s?super)?)\b/, /\b(rtx\s?a\d{4})\b/, /\b(rx\s?\d{4}(?:\s?(?:xtx|xt|gre))?)\b/,
     /\b(arc\s?[ab]\d{3})\b/, /\b(m\d\s?(?:pro|max|ultra)?)\b/, /\b([ah]\d{3})\b/,
   ];
   for (const re of codici) {
@@ -294,8 +296,13 @@ function trovaScheda(nome) {
       const codice = parole.slice(0, fine).join(' ');
       const cand = dati.schede.schede.filter((s) => (' ' + norma(s.nome) + ' ').includes(' ' + codice + ' ') || norma(s.nome).replace(/ /g, '').includes(codice.replace(/ /g, '')));
       // vince chi aggiunge meno varianti (ti, super, xt…) che il browser non ha dichiarato
-      const extra = (s) => (norma(s.nome).match(/\b(ti|super|xtx|xt|gre|ada|pro|max|ultra)\b/g) || []).filter((w) => !parole.includes(w)).length;
-      if (cand.length) return cand.sort((a, b) => extra(a) - extra(b) || a.nome.length - b.nome.length)[0];
+      const extra = (s) => {
+        const w = norma(s.nome).match(/\b(ti|super|xtx|xt|gre|ada|pro|max|ultra|laptop)\b/g) || [];
+        return w.filter((x) => !parole.includes(x) && !(portatile && x === 'laptop')).length + (portatile && !w.includes('laptop') ? 1 : 0);
+      };
+      // a parità vince il nome più corto, senza contare la memoria («RTX 3060 12 GB» e «8 GB»: resta la prima del catalogo)
+      const lung = (s) => s.nome.replace(/\s\d+ GB$/, '').length;
+      if (cand.length) return cand.sort((a, b) => extra(a) - extra(b) || lung(a) - lung(b))[0];
     }
   }
   return null;
