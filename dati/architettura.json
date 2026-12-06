@@ -2473,5 +2473,38 @@
   "contestoMax": 1048576,
   "moe": true,
   "attivi": 33436943942
+ },
+ "nvidia/Nemotron-Labs-Sigma-distill-spec-3B": {
+  "strati": 26,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 26,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 4096,
+  "moe": false,
+  "attivi": 4236704802
+ },
+ "nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8": {
+  "strati": 34,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 34,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 4096,
+  "moe": false,
+  "attivi": 9028915234
+ },
+ "nvidia/Nemotron-Labs-Sigma-distill-3B-nfe4": {
+  "strati": 26,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 26,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 4096,
+  "moe": false,
+  "attivi": 4236704802
  }
 }

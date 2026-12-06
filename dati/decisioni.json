@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04",
+ "aggiornato": "2026-12-06",
  "suite": {
   "versione": "decision-index-0.3",
   "test": 42,
@@ -3846,6 +3846,32 @@
    "licenza": "apache-2.0"
   },
   {
+   "id": "saif-4b-v2.1",
+   "nome": "Saif 4B v2.1",
+   "org": "Gyr Technology",
+   "tipo": "full fine-tune",
+   "b": 4.2,
+   "stimato": false,
+   "repo": "GyrTechnology/saif-4b",
+   "base": "Qwen/Qwen3.5-4B",
+   "nota": null,
+   "punti": 53.35,
+   "pubblico": 62.94,
+   "ms": 69.3,
+   "p95": 301.2,
+   "ece": 0.1139,
+   "acc": 0.7642,
+   "aree": {
+    "knowledge": 41.4,
+    "language": 68.1,
+    "retrieval": 68.6,
+    "tools": 83.7,
+    "arts": 56
+   },
+   "vision": null,
+   "licenza": "cc-by-nc-4.0"
+  },
+  {
    "id": "verdin-4b-v1.2",
    "nome": "Verdin-4B v1.2",
    "org": "",
@@ -4162,32 +4188,6 @@
    },
    "vision": null,
    "licenza": "other"
-  },
-  {
-   "id": "saif-4b-v2",
-   "nome": "Saif 4B v2",
-   "org": "Gyr Technology",
-   "tipo": "full fine-tune",
-   "b": 4.2,
-   "stimato": false,
-   "repo": "GyrTechnology/saif-4b",
-   "base": "Qwen/Qwen3.5-4B",
-   "nota": null,
-   "punti": 51.68,
-   "pubblico": 57.71,
-   "ms": 71.4,
-   "p95": 310.9,
-   "ece": 0.0743,
-   "acc": 0.7454,
-   "aree": {
-    "knowledge": 34.2,
-    "language": 63.4,
-    "retrieval": 59.9,
-    "tools": 83.1,
-    "arts": 53.1
-   },
-   "vision": null,
-   "licenza": "cc-by-nc-4.0"
   },
   {
    "id": "vev-4b-v2",
@@ -7070,6 +7070,32 @@
    "licenza": "apache-2.0"
   },
   {
+   "id": "vela3.1-fast",
+   "nome": "vLLM-SR vela3.1-fast (Vela 3.1, 0.4B)",
+   "org": "vLLM Semantic Router",
+   "tipo": "full fine-tune",
+   "b": 0.4,
+   "stimato": false,
+   "repo": "vllm-sr/vela3.1-fast",
+   "base": "dmis-lab/UltraBERT-380M",
+   "nota": null,
+   "punti": 30.89,
+   "pubblico": 51.12,
+   "ms": 18.1,
+   "p95": 50.5,
+   "ece": 0.1292,
+   "acc": 0.673,
+   "aree": {
+    "knowledge": 21.4,
+    "language": 53.4,
+    "retrieval": 67.3,
+    "tools": 76.9,
+    "arts": 42.3
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
    "id": "searchjev-0.8b",
    "nome": "SearchJev-0.8B v2",
    "org": "SearchJev",
@@ -7120,6 +7146,32 @@
    },
    "vision": null,
    "licenza": "apache-2.0"
+  },
+  {
+   "id": "saif-0.8b-lightning-v2",
+   "nome": "Saif 0.8B Lightning v2",
+   "org": "Gyr Technology",
+   "tipo": "full fine-tune",
+   "b": 0.8,
+   "stimato": false,
+   "repo": "GyrTechnology/saif-0.8b-lightning",
+   "base": "Qwen/Qwen3.5-0.8B",
+   "nota": null,
+   "punti": 30.57,
+   "pubblico": 53.65,
+   "ms": 50.2,
+   "p95": 212.7,
+   "ece": 0.0746,
+   "acc": 0.7214,
+   "aree": {
+    "knowledge": 25.8,
+    "language": 53.7,
+    "retrieval": 67.6,
+    "tools": 78.7,
+    "arts": 51.9
+   },
+   "vision": null,
+   "licenza": "cc-by-nc-4.0"
   },
   {
    "id": "crivo-prumo-1b",
@@ -7278,32 +7330,6 @@
    "licenza": "other"
   },
   {
-   "id": "vela3-fast",
-   "nome": "vLLM-SR vela3-fast (Vela 3.0, 0.4B)",
-   "org": "vLLM Semantic Router",
-   "tipo": "full fine-tune",
-   "b": 0.4,
-   "stimato": false,
-   "repo": "vllm-sr/vela3-fast",
-   "base": "dmis-lab/UltraBERT-380M",
-   "nota": null,
-   "punti": 29.27,
-   "pubblico": 50.36,
-   "ms": 54.3,
-   "p95": 161,
-   "ece": 0.1206,
-   "acc": 0.6758,
-   "aree": {
-    "knowledge": 21.2,
-    "language": 53.1,
-    "retrieval": 66.9,
-    "tools": 73.7,
-    "arts": 43.1
-   },
-   "vision": null,
-   "licenza": "apache-2.0"
-  },
-  {
    "id": "crivo-1b",
    "nome": "Crivo-1B",
    "org": "",
@@ -7382,6 +7408,32 @@
    "licenza": "apache-2.0"
   },
   {
+   "id": "vela3.1-pico-380m",
+   "nome": "vLLM-SR vela3.1-pico (Vela 3.1, 0.4B)",
+   "org": "vLLM Semantic Router",
+   "tipo": "full fine-tune",
+   "b": 0.4,
+   "stimato": false,
+   "repo": "vllm-sr/vela3.1-pico-380m",
+   "base": "dmis-lab/UltraBERT-380M",
+   "nota": null,
+   "punti": 28.91,
+   "pubblico": 50.51,
+   "ms": 17.3,
+   "p95": 50,
+   "ece": 0.1335,
+   "acc": 0.669,
+   "aree": {
+    "knowledge": 20.5,
+    "language": 51.8,
+    "retrieval": 65.9,
+    "tools": 77.6,
+    "arts": 44.3
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
    "id": "startlux-decision-v1.1-0.8b-instant",
    "nome": "StartLux-Decision v1.1 0.8B",
    "org": "StartLux",
@@ -7455,6 +7507,32 @@
     "retrieval": 32.7,
     "tools": 42.2,
     "arts": 16.9
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
+   "id": "vela3.1-pico-150m",
+   "nome": "vLLM-SR vela3.1-pico (Vela 3.1, 0.15B)",
+   "org": "vLLM Semantic Router",
+   "tipo": "full fine-tune",
+   "b": 0.2,
+   "stimato": false,
+   "repo": "vllm-sr/vela3.1-pico-150m",
+   "base": "dmis-lab/UltraBERT-150M",
+   "nota": null,
+   "punti": 28.21,
+   "pubblico": 47.17,
+   "ms": 16.8,
+   "p95": 34.8,
+   "ece": 0.1215,
+   "acc": 0.6458,
+   "aree": {
+    "knowledge": 22.1,
+    "language": 44.5,
+    "retrieval": 62.3,
+    "tools": 72.3,
+    "arts": 42.6
    },
    "vision": null,
    "licenza": "apache-2.0"
@@ -7649,32 +7727,6 @@
    },
    "vision": null,
    "licenza": "other"
-  },
-  {
-   "id": "saif-0.8b-lightning-v0.3",
-   "nome": "Saif 0.8B Lightning v0.3",
-   "org": "Gyr Technology",
-   "tipo": "full fine-tune",
-   "b": 0.8,
-   "stimato": false,
-   "repo": "GyrTechnology/saif-0.8b-lightning",
-   "base": "Qwen/Qwen3.5-0.8B",
-   "nota": null,
-   "punti": 26.37,
-   "pubblico": 47.75,
-   "ms": 57.1,
-   "p95": 237.5,
-   "ece": 0.0384,
-   "acc": 0.6865,
-   "aree": {
-    "knowledge": 24.8,
-    "language": 43.9,
-    "retrieval": 64.1,
-    "tools": 68.1,
-    "arts": 47.1
-   },
-   "vision": null,
-   "licenza": "cc-by-nc-4.0"
   },
   {
    "id": "vllm-sr-d3-lite",
