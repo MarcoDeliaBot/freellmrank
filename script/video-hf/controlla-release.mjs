@@ -107,9 +107,8 @@ export function sistemaCartella(dir, tag, { scaricaMp4 } = {}) {
       }
     }
     if (fs.existsSync(file('jpg'))) {
-      // le skill senza proposte usano le stesse parole di script/skill/video.mjs
-      const proposte = !info.miniatura && /^video-(breve-)?skill-/.test(tag) ? { miniatura: ['Teach your agent', 'Free to install', 'One command install'] } : {};
-      const testo = copertina(file('jpg'), { ...info, ...proposte });
+      // le parole: proposte del video, numeri della descrizione, riserva a rotazione (miniatura.mjs, 6/12/2026)
+      const testo = copertina(file('jpg'), { ...info, nome: info.nome || tag.slice(6) });
       if (testo) { info.miniaturaFatta = testo; cambi.push(`copertina: «${testo}»`); cambiati.add(file('jpg')); }
       else blocchi.push('copertina non disegnata (nessuna parola valida o immagine non orizzontale)');
     } else blocchi.push('video lungo senza copertina e senza .mp4 da cui prenderla');
