@@ -5,10 +5,80 @@
   "url": "https://github.com/nejib1/Free-LLM",
   "sito": "https://free-llm.com",
   "licenza": "MIT",
-  "aggiornata": "2026-12-05T14:31:01+01:00"
+  "aggiornata": "2026-12-06T22:10:23+01:00"
  },
- "controllato": "2026-12-06T16:02:52.073Z",
+ "controllato": "2026-12-07T05:44:08.531Z",
  "api": [
+  {
+   "id": "aethercomputee",
+   "nome": "AetherComputee",
+   "sito": "https://aethercomputee.com/",
+   "pagina": "https://free-llm.com/provider/aethercomputee",
+   "tipo": "api",
+   "gratis": "rinnovabile",
+   "accessoFonte": "account",
+   "openai": true,
+   "baseUrl": "https://api.aethercomputee.com/v1",
+   "serveAccount": null,
+   "limiti": {
+    "minuto": "30 RPM, 20-30 concurrent requests",
+    "giorno": "5M tokens per day (claimed manually in the console); claude-fable-5.2 limited to 20 requests/day",
+    "crediti": null,
+    "durata": null
+   },
+   "verificatoFonte": true,
+   "ue": null,
+   "modelli": [
+    {
+     "id": "deepseek-v4.1-flash",
+     "nome": "DeepSeek V4.1 Flash",
+     "tipo": "chat",
+     "contesto": 200000,
+     "vista": false
+    },
+    {
+     "id": "glm-5.3-flash",
+     "nome": "GLM 5.3 Flash",
+     "tipo": "chat",
+     "contesto": 200000,
+     "vista": false
+    },
+    {
+     "id": "mimo-2.6-flash",
+     "nome": "MiMo 2.6 Flash",
+     "tipo": "chat",
+     "contesto": 200000,
+     "vista": false
+    },
+    {
+     "id": "gpt-6-luna",
+     "nome": "GPT-6 Luna",
+     "tipo": "chat",
+     "contesto": 200000,
+     "vista": false
+    },
+    {
+     "id": "claude-fable-5.2",
+     "nome": "Claude Fable 5.2",
+     "tipo": "chat",
+     "contesto": 200000,
+     "vista": false
+    }
+   ],
+   "primaVista": "2026-12-07",
+   "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 233
+    }
+   ],
+   "senzaChiave": null,
+   "giorniKo": 0,
+   "nascosto": null,
+   "modelliPubblici": 5
+  },
   {
    "id": "agnes-ai",
    "nome": "Agnes AI",
@@ -54,6 +124,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 470
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -86,13 +162,6 @@
    "ue": null,
    "modelli": [
     {
-     "id": "koboldcpp/gemma-4-E4B-it",
-     "nome": "Gemma 4 E4B IT",
-     "tipo": "chat",
-     "contesto": 65000,
-     "vista": false
-    },
-    {
      "id": "koboldcpp/Qwen3-4B",
      "nome": "Qwen3 4B",
      "tipo": "chat",
@@ -124,6 +193,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 200,
+     "ms": 60002
+    },
+    {
      "data": "2026-12-06",
      "esito": "ok",
      "codice": 200,
@@ -136,7 +211,7 @@
    },
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 16
+   "modelliPubblici": 19
   },
   {
    "id": "aihubmix",
@@ -218,6 +293,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 387
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -273,6 +354,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 147
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -358,6 +445,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 316
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -435,6 +528,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 205
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -497,6 +596,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 594
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -574,6 +679,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 963
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -659,6 +770,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 226
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -722,6 +839,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 918
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -731,7 +854,7 @@
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 141
+   "modelliPubblici": 140
   },
   {
    "id": "bytez",
@@ -755,6 +878,12 @@
    "modelli": [],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 612
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -805,6 +934,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 106
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -838,6 +973,12 @@
    "modelli": [],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 404,
+     "ms": 237
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -880,6 +1021,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 103
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -1030,6 +1177,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "np",
+     "codice": null,
+     "ms": null
+    },
+    {
      "data": "2026-12-06",
      "esito": "np",
      "codice": null,
@@ -1135,6 +1288,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 40
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -1190,6 +1349,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 119
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -1275,6 +1440,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 115
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -1330,6 +1501,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 139
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -1387,6 +1564,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 404,
+     "ms": 132
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 404,
@@ -1442,6 +1625,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 108
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -1534,6 +1723,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 400,
+     "ms": 12
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 400,
@@ -1603,6 +1798,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 404,
+     "ms": 168
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -1681,6 +1882,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 60
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -1751,6 +1958,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 130
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -1760,7 +1973,7 @@
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 545
+   "modelliPubblici": 546
   },
   {
    "id": "hetzner-inference",
@@ -1799,6 +2012,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 377
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -1841,6 +2060,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 971
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -1912,6 +2137,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 112
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -1982,6 +2213,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 405,
+     "ms": 97
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 405,
@@ -2023,6 +2260,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 932
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -2079,6 +2322,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 116
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -2142,6 +2391,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 111
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -2213,6 +2468,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 112
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -2222,7 +2483,7 @@
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 174
+   "modelliPubblici": 175
   },
   {
    "id": "jina-ai",
@@ -2283,6 +2544,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 62
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -2331,6 +2598,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 218
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -2444,6 +2717,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "ok",
+     "codice": 200,
+     "ms": 1105
+    },
+    {
      "data": "2026-12-06",
      "esito": "ok",
      "codice": 200,
@@ -2451,7 +2730,7 @@
     }
    ],
    "senzaChiave": {
-    "data": "2026-12-06",
+    "data": "2026-12-07",
     "modello": "nvidia/nemotron-3.5-lightning:free"
    },
    "giorniKo": 0,
@@ -2502,6 +2781,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 39
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -2572,6 +2857,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 403,
+     "ms": 100
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -2670,6 +2961,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 125
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -2776,6 +3073,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 88
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -2817,6 +3120,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 75
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -2874,6 +3183,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 371
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -2883,7 +3198,7 @@
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 189
+   "modelliPubblici": 185
   },
   {
    "id": "modal",
@@ -2943,6 +3258,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "np",
+     "codice": null,
+     "ms": null
+    },
     {
      "data": "2026-12-06",
      "esito": "np",
@@ -3126,6 +3447,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 1066
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -3182,6 +3509,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 404,
+     "ms": 92
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 404,
@@ -3235,13 +3568,6 @@
      "vista": false
     },
     {
-     "id": "meituan/longcat-2.5:free",
-     "nome": "LongCat 2.5",
-     "tipo": "chat",
-     "contesto": 1050000,
-     "vista": false
-    },
-    {
      "id": "tencent/hy4-flash:free",
      "nome": "Hunyuan Hy4 Flash",
      "tipo": "chat",
@@ -3251,6 +3577,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 404,
+     "ms": 86
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -3307,6 +3639,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 403,
+     "ms": 404
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -3455,6 +3793,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 124
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -3588,6 +3932,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 14
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -3636,6 +3986,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 291
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -3706,6 +4062,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 106
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -3924,6 +4286,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "ok",
+     "codice": 200,
+     "ms": 655
+    },
+    {
      "data": "2026-12-06",
      "esito": "ok",
      "codice": 200,
@@ -3931,7 +4299,7 @@
     }
    ],
    "senzaChiave": {
-    "data": "2026-12-06",
+    "data": "2026-12-07",
     "modello": "gpt-oss-120b"
    },
    "giorniKo": 0,
@@ -3975,6 +4343,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 121
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -4046,6 +4420,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 204
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -4055,7 +4435,7 @@
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 483
+   "modelliPubblici": 488
   },
   {
    "id": "qwen-alibaba",
@@ -4108,6 +4488,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 280
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -4186,6 +4572,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 674
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -4219,6 +4611,12 @@
    "modelli": [],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 303
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -4311,6 +4709,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 65
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -4352,6 +4756,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 403,
+     "ms": 20
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -4423,6 +4833,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 29
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -4432,7 +4848,7 @@
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 116
+   "modelliPubblici": 115
   },
   {
    "id": "sail-research",
@@ -4500,6 +4916,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 277
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -4548,6 +4970,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 403,
+     "ms": 1593
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -4717,6 +5145,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 397
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -4780,6 +5214,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 107
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -4821,6 +5261,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 1099
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -4906,6 +5352,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 661
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -4955,6 +5407,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 564
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -4988,6 +5446,12 @@
    "modelli": [],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 1429
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -5044,6 +5508,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 180
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -5136,6 +5606,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 33
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -5169,6 +5645,12 @@
    "modelli": [],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 669
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -5275,6 +5757,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 20
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -5345,6 +5833,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 57
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -5401,6 +5895,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "ko",
+     "codice": 0,
+     "ms": 252
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -5408,7 +5908,7 @@
     }
    ],
    "senzaChiave": null,
-   "giorniKo": 0,
+   "giorniKo": 1,
    "nascosto": null,
    "modelliPubblici": null
   },
@@ -5478,6 +5978,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 404,
+     "ms": 157
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 404,
@@ -5533,6 +6039,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 507
+    },
     {
      "data": "2026-12-06",
      "esito": "su",
@@ -5611,6 +6123,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 265
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -5653,6 +6171,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-07",
+     "esito": "su",
+     "codice": 401,
+     "ms": 200
+    },
+    {
      "data": "2026-12-06",
      "esito": "su",
      "codice": 401,
@@ -5666,6 +6190,12 @@
   }
  ],
  "cambi": [
+  {
+   "data": "2026-12-07",
+   "id": "aethercomputee",
+   "nome": "AetherComputee",
+   "cosa": "nuova"
+  },
   {
    "data": "2026-12-06",
    "id": "ovh-ai",
