@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-07-strata-engine-releases-qwen4-35b-a3b-strata-on-hugging-face",
+ "titolo": "strata-engine releases Qwen4-35B-A3B-Strata on Hugging Face",
+ "descr": "strata-engine released three downloadable packs of Qwen4‑35B‑A3B on Hugging Face, letting users run the 35 billion‑parameter model on consumer hardware.",
+ "tema": "LLMs",
+ "paragrafi": [
+  "strata-engine released three downloadable packs of Qwen4‑35B‑A3B on Hugging Face, letting users run the 35 billion‑parameter model on consumer hardware.",
+  "All packs require a separate 11.52 GB lookup table (or a 21.76 GB higher‑precision version) that resides in system RAM or storage, not GPU memory.",
+  "The packs use quantization‑aware training; expert weights are stored at 2.13 bits (Compact), 4.85 bits (Balanced), and 6.21 bits (Ultra) versus 16 bits in the full model."
+ ],
+ "perche": [
+  "For users who prefer free, locally run AI, the packs provide a way to experiment with a large‑scale model without cloud costs."
+ ],
+ "pubblicato": "2026-12-07",
+ "titoloFonte": "strata-engine releases Qwen4-35B-A3B-Strata on Hugging Face",
+ "fonti": [
+  {
+   "nome": "Hugging Face trending",
+   "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+   "titolo": "strata-engine releases Qwen4-35B-A3B-Strata on Hugging Face",
+   "ufficiale": true,
+   "data": "2026-12-04"
+  }
+ ],
+ "frasiTolte": 5
+}

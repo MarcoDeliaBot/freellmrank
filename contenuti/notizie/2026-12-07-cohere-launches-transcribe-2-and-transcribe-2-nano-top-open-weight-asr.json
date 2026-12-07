@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-07-cohere-launches-transcribe-2-and-transcribe-2-nano-top-open-weight-asr",
+ "titolo": "Cohere launches Transcribe 2 and Transcribe 2 Nano, top open-weight ASR models",
+ "descr": "The 2B‑parameter Transcribe 2 leads open ASR benchmarks with 4.39% WER; the 450M‑parameter Nano matches accuracy at a quarter size.",
+ "tema": "Research",
+ "paragrafi": [
+  "Cohere released two open‑weight automatic speech recognition models, Transcribe 2 and Transcribe 2 Nano.",
+  "Transcribe 2, a 2‑billion‑parameter conformer‑based encoder‑decoder, ranks first on Hugging Face’s Open ASR Leaderboard for both English and multilingual tracks, achieving a 4.39% word error rate on English datasets.",
+  "Both models provide word‑level timestamps, automatic language detection for 14 languages, and options for verbatim or cleaned transcripts. Weights are released under Apache 2.0 on Hugging Face and can be accessed via the Cohere API, Model Vault, or dictation apps like Superwhisper and Handy.",
+  "Recent competitors include Microsoft’s MAI‑Transcribe‑2‑Streaming, Mistral’s Voxtral 3, and Nvidia’s Nemotron 3.5 Transcribe, which recently led the English leaderboard with a 5.33% error rate."
+ ],
+ "perche": [
+  "The models give developers free, high‑accuracy ASR that can run on‑device or in private clouds, expanding options beyond proprietary APIs. For users seeking local or open solutions, Transcribe 2 and Nano set a new performance baseline while keeping costs low through open licensing."
+ ],
+ "pubblicato": "2026-12-07",
+ "titoloFonte": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+ "fonti": [
+  {
+   "nome": "The Decoder",
+   "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+   "titolo": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+   "ufficiale": false,
+   "data": "2026-12-07"
+  },
+  {
+   "nome": "cohere.com",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "titolo": "Cohere Transcribe 2: Open-Weight Speech Recognition | Cohere",
+   "ufficiale": true,
+   "data": "2026-12-07"
+  }
+ ],
+ "frasiTolte": 1
+}
