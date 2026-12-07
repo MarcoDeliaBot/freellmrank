@@ -28756,6 +28756,18 @@
     "tipo": "News"
    },
    "data": "2026-12-06"
+  },
+  "/blog/news-2026-12-07-lyra-326m-326-million-parameter-transformer-trained-on-a-single-rtx-30.html": {
+   "post": {
+    "slug": "news-2026-12-07-lyra-326m-326-million-parameter-transformer-trained-on-a-single-rtx-30",
+    "titolo": "Lyra-326M: 326‑million‑parameter Transformer trained on a single RTX 3060 Ti",
+    "descr": "A 14‑year‑old in Serbia built a decoder‑only model on 6.4 B tokens using one RTX 3060 Ti in 180 hours.",
+    "data": "2026-12-07",
+    "tema": "Research",
+    "corpo": "The open‑source Lyra‑326M model is a 326‑million‑parameter decoder‑only Transformer trained from scratch on 6.4 billion tokens.\n\nTraining used a single NVIDIA RTX 3060 Ti with 8 GB VRAM and 32 GB system RAM, running for roughly 180 hours and consuming about 57 kWh.\n\nSupervised fine‑tuning added roughly 78 k examples, teaching the model to answer questions, refuse politely and avoid rambling.\n\nThe repository includes the full pipeline—data streaming, pretraining, SFT and an Ollama‑style terminal chat interface—plus tools to export the weights.\n\n## What it means for you\n\nLyra shows that a modern transformer can be built on consumer‑grade hardware, offering a free, locally runnable alternative for hobbyists and researchers. Its non‑commercial license limits commercial use, but the model can serve educational and personal AI projects without cloud costs.\n\n## Sources\n\n- [luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.](https://github.com/luka0x12/Lyra), GitHub trending, 2 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-07-lyra-326m-326-million-parameter-transformer-trained-on-a-single-rtx-30).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-06"
   }
  },
  "ricostruzione": {
