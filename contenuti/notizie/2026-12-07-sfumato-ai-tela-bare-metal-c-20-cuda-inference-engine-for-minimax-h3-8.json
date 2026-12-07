@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-07-sfumato-ai-tela-bare-metal-c-20-cuda-inference-engine-for-minimax-h3-8",
+ "titolo": "sfumato-ai/tela: Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM s",
+ "descr": "Bare‑metal C++20/CUDA engine delivers faster video, audio and 16 MP image generation with low VRAM streaming.",
+ "tema": "Software",
+ "paragrafi": [
+  "The open‑source project sfumato‑ai/tela offers a zero‑Python, single‑binary inference engine for the MiniMax‑H3 model family.",
+  "Running on NVIDIA RTX 30, 40 and 50 series GPUs, tela claims an 81 % speed increase over ComfyUI 0.45 across all modalities.",
+  "Benchmarks on an RTX 4090 show 2.4×‑3.2× faster cold‑boot and dense INT8 inference, with 6 GB to 96 GB VRAM scaling via hugepage streaming.",
+  "The binary includes pre‑calibrated INT4 and NVFP4 weights, 4‑bit Qwen3‑VL text encoders, and supports native 4‑16 MP stills, decoder‑free pi‑H3 1.5, and Spark sparse attention."
+ ],
+ "perche": [
+  "For creators, tela reduces hardware costs by fitting high‑resolution diffusion on GPUs with as little as 6 GB VRAM, enabling faster iteration. Developers seeking free, locally‑run models gain a portable C++/CUDA stack that avoids Python dependencies and offers OpenAI‑compatible serving."
+ ],
+ "pubblicato": "2026-12-07",
+ "titoloFonte": "sfumato-ai/tela: Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/sfumato-ai/tela",
+   "titolo": "sfumato-ai/tela: Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
+   "ufficiale": false,
+   "data": "2026-11-29"
+  }
+ ],
+ "frasiTolte": 2
+}
