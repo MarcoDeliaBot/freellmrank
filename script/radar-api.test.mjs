@@ -53,6 +53,22 @@ test('prova: risposta senza chiave = ok; 401 = su; rete giù = ko', async () => 
   assert.equal((await prova({ ...scheda('a'), baseUrl: 'https://x/{account_id}/v1' })).esito, 'np');
 });
 
+test('limite dichiarato dalla API (x-ratelimit-limit-year): letto, tenuto dopo un 429, tolto se sparisce', async () => {
+  const conLimite = (codice, corpo, anno) => ({ status: codice, text: async () => JSON.stringify(corpo), headers: new Headers(anno ? { 'x-ratelimit-limit-year': String(anno) } : {}) });
+  const ok = await prova(scheda('a'), async (url) => (url.endsWith('/models') ? conLimite(200, { data: [{ id: 'm1' }] }) : conLimite(200, { choices: [{ message: { content: 'ok' } }] }, 1)));
+  assert.equal(ok.limiteAnno, 1);
+  const senza = await prova(scheda('a'), async (url) => (url.endsWith('/models') ? conLimite(200, { data: [{ id: 'm1' }] }) : conLimite(200, { choices: [{ message: { content: 'ok' } }] })));
+  assert.equal(senza.limiteAnno, null);
+  let s = unisci(null, [scheda('a')], {}, '2026-12-01', { primaVolta: true });
+  assert.equal(s.api[0].limiteMisurato, null);
+  s = unisci(s, [scheda('a')], { a: ok }, '2026-12-02');
+  assert.deepEqual(s.api[0].limiteMisurato, { data: '2026-12-02', anno: 1 });
+  s = unisci(s, [scheda('a')], { a: { esito: 'su', codice: 429 } }, '2026-12-03');
+  assert.deepEqual(s.api[0].limiteMisurato, { data: '2026-12-02', anno: 1 }, 'un 429 non cancella la misura');
+  s = unisci(s, [scheda('a')], { a: senza }, '2026-12-04');
+  assert.equal(s.api[0].limiteMisurato, null, 'se la API non lo dichiara più, non lo scriviamo');
+});
+
 test('daFonte: «no» di Free-LLM vuol dire senza carta, non senza account', () => {
   const a = daFonte({ slug: 'g', name: 'G', type: 'API', category: 'permanent', signup_requirement: 'no', models: [] });
   assert.equal(a.accessoFonte, 'account');
