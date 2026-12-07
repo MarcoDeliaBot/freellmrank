@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "GLM-5.2 (Max)",
+    "Kimi K3.1 Pro (Max)"
+  ],
+  "descr": "GLM-5.2 and Kimi K3.1 Pro score almost the same in Arena, making them evenly matched.",
+  "risposta": "The Arena scores for GLM-5.2 and Kimi K3.1 Pro differ by only eight points. That margin is considered too close to call, so neither model clearly wins. Users should choose based on other factors such as size or coding performance.",
+  "dimensioni": "GLM-5.2 weighs 753.3 B in total, with 50.3 B active parameters, and its 4-bit compressed download is about 458 GB. Kimi K3.1 Pro is larger at 2780.1 B total and 104.8 B active, and its 4-bit download reaches roughly 1686 GB. Both models are available as open weights, so you can store them locally if you have enough disk space. The size difference also affects transfer time and storage planning.",
+  "velocita": "The estimated 4-bit generation speed for both models assumes 8K context and 64 GB RAM offload. According to the Arena data, neither GLM-5.2 nor Kimi K3.1 Pro fits fully on any of the listed home GPUs or CPUs, including RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB. Running them at home would require more capable hardware or a cloud solution.",
+  "gratisA": "GLM-5.2 is released under an MIT license and its weights are openly available. You can download the model and run it locally on a machine that meets the storage requirements. The model cannot be tried directly on the FreeLLMArena Try & Compare page, but you can still use it for free after downloading.",
+  "gratisB": "Kimi K3.1 Pro is distributed under its own Kimi K3.1 Pro License and the weights are open. You can download the model and run it at home once you have sufficient storage. Like GLM-5.2, it is not available for a live trial on FreeLLMArena’s Try & Compare page, but free use is possible after download.",
+  "sceglieA": "Pick GLM-5.2 if you need a smaller footprint and faster download. Its total size and 458 GB download are well below Kimi’s 1686 GB, making it easier to store on typical home drives. The model still scores competitively in the Chat arena, so it offers solid conversation ability for the size.",
+  "sceglieB": "Choose Kimi K3.1 Pro when coding assistance matters most. It leads the WebDev (coding) category with a score of 1681, outperforming GLM-5.2’s 1608. Although the model requires a much larger download, the higher coding performance can justify the extra storage for developers.",
+  "categorie": {
+    "Chat": "GLM-5.2 earned 1475 points while Kimi K3.1 Pro earned 1483 points in the Chat arena, a difference the system labels as about even.",
+    "WebDev (coding)": "In WebDev (coding), GLM-5.2 scored 1608 and Kimi K3.1 Pro scored 1681, giving Kimi a clear advantage in programming tasks."
+  },
+  "scritto": "2026-12-07",
+  "aggiornato": "2026-12-07",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "download and run at home · MIT license",
+    "gratisB": "download and run at home · Kimi K3.1 Pro License",
+    "puntiA": 1475,
+    "puntiB": 1483,
+    "dataArena": "2026-11-22"
+  }
+}

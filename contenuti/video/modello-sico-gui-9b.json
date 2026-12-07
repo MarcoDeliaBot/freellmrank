@@ -1,0 +1,160 @@
+{
+ "nome": "modello-sico-gui-9b",
+ "titolo": "Sico-GUI-9B: What's New, Hardware Needed, How to Run It Free",
+ "miniatura": [
+  "~8 GB memory",
+  "9.4B parameters"
+ ],
+ "descrizione": "Sico-GUI-9B is a 9 billion-parameter multimodal agent that learns by interacting with Android apps. It achieves a 61.5 % success rate on AndroidWorld and is freely available for download.\n\nSize: 9.4B parameters · context 256K · memory at 4-bit about 8 GB.\nRTX 3060 12 GB + 32 GB RAM: about 45 tokens/s\nRTX 4090 + 64 GB RAM: about 116 tokens/s\nRTX 5090 + 64 GB RAM: about 190 tokens/s\nMac M4 Max 128 GB: about 57 tokens/s\nNVIDIA DGX Spark 128 GB: about 34 tokens/s\nRyzen AI Max+ 395 128 GB: about 32 tokens/s\nMac Studio M3 Ultra 512 GB: about 78 tokens/s\nModel card: https://huggingface.co/microsoft/Sico-GUI-9B\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "Sico-GUI-9B",
+  "Microsoft"
+ ],
+ "condividi": "Sico-GUI-9B by Microsoft: 9.4B parameters, about 8 GB at 4-bit; smallest home machine that holds it: RTX 3050 8 GB. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "Sico-GUI-9B: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "Sico-GUI-9B: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "Sico-GUI-9B: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "Sico-GUI-9B : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "Sico-GUI-9B: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "Sico-GUI-9B",
+    "gb": 8,
+    "scheda": {
+     "id": "rtx3050-8",
+     "nome": "RTX 3050 8 GB",
+     "gb": 8,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "Sico-GUI-9B",
+    "vel": 45,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Sico-GUI-9B",
+    "vel": 116,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Sico-GUI-9B",
+    "vel": 190,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Sico-GUI-9B",
+    "vel": 57,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Sico-GUI-9B",
+    "vel": 34,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Sico-GUI-9B",
+    "vel": 32,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Sico-GUI-9B",
+    "vel": 78,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "miniaturaFatta": "~8 GB memory",
+ "voce": [
+  "Microsoft’s Sico-GUI-9B learns by watching its own actions. It reaches a 61.5 % success rate on the AndroidWorld benchmark.",
+  "Sico-GUI-9B is a multimodal decoder-only language model that takes a screenshot and a text instruction, then produces a reasoning block and a single JSON-formatted action. It has nine billion parameters and a context window of 262,144 tokens. The model is fine-tuned from Qwen3.5-9B and released under an MIT license.",
+  "According to the model card, Sico-GUI-9B is built using a closed-loop data-model co-evolution approach. The model runs tasks, collects trajectories, enriches a State Machine Graph, and then generates new training data for the next round. This process was repeated over seven rounds, each lasting three epochs, resulting in a model that can observe Android screenshots and emit precise tap, type, scroll, or navigation commands in a structured XML-tagged JSON format.",
+  "The model card reports evaluation on AndroidWorld, a suite of 116 Android tasks. The base Qwen3.5-9B achieved a 45.4 % success rate, while Sico-GUI-9B reached 61.5 %, a gain of 16.1 % over the base. Scores are averaged over three runs, and the reported numbers reflect the final checkpoint after the seven training rounds.",
+  "Sico-GUI-9B shows strong performance on the AndroidWorld benchmark and can automate a wide range of app interactions from natural-language commands. However, its intended scope is Android only; it has not been benchmarked on desktop or web interfaces. Multi-step tasks can suffer from error accumulation, and run-to-run variance is non-trivial, as noted in the model card.",
+  "If you enjoy experimenting with AI agents that can control a phone, Sico-GUI-9B is a good fit. It requires Python 3.10+, a GPU capable of holding a 9 billion-parameter model in bf16, and the vLLM 0.24.0 library. The model is open-source, so you can download the weights from Hugging Face and run it locally, making it suitable for hobbyists, developers, and researchers interested in GUI automation.",
+  "What do you need to run it at home? At 4-bit it takes about 8 gigabytes of memory. The smallest home machine that holds it fully is an RTX 30 50 8 GB. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 45 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 116 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the MIT license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare Sico GUI 9B with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-sico-gui-9b",
+ "pubblicato": "2026-12-07"
+}

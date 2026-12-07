@@ -91,6 +91,12 @@ const curl = (a) => {
 };
 
 const riga = (t, v) => (v ? `<dt>${t}</dt><dd>${esc(taglia(v))}</dd>` : '');
+// Il limite che l'API dichiara da sola a chi non ha la chiave (intestazione x-ratelimit-limit-year, letta dal radar).
+// Vale più del testo della fonte: il 7/12/2026 la fonte dava «2 RPM» a OVH, ma la seconda richiesta era bloccata fino a fine anno.
+export const limiteMisurato = (a) => {
+  const n = a.limiteMisurato?.anno;
+  return n ? `${n} request${n > 1 ? 's' : ''} per model per year with no key (the API says so itself: x-ratelimit-limit-year: ${n}, read on ${fmtData(a.limiteMisurato.data)})` : null;
+};
 
 function scheda(a, oggi) {
   const [acc, classe, spiegaAcc] = ACCESSO[a.accesso];
@@ -107,7 +113,7 @@ function scheda(a, oggi) {
 <div class="row radar-etichette"><span class="tag ${classe}" title="${esc(spiegaAcc)}">${acc}</span><span class="tag quota" title="${esc(spiegaGratis)}">${gratis}</span>${a.tipo === 'gateway' ? '<span class="tag web" title="Routes your request to models hosted by other companies">Gateway</span>' : ''}${a.openai ? '<span class="tag web" title="Works with the OpenAI SDK: change only the base URL and the key">OpenAI-compatible</span>' : ''}${a.ue ? `<span class="tag web" title="European company">EU · ${esc(a.ue)}</span>` : ''}</div>
 ${a.migliore ? `<p class="small">Best model here on our Arena: <a href="${a.migliore.u.href}"><b>${esc(a.migliore.u.nome)}</b></a>, chat score ${a.migliore.u.cat.chat.punti}.</p>` : ''}
 <dl class="agente-dati small">
-${riga('Rate limit', l.minuto)}${riga('Daily limit', l.giorno)}${riga('Free credit', l.crediti ? `${l.crediti}${l.durata ? ` (${l.durata})` : ''}` : null)}
+${limiteMisurato(a) ? `<dt>Limit with no key</dt><dd>${esc(limiteMisurato(a))}</dd>${riga('Listed by our source', l.minuto)}` : riga('Rate limit', l.minuto)}${riga('Daily limit', l.giorno)}${riga('Free credit', l.crediti ? `${l.crediti}${l.durata ? ` (${l.durata})` : ''}` : null)}
 <dt>Free models</dt><dd>${a.modelli.length}</dd>
 ${a.modelliPubblici > a.modelli.length ? `<dt>All models</dt><dd>${a.modelliPubblici}, free and paid</dd>` : ''}
 </dl>
@@ -137,7 +143,7 @@ export function paginaApiGratuite(dati, modelli, blog) {
 
   const senzaPanel = senza.length
     ? `<div class="agenti">${senza.map((a) => `<article class="agente"><div class="agente-testa"><h3>${esc(a.nome)}</h3>${stato(a)}</div>
-<p class="small">Answered our test on ${fmtData(a.senzaChiave.data)} with model <code>${esc(a.senzaChiave.modello)}</code>. ${esc(taglia(a.limiti?.minuto || '', 120))}</p>
+<p class="small">Answered our test on ${fmtData(a.senzaChiave.data)} with model <code>${esc(a.senzaChiave.modello)}</code>. ${esc(limiteMisurato(a) || taglia(a.limiti?.minuto || '', 120))}</p>
 <pre class="codice">${esc(curl(a))}</pre>
 <p class="small muted"><a href="#${esc(a.id)}">Full card</a>${a.sito ? ` · <a href="${esc(a.sito)}" rel="noopener nofollow" target="_blank">${esc(dominio(a.sito))}</a>` : ''}</p></article>`).join('\n')}</div>`
     : '<p>No API answered our test without a key today. The cards below show which ones only need a free account.</p>';

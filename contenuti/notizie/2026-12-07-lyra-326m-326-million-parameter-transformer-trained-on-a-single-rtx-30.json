@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-07-lyra-326m-326-million-parameter-transformer-trained-on-a-single-rtx-30",
+ "titolo": "Lyra-326M: 326‑million‑parameter Transformer trained on a single RTX 3060 Ti",
+ "descr": "A 14‑year‑old in Serbia built a decoder‑only model on 6.4 B tokens using one RTX 3060 Ti in 180 hours.",
+ "tema": "Research",
+ "paragrafi": [
+  "The open‑source Lyra‑326M model is a 326‑million‑parameter decoder‑only Transformer trained from scratch on 6.4 billion tokens.",
+  "Training used a single NVIDIA RTX 3060 Ti with 8 GB VRAM and 32 GB system RAM, running for roughly 180 hours and consuming about 57 kWh.",
+  "Supervised fine‑tuning added roughly 78 k examples, teaching the model to answer questions, refuse politely and avoid rambling.",
+  "The repository includes the full pipeline—data streaming, pretraining, SFT and an Ollama‑style terminal chat interface—plus tools to export the weights."
+ ],
+ "perche": [
+  "Lyra shows that a modern transformer can be built on consumer‑grade hardware, offering a free, locally runnable alternative for hobbyists and researchers. Its non‑commercial license limits commercial use, but the model can serve educational and personal AI projects without cloud costs."
+ ],
+ "pubblicato": "2026-12-07",
+ "titoloFonte": "luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/luka0x12/Lyra",
+   "titolo": "luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+   "ufficiale": false,
+   "data": "2026-12-02"
+  }
+ ],
+ "frasiTolte": 1
+}

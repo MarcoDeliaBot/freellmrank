@@ -66,7 +66,9 @@ const conTempo = async (prendi, url, opz, ms) => {
     const r = await prendi(url, { ...opz, signal: c.signal, redirect: 'follow' });
     let corpo = null;
     try { corpo = await r.text(); } catch { /* corpo illeggibile: conta il codice */ }
-    return { codice: r.status, corpo, ms: Date.now() - t0 };
+    // OVH dichiara il limite di chi non ha la chiave in un'intestazione: «x-ratelimit-limit-year: 1»
+    const anno = Number(r.headers?.get?.('x-ratelimit-limit-year')) || null;
+    return { codice: r.status, corpo, ms: Date.now() - t0, anno };
   } catch (e) {
     return { codice: 0, errore: e.name === 'AbortError' ? 'timeout' : String(e.cause?.code || e.message).slice(0, 60), ms: Date.now() - t0 };
   } finally { clearTimeout(t); }
@@ -104,9 +106,9 @@ export async function prova(api, prendi = fetch) {
     body: JSON.stringify({ model: modello.id, messages: [{ role: 'user', content: 'Reply with one word: ok' }], max_tokens: 16, stream: false }),
   }, chiave ? 60000 : 30000);
   const risposta = domanda.codice === 200 ? testoRisposta(json(domanda.corpo)) : '';
-  if (risposta) return { esito: 'ok', codice: 200, ms: domanda.ms, modello: modello.id, modelliPubblici };
+  if (risposta) return { esito: 'ok', codice: 200, ms: domanda.ms, modello: modello.id, modelliPubblici, limiteAnno: domanda.anno || null };
   const vivo = VIVO.has(domanda.codice) || VIVO.has(elenco.codice);
-  return { esito: vivo ? 'su' : 'ko', codice: domanda.codice || elenco.codice, ms: domanda.ms, modelliPubblici, errore: vivo ? undefined : (domanda.errore || elenco.errore || `HTTP ${domanda.codice}`) };
+  return { esito: vivo ? 'su' : 'ko', codice: domanda.codice || elenco.codice, ms: domanda.ms, modelliPubblici, limiteAnno: domanda.anno || null, errore: vivo ? undefined : (domanda.errore || elenco.errore || `HTTP ${domanda.codice}`) };
 }
 
 // ---------- 3. unione con lo stato di ieri ----------
@@ -120,7 +122,7 @@ export function unisci(precedente, fonte, esiti, giorno = oggi(), { primaVolta =
   for (const nuova of fonte) {
     viste.add(nuova.id);
     const v = vecchie.get(nuova.id);
-    const a = { ...nuova, primaVista: v?.primaVista || giorno, controlli: v?.controlli || [], senzaChiave: v?.senzaChiave || null, giorniKo: v?.giorniKo || 0, nascosto: v?.nascosto || null, modelliPubblici: v?.modelliPubblici ?? null };
+    const a = { ...nuova, primaVista: v?.primaVista || giorno, controlli: v?.controlli || [], senzaChiave: v?.senzaChiave || null, giorniKo: v?.giorniKo || 0, nascosto: v?.nascosto || null, modelliPubblici: v?.modelliPubblici ?? null, limiteMisurato: v?.limiteMisurato || null };
     if (!v) segna(a, 'nuova');
     const e = esiti[a.id];
     if (e) {
@@ -129,7 +131,12 @@ export function unisci(precedente, fonte, esiti, giorno = oggi(), { primaVolta =
       if (e.esito === 'ok') {
         if (!a.senzaChiave) segna(a, 'senza-chiave');
         a.senzaChiave = { data: giorno, modello: e.modello };
+        // 7/12/2026: la fonte dava «2 RPM» a OVH senza chiave, ma la seconda richiesta riceve 429 fino a fine anno.
+        // Il limite scritto dall'API stessa vale più dell'elenco: lo teniamo, e sparisce se l'API smette di dichiararlo.
       }
+      // l'intestazione arriva anche col 429: si aggiorna a ogni lettura e si toglie solo se una risposta buona non la porta più
+      if (e.limiteAnno) a.limiteMisurato = { data: giorno, anno: e.limiteAnno };
+      else if (e.esito === 'ok') a.limiteMisurato = null;
       // senza chiave fino a ieri, oggi rifiuta chi non ha la chiave (401/403; un 429 è solo traffico)
       if (e.esito === 'su' && a.senzaChiave && (e.codice === 401 || e.codice === 403)) { a.senzaChiave = null; segna(a, 'serve-chiave'); }
       if (e.esito === 'ko') { if (!giornataStorta) a.giorniKo += 1; } else a.giorniKo = 0;

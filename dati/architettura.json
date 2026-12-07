@@ -2506,5 +2506,27 @@
   "contestoMax": 4096,
   "moe": false,
   "attivi": 4236704802
+ },
+ "microsoft/Sico-GUI-9B": {
+  "strati": 32,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 8,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 9409813744
+ },
+ "nvidia/Nemotron-Labs-Sigma-distill-8B-nfe16": {
+  "strati": 34,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 34,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 4096,
+  "moe": false,
+  "attivi": 9028915234
  }
 }
