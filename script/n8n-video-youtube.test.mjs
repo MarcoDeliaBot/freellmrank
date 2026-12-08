@@ -54,10 +54,12 @@ test('prima i modelli aperti recenti col loro Short, poi le prove, poi il resto'
   ]);
 });
 
-test('il tetto del giorno resta 15', () => {
-  assert.match(codice('Scegli il video da caricare'), /const TETTO = 15;/);
-  const memoria = { giorno: new Date().toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' }), oggi: 15 };
-  assert.deepEqual(esegui('Scegli il video da caricare', { nodi: { 'Leggi i video pronti su GitHub': [rel('video-modello-x', 1)], 'Leggi i video già sul canale': {} }, memoria }), []);
+test('il tetto del giorno resta 18', () => {
+  assert.match(codice('Scegli il video da caricare'), /const TETTO = 18;/);
+  const memoria = { giorno: new Date().toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' }), oggi: 18 };
+  const nodi = { 'Leggi i video pronti su GitHub': [rel('video-modello-x', 1)], 'Leggi i video già sul canale': {} };
+  assert.deepEqual(esegui('Scegli il video da caricare', { nodi, memoria }), []);
+  assert.equal(esegui('Scegli il video da caricare', { nodi, memoria: { ...memoria, oggi: 17 } }).length, 1);
 });
 
 const LINK = 'https://www.youtube.com/channel/UCaDO6FcvstiPM83lh5eH7_w?sub_confirmation=1';
