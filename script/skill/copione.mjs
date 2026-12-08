@@ -14,6 +14,13 @@ export function textIssues(text, {voice=false, tool=false}={}) {
   if(tool&&/\bskills?\b/i.test(text))errors.push('skill wording in a tool tutorial');
   return errors;
 }
+// 8/12/2026: spoken length of the local voice (Kokoro am_michael), fitted on 74 measured scenes: 0.215 s per vowel group
+// plus 0.31 s per punctuation pause; the real voice ran at most 1.27x this estimate. A 7 s Short scene has 6.44 s of
+// window (92%): 8 s of estimate stays under 1.6x even at the worst error, below fitWindow's 1.8x limit.
+export const spokenSeconds=t=>0.215*(String(t).toLowerCase().match(/[aeiouy]+/g)||[]).length+0.31*(String(t).match(/[,.;:?!()]/g)||[]).length;
+export const SHORT_FIT=8;
+// Identity must fill 5 s at natural speed (fitWindow): keep at least 4.6 s of voice, 5.8 s of estimate with margin.
+const IDENTITY_MIN=5.8;
 const s=(label,title,text,voice,{code,nodes,elements,quotes=[],duration=12,role='feature'}={})=>
   ({label,title,text,voice,code,nodes,elements,quotes,duration,role});
 
@@ -127,9 +134,10 @@ export function lessonFor(card) {
     }
     if(selected.length!==3)throw Error('Source lacks three complete teachable facts');
     for(const f of selected){
+      f.parts=[f.voice];
       while(f.voice.split(/\s+/).length<15){
       const more=extracted.find(x=>x.heading===f.heading&&!used.has(norm(x.voice))&&(f.voice+' '+x.voice).split(/\s+/).length<=29);
-      if(more){used.add(norm(more.voice));f.voice+=' '+more.voice;f.quotes.push(more.quote);}else break;
+      if(more){used.add(norm(more.voice));f.voice+=' '+more.voice;f.parts.push(more.voice);f.quotes.push(more.quote);}else break;
       }
     }
     const panel=(label,title,f,options={})=>s(label,title,undefined,f.voice,{quotes:(f.quotes||[f.quote]).map(need),nodes:factNodes({voice:f.detail||f.voice}),...(!factNodes({voice:f.detail||f.voice})?{elements:[/[.!?]$/.test(f.detail||'')?f.detail:f.detail?f.detail+'.':f.voice]}:{}),...options});
@@ -138,9 +146,15 @@ export function lessonFor(card) {
     identity.voice=description+' '+extra.voice;
     // The description can be YAML metadata; the added fact is pinned prose.
     identity.quotes.push(description);
+    // 8/12/2026: the Short gives «What it is» and its feature 7 s, but they read up to 39 words (1.85-2.42x the window,
+    // five skills rejected in run 47988293915). The Short reads the longest version whose spoken length fits SHORT_FIT.
+    const fits=v=>spokenSeconds(v)<=SHORT_FIT;
+    const identityVoices=[identity.voice,description,extra.voice].filter(v=>spokenSeconds(v)>=IDENTITY_MIN);
+    const shortIdentity={...identity,voice:identityVoices.find(fits)||[...(identityVoices.length?identityVoices:[description,extra.voice])].sort((a,b)=>spokenSeconds(a)-spokenSeconds(b))[0]};
+    const shortFeature=f=>f.parts.map((_,n)=>f.parts.slice(0,f.parts.length-n).join(' ')).find(fits)||f.parts[0];
     lesson={profile:'general',problem:card.problem,description,prerequisites:'Read the documented requirements before installation.',check:'Follow the example and check the result against the documented behavior.',next:'Continue with the complete project documentation.',limits:'Review the instructions before granting access to your project.',
       // 5/12/2026: the Short opened with «Choose the workflow for your task.», the same line for every skill: now a question with its name
-      short:[s('The problem',card.problem,undefined,`What does ${card.name} do?`,{role:'problem',duration:3,elements:['Start with the task you need to solve.']}),identity,...features.map((f,i)=>({...f,duration:[7,7,8][i]})),s('Install','Add the instructions','Use the documented command for your assistant.','Read the project requirements and choose your assistant. Use the installation command on screen, then follow the documented example in your own project.',{code:card.install,role:'install',duration:8}),s('Repository','Read the full guide',`github.com/${card.repository}`,'Link in the description.',{role:'link',duration:5})],
+      short:[s('The problem',card.problem,undefined,`What does ${card.name} do?`,{role:'problem',duration:3,elements:['Start with the task you need to solve.']}),shortIdentity,...features.map((f,i)=>({...f,voice:shortFeature(selected[i]),duration:[7,7,8][i]})),s('Install','Add the instructions','Use the documented command for your assistant.','Read the project requirements and choose your assistant. Use the installation command on screen, then follow the documented example in your own project.',{code:card.install,role:'install',duration:8}),s('Repository','Read the full guide',`github.com/${card.repository}`,'Link in the description.',{role:'link',duration:5})],
       long:[s('Goal',sectionTitle(card.name),undefined,identity.voice,{role:'goal',elements:[extra.voice],quotes:identity.quotes,duration:14}),s('Requirements','Prepare your assistant',undefined,'Check the project documentation for the supported assistant and setup. Review the instructions before installing.',{role:'prerequisites',elements:['Read the requirements before granting access.'],duration:14}),s('Installation','Install the instructions','Use the exact command documented by the project.','Use the installation command and choose your assistant. Then return to the usage example in the project documentation.',{role:'step',code:card.install,duration:14}),...features.map(f=>({...f,duration:14})),s('Verify and continue','Compare with the documented example',card.example.length<=180&&card.example.split('\n').length<=5?'Review the result in your own project.':undefined,'Check the result against the documented behavior. Continue with the complete instructions for your next task.',{role:'verify',...(card.example.length<=180&&card.example.split('\n').length<=5?{code:card.example}:{elements:['Review the result in your own project.']}),duration:14}),s('Source','Open the complete documentation',`github.com/${card.repository}`,'Link in the description.',{role:'link',duration:5})]};
   }
   if(card.tipo==='skill'&&!lesson.long.some(s=>s.role==='limits')){

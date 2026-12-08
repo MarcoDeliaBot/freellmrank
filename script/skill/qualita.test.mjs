@@ -23,7 +23,9 @@ test('Q1 all 26 pinned skills keep complete screen sentences and source section 
       for(const text of scene.elements||[])assert.ok(screenSentence(text),text);
       if(scene.nodes)assert.deepEqual(scene.nodes,factNodes({voice:scene.voice}));
     }
-    const identity=lesson.short[1];assert.ok(identity.voice.startsWith(lesson.description+' '));
+    const identity=lesson.short[1],goal=lesson.long[0];assert.ok(goal.voice.startsWith(lesson.description+' '));
+    // 8/12/2026: the 7 s Short scene reads the full identity, the description or the fact (tempi-descrizione.test.mjs)
+    assert.ok([goal.voice,lesson.description,goal.voice.slice(lesson.description.length+1)].includes(identity.voice));
     assert.ok(!features.some(s=>identity.voice.endsWith(s.voice)));
   }
 });

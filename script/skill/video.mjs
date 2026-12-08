@@ -13,6 +13,12 @@ import { screenSentence } from './fatti.mjs';
 import { lessonFor, textIssues, duplicateIssues, FORBIDDEN } from './copione.mjs';
 
 const words=(s,n)=>String(s).split(/\s+/).slice(0,n).join(' ');
+// 8/12/2026: remotion-best-practices has 88 sources: listing them all made a 13,150-character description, over
+// YouTube's 5,000, and conCapitoli then dropped the chapters (run 47988293915). The page lists every source.
+export function sourceLines(fonti,page,max=3){
+  const urls=fonti.map(s=>s.url);
+  return `Sources: ${urls.slice(0,max).join('\n')}${urls.length>max?`\nAll ${urls.length} sources: ${page}`:''}`;
+}
 // 5/12/2026: «onboarding: Agent Skill» said nothing a viewer would search for. The title now says what the skill does,
 // from the first sentence of its description, unless that sentence is trigger wording for the model («When the user…»).
 export { titoliSkill } from './titolo-skill.mjs';
@@ -115,7 +121,7 @@ export async function render(card,folder) {
     if(!qa.passed) throw Error(`Frame/layout gate failed: ${JSON.stringify(qa.errors)}`);
     const nome=`${short?'breve-':''}${card.tipo}-${card.slug}`;
     const page=`https://freellmarena.com/${card.tipo==='skill'?'skills':'tutorials'}/${card.slug}`;
-    const info={nome,sourceHash:digest(JSON.stringify(card)),titolo:titoloYT(titoliSkill(card),{shorts:short}),descrizione:`${words(card.descr,20).slice(0,155)}\n\nFull story: ${page}\nSources: ${card.fonti.map(s=>s.url).join('\n')}`,tag:[card.tipo==='skill'?'Agent Skills':'AI tutorial',card.name,'FreeLLMArena','AI tools'],lingua:'en',formato:{w:short?1080:1920,h:short?1920:1080},...(short?{lungo:`video-${card.tipo}-${card.slug}`}:{})};
+    const info={nome,sourceHash:digest(JSON.stringify(card)),titolo:titoloYT(titoliSkill(card),{shorts:short}),descrizione:`${words(card.descr,20).slice(0,155)}\n\nFull story: ${page}\n${sourceLines(card.fonti,page)}`,tag:[card.tipo==='skill'?'Agent Skills':'AI tutorial',card.name,'FreeLLMArena','AI tools'],lingua:'en',formato:{w:short?1080:1920,h:short?1920:1080},...(short?{lungo:`video-${card.tipo}-${card.slug}`}:{})};
     const times=JSON.parse(fs.readFileSync(path.join(dir,'tempi.json'),'utf8'));
     if(!short) info.descrizione=conCapitoli(info.descrizione,capitoliYT(times.scene.map(s=>({inizio:s.inizio,titolo:s.capitolo})),times.totale));
     const ytErrors=controlli({...info,durata:times.totale}).filter(e=>['titolo-100','descrizione-5000','tag','shorts-rotto','senza-capitoli','capitoli-errati'].includes(e.codice));
