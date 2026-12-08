@@ -245,6 +245,7 @@ code{font:.85em var(--mono);background:var(--soft);padding:.1rem .3rem;border-ra
 .articolo{display:grid;gap:.9rem;max-width:44rem}
 .articolo h2{margin-top:.8rem}
 .articolo ul,.articolo ol{display:grid;gap:.35rem;padding-left:1.2rem;margin:0}
+.articolo img{max-width:100%;height:auto}
 .articolo table{border-collapse:collapse;font-size:.92rem;display:block;overflow-x:auto;max-width:100%}
 .articolo th,.articolo td{border:1px solid var(--line);padding:.4rem .6rem;text-align:left}
 /* codice negli articoli (25/10/2026, guida Kimi K3.1 Pro): le righe lunghe allargavano la colonna a 754 px sul telefono */
