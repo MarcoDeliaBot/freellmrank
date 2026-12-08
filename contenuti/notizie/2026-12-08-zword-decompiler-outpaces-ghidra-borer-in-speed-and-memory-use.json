@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-08-zword-decompiler-outpaces-ghidra-borer-in-speed-and-memory-use",
+ "titolo": "Zword decompiler outpaces Ghidra, Borer in speed and memory use",
+ "descr": "In benchmarks across eight real binaries, Zword finished all analyses in 61 seconds, while Ghidra 12.2 took 40 minutes on the same hardware.",
+ "tema": "Software",
+ "paragrafi": [
+  "In benchmarks across eight real binaries, Zword finished all analyses in 61 seconds, while Ghidra 12.2 took 40 minutes on the same hardware.",
+  "Zword’s memory footprint never exceeded 57 MB, compared with Ghidra’s peak of 2.9 GB and Borer’s higher usage.",
+  "Speed tests show Zword is 5.4× faster than Borer and 39× faster than Ghidra, while producing more correct code according to re‑execution tests.",
+  "The tool ships as two binaries, runs on Linux, macOS and Windows, and requires no JVM or Python runtime."
+ ],
+ "perche": [
+  "For AI practitioners, Zword offers a lightweight, fast decompilation service that agents can query directly, enabling rapid binary analysis without heavy infrastructure. Developers of free or locally‑run models benefit from a tool that fits on modest hardware while still delivering high‑quality pseudocode."
+ ],
+ "pubblicato": "2026-12-08",
+ "titoloFonte": "sai2fast/zword: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/sai2fast/zword",
+   "titolo": "sai2fast/zword: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "ufficiale": false,
+   "data": "2026-12-07"
+  }
+ ],
+ "frasiTolte": 2
+}
