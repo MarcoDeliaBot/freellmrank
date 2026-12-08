@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-08-nvidia-launches-health-validation-toolkit-to-assess-gpu-node-health",
+ "titolo": "NVIDIA launches Health Validation toolkit to assess GPU node health",
+ "descr": "The new NVIDIA Health Validation CLI checks GPU, CPU, NVLink, Xid errors and RDMA outages, issuing remediation steps before workloads run.",
+ "tema": "Guides",
+ "paragrafi": [
+  "NVIDIA Health Validation provides a catalog of NVIDIA‑authored health checks that compare GPU node measurements against defined thresholds.",
+  "The reference toolkit CLI gathers sensor data and evaluates GPU and CPU state, NVLink status, journal‑recorded Xid errors and mlx5 RDMA link outages. It returns a NodeVerdict with severity, per‑check results and a remediation sequence such as reset_gpu followed by service_required.",
+  "The walkthrough uses a Linux GPU node equipped with NVIDIA Grace Blackwell Superchips, for example a compute node in an NVIDIA GB200 NVL72 system. GB200 support is validated; GB300 support is experimental. Prerequisites include NVIDIA driver, NVML, DCGM 4, Docker with the NVIDIA Container Toolkit, systemd journal, glibc, Git, Bash 4+, Bazelisk (Bazel 9.2.0) and jq 1.6+.",
+  "Users clone the health‑validation repository, build an arm64 container image with Bazel, load it into Docker and run the health‑validation command. The snapshot reports a development version and confirms that the catalog version matches the checkout."
+ ],
+ "perche": [
+  "Running the health checks helps AI developers avoid lost GPU time and delayed results, which is critical when serving top free chat models such as Gemini 3.8 Flash or Qwen3.8‑Max. For users who prefer free or locally hosted models, reliable node health ensures consistent performance and reduces the risk of interruptions during inference or fine‑tuning."
+ ],
+ "pubblicato": "2026-12-08",
+ "titoloFonte": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+   "titolo": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+   "ufficiale": true,
+   "data": "2026-12-08"
+  }
+ ],
+ "frasiTolte": 1
+}
