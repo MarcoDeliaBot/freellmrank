@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-08-datasette-llm-0-3a0-released-with-model-management-permissions",
+ "titolo": "datasette-llm 0.3a0 released with model management permissions",
+ "descr": "The new pre‑release adds manage‑llm‑models permission and per‑purpose default model settings.",
+ "tema": "Software",
+ "paragrafi": [
+  "Simon Willison announced the datasette-llm 0.3a0 release on 7 December 2026.",
+  "Configuration in datasette.yaml still overrides any settings made through the interface.",
+  "Changes are recorded in Datasette’s internal database and a history of edits is displayed on the page.",
+  "The release is marked as a pre‑release on GitHub, with three commits since the tag and the same description as the blog post."
+ ],
+ "perche": [
+  "Users can now centrally manage which language models their Datasette plugins use, improving governance and reproducibility. This feature benefits both developers seeking fine‑grained control and those deploying free or local models by allowing explicit blocking of unwanted services."
+ ],
+ "pubblicato": "2026-12-08",
+ "titoloFonte": "datasette-llm 0.3a0",
+ "fonti": [
+  {
+   "nome": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "titolo": "datasette-llm 0.3a0",
+   "ufficiale": false,
+   "data": "2026-12-07"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/datasette/datasette-llm/releases/tag/0.3a0",
+   "titolo": "Release 0.3a0 · datasette/datasette-llm · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-07"
+  }
+ ],
+ "frasiTolte": 1
+}

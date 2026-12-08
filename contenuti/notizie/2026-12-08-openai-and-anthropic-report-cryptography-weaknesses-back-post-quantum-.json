@@ -1,0 +1,33 @@
+{
+ "nome": "2026-12-08-openai-and-anthropic-report-cryptography-weaknesses-back-post-quantum-",
+ "titolo": "OpenAI and Anthropic report cryptography weaknesses, back post‑quantum push",
+ "descr": "The AI firms say discovered math flaws in current internet encryption are not an immediate public threat but urge faster migration to post‑quantum standards.",
+ "tema": "Policy",
+ "paragrafi": [
+  "OpenAI and Anthropic released a joint statement saying researchers at each company separately identified weaknesses in the mathematics behind RSA and elliptic‑curve cryptography.",
+  "They emphasized the weaknesses are not an immediate threat to the public, while the NSA warned that adversaries may already be collecting encrypted data for future decryption.",
+  "A coalition of tech firms, including Amazon, Apple, Google, Microsoft and others, issued a statement supporting the government’s call to speed up the transition to post‑quantum cryptography."
+ ],
+ "perche": [
+  "For AI users, the announcement signals that major providers are tightening model security and moving toward encryption that resists future AI‑driven attacks. For developers of free or locally‑run models, the focus on post‑quantum standards may increase the need for updated libraries and hardware support to maintain secure communications."
+ ],
+ "pubblicato": "2026-12-08",
+ "titoloFonte": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+ "fonti": [
+  {
+   "nome": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "titolo": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "ufficiale": false,
+   "data": "2026-12-05"
+  },
+  {
+   "nome": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "titolo": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "ufficiale": false,
+   "data": "2026-12-05"
+  }
+ ],
+ "frasiTolte": 2
+}
