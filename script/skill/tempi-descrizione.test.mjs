@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import {sourceLines} from './video.mjs';
 import {conCapitoli,MAX_DESCRIZIONE} from '../brag/controllo-yt.mjs';
 import {loadTrialCatalogue} from './catalogo.mjs';
-import {lessonFor} from './copione.mjs';
+import {lessonFor,spokenSeconds,SHORT_FIT} from './copione.mjs';
 
 test('the description lists at most three sources and links the page with all of them',()=>{
   const page='https://freellmarena.com/skills/remotion-best-practices';
@@ -20,11 +20,21 @@ test('the description lists at most three sources and links the page with all of
   assert.equal(sourceLines(many.slice(0,2),page),`Sources: ${many[0].url}\n${many[1].url}`);
 });
 
-test('every pinned general skill gives the 7 s Short identity at most 24 words when the source allows it',()=>{
+test('every pinned general skill keeps its Short identity and feature within the spoken budget when the source allows it',()=>{
   for(const card of loadTrialCatalogue('2026-11-01').skills){
     const lesson=lessonFor(card);if(lesson.profile!=='general')continue;
-    const words=lesson.short[1].voice.split(/\s+/).length;
-    const parts=[lesson.description,lesson.long[0].voice.slice(lesson.description.length+1)].map(v=>v.split(/\s+/).length);
-    if(parts.some(n=>n>=12&&n<=24))assert.ok(words<=24,`${card.name}: ${words} words`);
+    const goal=lesson.long[0].voice,options=[goal,lesson.description,goal.slice(lesson.description.length+1)];
+    const identity=lesson.short[1].voice;
+    assert.ok(options.includes(identity),card.name);
+    if(options.some(v=>spokenSeconds(v)<=SHORT_FIT&&spokenSeconds(v)>=5.8))assert.ok(spokenSeconds(identity)<=SHORT_FIT,`${card.name}: ${identity}`);
+    const feature=lesson.short[2],full=lesson.long.find(s=>s.title===feature.title&&s.role==='feature');
+    assert.ok(full.voice.startsWith(feature.voice),card.name);
+    assert.ok(spokenSeconds(feature.voice)<=SHORT_FIT||feature.voice===full.voice||!feature.voice.includes(' '),card.name);
   }
+});
+
+test('the spoken estimate reads hyphenated names as long as the voice does',()=>{
+  // measured 8/12/2026: «What does remotion-upgrade do?» 2.0 s; a 24-word identity with a hyphenated name 12.3 s
+  assert.ok(Math.abs(spokenSeconds('What does remotion-upgrade do?')-2.0)<0.5);
+  assert.ok(spokenSeconds('Users may make edits in the code outside of the conversation.')>3);
 });
