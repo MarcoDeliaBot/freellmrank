@@ -1,0 +1,35 @@
+{
+ "tipo": "guida",
+ "nome": "run-two-claude-desktop-accounts-on-windows",
+ "url": "https://freellmarena.com/blog/run-two-claude-desktop-accounts-on-windows",
+ "titolo": "How to run two Claude desktop accounts side by side on Windows",
+ "descr": "Open a second Claude desktop app with a different account, next to your main one. Why the usual trick cannot sign in, the free fix, every step, and its limits.",
+ "tema": "Guides",
+ "pubblicato": "2026-12-08",
+ "paragrafi": [
+  "The known trick, --user-data-dir, opens a second Claude window, but you cannot sign in to it.",
+  "The browser hands the sign-in back through a claude://login link. Windows opens it through the MSIX package, so it reaches the main app, which discards it.",
+  "A free PowerShell listener catches that link for 10 minutes and passes it to the second app. You need it only for the first sign-in.",
+  "Install it with one command, sign out of claude.ai in your browser, open the Login shortcut and sign in with Google.",
+  "It worked on two Windows 11 PCs with Google sign-in. The Microsoft Store package and Apple sign-in are not tested, and a Claude update could break it."
+ ],
+ "perche": [
+  "This is an unofficial community workaround, not an Anthropic product. The two apps share no settings, extensions, MCP servers or Claude Code sessions."
+ ],
+ "titoliSezioni": [
+  "Why it cannot sign in",
+  "Install the shortcuts",
+  "Sign out of claude.ai",
+  "Sign in to the second app",
+  "Limits to know"
+ ],
+ "fonti": [
+  {
+   "nome": "claude-desktop-dual-account",
+   "url": "https://github.com/MarcoDeliaBot/claude-desktop-dual-account/blob/06262e95680ee1b4876890851649e448d61ba0aa/README.md",
+   "titolo": "README of claude-desktop-dual-account (MIT)",
+   "ufficiale": true,
+   "data": "2026-12-08"
+  }
+ ]
+}
