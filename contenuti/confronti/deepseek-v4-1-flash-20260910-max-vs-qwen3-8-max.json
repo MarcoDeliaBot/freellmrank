@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "DeepSeek-V4.1-Flash-20260910 (Max)",
+    "Qwen3.8-Max"
+  ],
+  "descr": "Qwen3.8-Max leads DeepSeek-V4.1-Flash-20260910 by 10 points in Arena chat score.",
+  "risposta": "Qwen3.8-Max is the better model. It achieved an Arena chat score of 1484, ten points higher than DeepSeek-V4.1-Flash-20260910’s 1474. In blind human voting the preference for Qwen3.8-Max is about 51 %.",
+  "dimensioni": "Both DeepSeek-V4.1-Flash-20260910 and Qwen3.8-Max keep their model size private. No download size information is published, so users cannot compare file footprints.",
+  "velocita": "The estimated generation speed table shows both models as “online only” on every listed hardware platform, including RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB. This means neither model can be run fully on a typical home machine; they require a cloud service for inference.",
+  "gratisA": "DeepSeek-V4.1-Flash-20260910 is released under an MIT license, so the code can be used without charge. The model itself cannot be tried directly on FreeLLMArena, but the license permits free integration in personal projects.",
+  "gratisB": "Qwen3.8-Max offers a free trial quota on Alibaba Cloud for 90 days. The trial is provided under a proprietary license and does not allow local execution, but it lets users experiment with the model at no cost during the trial period.",
+  "sceglieA": "Choose DeepSeek-V4.1-Flash-20260910 if you need an MIT-licensed model and are comfortable using it through an online endpoint. It may suit projects that prefer permissive licensing despite a slightly lower chat score.",
+  "sceglieB": "Pick Qwen3.8-Max when you want the higher Arena scores in both chat and vision categories. The free 90-day cloud trial gives immediate access without setup, making it attractive for quick experiments.",
+  "categorie": {
+    "Chat": "In the Chat category Qwen3.8-Max scores 1484 while DeepSeek-V4.1-Flash-20260910 scores 1474. The ten-point gap translates to a modest but clear preference for Qwen3.8-Max in blind human tests.",
+    "Vision": "For Vision tasks Qwen3.8-Max also leads, posting 1295 points against DeepSeek-V4.1-Flash-20260910’s 1262. The advantage mirrors the chat results, indicating stronger overall performance."
+  },
+  "scritto": "2026-12-08",
+  "aggiornato": "2026-12-08",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "Qwen3.8-Max",
+    "gratisA": "MIT license",
+    "gratisB": "free trial quota on Alibaba Cloud (90 days) · Proprietary license",
+    "puntiA": 1474,
+    "puntiB": 1484,
+    "dataArena": "2026-11-22"
+  }
+}

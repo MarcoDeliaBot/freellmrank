@@ -1,0 +1,31 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3.6 Flash (High)",
+    "GLM-5.3-Flash"
+  ],
+  "descr": "Gemini 3.6 Flash vs GLM-5.3-Flash: both models score almost the same in Arena chats.",
+  "risposta": "The two models are about even in blind human votes. Gemini 3.6 Flash scores 1482 and GLM-5.3-Flash scores 1476, a difference of only six points. The margin is too small to declare a clear winner. Both perform similarly across most tasks.",
+  "dimensioni": "Gemini 3.6 Flash does not disclose its size, and the weights are not publicly available. GLM-5.3-Flash is 321.3 B total, with 24.7 B active parameters, and requires about 196 GB to download in a 4-bit format.",
+  "velocita": "Neither model fits on any listed home GPU or CPU configuration. All hardware rows show \"does not fit\" for GLM-5.3-Flash and \"online only\" for Gemini 3.6 Flash, meaning they cannot be run locally on the tested machines.",
+  "gratisA": "Gemini 3.6 Flash can be accessed for free through Google’s Gemini API free tier. The service uses a proprietary license and does not offer a downloadable version for home use.",
+  "gratisB": "GLM-5.3-Flash is available under an MIT license. You can download the weights and run the model at home without any cost, and it is also listed as tryable on FreeLLMArena.",
+  "sceglieA": "Pick Gemini 3.6 Flash if you prefer a cloud-based solution with a free API and do not need to host the model yourself. It is suitable for users who want quick access without handling large downloads.",
+  "sceglieB": "Choose GLM-5.3-Flash when you need an open-weight model you can run locally and modify. It is ideal for developers who want full control over the model and prefer a permissive MIT license.",
+  "categorie": {
+    "Chat": "In the Chat category Gemini 3.6 Flash scores 1482 and GLM-5.3-Flash scores 1476, making them about even. Both models provide comparable conversational quality.",
+    "WebDev (coding)": "GLM-5.3-Flash leads with a score of 1613 against Gemini 3.6 Flash’s 1538. It is the stronger choice for coding assistance.",
+    "Vision": "Both models are close in Vision, with Gemini 3.6 Flash at 1280 and GLM-5.3-Flash at 1274. Their image-related abilities are similarly matched."
+  },
+  "scritto": "2026-12-08",
+  "aggiornato": "2026-12-08",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1482,
+    "puntiB": 1476,
+    "dataArena": "2026-11-22"
+  }
+}

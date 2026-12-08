@@ -1,0 +1,31 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3 Flash",
+    "Qwen3.8-Max"
+  ],
+  "descr": "Qwen3.8-Max beats Gemini 3 Flash in Arena chat scores and category tests.",
+  "risposta": "Qwen3.8-Max is ahead of Gemini 3 Flash in the Arena comparison. The chat score is 1484 versus 1473, an 11-point gap. In blind votes the model wins about 52 % of the time.",
+  "dimensioni": "Both Gemini 3 Flash and Qwen3.8-Max keep their model weights private. The size of each model is not publicly disclosed. Neither model provides open weights for download. The lack of public size information also means storage planning is impossible before using the API. Since neither model offers downloadable weights, developers cannot host them locally.",
+  "velocita": "Running these models on a typical home machine is not possible. All listed hardware options report online-only execution. The table lists RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB and Ryzen AI Max+ 395 128 GB, all of which show online-only status for both models. Consequently, latency depends on the provider’s cloud infrastructure. Users must rely on cloud services to generate text.",
+  "gratisA": "Gemini 3 Flash can be accessed through Google’s free Gemini API tier. The service runs under a proprietary license. The model is not available for a free try-out on FreeLLMArena. Access is via HTTP requests, no local installation needed.",
+  "gratisB": "Qwen3.8-Max is offered via a free trial quota on Alibaba Cloud for ninety days. It also runs under a proprietary license. The model cannot be tried for free on FreeLLMArena. The trial runs for ninety days, after which normal pricing applies and calls are made through Alibaba Cloud’s API endpoints.",
+  "sceglieA": "Pick Gemini 3 Flash if you already use Google services and want a free API tier. It works entirely online, which fits projects that do not need local deployment. Gemini 3 Flash sits at rank 50 of 427, indicating solid performance despite being behind Qwen3.8-Max. The model still scores competitively in the Arena.",
+  "sceglieB": "Choose Qwen3.8-Max when higher Arena scores matter for chat, coding or vision tasks. The free Alibaba Cloud trial gives temporary access without cost. Qwen3.8-Max holds rank 26 of 427, reflecting its stronger reception. Like Gemini it runs only online, so it suits cloud-based workflows.",
+  "categorie": {
+    "Chat": "In the Chat arena Qwen3.8-Max scores 1484 points while Gemini 3 Flash scores 1473, giving Qwen3.8-Max the lead. The lead is modest but consistent across the dataset.",
+    "WebDev (coding)": "For coding Qwen3.8-Max reaches 1671 points compared with Gemini 3 Flash’s 1440, a clear advantage. This advantage translates to better performance on programming prompts.",
+    "Vision": "In Vision Qwen3.8-Max obtains 1295 points versus Gemini 3 Flash’s 1272, keeping the lead. The margin shows Qwen3.8-Max handles visual queries slightly better."
+  },
+  "scritto": "2026-12-08",
+  "aggiornato": "2026-12-08",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "Qwen3.8-Max",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "free trial quota on Alibaba Cloud (90 days) · Proprietary license",
+    "puntiA": 1473,
+    "puntiB": 1484,
+    "dataArena": "2026-11-22"
+  }
+}
