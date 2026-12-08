@@ -28960,6 +28960,42 @@
     "tipo": "News"
    },
    "data": "2026-12-07"
+  },
+  "/blog/news-2026-12-08-american-manufacturing-needs-you-nvidia-s-suppliers-say.html": {
+   "post": {
+    "slug": "news-2026-12-08-american-manufacturing-needs-you-nvidia-s-suppliers-say",
+    "titolo": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+    "descr": "Panel at NVIDIA GTC highlights investment, energy and talent gaps as the US reindustrializes.",
+    "data": "2026-12-08",
+    "tema": "Business",
+    "corpo": "At NVIDIA’s GTC in Washington, D.C. on Dec. 2, Vice President Rev Lebaredian led a discussion with suppliers Amkor, Corning, Micron and Rockwell Automation about rebuilding US manufacturing.\n\nRockwell Automation’s Jordan Reynolds said automation now makes previously unviable production capacity economically feasible, and Amkor’s Kevin Kan warned that power generation and transmission upgrades could take eight to ten years.\n\nRepresentatives highlighted a looming talent gap: the Semiconductor Industry Association projects a shortfall of 67,000 workers by 2030, and Corning noted that fewer than 10 % of today’s workforce is in manufacturing.\n\nThe panel concluded that reindustrialization offers a generational opportunity for jobs, training and community growth, provided energy, supply chains and skilled labor can keep pace.\n\n## What it means for you\n\nFor AI practitioners, the push to expand domestic fabs could improve access to locally produced chips, reducing latency for AI workloads. For users of free or local models, a stronger US supply chain may lower hardware costs and support more sustainable AI development.\n\n## Sources\n\n- [American Manufacturing Needs You, NVIDIA’s Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/), NVIDIA (official), 7 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-08-american-manufacturing-needs-you-nvidia-s-suppliers-say).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-07"
+  },
+  "/blog/news-2026-12-08-tencent-releases-daro-a-data-aligned-rollout-method-for-few-step-diffu.html": {
+   "post": {
+    "slug": "news-2026-12-08-tencent-releases-daro-a-data-aligned-rollout-method-for-few-step-diffu",
+    "titolo": "Tencent releases DaRo, a data‑aligned rollout method for few‑step diffusion models",
+    "descr": "DaRo fine‑tunes diffusion models using only target images, improving quality and diversity without teacher scores.",
+    "data": "2026-12-08",
+    "tema": "Research",
+    "corpo": "Tencent researchers introduced Data‑aligned Rollout Distribution Matching (DaRo), a post‑training technique for diffusion models.\n\nDaRo works with unpaired target images and does not require teacher scores, discriminators, or back‑propagation through the full rollout.\n\nInitial checkpoints for DaRo are available for HunyuanImage‑3.0‑Instruct‑Distil‑DaRo and Qwen‑Image‑DaRo, with a project page and GitHub repo released.\n\nExperiments on Qwen‑Image, Z‑Image and HunyuanImage‑3.0 show consistent image‑quality gains, a shift toward target data distribution, and higher sample diversity compared with teacher‑based and reward‑based baselines.\n\n## What it means for you\n\nDaRo lets users improve existing diffusion models without access to the original generator’s internal scores, making fine‑tuning more flexible for black‑box systems. For developers of free or locally run models, the approach offers a path to enhance image quality and diversity while keeping training resources low.\n\n## Sources\n\n- [Tencent paper: The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions](https://huggingface.co/papers/2612.05783), Hugging Face Papers (official), 2 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-08-tencent-releases-daro-a-data-aligned-rollout-method-for-few-step-diffu).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-07"
+  },
+  "/blog/news-2026-12-08-viktor-raises-100m-series-b-at-2b-valuation-expands-ai-employee-platfo.html": {
+   "post": {
+    "slug": "news-2026-12-08-viktor-raises-100m-series-b-at-2b-valuation-expands-ai-employee-platfo",
+    "titolo": "Viktor raises $100M Series B at $2B valuation, expands AI employee platform",
+    "descr": "AI employee startup Viktor secures $100 million in Series B funding, reaching a $2 billion valuation and over 800,000 team sign‑ups.",
+    "data": "2026-12-08",
+    "tema": "Business",
+    "corpo": "Viktor, officially Zeta AI Inc., announced a $100 million Series B round led by DST Global, valuing the company at $2 billion.\n\nFounded in February 2025, Viktor’s AI employee lives inside Slack or Microsoft Teams and can pull data from tools like Google Drive, Meta Ads, Notion and Shopify to complete tasks or even ship code.\n\nCustomers have used Viktor to build roughly 30,000 internal tools, and the startup reports $50 million in annual recurring revenue and more than 800,000 teams signed up.\n\nViktor plans to use the new capital to enhance its autonomous agent capabilities, launch the Viktor Jobs feature and grow its engineering, product, sales and operations teams.\n\n## What it means for you\n\nThe funding underscores growing demand for AI agents that act as shared coworkers rather than isolated chatbots. For users of free or locally hosted models, Viktor’s expansion highlights a contrast between enterprise‑grade AI employees and community‑driven alternatives, emphasizing the need to weigh cost, data integration and control when choosing AI solutions.\n\n## Sources\n\n- [AI employee startup Viktor bags $100M in fresh funding](https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/), SiliconANGLE, 7 Dec 2026\n- [Viktor Raises $100M Series B Led by DST Global (2026)](https://viktor.com/blog/viktor-series-b?utm_source=google&utm_medium=cpc&utm_campaign=23610878065&utm_content=196457194289&utm_term=viktor+ai), viktor.com (official), 7 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-08-viktor-raises-100m-series-b-at-2b-valuation-expands-ai-employee-platfo).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-07"
   }
  },
  "ricostruzione": {

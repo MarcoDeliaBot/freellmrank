@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-08-tencent-releases-daro-a-data-aligned-rollout-method-for-few-step-diffu",
+ "titolo": "Tencent releases DaRo, a data‑aligned rollout method for few‑step diffusion models",
+ "descr": "DaRo fine‑tunes diffusion models using only target images, improving quality and diversity without teacher scores.",
+ "tema": "Research",
+ "paragrafi": [
+  "Tencent researchers introduced Data‑aligned Rollout Distribution Matching (DaRo), a post‑training technique for diffusion models.",
+  "DaRo works with unpaired target images and does not require teacher scores, discriminators, or back‑propagation through the full rollout.",
+  "Initial checkpoints for DaRo are available for HunyuanImage‑3.0‑Instruct‑Distil‑DaRo and Qwen‑Image‑DaRo, with a project page and GitHub repo released.",
+  "Experiments on Qwen‑Image, Z‑Image and HunyuanImage‑3.0 show consistent image‑quality gains, a shift toward target data distribution, and higher sample diversity compared with teacher‑based and reward‑based baselines."
+ ],
+ "perche": [
+  "DaRo lets users improve existing diffusion models without access to the original generator’s internal scores, making fine‑tuning more flexible for black‑box systems. For developers of free or locally run models, the approach offers a path to enhance image quality and diversity while keeping training resources low."
+ ],
+ "pubblicato": "2026-12-08",
+ "titoloFonte": "Tencent paper: The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.05783",
+   "titolo": "Tencent paper: The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+   "ufficiale": true,
+   "data": "2026-12-02"
+  }
+ ],
+ "frasiTolte": 1
+}
