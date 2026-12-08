@@ -28996,6 +28996,42 @@
     "tipo": "News"
    },
    "data": "2026-12-08"
+  },
+  "/blog/news-2026-12-08-llm-cli-adds-reasoning-display-and-openai-endpoint-support-demoed-with.html": {
+   "post": {
+    "slug": "news-2026-12-08-llm-cli-adds-reasoning-display-and-openai-endpoint-support-demoed-with",
+    "titolo": "LLM CLI adds reasoning display and OpenAI endpoint support, demoed with Qwen4-35B-A3B",
+    "descr": "The LLM command‑line tool now shows model reasoning tokens and can query any OpenAI‑compatible API, demonstrated via a local Qwen4‑35B‑A3B server.",
+    "data": "2026-12-08",
+    "tema": "Software",
+    "corpo": "Simon Willison showcased two major updates to the LLM CLI tool in the Datasette Advent series on 7 December 2026.\n\nThe first update adds reasoning support: models output reasoning tokens as grey text on standard error, which are also logged and exposed through the Python API.\n\nThe second update introduces the llm openai endpoint command, allowing a single command to send prompts to any OpenAI‑compatible endpoint.\n\n## What it means for you\n\nThese features give developers clearer insight into model reasoning and simplify integration with self‑hosted or cloud‑based OpenAI‑compatible services. Users seeking free or locally run models can now test large models like Qwen 4 35B‑A3B without installing the CLI, while still benefiting from transparent reasoning output.\n\n## Sources\n\n- [The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/), Simon Willison, 7 Dec 2026\n- [Datasette Advent](https://datasette.io/advent), datasette.io (official), 7 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-08-llm-cli-adds-reasoning-display-and-openai-endpoint-support-demoed-with).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-08"
+  },
+  "/blog/news-2026-12-08-nvidia-microsoft-openai-and-notion-launch-interoperable-context-consor.html": {
+   "post": {
+    "slug": "news-2026-12-08-nvidia-microsoft-openai-and-notion-launch-interoperable-context-consor",
+    "titolo": "Nvidia, Microsoft, OpenAI and Notion launch Interoperable Context consortium",
+    "descr": "Four AI leaders form a working group to create common formats and protocols for sharing data across AI agents.",
+    "data": "2026-12-08",
+    "tema": "Policy",
+    "corpo": "Microsoft, Nvidia, OpenAI and Notion announced a new Interoperable Context working group on Dec 7, 2026.\n\nThe group will develop shared file formats for AI agent context, covering files, user instructions, generated output, skills and plugins.\n\nIt will also prioritize protocols such as the Model Context Protocol (MCP) to standardize how agents access data.\n\nThe consortium says it will adopt existing standards like Agent Plugins, AGENTS.md, and will create new ones where gaps exist.\n\nAnthropic is not part of the group, despite having co‑developed MCP and Agent Skills.\n\n## What it means for you\n\nStandardizing context formats reduces manual conversion work and lowers costs when moving data between agents. Users of free or locally‑run models can benefit from broader compatibility, while paid services gain a clearer path to integrate with emerging agents.\n\n## Sources\n\n- [Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium](https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/), SiliconANGLE, 8 Dec 2026\n- [Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect), The Verge, 7 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-08-nvidia-microsoft-openai-and-notion-launch-interoperable-context-consor).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-08"
+  },
+  "/blog/news-2026-12-08-nvidia-unveils-open-nemotron-models-and-physical-ai-tools-at-neurips-2.html": {
+   "post": {
+    "slug": "news-2026-12-08-nvidia-unveils-open-nemotron-models-and-physical-ai-tools-at-neurips-2",
+    "titolo": "NVIDIA unveils open Nemotron models and physical AI tools at NeurIPS 2026",
+    "descr": "NVIDIA released Nemotron-Labs-Sigma, Nemotron-Cascade and new physical AI frameworks, all open on Hugging Face.",
+    "data": "2026-12-08",
+    "tema": "Research",
+    "corpo": "At NeurIPS 2026 in Sydney, NVIDIA showcased a suite of open models and tools for agents and physical AI.\n\nThe 14‑billion‑parameter Nemotron‑Cascade model outperformed its teacher DeepSeek‑R1‑0528 on coding benchmarks and earned a silver medal at the 2025 International Olympiad in Informatics.\n\nNemotron‑Labs‑Sigma, the first 8‑billion‑parameter model that generates text in blocks, writes more than 16 tokens per pass on math and coding tasks, accelerating agent loops.\n\nResearchers have downloaded the Nemotron family over 40,000 times in the two weeks since release, and the models and data are hosted on Hugging Face.\n\nNVIDIA also introduced physical AI resources such as Cosmos, PhyProbe, WorldTrace, and specialized models like Alpamayo 2 Edge and GR00T 2 for robotics and autonomous vehicles.\n\n## What it means for you\n\nThese open models give researchers free access to high‑performing language and vision‑language systems, enabling rapid experimentation without licensing costs. For developers seeking free or locally‑run AI, the availability of Nemotron models on Hugging Face expands the pool of capable alternatives to commercial offerings.\n\n## Sources\n\n- [NVIDIA Open Models Invite Researchers to Break Ground Across Fields](https://blogs.nvidia.com/blog/neurips-open-models-research/), NVIDIA (official), 7 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-08-nvidia-unveils-open-nemotron-models-and-physical-ai-tools-at-neurips-2).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-08"
   }
  },
  "ricostruzione": {

@@ -1,0 +1,33 @@
+{
+ "nome": "2026-12-08-llm-cli-adds-reasoning-display-and-openai-endpoint-support-demoed-with",
+ "titolo": "LLM CLI adds reasoning display and OpenAI endpoint support, demoed with Qwen4-35B-A3B",
+ "descr": "The LLM command‑line tool now shows model reasoning tokens and can query any OpenAI‑compatible API, demonstrated via a local Qwen4‑35B‑A3B server.",
+ "tema": "Software",
+ "paragrafi": [
+  "Simon Willison showcased two major updates to the LLM CLI tool in the Datasette Advent series on 7 December 2026.",
+  "The first update adds reasoning support: models output reasoning tokens as grey text on standard error, which are also logged and exposed through the Python API.",
+  "The second update introduces the llm openai endpoint command, allowing a single command to send prompts to any OpenAI‑compatible endpoint."
+ ],
+ "perche": [
+  "These features give developers clearer insight into model reasoning and simplify integration with self‑hosted or cloud‑based OpenAI‑compatible services. Users seeking free or locally run models can now test large models like Qwen 4 35B‑A3B without installing the CLI, while still benefiting from transparent reasoning output."
+ ],
+ "pubblicato": "2026-12-08",
+ "titoloFonte": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+ "fonti": [
+  {
+   "nome": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "titolo": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "ufficiale": false,
+   "data": "2026-12-07"
+  },
+  {
+   "nome": "datasette.io",
+   "url": "https://datasette.io/advent",
+   "titolo": "Datasette Advent",
+   "ufficiale": true,
+   "data": "2026-12-07"
+  }
+ ],
+ "frasiTolte": 2
+}
