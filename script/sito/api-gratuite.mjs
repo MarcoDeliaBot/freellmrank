@@ -140,6 +140,11 @@ export function paginaApiGratuite(dati, modelli, blog) {
   const modelliUnici = new Set(vis.flatMap((a) => a.modelli.filter((m) => m.tipo === 'chat').map((m) => chiaveModello(m.nome) || m.id))).size;
   const controllato = r.controllato ? `${fmtData(r.controllato)}, ${r.controllato.slice(11, 16)} UTC` : 'from tomorrow morning';
   const cambi = r.cambi.filter((c) => giorni(c.data, oggi) <= 30);
+  // 9/12/2026: un cambio punta alla scheda dell'API solo se è ancora in elenco. Un'API nascosta non ha scheda: il link va al
+  // riquadro «Stopped working»; un'API sparita del tutto resta senza link (prima: ancora rotta e aggiornamento del sito fermo).
+  const visibili = new Set(vis.map((a) => a.id)), nascoste = new Set(r.nascoste.map((a) => a.id));
+  const ancora = (c) => visibili.has(c.id) ? `<a href="#${esc(c.id)}">${esc(c.nome)}</a>`
+    : nascoste.has(c.id) ? `<a href="#stopped">${esc(c.nome)}</a>` : `<b>${esc(c.nome)}</b>`;
 
   const senzaPanel = senza.length
     ? `<div class="agenti">${senza.map((a) => `<article class="agente"><div class="agente-testa"><h3>${esc(a.nome)}</h3>${stato(a)}</div>
@@ -191,7 +196,7 @@ ${senzaPanel}</div>
 <p class="small muted">Limits and credits come from the providers’ official pages through Free-LLM and change often: check the provider before you rely on them. “Online” means the server answered but asked for a key.</p>
 </div>
 <div class="panel" id="changes"><h2>What changed in the last 30 days</h2>
-${cambi.length ? `<ul class="radar-cambi">${cambi.slice(0, 60).map((c) => `<li><span class="small muted">${fmtData(c.data)}</span> <a href="#${esc(c.id)}">${esc(c.nome)}</a>: ${esc((COSA[c.cosa] || (() => c.cosa))(c))}</li>`).join('')}</ul>` : '<p>No changes yet: the radar started on 6 December 2026. New APIs, the ones that stop working and the ones that come back will show up here.</p>'}
+${cambi.length ? `<ul class="radar-cambi">${cambi.slice(0, 60).map((c) => `<li><span class="small muted">${fmtData(c.data)}</span> ${ancora(c)}: ${esc((COSA[c.cosa] || (() => c.cosa))(c))}</li>`).join('')}</ul>` : '<p>No changes yet: the radar started on 6 December 2026. New APIs, the ones that stop working and the ones that come back will show up here.</p>'}
 </div>
 <div class="panel" id="start"><h2>Quick start: use any of them in 30 seconds</h2>
 <p>Most of these APIs are OpenAI-compatible: you use the same code and change only the base URL, the key and the model name.</p>
