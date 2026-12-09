@@ -523,7 +523,7 @@ for (const f of fs.readdirSync(SORGENTE)) {
 // Velocità (21/10/2026: dall'Italia, con Iliad, il dominio passa da Zurigo e ogni richiesta costa secondi):
 // gli script di ogni pagina in un solo file, nello stesso ordine; un errore in uno non ferma gli altri.
 // I file singoli restano copiati per le pagine tradotte ancora vecchie.
-const COMUNI = ['consent', 'tables', 'menu', 'onda', 'tema', 'cerca'];
+const COMUNI = ['consent', 'tables', 'menu', 'onda', 'tema', 'cerca', 'copia'];
 fs.writeFileSync(path.join(SITO, 'sito.js'), COMUNI.map((n) => `// ${n}.js\ntry {\n${fs.readFileSync(path.join(SORGENTE, n + '.js'), 'utf8')}\n} catch (e) { console.error('${n}.js', e); }\n`).join('\n'));
 
 // indice per la ricerca nel sito (sorgente/cerca.js lo scarica alla prima ricerca)

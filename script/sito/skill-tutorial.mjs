@@ -1,6 +1,5 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { marked } from 'marked';
 import { RADICE, SITO, pagina, esc, fmtData } from './comune.mjs';
 import { videoDelPost } from './blog.mjs';
 import { validateCard, DISCLAIMER, SECURITY_TEXT } from '../skill/verifica.mjs';
@@ -12,7 +11,6 @@ import { statusLine, rankingHistory, categoryLink, archiveIndexSections, archive
 
 const href = c => `/${c.tipo === 'skill' ? 'skills' : 'tutorials'}/${c.slug}.html`;
 const p = t => `<p>${esc(t)}</p>`;
-const code = t => `<pre translate="no"><code>${esc(t)}</code></pre>`;
 const section = (title, body) => `<section class="cat-guida"><div class="cat-testa"><h2>${esc(title)}</h2></div>${body}</section>`;
 const list = (items, numbers=false) => items.map((c,i)=>`<article class="cat-scheda"><h3>${numbers?`<span class="cat-conta">${c.rankingPosition??i+1}</span> `:''}<a href="${href(c)}">${esc(c.titolo)}</a></h3>${p(c.descr)}${numbers?metrics(c):`<p class="small muted">${fmtData(c.date)}</p>`}</article>`).join('');
 
@@ -46,28 +44,40 @@ export function pagineSkillTutorial(dati, blog) {
     const lesson=lessonFor(c),tool=!skill&&!c.skillSource;
     const teaching=lesson.long.filter(s=>s.role==='step');
     const seenCode=new Set();
-    const once=t=>{if(!t||seenCode.has(t))return '';seenCode.add(t);return code(t);};
     const verification=lesson.long.find(s=>s.role==='verify');
     const publicText=[lesson.description,lesson.prerequisites,lesson.check,lesson.next,lesson.limits,...teaching.flatMap(s=>[s.title,s.text].filter(Boolean))];
     const wording=publicText.flatMap(t=>textIssues(t,{tool}));
     if(wording.length)throw Error(`${c.slug}: page wording gate: ${wording.join('; ')}`);
-    const body = [videoDelPost(`${c.tipo}-${c.slug}`,c.titolo,{breveRelease:true,legami:load(context.root,'contenuti/legami-video.json',{})}),
-      section(skill?'What it does':'What you will build',p(lesson.description)),
-      section('What you need',p(lesson.prerequisites)),
-      ...(c.audience?.length?[section('Who it is for',p(`The README names these assistants: ${c.audience.join(', ')}.`))]:[]),
-      section(skill?'Setup and use':'Step by step',`<ol>${teaching.map((s,i)=>`<li><h3>Step ${i+1}. ${esc(s.title)}</h3>${p(s.text||s.elements?.join(' ')||s.voice)}${once(s.code)}${s.result?p(s.result):''}</li>`).join('')}</ol>`),
-      section('Check that it works',p(lesson.check)+once(verification?.code)),
-      ...(skill?[section('Features explained',lesson.short.slice(2,5).map(f=>`<article><h3>${esc(f.title)}</h3>${p(f.text||f.elements?.join(' ')||f.voice)}</article>`).join(''))]:[]),
-      section('Next steps',p(lesson.next)),
-      section('Limits',p(lesson.limits)),
-      ...(c.hardware ? [section('Hardware requirements',p(c.hardware.note)+p(c.hardware.parameters ? `The site records ${c.hardware.parameters} parameters on ${c.hardware.date}. This is not a measured RAM requirement.` : 'No measured RAM requirement is available.')+`<p><a href="/home.html">Check your machine in the Run at home simulator</a></p>`)] : []),
-      section('Security check',security(c)),
-      ...(skill?[rankingHistory(c,context),categoryLink(c,context)]:[]),
-      ...(c.metrics ? [section('Numbers and date',metrics({...c,metrics:(currentPosition(c,catalogue,context.history)!==null?catalogue.skills.find(s=>s.repository===c.repository&&s.skillPath===c.skillPath)?.metrics:null)||c.archiveMetrics||c.metrics}))] : []),
-      section('Sources',`<ul>${c.fonti.map(f=>`<li><h3><a href="${esc(f.url)}" rel="noopener">${esc(f.tipo)}</a></h3></li>`).join('')}</ul>`),
+    // 9/12/2026: grafica e ordine della «pagina-risposta» (skill reply-as-page), voluti da Marco:
+    // in alto «In short», poi i passi numerati con un tasto Copy per ogni comando, poi i dettagli, in fondo fonti e cosa non è verificato.
+    let nBlock=0;
+    const block=t=>{if(!t||seenCode.has(t))return '';seenCode.add(t);const id=`cmd-${++nBlock}`;return `<div class="block"><pre id="${id}" translate="no">${esc(t)}</pre><button type="button" data-copy-from="${id}">Copy</button></div>`;};
+    const gsec=(id,title,body,intro='')=>`<section class="g-sez" id="${id}" aria-labelledby="t-${id}"><header><h2 id="t-${id}">${esc(title)}</h2>${intro?`<p class="intro">${esc(intro)}</p>`:''}</header>${body}</section>`;
+    const metricsNow=c.metrics?(currentPosition(c,catalogue,context.history)!==null?catalogue.skills.find(s=>s.repository===c.repository&&s.skillPath===c.skillPath)?.metrics:null)||c.archiveMetrics||c.metrics:null;
+    const warned=!!(c.security?.warnings?.length||(!c.security&&c.officialInstaller));
+    const stepsHtml=`<ol class="steps">${teaching.map(s=>`<li><div class="g-passo"><h3>${esc(s.title)}</h3>${p(s.text||s.elements?.join(' ')||s.voice)}${block(s.code)}${s.result?`<p class="note"><strong>You should see:</strong> ${esc(s.result)}</p>`:''}</div></li>`).join('')}</ol>`;
+    const checkCode=block(verification?.code);
+    const items=[['good','Next step',lesson.next],['urgent','Limit',lesson.limits],...(c.hardware?[['idle','Hardware',`${c.hardware.note} ${c.hardware.parameters?`The site records ${c.hardware.parameters} parameters on ${c.hardware.date}; this is not a measured RAM requirement.`:'No measured RAM requirement is available.'}`]]:[])];
+    const body = [
+      `<section class="summary" aria-labelledby="t-short"><h2 id="t-short">In short</h2><ul>
+<li><strong>${skill?'What it does.':'What you get.'}</strong> ${esc(lesson.description)}</li>
+<li><strong>What you need.</strong> ${esc(lesson.prerequisites)}</li>
+${c.audience?.length?`<li><strong>Who it is for.</strong> ${esc(`The README names these assistants: ${c.audience.join(', ')}.`)}</li>`:''}
+<li><strong>How long.</strong> ${teaching.length} ${teaching.length===1?'step':'steps'}, then one check. Every command has a Copy button.</li>
+<li><strong>Safety.</strong> ${warned?'Read the security note before you install.':'Checked against the official sources; see the security note.'}</li>
+</ul></section>`,
+      videoDelPost(`${c.tipo}-${c.slug}`,c.titolo,{breveRelease:true,legami:load(context.root,'contenuti/legami-video.json',{})}),
+      gsec('steps',skill?'Setup and use':'Step by step',stepsHtml,'Do the steps in order. Copy each command with its button.'),
+      gsec('check','Check that it works',`<div class="card"><div class="head"><span class="tag good">Check</span><h3>It works if</h3></div>${p(lesson.check)}${checkCode}</div>`),
+      ...(skill?[gsec('features','Features explained',`<div class="cards">${lesson.short.slice(2,5).map(f=>`<div class="card"><h3>${esc(f.title)}</h3>${p(f.text||f.elements?.join(' ')||f.voice)}</div>`).join('')}</div>`)]:[]),
+      gsec('next','Next steps and limits',`<ul class="items">${items.map(([k,label,t])=>`<li><span class="tag ${k}">${esc(label)}</span><span>${esc(t)}</span></li>`).join('')}</ul>${c.hardware?'<p><a href="/home.html">Check your machine in the Run at home simulator</a></p>':''}`),
+      gsec('security','Security check',`<div class="card"><div class="head"><span class="tag ${warned?'urgent':'good'}">${warned?'Read first':'Checked'}</span><h3>${warned?'There is something to review':'No blocking problem found'}</h3></div>${security(c)}</div>`),
+      ...(skill?[`<div class="g-sez g-storia">${rankingHistory(c,context)}${categoryLink(c,context)}</div>`]:[]),
+      ...(metricsNow?[gsec('numbers','Numbers and date',`<div class="option">${metrics({...c,metrics:metricsNow})}</div>`)]:[]),
+      `<footer class="g-piede"><p><strong>Sources:</strong> ${c.fonti.map(f=>`<a href="${esc(f.url)}" rel="noopener">${esc(f.tipo)}</a>`).join(' · ')}.</p><p><strong>Published:</strong> ${fmtData(c.date)}. <strong>Not verified:</strong> this page was checked against the sources above, not on your computer. Commands can change with new versions.</p></footer>`,
     ].join('\n');
     pagina({file:href(c).slice(1),titolo:c.titolo,descr:c.descr.slice(0,158),attiva:skill?'/skills.html':'/tutorials.html',dati,blog,
-      corpo:`<article class="articolo skill-tutorial"><header class="art-testa"><p class="art-meta">${skill?'Agent Skills':'Tutorials'} · ${fmtData(c.date)}</p><h1>${esc(c.titolo)}</h1>${skill?statusLine(c,context):''}</header>${marked.parse(body)}</article>`});
+      corpo:`<article class="guida skill-tutorial"><header class="g-testa"><p class="eyebrow">${skill?'Agent Skills':'Tutorial'} · ${fmtData(c.date)}</p><h1>${esc(c.titolo)}</h1>${skill?statusLine(c,context):''}<nav class="index" aria-label="On this page"><a href="#steps">Steps</a><a href="#check">Check</a><a href="#next">Limits</a><a href="#security">Security</a></nav></header>${body}</article>`});
   }
   const current = new Map((catalogue.skills || []).map(c=>[c.slug,c.metrics]));
   const ranked = skills.filter(c=>currentPosition(c,catalogue,context.history)!==null).map(c=>({...c,rankingPosition:currentPosition(c,catalogue,context.history),metrics:current.get(c.slug)||c.metrics})).sort((a,b)=>a.rankingPosition-b.rankingPosition).slice(0,10);
