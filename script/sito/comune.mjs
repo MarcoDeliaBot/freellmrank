@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { arteAscii } from './arte.mjs';
+import { aggiornata } from './aggiornate.mjs';
 
 export const RADICE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const SITO = path.resolve(process.env.SITO_OUTPUT || path.join(RADICE, 'sito'));
@@ -116,7 +117,9 @@ export function pagina({ file, titolo, descr, attiva, corpo, script, dati, blog 
     ]],
   ];
   // title: col menu chiuso restano solo le icone, il nome compare passandoci sopra
-  const voceMenu = ([h, t]) => `<a href="${h}" title="${esc(t.replace(/<[^>]+>/g, '').replace(/\s+(free|New)$/, '').trim())}"${h === attiva ? ' aria-current="page"' : ''}>${t}</a>`;
+  // bollini: il titolo al passaggio è il nome senza bollini; «update» da solo se la pagina è cambiata di recente (non sulle voci «new»): attributo data-upd, la scritta la mette style.css nella lingua della pagina, così le frasi tradotte del menu non cambiano
+  const senzaBollini = (t) => t.replace(/<(span|b) class="badge-[^"]*">[^<]*<\/(span|b)>/g, '').replace(/<[^>]+>/g, '').replace(/\s+(free|New)$/, '').trim();
+  const voceMenu = ([h, t]) => `<a href="${h}" title="${esc(senzaBollini(t))}"${h === attiva ? ' aria-current="page"' : ''}${!t.includes('badge-new') && aggiornata(h) ? ' data-upd' : ''}>${t}</a>`;
   const menuGruppi = GRUPPI.map(([g, v]) => `<p class="menu-gruppo">${g}</p>${v.map(voceMenu).join('')}`).join('');
   const canonico = URL_SITO + '/' + file.replace(/index\.html$/, '').replace(/\.html$/, '');
   // un'immagine di anteprima per sezione (disegnate da script/immagini.py)
