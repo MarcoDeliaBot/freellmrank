@@ -563,10 +563,20 @@ h2{font-size:1.25rem;font-weight:700;letter-spacing:-.025em}
 /* 9/12/2026: bollino «hot» su Run at home, voluto da Marco per attirare l’attenzione */
 .menu-lato .badge-hot,.menu-pannello .badge-hot{margin-left:auto;font:600 .625rem/1 var(--mono);padding:.2rem .375rem;border-radius:4px;background:#fee2e2;color:#b91c1c;text-transform:lowercase;white-space:nowrap}
 .badge-hot::before{content:"🔥 "}
+/* 9/12/2026: bollino «update», acceso da solo quando la pagina è cambiata a mano da meno di 14 giorni (script/sito/aggiornate.mjs) */
+.menu-lato a[data-upd]::after,.menu-pannello a[data-upd]::after{content:"update";margin-left:auto;font:500 .625rem/1 var(--mono);padding:.2rem .375rem;border-radius:4px;background:#dbeafe;color:#1e40af;white-space:nowrap;flex-shrink:0}
+.menu-lato a[data-upd]:has(.badge-hot)::after,.menu-pannello a[data-upd]:has(.badge-hot)::after{margin-left:.25rem}
+:lang(it) .menu-lato a[data-upd]::after,:lang(it) .menu-pannello a[data-upd]::after{content:"aggiornato"}
+:lang(es) .menu-lato a[data-upd]::after,:lang(es) .menu-pannello a[data-upd]::after{content:"actualizado"}
+:lang(de) .menu-lato a[data-upd]::after,:lang(de) .menu-pannello a[data-upd]::after{content:"aktualisiert"}
+:lang(fr) .menu-lato a[data-upd]::after,:lang(fr) .menu-pannello a[data-upd]::after{content:"mis à jour"}
+:lang(pt) .menu-lato a[data-upd]::after,:lang(pt) .menu-pannello a[data-upd]::after{content:"atualizado"}
+:lang(ja) .menu-lato a[data-upd]::after,:lang(ja) .menu-pannello a[data-upd]::after{content:"更新"}
 @media (prefers-color-scheme:dark){
   .menu-lato .badge-free,.menu-pannello .badge-free{background:rgba(16,185,129,.2);color:#6ee7b7}
   .menu-lato .badge-new,.menu-pannello .badge-new{background:rgba(245,158,11,.18);color:#fcd34d}
   .menu-lato .badge-hot,.menu-pannello .badge-hot{background:rgba(239,68,68,.2);color:#fca5a5}
+  .menu-lato a[data-upd]::after,.menu-pannello a[data-upd]::after{background:rgba(59,130,246,.2);color:#93c5fd}
   .menu-lato a[aria-current="page"],.menu-pannello a[aria-current="page"]{box-shadow:0 0 16px -4px rgba(16,185,129,.3)}
 }
 .lato-piede{margin:auto 0 0;padding-top:1.5rem;border-top:1px solid var(--line);font-size:.75rem;line-height:1.5;color:var(--muted2)}
@@ -957,6 +967,7 @@ footer{font-size:.75rem;color:var(--muted);border-top:1px solid var(--line);padd
   html.menu-chiuso .lato-testa,html.menu-chiuso .lato-icone{flex-direction:column;gap:.35rem}
   html.menu-chiuso .lato .bandiere-elenco{position:fixed;left:4.9rem;bottom:1rem;top:auto}
   html.menu-chiuso .bandiere-codice,html.menu-chiuso .menu-gruppo,html.menu-chiuso .lato-piede,html.menu-chiuso .menu-lato .badge-free,html.menu-chiuso .menu-lato .badge-new,html.menu-chiuso .menu-lato .badge-hot,html.menu-chiuso .logo-lato .badge-free{display:none}
+  html.menu-chiuso .menu-lato a[data-upd]::after{display:none}
   html.menu-chiuso .lato-lingua{margin-left:0;margin-right:0;display:flex;justify-content:center}
   html.menu-chiuso .lato-lingua .bandiere summary{width:auto}
   html.menu-chiuso .logo-lato{font-size:0;justify-content:center;margin:.1rem 0 .25rem}
