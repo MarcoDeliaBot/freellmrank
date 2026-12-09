@@ -565,7 +565,6 @@ h2{font-size:1.25rem;font-weight:700;letter-spacing:-.025em}
 .badge-hot::before{content:"🔥 "}
 /* 9/12/2026: bollino «update», acceso da solo quando la pagina è cambiata a mano da meno di 14 giorni (script/sito/aggiornate.mjs) */
 .menu-lato a[data-upd]::after,.menu-pannello a[data-upd]::after{content:"update";margin-left:auto;font:500 .625rem/1 var(--mono);padding:.2rem .375rem;border-radius:4px;background:#dbeafe;color:#1e40af;white-space:nowrap;flex-shrink:0}
-.menu-lato a[data-upd]:has(.badge-hot)::after,.menu-pannello a[data-upd]:has(.badge-hot)::after{margin-left:.25rem}
 :lang(it) .menu-lato a[data-upd]::after,:lang(it) .menu-pannello a[data-upd]::after{content:"aggiornato"}
 :lang(es) .menu-lato a[data-upd]::after,:lang(es) .menu-pannello a[data-upd]::after{content:"actualizado"}
 :lang(de) .menu-lato a[data-upd]::after,:lang(de) .menu-pannello a[data-upd]::after{content:"aktualisiert"}
