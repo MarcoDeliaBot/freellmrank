@@ -78,7 +78,7 @@ ${c.audience?.length?`<li><strong>Who it is for.</strong> ${esc(`The README name
       `<footer class="g-piede"><p><strong>Sources:</strong> ${c.fonti.map(f=>`<a href="${esc(f.url)}" rel="noopener">${esc(f.tipo)}</a>`).join(' · ')}.</p><p><strong>Published:</strong> ${fmtData(c.date)}. <strong>Not verified:</strong> this page was checked against the sources above, not on your computer. Commands can change with new versions.</p></footer>`,
     ].join('\n');
     pagina({file:href(c).slice(1),titolo:c.titolo,descr:c.descr.slice(0,158),attiva:skill?'/skills.html':'/tutorials.html',dati,blog,
-      corpo:`<article class="guida skill-tutorial"><header class="g-testa"><p class="eyebrow">${skill?'Agent Skills':'Tutorial'} · ${fmtData(c.date)}</p><h1>${esc(c.titolo)}</h1>${skill?statusLine(c,context):''}<nav class="index" aria-label="On this page"><a href="#steps">Steps</a><a href="#check">Check</a><a href="#next">Limits</a><a href="#security">Security</a></nav></header>${body}</article>`});
+      corpo:`<article class="guida skill-tutorial"><header class="g-testa"><h1>${esc(c.titolo)}</h1><p class="meta">${skill?'Agent Skills':'Tutorial'} · ${fmtData(c.date)}</p>${skill?statusLine(c,context):''}<nav class="index" aria-label="On this page"><a href="#steps">Steps</a><a href="#check">Check</a><a href="#next">Limits</a><a href="#security">Security</a></nav></header>${body}</article>`});
   }
   const current = new Map((catalogue.skills || []).map(c=>[c.slug,c.metrics]));
   const ranked = skills.filter(c=>currentPosition(c,catalogue,context.history)!==null).map(c=>({...c,rankingPosition:currentPosition(c,catalogue,context.history),metrics:current.get(c.slug)||c.metrics})).sort((a,b)=>a.rankingPosition-b.rankingPosition).slice(0,10);
