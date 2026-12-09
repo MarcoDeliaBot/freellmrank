@@ -223,15 +223,19 @@ ${schede}
     const fine = Math.ceil(max / passo) * passo;
     const tacche = []; for (let v = 0; v <= fine; v += passo) tacche.push(v);
     const x = (v) => (100 * v) / fine;
-    $('grafico').innerHTML = `<div class="panel"><h2>${t('graficoTitolo')}</h2>
-<p class="small muted">${t('graficoNota')}${indiceVel.length ? ` ${t('tabNotaIndice')}` : ''}</p>
-<div class="legenda small"><span><i class="p-gpu"></i>${t('chipGpu')}</span><span><i class="p-ram"></i>${t('legGpuRam')}</span></div>
+    // 9/12/2026: testi semplici per chi non è tecnico. Prima diceva «modelli che entrano» e «GPU + RAM»:
+    // chi vedeva l'arancione capiva «non lo posso usare». Ora: tutti questi girano, il colore dice solo quanto sono veloci.
+    const hwNome = h.n > 1 ? `${h.n} × ${h.nome}` : h.nome;
+    $('grafico').innerHTML = `<div class="panel"><h2>${t('gTitolo')}</h2>
+<p>${t('gSu', { hw: `<b>${esc(hwNome)}</b>`, ram: h.ram ? t('gRam', { ram: h.ram }) : '' })}</p>
+<div class="legenda small"><span><i class="p-gpu"></i>${t('gBlu')}</span><span><i class="p-ram"></i>${t('gArancio')}</span></div>
 <div class="vel-grafico">
 ${conVel.map(({ m, r }) => `<div class="vg-riga" tabindex="0" data-tip="${esc(t('tipVel', { nome: m.nome, vel: fmtVel(r.vel), gb: fmtGB(r.serve), voti: m.senzaVoti ? t('tipNoVoti') : m.indice ? t('tipIndice', { p: m.punti }) : t('tipArena', { p: m.punti }) }))}">
 <span class="vg-nome">${esc(m.nome)}${m.nuovo ? ` <small class="muted">${t('nuovoNoVoti')}</small>` : m.indice ? ` <small class="muted">${t('indice')}</small>` : m.senzaVoti ? ` <small class="muted">${t('noVoti')}</small>` : ''}</span>
 <span class="vg-pista"><span class="vg-l" style="left:${x(LETTURA)}%"></span><span class="vg-barra ${r.dove === 'gpu' ? 'p-gpu' : 'p-ram'}" style="width:${x(r.vel)}%"></span><span class="vg-val" style="left:${x(r.vel)}%">${fmtVel(r.vel)}</span></span></div>`).join('')}
 <div class="vg-asse"><span class="vg-nome"></span><span class="vg-pista">${tacche.map((v) => `<span style="left:${x(v)}%">${v}</span>`).join('')}</span></div>
-<p class="small muted">${t('tratteggio', { n: LETTURA })}</p>
+<p class="small muted">${t('gTratteggio', { n: LETTURA })}</p>
+<p class="small muted">${t('gNota')}${indiceVel.length ? ` ${t('gIndice')}` : ''}</p>
 </div></div>`;
   } else $('grafico').innerHTML = '';
 
