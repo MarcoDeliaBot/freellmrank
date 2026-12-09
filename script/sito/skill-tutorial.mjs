@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { marked } from 'marked';
 import path from 'node:path';
 import { RADICE, SITO, pagina, esc, fmtData } from './comune.mjs';
 import { videoDelPost } from './blog.mjs';
@@ -25,7 +26,7 @@ function metrics(c) {
 function security(c) {
   if (!c.security) return p('Commands were checked against official documentation. This guide does not include a repository security certification.')+(c.officialInstaller?p('Warning: the official installer downloads and executes a script. Review it before running.'): '');
   const warnings=c.security.warnings||[];
-  return `<aside class="cat-scheda">${p(`Checked on ${c.security.date}, at commit ${c.commit}. ${c.security.files} files inspected in installation scope: ${c.security.scope||c.skillPath}.`)}${p(SECURITY_TEXT)}${warnings.length?`<h3>Warnings</h3><ul>${warnings.map(w=>`<li>${esc(w.reason)} — <a href="https://github.com/${esc(c.repository)}/blob/${c.commit}/${esc(w.file)}#L${w.line}">${esc(w.file)}:${w.line}</a></li>`).join('')}</ul>`:p('No blocking pattern or documentation warning was found in this installation scope.')}<p><strong>${esc(DISCLAIMER)}</strong></p></aside>`;
+  return `<div class="g-sicurezza">${p(`Checked on ${c.security.date}, at commit ${c.commit}. ${c.security.files} files inspected in installation scope: ${c.security.scope||c.skillPath}.`)}${p(SECURITY_TEXT)}${warnings.length?`<h3>Warnings</h3><ul>${warnings.map(w=>`<li>${esc(w.reason)} — <a href="https://github.com/${esc(c.repository)}/blob/${c.commit}/${esc(w.file)}#L${w.line}">${esc(w.file)}:${w.line}</a></li>`).join('')}</ul>`:p('No blocking pattern or documentation warning was found in this installation scope.')}<p><strong>${esc(DISCLAIMER)}</strong></p></div>`;
 }
 export function pagineSkillTutorial(dati, blog) {
   const context=prepareArchive(),{catalogue}=context;
@@ -66,7 +67,7 @@ ${c.audience?.length?`<li><strong>Who it is for.</strong> ${esc(`The README name
 <li><strong>How long.</strong> ${teaching.length} ${teaching.length===1?'step':'steps'}, then one check. Every command has a Copy button.</li>
 <li><strong>Safety.</strong> ${warned?'Read the security note before you install.':'Checked against the official sources; see the security note.'}</li>
 </ul></section>`,
-      videoDelPost(`${c.tipo}-${c.slug}`,c.titolo,{breveRelease:true,legami:load(context.root,'contenuti/legami-video.json',{})}),
+      `<div class="g-video">${marked.parse(videoDelPost(`${c.tipo}-${c.slug}`,c.titolo,{breveRelease:true,legami:load(context.root,'contenuti/legami-video.json',{})}))}</div>`,
       gsec('steps',skill?'Setup and use':'Step by step',stepsHtml,'Do the steps in order. Copy each command with its button.'),
       gsec('check','Check that it works',`<div class="card"><div class="head"><span class="tag good">Check</span><h3>It works if</h3></div>${p(lesson.check)}${checkCode}</div>`),
       ...(skill?[gsec('features','Features explained',`<div class="cards">${lesson.short.slice(2,5).map(f=>`<div class="card"><h3>${esc(f.title)}</h3>${p(f.text||f.elements?.join(' ')||f.voice)}</div>`).join('')}</div>`)]:[]),

@@ -1196,7 +1196,9 @@ dialog.cerca::backdrop{background:rgba(2,6,23,.55)}
 .guida .block pre{margin:0;padding:12px 14px;font:600 .9rem/1.55 var(--mono,ui-monospace,Consolas,monospace);white-space:pre-wrap;overflow-wrap:anywhere;background:transparent;color:var(--g-ink);border:0;border-radius:0}
 .guida .block button{border:0;border-top:1.5px solid var(--g-line);width:100%;min-height:44px;background:var(--g-sheet);color:var(--g-accent);font:700 .95rem/1 var(--g-body);cursor:pointer}
 .guida .block button:hover{background:var(--g-accent-bg)}
-.guida .video-post{margin:0}
+.guida .g-video{display:flex;flex-direction:column;gap:10px}.guida .g-video .video-post{margin:0}.guida .g-video p{font-size:.97rem}
+.guida .g-sicurezza{display:flex;flex-direction:column;gap:10px}
+.guida .g-sicurezza h3{margin-top:6px}
 .guida .g-storia table{width:100%;border-collapse:collapse;background:var(--g-sheet);border:1px solid var(--g-line);border-radius:6px;font-size:.95rem}
 .guida .g-storia th,.guida .g-storia td{padding:8px 12px;border-top:1px solid var(--g-line);text-align:left}
 .guida .g-storia .cat-testa{border:0;padding:0;margin:0 0 12px}
