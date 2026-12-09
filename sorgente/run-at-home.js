@@ -211,9 +211,12 @@ ${schede}
 
   // grafico della velocità (solo testo)
   // prima i votati; se sono pochi, si completa con i piccoli senza voti (segnati nel nome)
-  const votatiVel = entrano.filter((x) => x.r.vel != null && !x.m.senzaVoti).slice(0, 10);
-  const conVel = votatiVel.length >= 6 ? votatiVel
-    : votatiVel.concat(entrano.filter((x) => x.r.vel != null && x.m.senzaVoti).slice(0, 10 - votatiVel.length));
+  // 9/12/2026: i modelli del Chat Index vengono dopo tutti i votati in Text, quindi il taglio a 10 li escludeva sempre:
+  // si aggiungono in coda (al massimo 3), segnati «Chat Index».
+  const votatiVel = entrano.filter((x) => x.r.vel != null && !x.m.senzaVoti && !x.m.indice).slice(0, 10);
+  const indiceVel = entrano.filter((x) => x.r.vel != null && x.m.indice).slice(0, 3);
+  const conVel = (votatiVel.length >= 6 ? votatiVel
+    : votatiVel.concat(entrano.filter((x) => x.r.vel != null && x.m.senzaVoti).slice(0, 10 - votatiVel.length))).concat(indiceVel);
   if (conVel.length) {
     const max = Math.max(LETTURA * 1.5, ...conVel.map((x) => x.r.vel));
     const passo = max > 200 ? 50 : max > 80 ? 20 : max > 40 ? 10 : 5;
@@ -221,7 +224,7 @@ ${schede}
     const tacche = []; for (let v = 0; v <= fine; v += passo) tacche.push(v);
     const x = (v) => (100 * v) / fine;
     $('grafico').innerHTML = `<div class="panel"><h2>${t('graficoTitolo')}</h2>
-<p class="small muted">${t('graficoNota')}</p>
+<p class="small muted">${t('graficoNota')}${indiceVel.length ? ` ${t('tabNotaIndice')}` : ''}</p>
 <div class="legenda small"><span><i class="p-gpu"></i>${t('chipGpu')}</span><span><i class="p-ram"></i>${t('legGpuRam')}</span></div>
 <div class="vel-grafico">
 ${conVel.map(({ m, r }) => `<div class="vg-riga" tabindex="0" data-tip="${esc(t('tipVel', { nome: m.nome, vel: fmtVel(r.vel), gb: fmtGB(r.serve), voti: m.senzaVoti ? t('tipNoVoti') : m.indice ? t('tipIndice', { p: m.punti }) : t('tipArena', { p: m.punti }) }))}">
