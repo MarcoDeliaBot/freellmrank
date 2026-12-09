@@ -29366,6 +29366,42 @@
     "tipo": "News"
    },
    "data": "2026-12-09"
+  },
+  "/blog/news-2026-12-09-google-launches-gemini-ai-agent-and-minis-for-workspace-in-global-roll.html": {
+   "post": {
+    "slug": "news-2026-12-09-google-launches-gemini-ai-agent-and-minis-for-workspace-in-global-roll",
+    "titolo": "Google launches Gemini AI agent and Minis for Workspace in global rollout",
+    "descr": "Google rolls out its Gemini agent, powered by Gemini 4 Neon, and introduces customizable Minis for personal and team tasks across Workspace and Slack.",
+    "data": "2026-12-09",
+    "tema": "Business",
+    "corpo": "Google began a phased global rollout of its Gemini AI agent on December 9, 2026. The agent works in the cloud and can perform tasks inside Google Workspace and connected services such as Slack.\n\nThe Gemini agent draws on a user’s email, documents, and calendar to complete requests, and it is built around the Gemini 4 Neon model while also supporting other Gemini models and external models like Claude Opus 5.5 and Sonnet 5.5.\n\nGoogle added \"Minis,\" small AI assistants that can be personal or team‑focused. Minis have dedicated Workspace accounts, email addresses, and Drive storage, allowing users to delegate tasks, draft checklists, or suggest text in Docs.\n\nTeam‑focused Minis are available in preview, with personal Minis and broader multi‑user collaboration slated for release in the coming weeks. OpenAI model support is expected in preview next week.\n\nThe rollout follows the October unveiling of the Gemini agent, which now includes multi‑model orchestration, letting users pick or automatically select the best model for each step of a job.\n\n## What it means for you\n\nFor users relying on free AI, Gemini 3.8 Flash tops the FreeLLMArena rankings, showing strong community preference for Google’s models. Enterprises may favor the paid Gemini 4 Carbon for its higher performance, while the new agent and Minis give organizations a cloud‑based way to embed AI into daily workflows without needing local hardware.\n\n## On FreeLLMArena\n\nFrom our rankings on 9 Dec 2026, based on Arena's blind votes:\n\n- [Gemini 3.8 Flash (High)](/model/gemini-3-8-flash-high.html): #1 among free chat models\n\n## Sources\n\n- [Google is rolling out its Gemini AI agent for work](https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis), The Verge, 9 Dec 2026\n- [Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work](https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/), TechCrunch, 9 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-09-google-launches-gemini-ai-agent-and-minis-for-workspace-in-global-roll).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-09"
+  },
+  "/blog/news-2026-12-09-hugging-face-releases-recall-eval-benchmark-for-coding-agent-memory-to.html": {
+   "post": {
+    "slug": "news-2026-12-09-hugging-face-releases-recall-eval-benchmark-for-coding-agent-memory-to",
+    "titolo": "Hugging Face releases recall-eval benchmark for coding‑agent memory tools",
+    "descr": "The new recall-eval dataset measures how well memory tools retrieve answers from real coding‑agent transcripts in English, Chinese and Portuguese.",
+    "data": "2026-12-09",
+    "tema": "Research",
+    "corpo": "Hugging Face announced recall-eval, a benchmark designed to test memory tools used by coding agents.\n\nThe dataset contains 676 questions spread across six sets of transcripts, covering English, Chinese and Portuguese sessions.\n\nSets include 240 English funes‑memory sessions, 100 English pi sessions, 100 Chinese swe‑chat sessions, 36 Portuguese swe‑chat sessions, and two 100‑question sharegpt sets in English and Chinese.\n\nEach question references a past event in the transcript but avoids using the exact answer wording, requiring tools to locate the relevant message.\n\nA zero‑dependency scorer and a baseline memory tool (BM25 keyword search and a cross‑encoder reranker) are provided for evaluation.\n\nScoring reports hit@1, hit@5, found@8, MRR and median reply size, preventing tools from inflating results by dumping entire transcripts.\n\n## What it means for you\n\nDevelopers can use recall-eval to compare memory‑retrieval approaches and improve consistency across coding‑agent sessions. The benchmark also offers a free, reproducible way for researchers to test local models without relying on proprietary services.\n\n## Sources\n\n- [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval), Hugging Face (official), 9 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-09-hugging-face-releases-recall-eval-benchmark-for-coding-agent-memory-to).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-09"
+  },
+  "/blog/news-2026-12-09-openai-adds-dots-support-to-codex-cli-in-under-development-feature-fla.html": {
+   "post": {
+    "slug": "news-2026-12-09-openai-adds-dots-support-to-codex-cli-in-under-development-feature-fla",
+    "titolo": "OpenAI adds Dots support to Codex CLI in under‑development feature flag",
+    "descr": "OpenAI commits code to enable always‑on personal AI agents, called Dots, in the Codex terminal interface via a /dot command.",
+    "data": "2026-12-09",
+    "tema": "Software",
+    "corpo": "OpenAI has added Dots, its always‑on personal AI agents powered by GPT‑6 Astra, to the Codex CLI Alpha source code.\n\nWhen enabled, users can open their primary Dot with the /dot command, browse personal and shared Dots in an agent command center, and interact with message history, image attachments, threaded replies and emoji reactions.\n\nThe code also ensures that coding threads and draft rooms persist when switching between a coding view and a Dot conversation.\n\nOpenAI has not announced a release date; the feature remains in the under‑development stage and is not yet part of the public Codex CLI release.\n\n## What it means for you\n\nFor developers, the addition promises a seamless way to access AI‑assisted assistance directly from the terminal, potentially speeding up coding workflows. Users of free or locally hosted models will still need to rely on external tools, as Dots run on OpenAI’s cloud infrastructure and are tied to ChatGPT Plus, Pro, Business and Enterprise plans.\n\n## Sources\n\n- [OpenAI preparing to release Dots support for Codex CLI](https://www.testingcatalog.com/openai-preparing-to-release-dots-support-for-codex-cli/), TestingCatalog, 9 Dec 2026\n- [Add Dot conversations to the Codex TUI (#66228) · openai/codex@2233acc · GitHub](https://github.com/openai/codex/commit/2233acc357b9f60c7076f6873042c5c41d3846ff?ref=testingcatalog.com), github.com (official), 9 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-09-openai-adds-dots-support-to-codex-cli-in-under-development-feature-fla).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-09"
   }
  },
  "ricostruzione": {

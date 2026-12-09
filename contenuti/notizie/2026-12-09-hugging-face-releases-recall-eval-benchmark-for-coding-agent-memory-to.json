@@ -1,0 +1,29 @@
+{
+ "nome": "2026-12-09-hugging-face-releases-recall-eval-benchmark-for-coding-agent-memory-to",
+ "titolo": "Hugging Face releases recall-eval benchmark for coding‑agent memory tools",
+ "descr": "The new recall-eval dataset measures how well memory tools retrieve answers from real coding‑agent transcripts in English, Chinese and Portuguese.",
+ "tema": "Research",
+ "paragrafi": [
+  "Hugging Face announced recall-eval, a benchmark designed to test memory tools used by coding agents.",
+  "The dataset contains 676 questions spread across six sets of transcripts, covering English, Chinese and Portuguese sessions.",
+  "Sets include 240 English funes‑memory sessions, 100 English pi sessions, 100 Chinese swe‑chat sessions, 36 Portuguese swe‑chat sessions, and two 100‑question sharegpt sets in English and Chinese.",
+  "Each question references a past event in the transcript but avoids using the exact answer wording, requiring tools to locate the relevant message.",
+  "A zero‑dependency scorer and a baseline memory tool (BM25 keyword search and a cross‑encoder reranker) are provided for evaluation.",
+  "Scoring reports hit@1, hit@5, found@8, MRR and median reply size, preventing tools from inflating results by dumping entire transcripts."
+ ],
+ "perche": [
+  "Developers can use recall-eval to compare memory‑retrieval approaches and improve consistency across coding‑agent sessions. The benchmark also offers a free, reproducible way for researchers to test local models without relying on proprietary services."
+ ],
+ "pubblicato": "2026-12-09",
+ "titoloFonte": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+ "fonti": [
+  {
+   "nome": "Hugging Face",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "titolo": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "ufficiale": true,
+   "data": "2026-12-09"
+  }
+ ],
+ "frasiTolte": 0
+}

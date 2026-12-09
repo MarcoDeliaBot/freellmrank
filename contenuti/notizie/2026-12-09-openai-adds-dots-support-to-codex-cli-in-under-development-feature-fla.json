@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-09-openai-adds-dots-support-to-codex-cli-in-under-development-feature-fla",
+ "titolo": "OpenAI adds Dots support to Codex CLI in under‑development feature flag",
+ "descr": "OpenAI commits code to enable always‑on personal AI agents, called Dots, in the Codex terminal interface via a /dot command.",
+ "tema": "Software",
+ "paragrafi": [
+  "OpenAI has added Dots, its always‑on personal AI agents powered by GPT‑6 Astra, to the Codex CLI Alpha source code.",
+  "When enabled, users can open their primary Dot with the /dot command, browse personal and shared Dots in an agent command center, and interact with message history, image attachments, threaded replies and emoji reactions.",
+  "The code also ensures that coding threads and draft rooms persist when switching between a coding view and a Dot conversation.",
+  "OpenAI has not announced a release date; the feature remains in the under‑development stage and is not yet part of the public Codex CLI release."
+ ],
+ "perche": [
+  "For developers, the addition promises a seamless way to access AI‑assisted assistance directly from the terminal, potentially speeding up coding workflows. Users of free or locally hosted models will still need to rely on external tools, as Dots run on OpenAI’s cloud infrastructure and are tied to ChatGPT Plus, Pro, Business and Enterprise plans."
+ ],
+ "pubblicato": "2026-12-09",
+ "titoloFonte": "OpenAI preparing to release Dots support for Codex CLI",
+ "fonti": [
+  {
+   "nome": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/openai-preparing-to-release-dots-support-for-codex-cli/",
+   "titolo": "OpenAI preparing to release Dots support for Codex CLI",
+   "ufficiale": false,
+   "data": "2026-12-09"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/openai/codex/commit/2233acc357b9f60c7076f6873042c5c41d3846ff?ref=testingcatalog.com",
+   "titolo": "Add Dot conversations to the Codex TUI (#66228) · openai/codex@2233acc · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-09"
+  }
+ ],
+ "frasiTolte": 1
+}
