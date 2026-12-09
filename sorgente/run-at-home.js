@@ -149,6 +149,14 @@ function calcola() {
     visti.add(m.hf.repo);
     lista.push({ m, r: simula(m, h) });
   }
+  // 9/12/2026: nella vista Chat, i modelli aperti che la classifica Text non ha ancora votato ma il «Chat Index» degli agenti
+  // di Arena sì (es. Qwen4-35B-A3B). Altra scala: dopo i votati in Text, segnati, mai confrontati coi loro punti.
+  if (categoria === 'chat') for (const p of dati.chatIndice?.modelli || []) {
+    if (!p.hf || visti.has(p.hf.repo)) continue;
+    visti.add(p.hf.repo);
+    const m = { ...p, indice: true };
+    lista.push({ m, r: simula(m, h) });
+  }
   // modelli piccoli senza voti Arena: dopo quelli votati, in ordine di download su Hugging Face
   // senza voti non sappiamo chi è meglio: fra i 25 più scaricati, prima i più grandi
   // (nella stessa famiglia, più parametri di solito vuol dire più qualità)
@@ -168,8 +176,11 @@ function calcola() {
     lista.push({ m, r: simula(m, h) });
   }
   const entrano = lista.filter((x) => x.r.dove !== 'no');
-  const best = entrano.find((x) => x.r.dove === 'gpu' && !x.m.senzaVoti)
+  const best = entrano.find((x) => x.r.dove === 'gpu' && !x.m.senzaVoti && !x.m.indice)
+    || entrano.find((x) => x.r.dove === 'gpu' && !x.m.senzaVoti)
     || entrano.find((x) => x.r.dove === 'gpu') || entrano[0];
+  const totIndice = dati.chatIndice?.totale || 0;
+  const punteggio = (m) => (m.indice ? t('punteggioIndice', { punti: m.punti, pos: m.pos, tot: totIndice }) : t('punteggio', { punti: m.punti, pos: m.pos, tot: cat.totale }));
 
   // il migliore
   if (best) {
@@ -182,7 +193,7 @@ function calcola() {
     $('migliore').innerHTML = `<div class="panel best">
 <div class="best-testa"><div><span class="small muted">${t('migliore', { cat: esc(nomeCategoria(cat)) })}</span>
 <h2>${esc(m.nome)}</h2>
-<p class="small">${esc(m.org)} · ${m.senzaVoti ? t('senzaVotiBest', { n: fmtDownload(m.download) }) : t('punteggio', { punti: m.punti, pos: m.pos, tot: cat.totale })} · ${t('parametri', { b: numB(m.hf.b) })}${m.hf.att && m.hf.att < m.hf.b ? t('attivi', { a: numB(m.hf.att) }) : ''}</p>
+<p class="small">${esc(m.org)} · ${m.senzaVoti ? t('senzaVotiBest', { n: fmtDownload(m.download) }) : punteggio(m)} · ${t('parametri', { b: numB(m.hf.b) })}${m.hf.att && m.hf.att < m.hf.b ? t('attivi', { a: numB(m.hf.att) }) : ''}</p>
 ${chip(r)}${m.senzaVoti ? ` <span class="tag novoti">${t('novoti')}</span>` : ''}</div>${vel}</div>
 ${barraMemoria(r, h, true)}
 <div class="legenda small">${[['p-gpu', t('pesiGpu')], ['p-kv', t('cache')], ['p-extra', t('runtime')], ['p-ram', t('pesiRam')]].map(([c, nome]) => `<span><i class="${c}"></i>${nome}</span>`).join('')}</div>
@@ -213,8 +224,8 @@ ${schede}
 <p class="small muted">${t('graficoNota')}</p>
 <div class="legenda small"><span><i class="p-gpu"></i>${t('chipGpu')}</span><span><i class="p-ram"></i>${t('legGpuRam')}</span></div>
 <div class="vel-grafico">
-${conVel.map(({ m, r }) => `<div class="vg-riga" tabindex="0" data-tip="${esc(t('tipVel', { nome: m.nome, vel: fmtVel(r.vel), gb: fmtGB(r.serve), voti: m.senzaVoti ? t('tipNoVoti') : t('tipArena', { p: m.punti }) }))}">
-<span class="vg-nome">${esc(m.nome)}${m.nuovo ? ` <small class="muted">${t('nuovoNoVoti')}</small>` : m.senzaVoti ? ` <small class="muted">${t('noVoti')}</small>` : ''}</span>
+${conVel.map(({ m, r }) => `<div class="vg-riga" tabindex="0" data-tip="${esc(t('tipVel', { nome: m.nome, vel: fmtVel(r.vel), gb: fmtGB(r.serve), voti: m.senzaVoti ? t('tipNoVoti') : m.indice ? t('tipIndice', { p: m.punti }) : t('tipArena', { p: m.punti }) }))}">
+<span class="vg-nome">${esc(m.nome)}${m.nuovo ? ` <small class="muted">${t('nuovoNoVoti')}</small>` : m.indice ? ` <small class="muted">${t('indice')}</small>` : m.senzaVoti ? ` <small class="muted">${t('noVoti')}</small>` : ''}</span>
 <span class="vg-pista"><span class="vg-l" style="left:${x(LETTURA)}%"></span><span class="vg-barra ${r.dove === 'gpu' ? 'p-gpu' : 'p-ram'}" style="width:${x(r.vel)}%"></span><span class="vg-val" style="left:${x(r.vel)}%">${fmtVel(r.vel)}</span></span></div>`).join('')}
 <div class="vg-asse"><span class="vg-nome"></span><span class="vg-pista">${tacche.map((v) => `<span style="left:${x(v)}%">${v}</span>`).join('')}</span></div>
 <p class="small muted">${t('tratteggio', { n: LETTURA })}</p>
@@ -222,20 +233,24 @@ ${conVel.map(({ m, r }) => `<div class="vg-riga" tabindex="0" data-tip="${esc(t(
   } else $('grafico').innerHTML = '';
 
   // tabella completa
-  const votati = lista.filter((x) => !x.m.senzaVoti), senza = lista.filter((x) => x.m.senzaVoti && !x.m.nuovo);
+  const votati = lista.filter((x) => !x.m.senzaVoti && !x.m.indice), senza = lista.filter((x) => x.m.senzaVoti && !x.m.nuovo);
   const nuoviOk = lista.filter((x) => x.m.nuovo && x.r.dove !== 'no');
+  const conIndice = lista.filter((x) => x.m.indice);
   const righe = votati.filter((x) => x.r.dove !== 'no').slice(0, 30)
+    .concat(conIndice.filter((x) => x.r.dove !== 'no').slice(0, 10))
     .concat(nuoviOk.slice(0, 12))
     .concat(senza.filter((x) => x.r.dove !== 'no').slice(0, 15))
     .concat(votati.filter((x) => x.r.dove === 'no').slice(0, 5));
   const maxPunti = Math.max(...votati.map((x) => x.m.punti)), minPunti = Math.min(...votati.map((x) => x.m.punti));
-  const cellaPunti = (m) => (m.nuovo
+  const cellaPunti = (m) => (m.indice
+    ? `<span class="tag indice" title="${esc(t('tipIndice', { p: m.punti }))}">${t('indice')}</span><div class="org">${m.punti} · #${m.pos}</div>`
+    : m.nuovo
     ? `<span class="tag nuovo">${t('nuovoAttesa')}</span>${m.creato ? `<div class="org">${t('uscito', { d: m.creato })}</div>` : ''}`
     : m.senzaVoti
     ? `<span class="tag novoti">${t('novoti')}</span><div class="org">${t('scaricati', { n: fmtDownload(m.download) })}</div>`
     : `${m.punti}<span class="punti"><i style="width:${Math.round((100 * (m.punti - minPunti + 20)) / (maxPunti - minPunti + 20))}%"></i></span>`);
   $('tabella').innerHTML = `<div class="panel"><h2>${t('tabTitolo')}</h2>
-<p class="small muted">${t('tabNota')}</p>
+<p class="small muted">${t('tabNota')}${conIndice.length ? ` ${t('tabNotaIndice')}` : ''}</p>
 <div class="tw"><table><thead><tr><th>${t('thModello')}</th><th>${t('thPunti')}</th><th>${t('thTaglia')}</th><th>${t('thServe')}</th><th>${t('thVelocita')}</th><th>${t('thDove')}</th><th></th></tr></thead><tbody>
 ${righe.map(({ m, r }) => `<tr${r.dove === 'no' ? ' class="spento"' : ''}><td class="m"><b>${esc(m.nome)}</b><div class="org">${esc(m.org)} · <a href="https://huggingface.co/${esc(m.hf.repo)}" rel="noopener">${t('modello')}</a>${m.gated ? t('licenza') : ''}</div></td>
 <td class="n">${cellaPunti(m)}</td>

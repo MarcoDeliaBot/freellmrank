@@ -127,6 +127,23 @@ for (const c of CATEGORIE) {
   uscita.categorie.push({ id: c.id, nome: c.nome, ...(c.scala ? { scala: c.scala } : {}), data: righe[0]?.leaderboard_publish_date, totale: modelli.length, modelli });
 }
 
+// 9/12/2026 (Marco: «Sì, usalo»): il «Chat Index» degli agenti (arena.ai/leaderboard/agent/chat, dataset agent_capability,
+// categoria «chat»). Serve alla home quando la classifica Text non ha ancora votato un modello aperto: Qwen4-35B-A3B il 9/12
+// era nel Chat Index ma non in Text, ferma al 22/11. È un'altra scala (indice da sessioni vere, non voti alla cieca): la home
+// lo mette dopo i modelli votati in Text e lo segna. Qui solo i modelli aperti con pesi noti che Text non ha.
+{
+  const inText = new Set(uscita.categorie.find((c) => c.id === 'chat').modelli.map((m) => m.hf?.repo).filter(Boolean));
+  const righe = (await scaricaArena('agent_capability')).filter((r) => r.category === 'chat').sort((a, b) => Number(a.rank) - Number(b.rank));
+  uscita.chatIndice = {
+    data: righe[0]?.leaderboard_publish_date, totale: righe.length,
+    modelli: righe.filter((r) => r.license !== 'Proprietary').map((r) => ({
+      nome: r.model_name, org: r.organization || '', licenza: r.license, aperto: true, pos: Number(r.rank),
+      punti: Math.round(Number(r.index_score)), voti: Number(r.session_count), hf: infoHf(r.model_name),
+    })).filter((m) => m.hf && !inText.has(m.hf.repo)),
+  };
+  console.log(`Chat Index: ${uscita.chatIndice.modelli.length} modelli aperti assenti da Text (${uscita.chatIndice.modelli.map((m) => m.nome).join(', ')})`);
+}
+
 const resiAperti = apertiCoerenti(uscita.categorie, infoHf);
 if (resiAperti.length) console.log(`Licenza aperta presa da un'altra classifica Arena: ${resiAperti.join(', ')}`);
 
