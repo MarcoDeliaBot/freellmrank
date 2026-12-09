@@ -29153,6 +29153,42 @@
     "tipo": "News"
    },
    "data": "2026-12-08"
+  },
+  "/blog/news-2026-12-09-google-launches-nano-banana-3-image-model-with-layers-object-editing-a.html": {
+   "post": {
+    "slug": "news-2026-12-09-google-launches-nano-banana-3-image-model-with-layers-object-editing-a",
+    "titolo": "Google launches Nano Banana 3 image model with layers, object editing and transparent outputs",
+    "descr": "Google announced Nano Banana 3, its newest image generation model, available today in the Gemini app, Google Search and Workspace for AI Pro and Ultra subscribe",
+    "data": "2026-12-09",
+    "tema": "Software",
+    "corpo": "Google announced Nano Banana 3, its newest image generation model, available today in the Gemini app, Google Search and Workspace for AI Pro and Ultra subscribers.\n\nUsers can tap a specific part of an image to edit it, adjust colors with exact hex codes, and isolate subjects from backgrounds, while the model claims higher consistency across multi‑turn edits.\n\nNano Banana 3 is accessible via the Gemini API, Google AI Studio, Antigravity, Flow and upcoming integrations with Adobe, Comfy and Figma, with enterprise access through Gemini for business and Google Ads.\n\n## What it means for you\n\nThe new editing tools let creators refine images without full regeneration, saving time and reducing unwanted changes. For users preferring free or locally hosted models, the advanced features remain tied to Google’s cloud services, highlighting a gap between cloud‑only capabilities and the limited on‑device options available today.\n\n## Sources\n\n- [Google's Nano Banana 3 image model launches with more precise editing tools](https://siliconangle.com/2026/12/08/googles-nano-banana-3-launches-with-more-precise-editing-tools/), SiliconANGLE, 8 Dec 2026\n- [Google launches Nano Banana 3 with layers and object editing](https://www.testingcatalog.com/google-launches-nano-banana-3-with-layers-and-object-editing/), TestingCatalog, 8 Dec 2026\n- [Google’s Nano Banana 3 AI image generator can match your custom style](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator), The Verge, 8 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-09-google-launches-nano-banana-3-image-model-with-layers-object-editing-a).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-08"
+  },
+  "/blog/news-2026-12-09-nvidia-parabricks-v4-8-speeds-rna-seq-alignment-and-adds-deepsap-splic.html": {
+   "post": {
+    "slug": "news-2026-12-09-nvidia-parabricks-v4-8-speeds-rna-seq-alignment-and-adds-deepsap-splic",
+    "titolo": "NVIDIA Parabricks v4.8 speeds RNA‑seq alignment and adds DeepSAP splice‑junction model",
+    "descr": "Parabricks v4.8 delivers 1.5× faster minimap2 on 4 RTX PRO 6000 GPUs and integrates DeepSAP, which hits 0.971 F1 on splice‑junction detection.",
+    "data": "2026-12-09",
+    "tema": "Research",
+    "corpo": "NVIDIA released Parabricks version 4.8, a GPU‑accelerated genomics suite that improves RNA‑seq processing.\n\nOn four RTX PRO 6000 GPUs, the minimap2 aligner in Parabricks v4.8 runs 1.5× faster, dropping from 15.6 minutes to 10.17 minutes by moving seeding to the GPU.\n\nThe update also adds Giraffe v1.75.1 with CRAM support, BWA‑MEM 0.7.17 compatibility, Hi‑C handling in fq2bam, and Rubin support for CUDA 13.3.1.\n\nUsers can combine DeepSAP’s Transformer‑based Splice Junction Scoring with aligners such as STAR for higher accuracy, and download both Parabricks v4.8 and the DeepSAP container from NVIDIA NGC.\n\n## What it means for you\n\nAccelerated RNA‑seq alignment reduces compute time for researchers, enabling faster genomic insights. The high‑accuracy DeepSAP model improves splice‑junction detection, benefiting downstream analyses without requiring new hardware beyond a 4‑GPU RTX PRO 6000 setup.\n\n## Sources\n\n- [Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP](https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/), NVIDIA Developer (official), 8 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-09-nvidia-parabricks-v4-8-speeds-rna-seq-alignment-and-adds-deepsap-splic).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-08"
+  },
+  "/blog/news-2026-12-09-openai-uses-codex-and-daybreak-to-trace-net-vulnerability-across-excha.html": {
+   "post": {
+    "slug": "news-2026-12-09-openai-uses-codex-and-daybreak-to-trace-net-vulnerability-across-excha",
+    "titolo": "OpenAI uses Codex and Daybreak to trace .NET vulnerability across Exchange and SharePoint",
+    "descr": "OpenAI and Searchlight Cyber leveraged Codex and Daybreak models to map a critical .NET flaw, aid Microsoft patching and guide interim protections.",
+    "data": "2026-12-09",
+    "tema": "Research",
+    "corpo": "OpenAI announced that its Codex and Daybreak models helped analyse a serious vulnerability, dubbed NemesIIS, affecting .NET components used by Microsoft Exchange Server and SharePoint Server.\n\nSearchlight Cyber discovered the flaw and shared it with OpenAI, which then used Codex to examine binaries, confirm affected versions and test temporary mitigations in its own labs.\n\nThe investigation showed that on Exchange the vulnerability allowed unauthenticated remote code execution, while on SharePoint it required a privileged account, influencing remediation priorities.\n\nOpenAI coordinated the disclosure with Microsoft, the U.S. Cybersecurity and Infrastructure Security Agency and other security partners, and helped design interim protections while Microsoft prepared a patch.\n\nThe effort follows earlier AI‑assisted discoveries, such as a critical PHP vulnerability identified with OpenAI models, and reflects OpenAI’s expanded Daybreak access for trusted security researchers.\n\n## What it means for you\n\nAI models like Codex can automate the labor‑intensive steps of vulnerability analysis, giving defenders more time to respond. This demonstrates how free or open‑source tools could eventually provide similar capabilities for smaller teams lacking dedicated security resources.\n\n## Sources\n\n- [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai), OpenAI (official), 8 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-09-openai-uses-codex-and-daybreak-to-trace-net-vulnerability-across-excha).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-08"
   }
  },
  "ricostruzione": {

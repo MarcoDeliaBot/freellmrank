@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-09-nvidia-parabricks-v4-8-speeds-rna-seq-alignment-and-adds-deepsap-splic",
+ "titolo": "NVIDIA Parabricks v4.8 speeds RNA‑seq alignment and adds DeepSAP splice‑junction model",
+ "descr": "Parabricks v4.8 delivers 1.5× faster minimap2 on 4 RTX PRO 6000 GPUs and integrates DeepSAP, which hits 0.971 F1 on splice‑junction detection.",
+ "tema": "Research",
+ "paragrafi": [
+  "NVIDIA released Parabricks version 4.8, a GPU‑accelerated genomics suite that improves RNA‑seq processing.",
+  "On four RTX PRO 6000 GPUs, the minimap2 aligner in Parabricks v4.8 runs 1.5× faster, dropping from 15.6 minutes to 10.17 minutes by moving seeding to the GPU.",
+  "The update also adds Giraffe v1.75.1 with CRAM support, BWA‑MEM 0.7.17 compatibility, Hi‑C handling in fq2bam, and Rubin support for CUDA 13.3.1.",
+  "Users can combine DeepSAP’s Transformer‑based Splice Junction Scoring with aligners such as STAR for higher accuracy, and download both Parabricks v4.8 and the DeepSAP container from NVIDIA NGC."
+ ],
+ "perche": [
+  "Accelerated RNA‑seq alignment reduces compute time for researchers, enabling faster genomic insights. The high‑accuracy DeepSAP model improves splice‑junction detection, benefiting downstream analyses without requiring new hardware beyond a 4‑GPU RTX PRO 6000 setup."
+ ],
+ "pubblicato": "2026-12-09",
+ "titoloFonte": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
+   "titolo": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+   "ufficiale": true,
+   "data": "2026-12-08"
+  }
+ ],
+ "frasiTolte": 1
+}
