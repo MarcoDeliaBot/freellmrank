@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-09-meta-introduces-rotated-fourier-surrogate-to-improve-quantization-of-n",
+ "titolo": "Meta introduces Rotated Fourier Surrogate to improve quantization of neural networks",
+ "descr": "The Rotated Fourier Surrogate (RFS) offers a principled gradient estimator that outperforms STE across many model types and tasks.",
+ "tema": "Research",
+ "paragrafi": [
+  "The work critiques the Straight-Through Estimator (STE) for discarding quantization structure and proposes the Rotated Fourier Surrogate (RFS) as a plug‑and‑play alternative.",
+  "RFS analytically captures the quantization operator while remaining stable, efficient, and adding negligible overhead thanks to an optimized kernel.",
+  "Across applications such as generative recommendation, image classification, pre‑training, and reasoning, RFS consistently beats strong state‑of‑the‑art baselines."
+ ],
+ "perche": [
+  "RFS could lower the performance gap when deploying quantized models on limited hardware, making high‑quality AI more accessible. For users of free or locally‑run models, better quantization may enable larger models to run on modest devices without sacrificing accuracy."
+ ],
+ "pubblicato": "2026-12-09",
+ "titoloFonte": "Meta paper: Quantization Everywhere with Rotated Fourier Surrogate",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.00568",
+   "titolo": "Meta paper: Quantization Everywhere with Rotated Fourier Surrogate",
+   "ufficiale": true,
+   "data": "2026-12-04"
+  }
+ ],
+ "frasiTolte": 2
+}
