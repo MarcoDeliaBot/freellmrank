@@ -1166,7 +1166,7 @@ dialog.cerca::backdrop{background:rgba(2,6,23,.55)}
 /* 9/12/2026: la guida usa tutta la colonna del sito (fino a 72rem); solo le righe di testo restano a 75 caratteri, per leggerle bene */
 .guida p,.guida .summary li,.guida .items li>span:last-child{max-width:75ch}
 .guida .meta{color:var(--g-muted);font-size:1rem;margin-top:10px}
-.guida .g-video{max-width:52rem}
+.guida .g-video{max-width:52rem;width:100%;align-self:center;text-align:center}
 .guida .skill-status{color:var(--g-muted);font-size:1rem;margin-top:8px}
 .guida .intro{color:var(--g-muted);margin-top:10px;max-width:40rem}
 .guida .note{color:var(--g-muted);font-size:.97rem}
