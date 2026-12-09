@@ -7,7 +7,7 @@ name: Top 10 settimanale
 
 on:
   schedule:
-    - cron: '41 4 * * *' # dopo l'aggiornamento dei dati delle 03:17; esce solo quando Arena ha una classifica nuova
+    - cron: '59 4 * * *' # dopo l'aggiornamento dei dati delle 04:13 (dura circa 15 minuti); esce solo quando Arena ha una classifica nuova
   workflow_dispatch:
     inputs:
       prova:

@@ -6,5 +6,5 @@ compatibility_date = "2026-10-18"
 workers_dev = true
 
 [triggers]
-# 04:30 e 16:30 UTC: un'ora e un quarto dopo le corse programmate di GitHub (03:17 e 15:17)
+# 04:30 e 16:30 UTC: dopo le corse programmate di GitHub (04:13 e 15:17). Se una corsa è in atto o ha meno di 10 ore, non fa niente
 crons = ["30 4 * * *", "30 16 * * *"]

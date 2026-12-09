@@ -4,7 +4,9 @@ name: Aggiorna dati
 
 on:
   schedule:
-    - cron: '17 3 * * *'
+    # 04:13 UTC (9/12/2026): Arena aggiorna il dataset su Hugging Face fra le 04:01 e le 04:09 UTC (misurato su 20 giorni).
+    # Alle 03:17 leggevamo i dati del giorno prima: il 9/12 la corsa è partita 37 minuti prima dei dati nuovi.
+    - cron: '13 4 * * *'
     - cron: '17 15 * * *' # seconda corsa: GitHub a volte salta o ritarda quella notturna
   workflow_dispatch:
 
