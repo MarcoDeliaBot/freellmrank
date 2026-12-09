@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3.6 Flash (High)",
+    "GLM-5.2 (Max)"
+  ],
+  "descr": "GLM-5.2 vs Gemini 3.6 Flash: both score similarly in chat, GLM leads coding, neither runs locally.",
+  "risposta": "The Arena results show the two models are about even. Gemini 3.6 Flash earned a chat score of 1482, while GLM-5.2 scored 1475. The seven-point gap is considered too close to call, so no clear winner emerges.",
+  "dimensioni": "Gemini 3.6 Flash does not publish its model size, and the entry lists no public download figure. GLM-5.2 is recorded as 753.3 B total with 50.3 B active parameters, and the 4-bit quantized version requires roughly 458 GB to download. GLM-5.2 also holds rank 40 of 427 with 53 923 votes, while Gemini 3.6 Flash sits at rank 28 of 427 with 35 239 votes.",
+  "velocita": "Both models are marked as online-only for every hardware option in the speed table. The list includes RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB, yet none can fit the full model. Consequently, they cannot be run locally at full speed and must be accessed through an external service.",
+  "gratisA": "Gemini 3.6 Flash is reachable via Google’s free Gemini API tier. The service operates under a proprietary license, and the model cannot be tried directly on FreeLLMArena.",
+  "gratisB": "GLM-5.2 is released under an MIT license, allowing anyone to download the weights and run the model at home. Its open-weight status means no paid API is required for use.",
+  "sceglieA": "Select Gemini 3.6 Flash when you want a cloud-based chat model with a marginally higher chat score and a free API endpoint. It suits developers who lack the storage to host a 458 GB model and prefer a managed service. The proprietary license limits modification but simplifies deployment.",
+  "sceglieB": "Choose GLM-5.2 for tasks that involve code generation, as it outperforms Gemini in the WebDev (coding) category. The open-weight MIT license lets you host the model on your own hardware if you can accommodate the 458 GB download. Its stronger coding score makes it a better fit for programming assistants.",
+  "categorie": {
+    "Chat": "Gemini 3.6 Flash scored 1482 points compared with 1475 for GLM-5.2, leaving the chat performance essentially tied.",
+    "WebDev (coding)": "GLM-5.2 achieved 1608 points while Gemini 3.6 Flash earned 1538, giving GLM-5.2 a clear advantage for coding-related queries."
+  },
+  "scritto": "2026-12-09",
+  "aggiornato": "2026-12-09",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1482,
+    "puntiB": 1475,
+    "dataArena": "2026-11-22"
+  }
+}
