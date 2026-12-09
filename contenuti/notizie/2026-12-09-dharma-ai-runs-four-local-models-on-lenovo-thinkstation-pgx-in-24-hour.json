@@ -1,0 +1,29 @@
+{
+ "nome": "2026-12-09-dharma-ai-runs-four-local-models-on-lenovo-thinkstation-pgx-in-24-hour",
+ "titolo": "Dharma AI runs four local models on Lenovo ThinkStation PGX in 24‑hour hackathon",
+ "descr": "In a two‑day hackathon, Dharma AI trained, quantized and served multiple models on a single Lenovo ThinkStation PGX with an NVIDIA GB10 chip.",
+ "tema": "Hardware",
+ "paragrafi": [
+  "On November 28‑29, Dharma AI participated in a Lenovo‑NVIDIA hackathon and built an end‑to‑end AI pipeline on a Lenovo ThinkStation PGX.",
+  "The workstation uses the NVIDIA GB10 Grace Blackwell processor and 128 GB of unified memory. In 24 hours the team trained two models, quantized two, and kept four models available for inference simultaneously.",
+  "They also created two continuous‑learning loops that refreshed the trained models four times overnight, demonstrating on‑prem continual learning.",
+  "The system classifies each request into three confidentiality levels and routes it to a local Nemotron, Claude Sonnet or Claude Opus model based on complexity, keeping all data inside the machine.",
+  "The demo addresses a Gartner finding that 69 % of organizations see employees using prohibited public GenAI tools, showing a way to keep proprietary data on‑site.",
+  "FreeLLMArena’s latest rankings list Gemini 3.8 Flash as the top free chat model, indicating that high‑quality models can be run locally without cloud fees."
+ ],
+ "perche": [
+  "For users, the proof shows a single workstation can host multiple models, protect sensitive information, and update itself without cloud dependence. For advocates of free or open models, the ability to run ranked free models on the same hardware lowers cost and compliance risk."
+ ],
+ "pubblicato": "2026-12-09",
+ "titoloFonte": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+ "fonti": [
+  {
+   "nome": "Hugging Face",
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "titolo": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "ufficiale": true,
+   "data": "2026-12-09"
+  }
+ ],
+ "frasiTolte": 0
+}
