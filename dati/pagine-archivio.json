@@ -29230,6 +29230,42 @@
     "copertina": "/video/gpu-rx9070xt-2026-12-09.jpg"
    },
    "data": "2026-12-09"
+  },
+  "/blog/news-2026-12-09-doj-indicts-megaspeed-exec-in-multibillion-dollar-nvidia-chip-smugglin.html": {
+   "post": {
+    "slug": "news-2026-12-09-doj-indicts-megaspeed-exec-in-multibillion-dollar-nvidia-chip-smugglin",
+    "titolo": "DOJ indicts Megaspeed exec in multibillion‑dollar Nvidia chip smuggling case",
+    "descr": "U.S. prosecutors charge Shuwei “Sam” Shao and others with diverting Nvidia AI servers to China, expanding a $2.5 billion export‑control scandal.",
+    "data": "2026-12-09",
+    "tema": "Policy",
+    "corpo": "The Department of Justice unsealed a superseding indictment on Dec 8, 2026, charging three men for allegedly helping Megaspeed ship Nvidia AI servers to China.\n\nShuwei “Sam” Shao, a Chinese electronics executive, is accused of financing purchases and coordinating shipments of more than 1,000 servers, some with export‑controlled Blackwell chips.\n\nThe indictment builds on a March case that charged Super Micro co‑founder Yih‑Shyan “Wally” Liaw, employee Ruei‑Tsang “Steven” Chang and broker Ting‑Wei “Willy” Sun for a $2.5 billion scheme.\n\nProsecutors say Shao worked with a Megaspeed executive linked to former Nvidia CEO Jensen Huang’s alleged affair with Alice Huang, who is under investigation but not charged.\n\nNvidia said it is cooperating with law‑enforcement, while the company’s board reinstated Huang after concluding his return poses no national‑security risk.\n\n## What it means for you\n\nThe case highlights the risk that high‑performance AI hardware can be diverted despite export controls, prompting tighter scrutiny of supply chains. Users of free or locally hosted models should watch for potential restrictions on Nvidia GPUs that power many AI workloads.\n\n## Sources\n\n- [DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme](https://siliconangle.com/2026/12/08/doj-links-megaspeed-to-multibillion-dollar-nvidia-chip-smuggling-scheme/), SiliconANGLE, 9 Dec 2026\n- [DOJ links Megaspeed to alleged Nvidia chip smuggling](https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj), The Verge, 8 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-09-doj-indicts-megaspeed-exec-in-multibillion-dollar-nvidia-chip-smugglin).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-09"
+  },
+  "/blog/news-2026-12-09-perplexity-computer-runs-on-nvidia-accelerated-computing-speeding-prod.html": {
+   "post": {
+    "slug": "news-2026-12-09-perplexity-computer-runs-on-nvidia-accelerated-computing-speeding-prod",
+    "titolo": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+    "descr": "Perplexity extends its agent platform to local machines using NVIDIA DGX Spark, RTX Spark PCs and RTX GPUs, powered by Nemotron open models.",
+    "data": "2026-12-09",
+    "tema": "Business",
+    "corpo": "Perplexity announced that its new Perplexity Computer can run on local NVIDIA hardware, including DGX Spark, RTX Spark PCs and RTX GPUs.\n\nThe platform uses NVIDIA Nemotron open models such as Nemotron 3.5 Super VL, Nemotron 3 Ultra, Nemotron 3.5 Bolt and Nemotron 3.5 ASR for multi‑model orchestration and on‑device agents.\n\nLocal deployment enables zero‑marginal‑cost inference and keeps data private, while still allowing hybrid escalation to cloud models for broader research.\n\nInternally, Perplexity ran a pilot with over two million sessions, averaging 15 agent actions each, and reported faster strategic reporting and higher compliance accuracy.\n\nThe rollout follows NVIDIA’s broader push to bring Nemotron models from data‑center to desktop, highlighted at the recent GTC event.\n\n## What it means for you\n\nFor users, local‑first agents mean sensitive workloads can stay on‑premise without sacrificing speed. Free‑model enthusiasts gain a pathway to run advanced Nemotron models on affordable RTX hardware, expanding options beyond cloud‑only services.\n\n## On FreeLLMArena\n\nFrom our rankings on 9 Dec 2026, based on Arena's blind votes:\n\n- [Nemotron 3 Ultra](/model/nemotron-3-ultra.html): #28 among free agents models\n\n## Sources\n\n- [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/), NVIDIA (official), 8 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-09-perplexity-computer-runs-on-nvidia-accelerated-computing-speeding-prod).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-09"
+  },
+  "/blog/news-2026-12-09-ritonchain-launches-free-open-source-claude-trading-course-and-toolkit.html": {
+   "post": {
+    "slug": "news-2026-12-09-ritonchain-launches-free-open-source-claude-trading-course-and-toolkit",
+    "titolo": "RitOnchain launches free open‑source Claude trading course and toolkit on GitHub",
+    "descr": "The repository offers a 7‑stage learning map, 44 rewritten strategies, 13 runnable backtests and Claude‑specific prompts for systematic trading.",
+    "data": "2026-12-09",
+    "tema": "Guides",
+    "corpo": "RitOnchain published the GitHub repo awesome‑claude‑trading, a free, open‑source course and toolkit for systematic trading with Claude.\n\nThe project includes a learning map with seven stages, a 30‑day plan, and checkpoints covering maths, markets, strategies, backtesting, risk and Claude Code integration.\n\nAdditional resources cover on‑chain and crypto quant topics, interview preparation, and a Claude Quant Playbook ebook with code, prompts and skills.\n\nThe repo is licensed under MIT for code and CC BY 4.0 for content, and contributors are encouraged to add strategies, fix facts or submit runnable examples.\n\n## What it means for you\n\nFor AI users, the toolkit demonstrates how to combine a large language model with quantitative finance tools without cost, enabling experimenters to prototype trading ideas safely. Free‑model enthusiasts can leverage Claude prompts alongside top‑ranked free chat models such as Gemini 3.8 Flash or Kimi K3, which dominate the FreeLLMArena leaderboard.\n\n## Sources\n\n- [RitOnchain/awesome-claude-trading: Curated list of awesome Claude trading resources.](https://github.com/RitOnchain/awesome-claude-trading), GitHub trending, 8 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-09-ritonchain-launches-free-open-source-claude-trading-course-and-toolkit).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-09"
   }
  },
  "ricostruzione": {
