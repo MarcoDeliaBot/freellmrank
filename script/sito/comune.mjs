@@ -99,7 +99,7 @@ export function pagina({ file, titolo, descr, attiva, corpo, script, dati, blog 
       ['/free-ai-api.html', `${icona('app')}Free AI API radar${nuovo('2026-12-06')}`],
     ]],
     ['Run it yourself', [
-      ['/home.html', `${icona('casa')}Run at home`],
+      ['/home.html', `${icona('casa')}Run at home <span class="badge-hot">Hot</span>`],
       ['/gpus.html', `${icona('gpus')}GPUs`],
       ['/ram.html', `${icona('ram')}RAM${nuovo('2026-10-20')}`],
       ['/ai-pcs.html', `${icona('pc')}AI PCs${nuovo('2026-10-22')}`],

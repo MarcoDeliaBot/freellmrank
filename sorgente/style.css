@@ -560,9 +560,13 @@ h2{font-size:1.25rem;font-weight:700;letter-spacing:-.025em}
 .menu-lato a[aria-current="page"] .icona,.menu-pannello a[aria-current="page"] .icona{color:var(--free)}
 .menu-lato .badge-free,.menu-pannello .badge-free{margin-left:auto;font:500 .625rem/1 var(--mono);padding:.2rem .375rem;border-radius:4px;background:rgba(167,243,208,.7);color:#065f46}
 .menu-lato .badge-new,.menu-pannello .badge-new{margin-left:auto;font:500 .625rem/1 var(--mono);padding:.2rem .375rem;border-radius:4px;background:#fef3c7;color:#92400e;text-transform:lowercase}
+/* 9/12/2026: bollino «hot» su Run at home, voluto da Marco per attirare l’attenzione */
+.menu-lato .badge-hot,.menu-pannello .badge-hot{margin-left:auto;font:600 .625rem/1 var(--mono);padding:.2rem .375rem;border-radius:4px;background:#fee2e2;color:#b91c1c;text-transform:lowercase;white-space:nowrap}
+.badge-hot::before{content:"🔥 "}
 @media (prefers-color-scheme:dark){
   .menu-lato .badge-free,.menu-pannello .badge-free{background:rgba(16,185,129,.2);color:#6ee7b7}
   .menu-lato .badge-new,.menu-pannello .badge-new{background:rgba(245,158,11,.18);color:#fcd34d}
+  .menu-lato .badge-hot,.menu-pannello .badge-hot{background:rgba(239,68,68,.2);color:#fca5a5}
   .menu-lato a[aria-current="page"],.menu-pannello a[aria-current="page"]{box-shadow:0 0 16px -4px rgba(16,185,129,.3)}
 }
 .lato-piede{margin:auto 0 0;padding-top:1.5rem;border-top:1px solid var(--line);font-size:.75rem;line-height:1.5;color:var(--muted2)}
