@@ -117,9 +117,9 @@ export function pagina({ file, titolo, descr, attiva, corpo, script, dati, blog 
     ]],
   ];
   // title: col menu chiuso restano solo le icone, il nome compare passandoci sopra
-  // bollini: il titolo al passaggio è il nome senza bollini; «update» da solo se la pagina è cambiata di recente (un bollino per voce: hot, poi new, poi update; due insieme schiacciavano il nome nel menu del computer): attributo data-upd, la scritta la mette style.css nella lingua della pagina, così le frasi tradotte del menu non cambiano
+  // bollini: il titolo al passaggio è il nome senza bollini; «update» da solo se la pagina è cambiata di recente (non sulle voci «new»; può stare con «hot» perché fluttua sull’angolo e non occupa la riga): attributo data-upd, la scritta la mette style.css nella lingua della pagina, così le frasi tradotte del menu non cambiano
   const senzaBollini = (t) => t.replace(/<(span|b) class="badge-[^"]*">[^<]*<\/(span|b)>/g, '').replace(/<[^>]+>/g, '').replace(/\s+(free|New)$/, '').trim();
-  const voceMenu = ([h, t]) => `<a href="${h}" title="${esc(senzaBollini(t))}"${h === attiva ? ' aria-current="page"' : ''}${!/badge-(new|hot)/.test(t) && aggiornata(h) ? ' data-upd' : ''}>${t}</a>`;
+  const voceMenu = ([h, t]) => `<a href="${h}" title="${esc(senzaBollini(t))}"${h === attiva ? ' aria-current="page"' : ''}${!t.includes('badge-new') && aggiornata(h) ? ' data-upd' : ''}>${t}</a>`;
   const menuGruppi = GRUPPI.map(([g, v]) => `<p class="menu-gruppo">${g}</p>${v.map(voceMenu).join('')}`).join('');
   const canonico = URL_SITO + '/' + file.replace(/index\.html$/, '').replace(/\.html$/, '');
   // un'immagine di anteprima per sezione (disegnate da script/immagini.py)

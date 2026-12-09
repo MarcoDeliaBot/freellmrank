@@ -564,7 +564,9 @@ h2{font-size:1.25rem;font-weight:700;letter-spacing:-.025em}
 .menu-lato .badge-hot,.menu-pannello .badge-hot{margin-left:auto;font:600 .625rem/1 var(--mono);padding:.2rem .375rem;border-radius:4px;background:#fee2e2;color:#b91c1c;text-transform:lowercase;white-space:nowrap}
 .badge-hot::before{content:"🔥 "}
 /* 9/12/2026: bollino «update», acceso da solo quando la pagina è cambiata a mano da meno di 14 giorni (script/sito/aggiornate.mjs) */
-.menu-lato a[data-upd]::after,.menu-pannello a[data-upd]::after{content:"update";margin-left:auto;font:500 .625rem/1 var(--mono);padding:.2rem .375rem;border-radius:4px;background:#dbeafe;color:#1e40af;white-space:nowrap;flex-shrink:0}
+/* fluttuante: appoggiato sul bordo in alto a destra della voce, fuori dal flusso della riga */
+.menu-lato a[data-upd],.menu-pannello a[data-upd]{position:relative}
+.menu-lato a[data-upd]::after,.menu-pannello a[data-upd]::after{content:"update";position:absolute;top:-.5rem;right:.35rem;z-index:1;font:600 .56rem/1 var(--mono);padding:.16rem .32rem;border-radius:999px;background:#dbeafe;color:#1e40af;border:1px solid #bfdbfe;box-shadow:0 1px 3px rgba(15,23,42,.12);white-space:nowrap;pointer-events:none}
 :lang(it) .menu-lato a[data-upd]::after,:lang(it) .menu-pannello a[data-upd]::after{content:"aggiornato"}
 :lang(es) .menu-lato a[data-upd]::after,:lang(es) .menu-pannello a[data-upd]::after{content:"actualizado"}
 :lang(de) .menu-lato a[data-upd]::after,:lang(de) .menu-pannello a[data-upd]::after{content:"aktualisiert"}
@@ -575,7 +577,7 @@ h2{font-size:1.25rem;font-weight:700;letter-spacing:-.025em}
   .menu-lato .badge-free,.menu-pannello .badge-free{background:rgba(16,185,129,.2);color:#6ee7b7}
   .menu-lato .badge-new,.menu-pannello .badge-new{background:rgba(245,158,11,.18);color:#fcd34d}
   .menu-lato .badge-hot,.menu-pannello .badge-hot{background:rgba(239,68,68,.2);color:#fca5a5}
-  .menu-lato a[data-upd]::after,.menu-pannello a[data-upd]::after{background:rgba(59,130,246,.2);color:#93c5fd}
+  .menu-lato a[data-upd]::after,.menu-pannello a[data-upd]::after{background:#1e3a5f;color:#bfdbfe;border-color:#2b4f7d}
   .menu-lato a[aria-current="page"],.menu-pannello a[aria-current="page"]{box-shadow:0 0 16px -4px rgba(16,185,129,.3)}
 }
 .lato-piede{margin:auto 0 0;padding-top:1.5rem;border-top:1px solid var(--line);font-size:.75rem;line-height:1.5;color:var(--muted2)}
