@@ -256,16 +256,21 @@ ${conVel.map(({ m, r }) => `<div class="vg-riga" tabindex="0" data-tip="${esc(t(
     : m.senzaVoti
     ? `<span class="tag novoti">${t('novoti')}</span><div class="org">${t('scaricati', { n: fmtDownload(m.download) })}</div>`
     : `${m.punti}<span class="punti"><i style="width:${Math.round((100 * (m.punti - minPunti + 20)) / (maxPunti - minPunti + 20))}%"></i></span>`);
+  // 9/12/2026: anche qui parole semplici in testa (funziona / troppo grande); la nota tecnica passa sotto la tabella.
+  const hwTab = h.n > 1 ? `${h.n} × ${h.nome}` : h.nome;
   $('tabella').innerHTML = `<div class="panel"><h2>${t('tabTitolo')}</h2>
-<p class="small muted">${t('tabNota')}${conIndice.length ? ` ${t('tabNotaIndice')}` : ''}</p>
-<div class="tw"><table><thead><tr><th>${t('thModello')}</th><th>${t('thPunti')}</th><th>${t('thTaglia')}</th><th>${t('thServe')}</th><th>${t('thVelocita')}</th><th>${t('thDove')}</th><th></th></tr></thead><tbody>
+<p>${t('tabSu', { hw: `<b>${esc(hwTab)}</b>`, ram: h.ram ? t('gRam', { ram: h.ram }) : '' })}</p>
+<div class="legenda small"><span><i class="p-gpu"></i>${t('gBlu')}</span><span><i class="p-ram"></i>${t('gArancio')}</span></div>
+<div class="tw"><table><thead><tr><th>${t('thModello')}</th><th>${t('thDove')}</th><th>${t('thPunti')}</th><th>${t('thTaglia')}</th><th>${t('thServe')}</th><th>${t('thVelocita')}</th><th></th></tr></thead><tbody>
 ${righe.map(({ m, r }) => `<tr${r.dove === 'no' ? ' class="spento"' : ''}><td class="m"><b>${esc(m.nome)}</b><div class="org">${esc(m.org)} · <a href="https://huggingface.co/${esc(m.hf.repo)}" rel="noopener">${t('modello')}</a>${m.gated ? t('licenza') : ''}</div></td>
+<td>${chip(r)}</td>
 <td class="n">${cellaPunti(m)}</td>
 <td class="n">${numB(m.hf.b)} B${m.hf.att && m.hf.att < m.hf.b ? `<div class="org">${t('attiviRiga', { a: numB(m.hf.att) })}</div>` : ''}</td>
 <td class="cella-mem"><span class="n">${fmtGB(r.serve)}</span>${barraMemoria(r, h, false)}</td>
 <td class="n">${r.vel != null ? fmtVel(r.vel) + ' tok/s' : '—'}</td>
-<td>${chip(r)}</td><td><button type="button" class="btn piccolo" data-spiega="${esc(m.hf.repo)}">${t('spiega')}</button></td></tr>`).join('')}
-</tbody></table></div></div>`;
+<td><button type="button" class="btn piccolo" data-spiega="${esc(m.hf.repo)}">${t('spiega')}</button></td></tr>`).join('')}
+</tbody></table></div>
+<p class="small muted">${t('tabNota')}${conIndice.length ? ` ${t('tabNotaIndice')}` : ''}</p></div>`;
 }
 
 // ---------- suggerimenti al passaggio ----------
