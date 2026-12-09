@@ -656,6 +656,9 @@ footer{font-size:.75rem;color:var(--muted);border-top:1px solid var(--line);padd
 .piper{margin-top:.4rem}.piper h3{margin:0;font-size:1rem}.piper select{font:inherit;font-size:16px;padding:.45rem .55rem;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);max-width:100%}.piper audio{width:100%}
 .piper select,.piper textarea{width:100%;box-sizing:border-box;min-width:0}.piper .prova-form{min-width:0}
 .menu-lato a,.menu-pannello a{white-space:nowrap}
+/* 9/12/2026: nel pannello del telefono le voci lunghe andavano oltre il bordo e i bollini new/free/hot finivano fuori schermo */
+.menu-pannello a{white-space:normal}
+.menu-pannello .badge-free,.menu-pannello .badge-new,.menu-pannello .badge-hot{white-space:nowrap;flex-shrink:0}
 /* elenco del blog nello stile del disegno Stitch (20/10/2026) */
 .blog-testa{max-width:48rem;display:grid;gap:.5rem}
 .blog-filtri{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem;padding-top:.75rem;border-top:1px solid var(--line)}
@@ -953,7 +956,7 @@ footer{font-size:.75rem;color:var(--muted);border-top:1px solid var(--line);padd
   html.menu-chiuso .lato{padding:1.25rem .6rem;overflow-x:hidden}
   html.menu-chiuso .lato-testa,html.menu-chiuso .lato-icone{flex-direction:column;gap:.35rem}
   html.menu-chiuso .lato .bandiere-elenco{position:fixed;left:4.9rem;bottom:1rem;top:auto}
-  html.menu-chiuso .bandiere-codice,html.menu-chiuso .menu-gruppo,html.menu-chiuso .lato-piede,html.menu-chiuso .menu-lato .badge-free,html.menu-chiuso .menu-lato .badge-new,html.menu-chiuso .logo-lato .badge-free{display:none}
+  html.menu-chiuso .bandiere-codice,html.menu-chiuso .menu-gruppo,html.menu-chiuso .lato-piede,html.menu-chiuso .menu-lato .badge-free,html.menu-chiuso .menu-lato .badge-new,html.menu-chiuso .menu-lato .badge-hot,html.menu-chiuso .logo-lato .badge-free{display:none}
   html.menu-chiuso .lato-lingua{margin-left:0;margin-right:0;display:flex;justify-content:center}
   html.menu-chiuso .lato-lingua .bandiere summary{width:auto}
   html.menu-chiuso .logo-lato{font-size:0;justify-content:center;margin:.1rem 0 .25rem}
