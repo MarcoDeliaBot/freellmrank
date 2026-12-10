@@ -132,7 +132,7 @@ export async function cercaGguf(id) {
   }
   for (const d of candidati) {
     const f = sceltaFile(d.siblings);
-    if (f) return { repo: d.id, ...f, scaricamenti: d.downloads ?? null, licenza: d.cardData?.license || null };
+    if (f) return { repo: d.id, ...f, totale: d.gguf?.total ?? null, scaricamenti: d.downloads ?? null, licenza: d.cardData?.license || null };
   }
   return null;
 }
@@ -196,12 +196,12 @@ async function main() {
   const nuovi = await cercaNuovi(new Set(modelli.map((m) => m.id)));
   // 10/12/2026 (Marco: «qwen4 uncensored a me gira benissimo»): anche i nuovi non ancora valutati hanno file, memoria e
   // comando, così si possono provare subito. Il file di ieri evita di richiederlo se il repo è lo stesso.
-  const ieri = new Map((vecchio?.nuovi || []).filter((n) => n.gguf).map((n) => [n.repo, n.gguf]));
+  const ieri = new Map((vecchio?.nuovi || []).filter((n) => n.gguf && 'totale' in n.gguf).map((n) => [n.repo, n.gguf]));
   for (const n of nuovi) {
     if (ieri.has(n.repo)) { n.gguf = ieri.get(n.repo); continue; }
     const d = await chiedi(`${HF}/${n.repo}?blobs=true`);
     const f = d?.siblings ? sceltaFile(d.siblings) : null;
-    n.gguf = f ? { repo: n.repo, ...f, scaricamenti: n.scaricamenti, licenza: n.licenza } : null;
+    n.gguf = f ? { repo: n.repo, ...f, totale: d.gguf?.total ?? null, scaricamenti: n.scaricamenti, licenza: n.licenza } : null;
     await pausa(400);
   }
   const out = {
