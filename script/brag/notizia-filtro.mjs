@@ -17,4 +17,5 @@ export const usabile = (n) => USABILE.test(`${n.titolo || ''} ${n.descr || ''}`)
 // Translate, MiniMax M4 a pagamento, Meta MemRSI solo ricerca): 1-4 visualizzazioni e pubblico sbagliato. La nostra posizione è
 // «AI gratis, provata davvero» (skill video-virali, punto 3): ora diventa video solo una notizia con qualcosa da usare gratis.
 // Le altre restano articoli sul sito. Misura sulle notizie dal 28/11 al 5/12: da 54 a 41 video possibili.
-export const diventaVideo = (n) => usabile(n);
+// 10/12/2026: «video»: false nella notizia = solo articolo (es. la morte dell'autore di Heretic: niente video su un lutto)
+export const diventaVideo = (n) => n.video !== false && usabile(n);
