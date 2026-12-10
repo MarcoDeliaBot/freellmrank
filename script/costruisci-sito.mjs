@@ -82,7 +82,7 @@ const sezioniTutte = dati.categorie.map((c, i) => {
 <td class="n">${j + 1}</td>
 <td class="m"><a class="nome-modello" href="${hrefDi(m.nome)}">${esc(m.nome)}</a>${segni}<div class="org"><i class="lab-punto" style="--c:${coloreLab(m.org)}"></i>${esc(nomeLab(m.org))}</div></td>
 <td class="n">${m.punti}${barra(m.punti)}<div class="org">#${m.pos} of ${c.totale}</div></td>
-<td class="n">${m.hf ? `${m.hf.b} B${m.hf.att && m.hf.att < m.hf.b ? `<div class="org">${m.hf.att} B active</div>` : ''}` : '—'}</td>
+<td class="n">${m.hf ? `${m.hf.tot ?? m.hf.b} B${m.hf.att && m.hf.att < m.hf.b ? `<div class="org">${m.hf.att} B active</div>` : ''}` : '—'}</td>
 <td>${m.aperto ? `<span class="tag home">${esc(m.licenza && m.licenza.length <= 18 ? m.licenza : 'Open weights')}</span>` : '<span class="tag api">API only</span>'}${m.aperto && m.licenza && m.licenza.length > 18 ? `<div class="org">${esc(m.licenza)}</div>` : ''}</td>
 <td class="n">${q4 ? (q4 >= 100 ? Math.round(q4) : q4.toFixed(q4 >= 10 ? 0 : 1)) + ' GB' : '—'}</td>
 <td class="n">${perdita != null ? '+' + perdita.toFixed(1) + '%' : '—'}${perdita != null ? `<div class="org">${giudizio(perdita)}</div>` : ''}</td>
@@ -124,7 +124,7 @@ const sezioniTutte = dati.categorie.map((c, i) => {
 <div class="tw"><table>
 <thead><tr><th>Model</th><th>Downloads/month</th><th>Size</th><th>Run at home</th></tr></thead>
 <tbody>${piccoli.map((p) => { const u = modelli.find((x) => x.chiave === p.hf.repo); return `<tr><td class="m"><a class="nome-modello" href="${u?.href || '#'}">${esc(p.nome)}</a><div class="org">${esc(p.org)}${p.gated ? ' · license to accept' : ''}</div></td>
-<td class="n">${fmtD(p.download)}</td><td class="n">${p.hf.b} B${p.hf.att && p.hf.att < p.hf.b ? `<div class="org">${p.hf.att} B active</div>` : ''}</td>
+<td class="n">${fmtD(p.download)}</td><td class="n">${p.hf.tot ?? p.hf.b} B${p.hf.att && p.hf.att < p.hf.b ? `<div class="org">${p.hf.att} B active</div>` : ''}</td>
 <td><span class="small">~${Math.ceil(p.hf.b * 0.606 * 1.1 + 1.5)} GB at 4-bit</span> · <a class="small" href="/home.html">simulate</a></td></tr>`; }).join('')}</tbody></table></div></div>` : '';
 
   return `<section class="cat" id="${c.id}" ${i ? 'hidden' : ''}>

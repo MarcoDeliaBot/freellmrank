@@ -32,7 +32,7 @@ export function pagineGpu(dati, modelli, blog, { cercaAmazon }) {
     const simili = schede.filter((x) => x !== s).sort((a, b) => Math.abs(a.gb - s.gb) - Math.abs(b.gb - s.gb) || b.banda - a.banda).slice(0, 6);
 
     const riga = ({ m, r }) => `<tr><td><a href="${m.href}">${esc(m.nome)}</a><br><span class="small muted">${esc(m.org)}${m.hf.att && m.hf.att < m.hf.b * 0.6 ? ` · MoE, ${m.hf.att} B active` : ''}</span></td>
-<td class="n">${m.cat.chat ? m.cat.chat.punti : m.download ? fmtNum(m.download) : '—'}</td><td class="n">${m.hf.b} B</td><td class="n">${fmtGB(gb4(m.hf.b))}</td><td class="n"><b>${r.vel != null ? fmtVel(r.vel) : '—'}</b></td></tr>`;
+<td class="n">${m.cat.chat ? m.cat.chat.punti : m.download ? fmtNum(m.download) : '—'}</td><td class="n">${m.hf.tot ?? m.hf.b} B</td><td class="n">${fmtGB(gb4(m.hf.b))}</td><td class="n"><b>${r.vel != null ? fmtVel(r.vel) : '—'}</b></td></tr>`;
     const tabella = (righe, titoloVoti = 'Arena score') => `<div class="tw"><table><thead><tr><th>Model</th><th>${titoloVoti}</th><th>Size</th><th>4-bit file</th><th>Tokens/s</th></tr></thead><tbody>${righe.map(riga).join('')}</tbody></table></div>`;
 
     const domande = [

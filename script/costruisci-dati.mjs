@@ -95,7 +95,8 @@ const infoHf = (nome) => {
   const p = pesi[nome];
   if (!p) return null;
   const a = arch[p.repo];
-  const info = { repo: p.repo, b: +(p.parametri / 1e9).toFixed(1) };
+  // suGpu (dati/pesi-manuali.json): pesi che vanno davvero sulla scheda, es. Qwen4 senza la tabella n-gram (10/12/2026)
+  const info = { repo: p.repo, b: +((p.suGpu || p.parametri) / 1e9).toFixed(1), ...(p.suGpu ? { tot: +(p.parametri / 1e9).toFixed(1) } : {}) };
   if (a) Object.assign(info, { att: +(a.attivi / 1e9).toFixed(1), kv: a.kvPerStrato, pf: a.pieni, fw: a.finestra, w: a.larghezzaFinestra, ctx: a.contestoMax });
   return info;
 };

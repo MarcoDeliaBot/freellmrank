@@ -71,7 +71,7 @@ export function fattiCoppia(dati, a, b) {
     const x = a.cat[c].punti, y = b.cat[c].punti;
     return { id: c, nome: nomiCat[c] || c, a: x, b: y, avanti: Math.abs(x - y) < 10 ? 'about even' : corto(x > y ? a : b) };
   });
-  const dim = (m) => (m.hf ? `${m.hf.b} B${m.hf.att && m.hf.att < m.hf.b * 0.6 ? ` (${m.hf.att} B active)` : ''}` : 'not public');
+  const dim = (m) => (m.hf ? `${m.hf.tot ?? m.hf.b} B${m.hf.att && m.hf.att < m.hf.b * 0.6 ? ` (${m.hf.att} B active)` : ''}` : 'not public');
   const scarico = (m) => (m.hf ? fmtGB(gb4(m.hf.b)) : 'n/a');
   const hardware = HARDWARE.map(([id, n]) => {
     const s = schede[id]; if (!s) return null;
