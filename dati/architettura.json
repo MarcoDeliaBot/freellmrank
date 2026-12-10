@@ -2539,5 +2539,27 @@
   "contestoMax": 4096,
   "moe": false,
   "attivi": 9028915234
+ },
+ "tencent/WePocketModel1.0-4B": {
+  "strati": 32,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 8,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 4539265536
+ },
+ "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16": {
+  "strati": 35,
+  "tipo": "GQA",
+  "kvPerStrato": 1024,
+  "pieni": 7,
+  "finestra": 28,
+  "larghezzaFinestra": 512,
+  "contestoMax": 131072,
+  "moe": false,
+  "attivi": 5123178051
  }
 }
