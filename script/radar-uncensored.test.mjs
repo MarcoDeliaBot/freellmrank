@@ -47,3 +47,11 @@ test('unione: sotto la soglia fuori, i nuovi entrano nei cambi, i vecchi tengono
   assert.equal(u.modelli.find((m) => m.id === 'a/m-heretic').gguf.repo, 'a/m-heretic-GGUF');
   assert.deepEqual(u.cambi.map((c) => c.id), ['c/piccolo']);
 });
+
+test('unione: il primo giro non segna novità, i giri dopo sì', () => {
+  const m = (id) => ({ id, w10: 9, ugi: 50 });
+  const primo = unisci(null, [m('a/x'), m('b/y')], '2026-12-10');
+  assert.equal(primo.cambi.length, 0);
+  const dopo = unisci({ modelli: primo.modelli, cambi: primo.cambi }, [m('a/x'), m('b/y'), m('c/z')], '2026-12-11');
+  assert.deepEqual(dopo.cambi.map((c) => c.id), ['c/z']);
+});
