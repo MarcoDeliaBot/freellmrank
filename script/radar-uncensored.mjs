@@ -162,7 +162,8 @@ export function unisci(vecchio, ugi, oggiStr) {
   const cambi = [...(vecchio?.cambi || [])];
   const modelli = ugi.filter((m) => m.w10 >= SOGLIA_W).map((m) => {
     const p = prima.get(m.id);
-    if (!p) cambi.unshift({ data: oggiStr, id: m.id, cosa: 'nuovo' });
+    // primo giro (nessun file di ieri): tutti sono «visti per la prima volta», non novità (10/12/2026: ne segnò 193 e il menu si accendeva)
+    if (!p && vecchio) cambi.unshift({ data: oggiStr, id: m.id, cosa: 'nuovo' });
     return { ...m, gguf: p?.gguf ?? undefined, ggufControllato: p?.ggufControllato || null, primaVista: p?.primaVista || oggiStr };
   });
   return { modelli, cambi: cambi.slice(0, CAMBI_TENUTI) };

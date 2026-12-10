@@ -5,6 +5,7 @@
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import fs from 'node:fs';
 
 const GIORNI = 14;
 const RADICE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -31,6 +32,24 @@ export const FILE_PAGINE = {
   '/tutorials.html': ['script/sito/skill-tutorial.mjs', 'contenuti/video-guide/'],
 };
 
+// 10/12/2026 (Marco: «quando il radar trova nuove opportunità appare update? Sì, accendilo»): le pagine dei radar
+// si accendono anche quando il radar aggiunge una voce nuova (non a ogni giro: i commit del robot restano esclusi).
+// Si legge l'elenco «cambi» che il radar scrive già, con la data di ogni novità.
+export const NOVITA_RADAR = {
+  '/free-ai-api.html': { file: 'dati/api-gratuite.json', cosa: ['nuova'] },
+  '/uncensored-models.html': { file: 'dati/uncensored.json', cosa: ['nuovo'] },
+};
+
+export function novitaRecente(href, oggi = new Date()) {
+  const r = NOVITA_RADAR[href];
+  if (!r) return false;
+  try {
+    const dati = JSON.parse(fs.readFileSync(path.join(RADICE, r.file), 'utf8'));
+    const limite = new Date(oggi.getTime() - GIORNI * 864e5).toISOString().slice(0, 10);
+    return (dati.cambi || []).some((c) => r.cosa.includes(c.cosa) && String(c.data) >= limite);
+  } catch { return false; }
+}
+
 const robot = (email) => /\[bot\]|github-actions/i.test(email);
 
 let toccati = null; // file toccati a mano negli ultimi GIORNI giorni
@@ -56,6 +75,7 @@ function fileToccati() {
 // true se la pagina del menu è stata cambiata a mano di recente
 export function aggiornata(href) {
   const file = FILE_PAGINE[href];
+  if (novitaRecente(href)) return true;
   if (!file) return false;
   const t = fileToccati();
   return file.some((f) => (f.endsWith('/') ? [...t].some((x) => x.startsWith(f)) : t.has(f)));
