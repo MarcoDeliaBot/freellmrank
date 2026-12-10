@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-10-nvidia-adds-mockoptix-to-optix-toolkit-for-gpu-free-unit-testing",
+ "titolo": "NVIDIA adds MockOptix to OptiX Toolkit for GPU‑free unit testing",
+ "descr": "MockOptix, a Google Mock‑based framework, lets developers test OptiX API calls without running code on a GPU.",
+ "tema": "Software",
+ "paragrafi": [
+  "NVIDIA announced MockOptix as part of the OptiX Toolkit on Dec 10, 2026.",
+  "MockOptix intercepts OptiX API calls using Google Mock, allowing unit tests to run without GPU execution.",
+  "Developers can create characterization tests to capture existing API interactions before refactoring code.",
+  "The framework supports test‑driven development with strict mock expectations and error injection at each API call.",
+  "MockOptix replaces the OptiX function table with mock methods, enabling verification of arguments and handling of results."
+ ],
+ "perche": [
+  "For AI engineers, MockOptix speeds up development cycles by catching host‑code errors early, reducing reliance on costly GPU integration tests. The tool also aids teams building free or locally hosted models by providing a lightweight way to validate OptiX‑based pipelines without large hardware investments."
+ ],
+ "pubblicato": "2026-12-10",
+ "titoloFonte": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+   "titolo": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+   "ufficiale": true,
+   "data": "2026-12-10"
+  }
+ ],
+ "frasiTolte": 0
+}
