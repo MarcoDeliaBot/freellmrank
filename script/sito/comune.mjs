@@ -98,6 +98,7 @@ export function pagina({ file, titolo, descr, attiva, corpo, script, dati, blog 
       ['/3d-models.html', `${icona('tred')}3D models${nuovo('2026-10-21')}`],
       ['/always-on-agents.html', `${icona('app')}Always-on AI agents${nuovo('2026-11-06')}`],
       ['/free-ai-api.html', `${icona('app')}Free AI API radar${nuovo('2026-12-06')}`],
+      ['/uncensored-models.html', `${icona('modelli')}Uncensored models${nuovo('2026-12-10')}`],
     ]],
     ['Run it yourself', [
       ['/home.html', `${icona('casa')}Run at home <span class="badge-hot">Hot</span>`],

@@ -21,6 +21,7 @@ export const FILE_PAGINE = {
   '/3d-models.html': ['script/sito/tred.mjs'],
   '/always-on-agents.html': ['script/sito/agenti.mjs'],
   '/free-ai-api.html': ['script/sito/api-gratuite.mjs', 'sorgente/free-api.js'],
+  '/uncensored-models.html': ['script/sito/uncensored.mjs', 'sorgente/uncensored.js'],
   '/home.html': ['sorgente/run-at-home.js', 'sorgente/run-at-home-testi.mjs', 'sorgente/calc.mjs'],
   '/gpus.html': ['script/sito/gpus.mjs', 'sorgente/gpus.js', 'sorgente/gpu-table.mjs'],
   '/ram.html': ['script/sito/ram.mjs'],
