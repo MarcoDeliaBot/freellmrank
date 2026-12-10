@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-10-datasette-llama-server-0-1a0-adds-local-llama-cpp-model-serving-to-dat",
+ "titolo": "datasette-llama-server 0.1a0 adds local llama.cpp model serving to Datasette",
+ "descr": "On 9 December 2026 Simon Willison released datasette-llama-server 0.1a0.",
+ "tema": "Software",
+ "paragrafi": [
+  "On 9 December 2026 Simon Willison released datasette-llama-server 0.1a0.",
+  "The plugin adds a “Local model server” entry to the Datasette menu, enabling download and launch of llama‑cpp’s llama‑server as a subprocess.",
+  "Llama‑server can serve any GGUF model from Hugging Face through an OpenAI‑compatible chat‑completion and response API, plus a JavaScript UI.",
+  "The plugin also provides HTTP endpoints for loading new models and checking server status, allowing management of multiple models within the Datasette interface.",
+  "The release is marked as an initial alpha pre‑release and includes two commits to the main branch."
+ ],
+ "perche": [
+  "This aligns with the growing interest in free or self‑hosted models, complementing the top‑ranked free chat models like Gemini 3.8 Flash and Kimi K3."
+ ],
+ "pubblicato": "2026-12-10",
+ "titoloFonte": "datasette-llama-server 0.1a0",
+ "fonti": [
+  {
+   "nome": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+   "titolo": "datasette-llama-server 0.1a0",
+   "ufficiale": false,
+   "data": "2026-12-09"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/datasette/datasette-llama-server/releases/tag/0.1a0",
+   "titolo": "Release 0.1a0 · datasette/datasette-llama-server · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-09"
+  }
+ ],
+ "frasiTolte": 2
+}

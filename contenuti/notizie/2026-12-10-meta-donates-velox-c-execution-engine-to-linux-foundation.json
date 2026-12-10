@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-10-meta-donates-velox-c-execution-engine-to-linux-foundation",
+ "titolo": "Meta donates Velox C++ execution engine to Linux Foundation",
+ "descr": "Meta contributed its open‑source Velox engine to the Linux Foundation, creating a vendor‑neutral Velox Foundation backed by major tech firms.",
+ "tema": "Software",
+ "paragrafi": [
+  "Meta announced on December 7, 2026 that its open‑source C++ execution engine Velox will be governed by a new Velox Foundation under the Linux Foundation.",
+  "Velox is a composable library that provides columnar vectors, expression evaluation, functions, operators and connectors for data‑system developers, but it is not a database itself.",
+  "No new performance benchmarks were released, though Apache Gluten reports a 3.34× TPC‑H speedup at 3 TB using Velox.",
+  "The move aims to provide neutral governance, open APIs and long‑term stability for the growing ecosystem, but details on launch dates, membership tiers or board structure have not been published."
+ ],
+ "perche": [
+  "For AI developers, a vendor‑neutral foundation could make Velox a more reliable building block for query engines and analytics pipelines, especially those targeting CPU and experimental GPU execution. Users of free or locally hosted models may benefit from faster data processing when Velox is integrated into AI/ML workloads, while the open governance may encourage broader community contributions and stability."
+ ],
+ "pubblicato": "2026-12-10",
+ "titoloFonte": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
+   "titolo": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
+   "ufficiale": false,
+   "data": "2026-12-10"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/velox-foundation/velox",
+   "titolo": "GitHub - velox-foundation/velox: A composable and fully extensible C++ execution engine library for data management systems. · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-10"
+  }
+ ],
+ "frasiTolte": 2
+}
