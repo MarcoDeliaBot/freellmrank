@@ -1,14 +1,14 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "source": "https://skills.sh/trending",
- "observedAt": "2026-12-09T04:44:26.952Z",
+ "observedAt": "2026-12-10T04:43:36.571Z",
  "entries": [
   {
    "rank": 1,
    "repository": "beltsh/superpowers",
    "skill": "ai-video-generation",
-   "date": "2026-12-09",
-   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+   "date": "2026-12-10",
+   "commit": "2c9b2027e90007e04e908bfbc7a88c5e934d9aa9",
    "skillPath": "tools/video/ai-video-generation/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -75,8 +75,8 @@
    "rank": 2,
    "repository": "beltsh/superpowers",
    "skill": "ai-image-generation",
-   "date": "2026-12-09",
-   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+   "date": "2026-12-10",
+   "commit": "2c9b2027e90007e04e908bfbc7a88c5e934d9aa9",
    "skillPath": "tools/image/ai-image-generation/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -138,8 +138,8 @@
    "rank": 3,
    "repository": "beltsh/superpowers",
    "skill": "ai-avatar-video",
-   "date": "2026-12-09",
-   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+   "date": "2026-12-10",
+   "commit": "2c9b2027e90007e04e908bfbc7a88c5e934d9aa9",
    "skillPath": "tools/video/ai-avatar-video/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -191,8 +191,8 @@
    "rank": 4,
    "repository": "beltsh/superpowers",
    "skill": "twitter-automation",
-   "date": "2026-12-09",
-   "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+   "date": "2026-12-10",
+   "commit": "2c9b2027e90007e04e908bfbc7a88c5e934d9aa9",
    "skillPath": "tools/social/twitter-automation/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -234,8 +234,8 @@
    "rank": 5,
    "repository": "vercel-labs/agent-browser",
    "skill": "agent-browser",
-   "date": "2026-12-09",
-   "commit": "95bad4a1944efb5f38824f9a81ab0b4c27825be6",
+   "date": "2026-12-10",
+   "commit": "d91dd4682fb68a5d8e5d0c24abce143898547e99",
    "skillPath": "skills/agent-browser/SKILL.md",
    "status": "passed",
    "reasons": [],
@@ -245,7 +245,7 @@
    "rank": 6,
    "repository": "designed-by-ai/skills",
    "skill": "design-mobile-apps",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
    "skillPath": "skills/design-mobile-apps/SKILL.md",
    "status": "warning",
@@ -286,70 +286,857 @@
   },
   {
    "rank": 7,
-   "repository": "flowkit-labs/skills",
-   "skill": "website-builder",
-   "date": "2026-12-09",
-   "commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
-   "skillPath": "website-builder/SKILL.md",
-   "status": "passed",
-   "reasons": [],
-   "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
-  },
-  {
-   "rank": 8,
-   "repository": "gencraft-labs/skills",
-   "skill": "ai-image-generation",
-   "date": "2026-12-09",
-   "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
-   "skillPath": "ai-image-generation/SKILL.md",
+   "repository": "microsoft/azure-skills",
+   "skill": "azure-prepare",
+   "date": "2026-12-10",
+   "commit": "cd93793a8f945ae30ccedf9967638cb4712dc5ac",
+   "skillPath": "skills/azure-prepare/SKILL.md",
    "status": "warning",
    "reasons": [
     {
-     "file": "ai-image-generation/SKILL.md",
-     "line": 52,
+     "file": "skills/azure-prepare/references/functional-verification.md",
+     "line": 59,
      "reason": "documented-installer"
     },
     {
-     "file": "ai-image-generation/SKILL.md",
-     "line": 479,
+     "file": "skills/azure-prepare/references/functional-verification.md",
+     "line": 60,
      "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/functional-verification.md",
+     "line": 25,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-prepare/references/recipes/azd/azure-yaml.md",
+     "line": 137,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/recipes/azd/azure-yaml.md",
+     "line": 173,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/recipes/azd/docker.md",
+     "line": 34,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/runtimes/nodejs.md",
+     "line": 29,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-prepare/references/runtimes/nodejs.md",
+     "line": 119,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-prepare/references/sdk/azd-deployment.md",
+     "line": 8,
+     "reason": "download-and-execute"
+    },
+    {
+     "file": "skills/azure-prepare/references/sdk/azure-appconfiguration-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/sdk/azure-appconfiguration-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/sdk/azure-identity-dotnet.md",
+     "line": 4,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-prepare/references/sdk/azure-identity-py.md",
+     "line": 9,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/sdk/azure-identity-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/security.md",
+     "line": 255,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/security.md",
+     "line": 256,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/app-service/bicep.md",
+     "line": 123,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/app-service/templates/recipes/auth/README.md",
+     "line": 20,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/app-service/templates/recipes/auth/source/nodejs.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/app-service/templates/recipes/cosmos/source/nodejs.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/app-service/templates/recipes/redis/source/nodejs.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/app-service/templates/recipes/sql/source/nodejs.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/app-service/templates/recipes/sql/source/nodejs.md",
+     "line": 9,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/app-service/templates/web-api.md",
+     "line": 112,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/durable-task-scheduler/bicep.md",
+     "line": 107,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/event-grid/bicep.md",
+     "line": 51,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/event-grid/bicep.md",
+     "line": 70,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/functions/templates/base/eval/typescript.md",
+     "line": 25,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/functions/templates/recipes/cosmosdb/eval/typescript.md",
+     "line": 27,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/functions/templates/recipes/servicebus/eval/typescript.md",
+     "line": 27,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/key-vault/sdk.md",
+     "line": 12,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/key-vault/sdk.md",
+     "line": 29,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-prepare/references/services/static-web-apps/deployment.md",
+     "line": 38,
+     "reason": "environment-secret-read"
     }
    ],
    "publishable": false,
    "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 8,
+   "repository": "microsoft/azure-skills",
+   "skill": "azure-ai",
+   "date": "2026-12-10",
+   "commit": "cd93793a8f945ae30ccedf9967638cb4712dc5ac",
+   "skillPath": "skills/azure-ai/SKILL.md",
+   "status": "blocked",
+   "reasons": [
+    {
+     "file": "skills/azure-ai/scripts/check-request-shape.mjs",
+     "line": 150,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-ai/scripts/check-request-shape.mjs",
+     "line": 183,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-ai/scripts/check-request-shape.mjs",
+     "line": 289,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-ai/references/sdk/azure-ai-contentsafety-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-ai/references/sdk/azure-ai-contentsafety-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-ai/references/sdk/azure-ai-document-intelligence-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-ai/references/sdk/azure-ai-transcription-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-ai/references/sdk/azure-ai-transcription-py.md",
+     "line": 16,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-ai/references/sdk/azure-ai-translation-text-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-ai/references/sdk/azure-ai-translation-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-ai/references/sdk/azure-ai-translation-ts.md",
+     "line": 14,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-ai/references/sdk/azure-ai-vision-imageanalysis-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-ai/references/sdk/azure-search-documents-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-ai/references/sdk/azure-search-documents-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-ai/references/speech/azure-checks.md",
+     "line": 39,
+     "reason": "sensitive-read"
+    }
+   ]
   },
   {
    "rank": 9,
-   "repository": "gencraft-labs/skills",
-   "skill": "ai-video-generation",
-   "date": "2026-12-09",
-   "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
-   "skillPath": "ai-video-generation/SKILL.md",
-   "status": "warning",
+   "repository": "microsoft/azure-skills",
+   "skill": "microsoft-foundry",
+   "date": "2026-12-10",
+   "commit": "cd93793a8f945ae30ccedf9967638cb4712dc5ac",
+   "skillPath": "skills/microsoft-foundry/SKILL.md",
+   "status": "blocked",
    "reasons": [
     {
-     "file": "ai-video-generation/SKILL.md",
-     "line": 50,
+     "file": "skills/microsoft-foundry/finetuning/scripts/calibrate_grader.py",
+     "line": 203,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/finetuning/scripts/calibrate_grader.py",
+     "line": 54,
+     "reason": "dynamic-evaluation"
+    },
+    {
+     "file": "skills/microsoft-foundry/finetuning/scripts/check_training.py",
+     "line": 173,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/finetuning/scripts/check_training.py",
+     "line": 13,
+     "reason": "download-and-execute"
+    },
+    {
+     "file": "skills/microsoft-foundry/finetuning/scripts/cleanup.py",
+     "line": 236,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/finetuning/scripts/common.py",
+     "line": 197,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/finetuning/scripts/convert_dataset.py",
+     "line": 230,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/finetuning/scripts/evaluate_model.py",
+     "line": 31,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/finetuning/scripts/evaluate_model.py",
+     "line": 184,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/finetuning/scripts/generate_distillation_data.py",
+     "line": 140,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/finetuning/scripts/monitor_training.py",
+     "line": 119,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/finetuning/scripts/score_dataset.py",
+     "line": 108,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/finetuning/scripts/submit_training.py",
+     "line": 85,
+     "reason": "external-data-send"
+    },
+    {
+     "file": "skills/microsoft-foundry/finetuning/scripts/submit_training.py",
+     "line": 159,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/scripts/get-catalog-inputs.ps1",
+     "line": 46,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/scripts/get-catalog-inputs.ps1",
+     "line": 58,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/scripts/get-catalog-inputs.ps1",
+     "line": 63,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/scripts/get-catalog-inputs.ps1",
+     "line": 64,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/scripts/get-catalog-inputs.ps1",
+     "line": 71,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/scripts/get-catalog-inputs.ps1",
+     "line": 80,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/scripts/get-catalog-inputs.sh",
+     "line": 56,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/scripts/get-catalog-inputs.sh",
+     "line": 81,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/validate/references/default-rules.yaml",
+     "line": 121,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/finetuning/scripts/deploy_model.py",
+     "line": 79,
+     "reason": "documented-service-api"
+    },
+    {
+     "file": "skills/microsoft-foundry/finetuning/workflows/quickstart.md",
+     "line": 24,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/quick-start-hosted.md",
+     "line": 250,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/enable-incoming-a2a.md",
+     "line": 75,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/enable-incoming-a2a.md",
+     "line": 95,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/foundry-tool-catalog.md",
+     "line": 87,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/foundry-tool-catalog.md",
+     "line": 89,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/foundry-tool-catalog.md",
+     "line": 301,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/foundry-tool-catalog.md",
+     "line": 427,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/foundry-tool-catalog.md",
+     "line": 457,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/langchain-langgraph-hosting.md",
+     "line": 86,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/local-run.md",
+     "line": 29,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/local-run.md",
+     "line": 32,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/sdk-operations.md",
+     "line": 17,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/tools/prompt-agent/tool-azure-ai-search.md",
+     "line": 13,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/tools/prompt-agent/tool-code-interpreter.md",
+     "line": 3,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/tools/prompt-agent/tool-mcp.md",
+     "line": 8,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/tools/prompt-agent/tool-mcp.md",
+     "line": 13,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/tools/prompt-agent/tool-memory.md",
+     "line": 10,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/tools/prompt-agent/tool-memory.md",
+     "line": 69,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/tools/prompt-agent/tool-web-search.md",
+     "line": 48,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/voice-agent/gpt-live-voice-smoke-test.md",
+     "line": 26,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/voice-agent/prompt-and-hosted-voice-settings.md",
+     "line": 76,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/voice-agent/prompt-and-hosted-voice-settings.md",
+     "line": 83,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/voice-agent/prompt-and-hosted-voice-smoke-test.md",
+     "line": 55,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/references/voice-agent/prompt-and-hosted-voice-smoke-test.md",
+     "line": 122,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/create/scripts/smoke_test_gpt_live.py",
+     "line": 232,
+     "reason": "documented-service-api"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/invocations-ws/invocations-ws.md",
+     "line": 126,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/invocations-ws/references/invocations-ws-protocol.md",
+     "line": 89,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/observe/references/analyze-results.md",
+     "line": 10,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/test-endpoint.md",
+     "line": 22,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/test-endpoint.md",
+     "line": 34,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/test-endpoint.md",
+     "line": 43,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/test-endpoint.md",
+     "line": 47,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-azure-ai-search.md",
+     "line": 74,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-browser-automation.md",
+     "line": 22,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-code-interpreter.md",
+     "line": 16,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-fabric-iq.md",
+     "line": 35,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-file-search.md",
+     "line": 38,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-file-search.md",
+     "line": 11,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-file-search.md",
+     "line": 18,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-file-search.md",
+     "line": 22,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-file-search.md",
+     "line": 26,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-file-search.md",
+     "line": 18,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-file-search.md",
+     "line": 22,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-file-search.md",
+     "line": 26,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-mcp-agent-identity.md",
+     "line": 30,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-mcp-custom-oauth-azure-starter.md",
+     "line": 40,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-mcp-custom-oauth-azure-starter.md",
+     "line": 61,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-mcp-custom-oauth.md",
+     "line": 47,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-mcp-key-auth.md",
+     "line": 14,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-mcp-key-auth.md",
+     "line": 3,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-mcp-managed-oauth.md",
+     "line": 31,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-mcp-managed-oauth.md",
+     "line": 3,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-mcp-managed-oauth.md",
+     "line": 69,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-mcp-noauth.md",
+     "line": 14,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-mcp-user-entra-token.md",
+     "line": 29,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-mcp-user-entra-token.md",
+     "line": 3,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-mcp-user-entra-token.md",
+     "line": 16,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-mcp-user-entra-token.md",
+     "line": 17,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-openapi.md",
+     "line": 35,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-openapi.md",
+     "line": 145,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-tool-search.md",
+     "line": 22,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-web-search.md",
+     "line": 16,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-work-iq.md",
+     "line": 28,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-work-iq.md",
+     "line": 56,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-work-iq.md",
+     "line": 78,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/tool-work-iq.md",
+     "line": 137,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/references/toolbox-azd.md",
+     "line": 9,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/scripts/get-catalog-inputs.sh",
+     "line": 8,
+     "reason": "documented-service-api"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/scripts/get-catalog-inputs.sh",
+     "line": 10,
+     "reason": "documented-service-api"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/toolbox/toolbox.md",
+     "line": 56,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/trace/references/agent-tracing-setup.md",
+     "line": 17,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/foundry-agent/trace/references/conversation-detail.md",
+     "line": 3,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/models/deploy-model/customize/references/customize-workflow.md",
+     "line": 124,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/quota/quota.md",
+     "line": 186,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/quota/references/capacity-planning.md",
+     "line": 10,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/quota/references/capacity-planning.md",
+     "line": 77,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/microsoft-foundry/resource/private-network/references/end-to-end-test.md",
+     "line": 32,
      "reason": "documented-installer"
     }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
+   ]
   },
   {
    "rank": 10,
-   "repository": "gencraft-labs/skills",
-   "skill": "video-edit",
-   "date": "2026-12-09",
-   "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
-   "skillPath": "video-edit/SKILL.md",
+   "repository": "microsoft/azure-skills",
+   "skill": "entra-app-registration",
+   "date": "2026-12-10",
+   "commit": "cd93793a8f945ae30ccedf9967638cb4712dc5ac",
+   "skillPath": "skills/entra-app-registration/SKILL.md",
    "status": "warning",
    "reasons": [
     {
-     "file": "video-edit/SKILL.md",
-     "line": 28,
+     "file": "skills/entra-app-registration/SKILL.md",
+     "line": 83,
+     "reason": "external-data-send"
+    },
+    {
+     "file": "skills/entra-app-registration/references/console-app-example.md",
+     "line": 128,
      "reason": "documented-installer"
+    },
+    {
+     "file": "skills/entra-app-registration/references/console-app-example.md",
+     "line": 257,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/entra-app-registration/references/console-app-example.md",
+     "line": 85,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/azure-identity-dotnet.md",
+     "line": 4,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/azure-identity-py.md",
+     "line": 9,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/azure-identity-rust.md",
+     "line": 4,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/azure-identity-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/azure-keyvault-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/azure-keyvault-secrets-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/microsoft-azure-webjobs-extensions-authentication-events-dotnet.md",
+     "line": 13,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/microsoft-azure-webjobs-extensions-authentication-events-dotnet.md",
+     "line": 17,
+     "reason": "sensitive-read"
     }
    ],
    "publishable": false,
@@ -357,28 +1144,79 @@
   },
   {
    "rank": 11,
-   "repository": "flowkit-labs/skills",
-   "skill": "reddit-automation",
-   "date": "2026-12-09",
-   "commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
-   "skillPath": "reddit-automation/SKILL.md",
-   "status": "passed",
-   "reasons": [],
-   "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
-  },
-  {
-   "rank": 12,
-   "repository": "gencraft-labs/skills",
-   "skill": "image-to-video",
-   "date": "2026-12-09",
-   "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
-   "skillPath": "image-to-video/SKILL.md",
+   "repository": "microsoft/azure-skills",
+   "skill": "azure-deploy",
+   "date": "2026-12-10",
+   "commit": "cd93793a8f945ae30ccedf9967638cb4712dc5ac",
+   "skillPath": "skills/azure-deploy/SKILL.md",
    "status": "warning",
    "reasons": [
     {
-     "file": "image-to-video/SKILL.md",
-     "line": 28,
+     "file": "skills/azure-deploy/references/recipes/azd/errors.md",
+     "line": 16,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-deploy/references/recipes/azd/functions-deploy.md",
+     "line": 80,
+     "reason": "external-data-send"
+    },
+    {
+     "file": "skills/azure-deploy/references/recipes/cicd/errors.md",
+     "line": 5,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-deploy/references/sdk/azd-deployment.md",
+     "line": 8,
+     "reason": "download-and-execute"
+    },
+    {
+     "file": "skills/azure-deploy/references/sdk/azure-identity-dotnet.md",
+     "line": 4,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-deploy/references/sdk/azure-identity-py.md",
+     "line": 9,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-deploy/references/sdk/azure-identity-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 12,
+   "repository": "microsoft/azure-skills",
+   "skill": "azure-validate",
+   "date": "2026-12-10",
+   "commit": "cd93793a8f945ae30ccedf9967638cb4712dc5ac",
+   "skillPath": "skills/azure-validate/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "skills/azure-validate/references/recipes/azcli/README.md",
+     "line": 69,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-validate/references/recipes/azcli/errors.md",
+     "line": 9,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-validate/references/recipes/azd/README.md",
+     "line": 137,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-validate/references/recipes/azd/errors.md",
+     "line": 17,
      "reason": "documented-installer"
     }
    ],
@@ -387,27 +1225,22 @@
   },
   {
    "rank": 13,
-   "repository": "vercel-labs/skills",
-   "skill": "find-skills",
-   "date": "2026-12-09",
-   "commit": "1b0ab512b839c7959d6074f164aa8a2b2e7f8559",
-   "skillPath": "skills/find-skills/SKILL.md",
+   "repository": "microsoft/azure-skills",
+   "skill": "azure-enterprise-infra-planner",
+   "date": "2026-12-10",
+   "commit": "cd93793a8f945ae30ccedf9967638cb4712dc5ac",
+   "skillPath": "skills/azure-enterprise-infra-planner/SKILL.md",
    "status": "warning",
    "reasons": [
     {
-     "file": "skills/find-skills/SKILL.md",
-     "line": 28,
-     "reason": "documented-installer"
+     "file": "skills/azure-enterprise-infra-planner/references/phases/3-research-resources.md",
+     "line": 29,
+     "reason": "sensitive-read"
     },
     {
-     "file": "skills/find-skills/SKILL.md",
-     "line": 90,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/find-skills/SKILL.md",
-     "line": 100,
-     "reason": "documented-installer"
+     "file": "skills/azure-enterprise-infra-planner/references/phases/3-research-resources.md",
+     "line": 32,
+     "reason": "sensitive-read"
     }
    ],
    "publishable": false,
@@ -415,16 +1248,26 @@
   },
   {
    "rank": 14,
-   "repository": "gencraft-labs/skills",
-   "skill": "ai-music",
-   "date": "2026-12-09",
-   "commit": "5d625f59c710d7a33316b50b302b7158cdee5971",
-   "skillPath": "ai-music/SKILL.md",
+   "repository": "microsoft/azure-skills",
+   "skill": "azure-compliance",
+   "date": "2026-12-10",
+   "commit": "cd93793a8f945ae30ccedf9967638cb4712dc5ac",
+   "skillPath": "skills/azure-compliance/SKILL.md",
    "status": "warning",
    "reasons": [
     {
-     "file": "ai-music/SKILL.md",
-     "line": 35,
+     "file": "skills/azure-compliance/references/sdk/azure-keyvault-keys-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-compliance/references/sdk/azure-keyvault-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-compliance/references/sdk/azure-keyvault-secrets-ts.md",
+     "line": 8,
      "reason": "documented-installer"
     }
    ],
@@ -433,618 +1276,265 @@
   },
   {
    "rank": 15,
-   "repository": "heygen-com/hyperframes",
-   "skill": "hyperframes",
-   "date": "2026-12-09",
-   "commit": "8cc83cf37a64ebf93f93b9ed4d3efc4460e8cc11",
-   "skillPath": "skills/hyperframes/SKILL.md",
-   "status": "blocked",
-   "reasons": [
-    {
-     "file": "skills/hyperframes/assets/frame-presets/biennale-yellow/caption-skin.html",
-     "line": 28,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/biennale-yellow/caption-skin.html",
-     "line": 156,
-     "reason": "dynamic-evaluation"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/blockframe/caption-skin.html",
-     "line": 29,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/blockframe/caption-skin.html",
-     "line": 159,
-     "reason": "dynamic-evaluation"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/blue-professional/caption-skin.html",
-     "line": 28,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/blue-professional/caption-skin.html",
-     "line": 158,
-     "reason": "dynamic-evaluation"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/bold-poster/caption-skin.html",
-     "line": 29,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/bold-poster/caption-skin.html",
-     "line": 165,
-     "reason": "dynamic-evaluation"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/broadside/caption-skin.html",
-     "line": 28,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/broadside/caption-skin.html",
-     "line": 160,
-     "reason": "dynamic-evaluation"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/capsule/caption-skin.html",
-     "line": 28,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/capsule/caption-skin.html",
-     "line": 159,
-     "reason": "dynamic-evaluation"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/cartesian/caption-skin.html",
-     "line": 28,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/cartesian/caption-skin.html",
-     "line": 157,
-     "reason": "dynamic-evaluation"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/cobalt-grid/caption-skin.html",
-     "line": 30,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/cobalt-grid/caption-skin.html",
-     "line": 173,
-     "reason": "dynamic-evaluation"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/code-editorial/caption-skin.html",
-     "line": 28,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/code-editorial/caption-skin.html",
-     "line": 159,
-     "reason": "dynamic-evaluation"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/coral/caption-skin.html",
-     "line": 29,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/coral/caption-skin.html",
-     "line": 161,
-     "reason": "dynamic-evaluation"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/creative-mode/caption-skin.html",
-     "line": 28,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/creative-mode/caption-skin.html",
-     "line": 162,
-     "reason": "dynamic-evaluation"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/daisy-days/caption-skin.html",
-     "line": 28,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/daisy-days/caption-skin.html",
-     "line": 165,
-     "reason": "dynamic-evaluation"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/editorial-forest/caption-skin.html",
-     "line": 29,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes/assets/frame-presets/editorial-forest/caption-skin.html",
-     "line": 158,
-     "reason": "dynamic-evaluation"
-    },
-    {
-     "file": "skills/hyperframes/scripts/bake-basemap.mjs",
-     "line": 173,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes/scripts/bake-basemap.mjs",
-     "line": 174,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes/scripts/bake-basemap.mjs",
-     "line": 204,
-     "reason": "dynamic-evaluation"
-    },
-    {
-     "file": "skills/hyperframes/scripts/bake-basemap.mjs",
-     "line": 85,
-     "reason": "undocumented-network-host"
-    },
-    {
-     "file": "skills/hyperframes/scripts/bake-basemap.mjs",
-     "line": 88,
-     "reason": "undocumented-network-host"
-    },
-    {
-     "file": "skills/hyperframes/scripts/bake-basemap.mjs",
-     "line": 91,
-     "reason": "undocumented-network-host"
-    },
-    {
-     "file": "skills/hyperframes/scripts/bake-basemap.mjs",
-     "line": 109,
-     "reason": "undocumented-network-host"
-    },
-    {
-     "file": "skills/hyperframes/scripts/bake-basemap.mjs",
-     "line": 110,
-     "reason": "undocumented-network-host"
-    },
-    {
-     "file": "skills/hyperframes/scripts/bake-basemap.mjs",
-     "line": 111,
-     "reason": "undocumented-network-host"
-    },
-    {
-     "file": "skills/hyperframes/scripts/bake-basemap.mjs",
-     "line": 178,
-     "reason": "undocumented-network-host"
-    },
-    {
-     "file": "skills/hyperframes/scripts/locate.mjs",
-     "line": 204,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/hyperframes/scripts/locate.mjs",
-     "line": 227,
-     "reason": "multiline-data-send"
-    },
-    {
-     "file": "skills/hyperframes/scripts/locate.mjs",
-     "line": 176,
-     "reason": "undocumented-network-host"
-    },
-    {
-     "file": "skills/hyperframes/references/film.md",
-     "line": 40,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/hyperframes/references/film.md",
-     "line": 28,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/hyperframes/references/plugin-installation.md",
-     "line": 56,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/hyperframes/references/skill-lifecycle.md",
-     "line": 42,
-     "reason": "documented-installer"
-    }
-   ]
-  },
-  {
-   "rank": 16,
-   "repository": "heygen-com/hyperframes",
-   "skill": "hyperframes-cli",
-   "date": "2026-12-09",
-   "commit": "8cc83cf37a64ebf93f93b9ed4d3efc4460e8cc11",
-   "skillPath": "skills/hyperframes-cli/SKILL.md",
+   "repository": "microsoft/azure-skills",
+   "skill": "azure-aigateway",
+   "date": "2026-12-10",
+   "commit": "cd93793a8f945ae30ccedf9967638cb4712dc5ac",
+   "skillPath": "skills/azure-aigateway/SKILL.md",
    "status": "warning",
    "reasons": [
     {
-     "file": "skills/hyperframes-cli/references/cloud.md",
-     "line": 21,
+     "file": "skills/azure-aigateway/SKILL.md",
+     "line": 3,
      "reason": "sensitive-read"
     },
     {
-     "file": "skills/hyperframes-cli/references/cloud.md",
-     "line": 25,
-     "reason": "environment-secret-read"
+     "file": "skills/azure-aigateway/SKILL.md",
+     "line": 33,
+     "reason": "sensitive-read"
     },
     {
-     "file": "skills/hyperframes-cli/references/unattended.md",
-     "line": 15,
+     "file": "skills/azure-aigateway/SKILL.md",
+     "line": 35,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-aigateway/references/patterns.md",
+     "line": 205,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-aigateway/references/patterns.md",
+     "line": 211,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-aigateway/references/patterns.md",
+     "line": 214,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-aigateway/references/policies.md",
+     "line": 29,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-aigateway/references/policies.md",
+     "line": 49,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-aigateway/references/policies.md",
+     "line": 54,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-aigateway/references/policies.md",
+     "line": 108,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-aigateway/references/policies.md",
+     "line": 113,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-aigateway/references/sdk/azure-ai-contentsafety-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-aigateway/references/sdk/azure-ai-contentsafety-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-aigateway/references/sdk/azure-mgmt-apimanagement-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-aigateway/references/troubleshooting.md",
+     "line": 39,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-aigateway/references/troubleshooting.md",
+     "line": 50,
+     "reason": "sensitive-read"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 16,
+   "repository": "microsoft/azure-skills",
+   "skill": "appinsights-instrumentation",
+   "date": "2026-12-10",
+   "commit": "cd93793a8f945ae30ccedf9967638cb4712dc5ac",
+   "skillPath": "skills/appinsights-instrumentation/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "skills/appinsights-instrumentation/references/nodejs.md",
+     "line": 7,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/appinsights-instrumentation/references/python.md",
+     "line": 7,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/appinsights-instrumentation/references/sdk/azure-monitor-opentelemetry-exporter-py.md",
+     "line": 9,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/appinsights-instrumentation/references/sdk/azure-monitor-opentelemetry-py.md",
+     "line": 9,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/appinsights-instrumentation/references/sdk/azure-monitor-opentelemetry-ts.md",
+     "line": 8,
      "reason": "documented-installer"
     }
    ],
    "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
+   "contentReason": "no exact installation command for this repository in README"
   },
   {
    "rank": 17,
-   "repository": "heygen-com/hyperframes",
-   "skill": "media-use",
-   "date": "2026-12-09",
-   "commit": "8cc83cf37a64ebf93f93b9ed4d3efc4460e8cc11",
-   "skillPath": "skills/media-use/SKILL.md",
-   "status": "blocked",
+   "repository": "microsoft/azure-skills",
+   "skill": "azure-reliability",
+   "date": "2026-12-10",
+   "commit": "cd93793a8f945ae30ccedf9967638cb4712dc5ac",
+   "skillPath": "skills/azure-reliability/SKILL.md",
+   "status": "passed",
+   "reasons": [],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 18,
+   "repository": "microsoft/azure-skills",
+   "skill": "azure-diagnostics",
+   "date": "2026-12-10",
+   "commit": "cd93793a8f945ae30ccedf9967638cb4712dc5ac",
+   "skillPath": "skills/azure-diagnostics/SKILL.md",
+   "status": "warning",
    "reasons": [
     {
-     "file": "skills/media-use/audio/scripts/heygen-tts.mjs",
-     "line": 41,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/bgm.mjs",
-     "line": 24,
+     "file": "skills/azure-diagnostics/troubleshooting/messaging/azure-eventhubs-py.md",
+     "line": 11,
      "reason": "sensitive-read"
     },
     {
-     "file": "skills/media-use/audio/scripts/lib/bgm.mjs",
-     "line": 153,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/bgm.mjs",
-     "line": 19,
-     "reason": "download-and-execute"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/gemini-auth.mjs",
+     "file": "skills/azure-diagnostics/troubleshooting/messaging/azure-servicebus-py.md",
      "line": 9,
      "reason": "sensitive-read"
-    },
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 19,
+   "repository": "microsoft/azure-skills",
+   "skill": "azure-storage",
+   "date": "2026-12-10",
+   "commit": "cd93793a8f945ae30ccedf9967638cb4712dc5ac",
+   "skillPath": "skills/azure-storage/SKILL.md",
+   "status": "warning",
+   "reasons": [
     {
-     "file": "skills/media-use/audio/scripts/lib/gemini-auth.mjs",
-     "line": 10,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/gemini-auth.mjs",
-     "line": 11,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/gemini-auth.mjs",
-     "line": 17,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/gemini-auth.py",
-     "line": 21,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/gemini-auth.py",
-     "line": 46,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/gemini-tts.mjs",
-     "line": 39,
-     "reason": "undocumented-network-host"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/heygen.mjs",
-     "line": 50,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/heygen.mjs",
-     "line": 51,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/heygen.mjs",
-     "line": 98,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/heygen.mjs",
-     "line": 331,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/heygen.mjs",
-     "line": 381,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/heygen.mjs",
-     "line": 432,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/heygen.mjs",
-     "line": 6,
-     "reason": "undocumented-network-host"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/heygen.mjs",
-     "line": 253,
-     "reason": "undocumented-network-host"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/openverse.mjs",
-     "line": 5,
-     "reason": "undocumented-network-host"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/tts.mjs",
-     "line": 40,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/tts.mjs",
-     "line": 55,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/tts.mjs",
-     "line": 59,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/tts.mjs",
-     "line": 284,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lib/tts.mjs",
-     "line": 60,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lyria-recipe.py",
-     "line": 8,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/audio/scripts/lyria-recipe.py",
-     "line": 125,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/scripts/lib/media-fetch.mjs",
-     "line": 71,
-     "reason": "download-and-execute"
-    },
-    {
-     "file": "skills/media-use/scripts/lib/telemetry.mjs",
-     "line": 198,
-     "reason": "multiline-data-send"
-    },
-    {
-     "file": "skills/media-use/scripts/lib/telemetry.mjs",
-     "line": 11,
-     "reason": "undocumented-network-host"
-    },
-    {
-     "file": "skills/media-use/audio/references/bgm.md",
-     "line": 72,
+     "file": "skills/azure-storage/references/sdk-usage.md",
+     "line": 22,
      "reason": "documented-installer"
     },
     {
-     "file": "skills/media-use/audio/references/bgm.md",
-     "line": 44,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/audio/references/captions/transcript-handling.md",
-     "line": 71,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/audio/references/captions/transcript-handling.md",
-     "line": 84,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/audio/references/requirements.md",
-     "line": 10,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/media-use/audio/references/requirements.md",
-     "line": 11,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/media-use/audio/references/requirements.md",
-     "line": 12,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/media-use/audio/references/requirements.md",
-     "line": 13,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/media-use/audio/references/requirements.md",
+     "file": "skills/azure-storage/references/sdk-usage.md",
      "line": 23,
      "reason": "documented-installer"
     },
     {
-     "file": "skills/media-use/audio/references/requirements.md",
-     "line": 24,
+     "file": "skills/azure-storage/references/sdk/azure-data-tables-py.md",
+     "line": 8,
      "reason": "documented-installer"
     },
     {
-     "file": "skills/media-use/audio/references/requirements.md",
-     "line": 25,
+     "file": "skills/azure-storage/references/sdk/azure-storage-blob-py.md",
+     "line": 8,
      "reason": "documented-installer"
     },
     {
-     "file": "skills/media-use/audio/references/requirements.md",
-     "line": 9,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/audio/references/requirements.md",
-     "line": 10,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/audio/references/requirements.md",
-     "line": 11,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/audio/references/tts.md",
-     "line": 128,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/media-use/audio/references/tts.md",
-     "line": 25,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/audio/references/tts.md",
-     "line": 45,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/audio/references/tts.md",
-     "line": 46,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/audio/references/tts.md",
-     "line": 62,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/references/audio.md",
-     "line": 18,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/media-use/references/operations.md",
-     "line": 47,
+     "file": "skills/azure-storage/references/sdk/azure-storage-blob-ts.md",
+     "line": 8,
      "reason": "documented-installer"
     },
     {
-     "file": "skills/media-use/references/operations.md",
-     "line": 48,
+     "file": "skills/azure-storage/references/sdk/azure-storage-file-datalake-py.md",
+     "line": 8,
      "reason": "documented-installer"
     },
     {
-     "file": "skills/media-use/references/operations.md",
-     "line": 123,
+     "file": "skills/azure-storage/references/sdk/azure-storage-file-share-py.md",
+     "line": 8,
      "reason": "documented-installer"
     },
     {
-     "file": "skills/media-use/references/setup-providers.md",
-     "line": 104,
+     "file": "skills/azure-storage/references/sdk/azure-storage-file-share-ts.md",
+     "line": 8,
      "reason": "documented-installer"
     },
     {
-     "file": "skills/media-use/references/setup-providers.md",
-     "line": 106,
+     "file": "skills/azure-storage/references/sdk/azure-storage-queue-py.md",
+     "line": 8,
      "reason": "documented-installer"
     },
     {
-     "file": "skills/media-use/references/setup-providers.md",
-     "line": 108,
+     "file": "skills/azure-storage/references/sdk/azure-storage-queue-ts.md",
+     "line": 8,
      "reason": "documented-installer"
-    },
-    {
-     "file": "skills/media-use/references/setup-providers.md",
-     "line": 58,
-     "reason": "environment-secret-read"
-    }
-   ]
-  },
-  {
-   "rank": 18,
-   "repository": "heygen-com/hyperframes",
-   "skill": "hyperframes-registry",
-   "date": "2026-12-09",
-   "commit": "8cc83cf37a64ebf93f93b9ed4d3efc4460e8cc11",
-   "skillPath": "skills/hyperframes-registry/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "skills/hyperframes-registry/references/demo-html-pattern.md",
-     "line": 22,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes-registry/references/templates.md",
-     "line": 16,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes-registry/references/templates.md",
-     "line": 191,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes-registry/references/templates.md",
-     "line": 192,
-     "reason": "remote-code-load"
-    },
-    {
-     "file": "skills/hyperframes-registry/references/templates.md",
-     "line": 377,
-     "reason": "remote-code-load"
     }
    ],
-   "publishable": true
-  },
-  {
-   "rank": 19,
-   "repository": "heygen-com/hyperframes",
-   "skill": "style-sampling",
-   "date": "2026-12-09",
-   "commit": "8cc83cf37a64ebf93f93b9ed4d3efc4460e8cc11",
-   "skillPath": "skills/style-sampling/SKILL.md",
-   "status": "passed",
-   "reasons": [],
-   "publishable": true
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
   },
   {
    "rank": 20,
-   "repository": "heygen-com/hyperframes",
-   "skill": "reverse-any-video",
-   "date": "2026-12-09",
-   "commit": "8cc83cf37a64ebf93f93b9ed4d3efc4460e8cc11",
-   "skillPath": "skills/reverse-any-video/SKILL.md",
-   "status": "passed",
-   "reasons": [],
+   "repository": "microsoft/azure-skills",
+   "skill": "airunway-aks-setup",
+   "date": "2026-12-10",
+   "commit": "cd93793a8f945ae30ccedf9967638cb4712dc5ac",
+   "skillPath": "skills/airunway-aks-setup/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "skills/airunway-aks-setup/references/powershell-notes.md",
+     "line": 51,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/airunway-aks-setup/references/powershell-notes.md",
+     "line": 52,
+     "reason": "environment-secret-read"
+    },
+    {
+     "file": "skills/airunway-aks-setup/references/steps/step-5-deploy.md",
+     "line": 34,
+     "reason": "environment-secret-read"
+    }
+   ],
    "publishable": false,
-   "contentReason": "no actual usage code block in skill or README"
+   "contentReason": "no exact installation command for this repository in README"
   }
  ],
  "counts": {
-  "passed": 5,
-  "warning": 13,
+  "passed": 2,
+  "warning": 16,
   "blocked": 2
  }
 }
