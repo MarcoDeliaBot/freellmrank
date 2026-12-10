@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-10-datasette-llama-server-mac-1-1-1a0-released-for-apple-silicon-macos",
+ "titolo": "datasette-llama-server-mac 1.1.1a0 released for Apple Silicon macOS",
+ "descr": "The new pre‑release bundles a compiled llama‑server binary for Apple Silicon, enabling local LLM use via Datasette.",
+ "tema": "Software",
+ "paragrafi": [
+  "On 9 December 2026 Simon Willison announced version 1.1.1a0 of datasette-llama-server-mac.",
+  "The package includes a compiled llama‑server binary built for Apple Silicon macOS and integrates with Datasette and Datasette Agent.",
+  "Installation can be done with a single uvx command that pulls datasette‑llama‑server‑mac, datasette‑apps, and datasette‑agent together.",
+  "The GitHub release notes label the version as a pre‑release and reference commit 9654d36 as the initial release."
+ ],
+ "perche": [
+  "It supports the growing interest in free, on‑device models, offering a quick way to experiment with local inference through a familiar web interface."
+ ],
+ "pubblicato": "2026-12-10",
+ "titoloFonte": "datasette-llama-server-mac 1.1.1a0",
+ "fonti": [
+  {
+   "nome": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+   "titolo": "datasette-llama-server-mac 1.1.1a0",
+   "ufficiale": false,
+   "data": "2026-12-09"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0",
+   "titolo": "Release 1.1.1a0 · datasette/datasette-llama-server-mac · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-09"
+  }
+ ],
+ "frasiTolte": 2
+}

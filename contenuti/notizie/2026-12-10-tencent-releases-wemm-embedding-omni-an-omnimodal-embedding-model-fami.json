@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-10-tencent-releases-wemm-embedding-omni-an-omnimodal-embedding-model-fami",
+ "titolo": "Tencent releases WeMM-Embedding-Omni, an omnimodal embedding model family up to 35B parameters",
+ "descr": "WeMM-Embedding-Omni spans 0.9B‑35B models, handling text, images, audio, video and documents with state‑of‑the‑art benchmark scores.",
+ "tema": "Research",
+ "paragrafi": [
+  "Tencent's WeChat Vision team announced WeMM-Embedding-Omni, a new family of omnimodal embedding models.",
+  "Built on the WeMM‑Video architecture, the models encode video and its soundtrack together and accept interleaved multimodal inputs.",
+  "The 35 B‑A3B variant scores 65.4 on MMEB‑v3, outperforming prior models, while even the 0.9 B model exceeds many larger baselines.",
+  "Benchmarks show nearly 10‑point gains on MAEB audio and MVEB audio‑visual video tasks, and strong results on MIEB‑lite and MTEB retrieval."
+ ],
+ "perche": [
+  "The release provides researchers and developers with open‑source, large‑scale omnimodal embeddings, enabling richer cross‑modal applications without building models from scratch. For users of free or locally hosted AI, the model weights and code can be integrated into existing pipelines, expanding capabilities beyond text‑only embeddings."
+ ],
+ "pubblicato": "2026-12-10",
+ "titoloFonte": "Tencent paper: WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.15097",
+   "titolo": "Tencent paper: WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+   "ufficiale": true,
+   "data": "2026-12-08"
+  }
+ ],
+ "frasiTolte": 1
+}

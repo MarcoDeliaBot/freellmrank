@@ -29462,6 +29462,42 @@
     "tipo": "News"
    },
    "data": "2026-12-09"
+  },
+  "/blog/news-2026-12-10-datasette-llama-server-mac-1-1-1a0-released-for-apple-silicon-macos.html": {
+   "post": {
+    "slug": "news-2026-12-10-datasette-llama-server-mac-1-1-1a0-released-for-apple-silicon-macos",
+    "titolo": "datasette-llama-server-mac 1.1.1a0 released for Apple Silicon macOS",
+    "descr": "The new pre‑release bundles a compiled llama‑server binary for Apple Silicon, enabling local LLM use via Datasette.",
+    "data": "2026-12-10",
+    "tema": "Software",
+    "corpo": "On 9 December 2026 Simon Willison announced version 1.1.1a0 of datasette-llama-server-mac.\n\nThe package includes a compiled llama‑server binary built for Apple Silicon macOS and integrates with Datasette and Datasette Agent.\n\nInstallation can be done with a single uvx command that pulls datasette‑llama‑server‑mac, datasette‑apps, and datasette‑agent together.\n\nThe GitHub release notes label the version as a pre‑release and reference commit 9654d36 as the initial release.\n\n## What it means for you\n\nIt supports the growing interest in free, on‑device models, offering a quick way to experiment with local inference through a familiar web interface.\n\n## Sources\n\n- [datasette-llama-server-mac 1.1.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/), Simon Willison, 9 Dec 2026\n- [Release 1.1.1a0 · datasette/datasette-llama-server-mac · GitHub](https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0), github.com (official), 9 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-10-datasette-llama-server-mac-1-1-1a0-released-for-apple-silicon-macos).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-09"
+  },
+  "/blog/news-2026-12-10-minimax-open-sources-mflashkv-an-ssd-kv-cache-engine-for-hbm-speed-inf.html": {
+   "post": {
+    "slug": "news-2026-12-10-minimax-open-sources-mflashkv-an-ssd-kv-cache-engine-for-hbm-speed-inf",
+    "titolo": "MiniMax open‑sources MFlashKV, an SSD KV cache engine for HBM‑speed inference",
+    "descr": "MiniMax released the MFlashKV code under an MIT license.",
+    "data": "2026-12-10",
+    "tema": "Research",
+    "corpo": "MiniMax released the MFlashKV code under an MIT license. The engine combines GPU HBM and NVMe SSDs to serve sparse‑attention KV without a host DRAM tier.\n\nCompared with Janus, HiCache and a DRAM‑backed variant, MFlashKV delivered 1.5–1.8× higher throughput and 48–52 % lower median TPOT, while scaling 7.92× from one to eight SSDs.\n\nModel quality remained stable after continued training, with DeepSWE scores of 43.48 versus 40.22 for the baseline; however, removing retraining reduced multi‑key accuracy dramatically.\n\n## What it means for you\n\nMFlashKV enables large‑scale models to keep KV history on inexpensive SSDs, reducing the need for costly DRAM pools and allowing cheaper serving clusters. For developers of free or locally hosted AI, the open‑source code offers a path to scale sparse‑attention workloads without proprietary hardware, expanding options for cost‑effective AI deployment.\n\n## Sources\n\n- [MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed](https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/), MarkTechPost, 10 Dec 2026\n- [GitHub - MiniMax-AI/MFlashKV · GitHub](https://github.com/MiniMax-AI/MFlashKV), github.com (official), 10 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-10-minimax-open-sources-mflashkv-an-ssd-kv-cache-engine-for-hbm-speed-inf).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-09"
+  },
+  "/blog/news-2026-12-10-tencent-releases-wemm-embedding-omni-an-omnimodal-embedding-model-fami.html": {
+   "post": {
+    "slug": "news-2026-12-10-tencent-releases-wemm-embedding-omni-an-omnimodal-embedding-model-fami",
+    "titolo": "Tencent releases WeMM-Embedding-Omni, an omnimodal embedding model family up to 35B parameters",
+    "descr": "WeMM-Embedding-Omni spans 0.9B‑35B models, handling text, images, audio, video and documents with state‑of‑the‑art benchmark scores.",
+    "data": "2026-12-10",
+    "tema": "Research",
+    "corpo": "Tencent's WeChat Vision team announced WeMM-Embedding-Omni, a new family of omnimodal embedding models.\n\nBuilt on the WeMM‑Video architecture, the models encode video and its soundtrack together and accept interleaved multimodal inputs.\n\nThe 35 B‑A3B variant scores 65.4 on MMEB‑v3, outperforming prior models, while even the 0.9 B model exceeds many larger baselines.\n\nBenchmarks show nearly 10‑point gains on MAEB audio and MVEB audio‑visual video tasks, and strong results on MIEB‑lite and MTEB retrieval.\n\n## What it means for you\n\nThe release provides researchers and developers with open‑source, large‑scale omnimodal embeddings, enabling richer cross‑modal applications without building models from scratch. For users of free or locally hosted AI, the model weights and code can be integrated into existing pipelines, expanding capabilities beyond text‑only embeddings.\n\n## Sources\n\n- [Tencent paper: WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](https://huggingface.co/papers/2612.15097), Hugging Face Papers (official), 8 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-10-tencent-releases-wemm-embedding-omni-an-omnimodal-embedding-model-fami).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-09"
   }
  },
  "ricostruzione": {

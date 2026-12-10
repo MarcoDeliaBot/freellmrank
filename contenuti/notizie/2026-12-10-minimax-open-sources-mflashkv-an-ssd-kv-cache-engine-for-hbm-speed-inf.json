@@ -1,0 +1,33 @@
+{
+ "nome": "2026-12-10-minimax-open-sources-mflashkv-an-ssd-kv-cache-engine-for-hbm-speed-inf",
+ "titolo": "MiniMax open‑sources MFlashKV, an SSD KV cache engine for HBM‑speed inference",
+ "descr": "MiniMax released the MFlashKV code under an MIT license.",
+ "tema": "Research",
+ "paragrafi": [
+  "MiniMax released the MFlashKV code under an MIT license. The engine combines GPU HBM and NVMe SSDs to serve sparse‑attention KV without a host DRAM tier.",
+  "Compared with Janus, HiCache and a DRAM‑backed variant, MFlashKV delivered 1.5–1.8× higher throughput and 48–52 % lower median TPOT, while scaling 7.92× from one to eight SSDs.",
+  "Model quality remained stable after continued training, with DeepSWE scores of 43.48 versus 40.22 for the baseline; however, removing retraining reduced multi‑key accuracy dramatically."
+ ],
+ "perche": [
+  "MFlashKV enables large‑scale models to keep KV history on inexpensive SSDs, reducing the need for costly DRAM pools and allowing cheaper serving clusters. For developers of free or locally hosted AI, the open‑source code offers a path to scale sparse‑attention workloads without proprietary hardware, expanding options for cost‑effective AI deployment."
+ ],
+ "pubblicato": "2026-12-10",
+ "titoloFonte": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+   "titolo": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+   "ufficiale": false,
+   "data": "2026-12-10"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/MiniMax-AI/MFlashKV",
+   "titolo": "GitHub - MiniMax-AI/MFlashKV · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-10"
+  }
+ ],
+ "frasiTolte": 3
+}
