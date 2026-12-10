@@ -194,6 +194,16 @@ async function main() {
   for (const m of modelli) if (m.gguf === undefined) m.gguf = null;
 
   const nuovi = await cercaNuovi(new Set(modelli.map((m) => m.id)));
+  // 10/12/2026 (Marco: «qwen4 uncensored a me gira benissimo»): anche i nuovi non ancora valutati hanno file, memoria e
+  // comando, così si possono provare subito. Il file di ieri evita di richiederlo se il repo è lo stesso.
+  const ieri = new Map((vecchio?.nuovi || []).filter((n) => n.gguf).map((n) => [n.repo, n.gguf]));
+  for (const n of nuovi) {
+    if (ieri.has(n.repo)) { n.gguf = ieri.get(n.repo); continue; }
+    const d = await chiedi(`${HF}/${n.repo}?blobs=true`);
+    const f = d?.siblings ? sceltaFile(d.siblings) : null;
+    n.gguf = f ? { repo: n.repo, ...f, scaricamenti: n.scaricamenti, licenza: n.licenza } : null;
+    await pausa(400);
+  }
   const out = {
     _nota: 'Scritto ogni sera da script/radar-uncensored.mjs. Punteggi: classifica UGI (Apache-2.0). File GGUF e dimensioni: Hugging Face.',
     fonte: { nome: 'UGI Leaderboard', url: 'https://huggingface.co/spaces/DontPlanToEnd/UGI-Leaderboard', licenza: 'Apache-2.0', righe: lette },
