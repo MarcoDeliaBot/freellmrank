@@ -29438,6 +29438,30 @@
     "tipo": "News"
    },
    "data": "2026-12-09"
+  },
+  "/blog/news-2026-12-10-cuga-agents-can-now-wake-up-act-and-report-to-discord-on-a-schedule.html": {
+   "post": {
+    "slug": "news-2026-12-10-cuga-agents-can-now-wake-up-act-and-report-to-discord-on-a-schedule",
+    "titolo": "CUGA agents can now wake up, act and report to Discord on a schedule",
+    "descr": "IBM's open‑source Configurable Generalist Agent (CUGA) can run on CRON, webhook or poll triggers and post daily GitHub reports to team chat apps.",
+    "data": "2026-12-10",
+    "tema": "Guides",
+    "corpo": "IBM released a guide showing how a CUGA agent can start without a user prompt and send updates to a team chat app such as Discord.\n\nThe example uses a GitHub Watcher that monitors CUGA repositories and posts a daily report at 09:00, as well as alerts when stars, pull requests or issues change.\n\nFour trigger types are supported: scheduled CRON jobs, push webhooks (42 built‑in triggers), periodic POLL checks and manual chat commands.\n\nWhen no change is detected, the agent makes no model calls and posts nothing, keeping noise low.\n\nThe system separates an events service that handles triggers and secrets from the CUGA core, allowing the same agent to work in Slack, Telegram, WhatsApp or the CUGA web chat.\n\n## What it means for you\n\nTeams can automate routine monitoring tasks without keeping an agent open in a chat window, freeing developers from manual checks. Because CUGA is open source and runs on standard Python packages, it can be combined with free or locally hosted models for enterprises that prefer on‑premise AI.\n\n## Sources\n\n- [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up), Hugging Face (official), 9 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-10-cuga-agents-can-now-wake-up-act-and-report-to-discord-on-a-schedule).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-09"
+  },
+  "/blog/news-2026-12-10-google-ai-ultra-pilot-lets-subscribers-run-gemini-4-models-in-third-pa.html": {
+   "post": {
+    "slug": "news-2026-12-10-google-ai-ultra-pilot-lets-subscribers-run-gemini-4-models-in-third-pa",
+    "titolo": "Google AI Ultra pilot lets subscribers run Gemini 4 models in third‑party coding agents",
+    "descr": "Starting Dec 9 2026, Google AI Ultra users can access Gemini 4 models in Amp, Vercel fx, Hermes Agent, omp, OpenClaw, OpenCode and Pi until Jan 9 2027.",
+    "data": "2026-12-10",
+    "tema": "Software",
+    "corpo": "Google launched a pilot on Dec 9 2026 that lets Google AI Ultra subscribers connect their plan to seven eligible coding agents.\n\nSubscribers receive a separate monthly allowance for Gemini 4 models, which does not affect their Google Antigravity usage limits.\n\nFour Gemini 4 variants are available: Neon for deep reasoning, Carbon for the most capable tasks, Hydrogen for speed, and the older 3.5 Flash‑Lite for low‑latency work.\n\nIf the monthly third‑party allowance is exhausted, users can attach a Gemini API key to continue using the models.\n\n## What it means for you\n\nThe pilot gives developers direct access to the latest Gemini models inside their preferred coding tools without consuming Antigravity quotas. For users focused on free or locally hosted models, the offering highlights the premium performance of Gemini 4 Carbon, which ranks as the top paid chat model in FreeLLMArena’s latest blind vote.\n\n## Sources\n\n- [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/), Google (official), 9 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-10-google-ai-ultra-pilot-lets-subscribers-run-gemini-4-models-in-third-pa).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-09"
   }
  },
  "ricostruzione": {
