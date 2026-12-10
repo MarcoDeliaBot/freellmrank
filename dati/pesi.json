@@ -812,6 +812,7 @@
  "Qwen4-35B-A3B": {
   "repo": "Qwen/Qwen4-35B-A3B",
   "parametri": 56823261843,
-  "fonte": "hf-auto"
+  "suGpu": 36823261843,
+  "fonte": "hf-manuale: 56,8B = 35B + 20B tabella n-gram (non va sulla GPU) + 2B MTP, scheda Qwen; 10/12/2026"
  }
 }

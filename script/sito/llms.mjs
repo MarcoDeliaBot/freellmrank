@@ -44,7 +44,7 @@ export function scriviLlms(dati, modelli, blog) {
     '',
     ...dati.categorie.map((c) => {
       const [p] = righeCategoria(dati, perNome, c, 1);
-      return p ? `- [${c.nome}: ${p.m.nome}](${link(p.u)}): Arena score ${p.m.punti}, #${p.m.pos} of ${c.totale}${p.m.hf ? `, ${p.m.hf.b} B parameters, about ${gb4(p.m.hf.b)} GB at 4-bit` : ''}. ${dove(p.m)}` : '';
+      return p ? `- [${c.nome}: ${p.m.nome}](${link(p.u)}): Arena score ${p.m.punti}, #${p.m.pos} of ${c.totale}${p.m.hf ? `, ${p.m.hf.tot ?? p.m.hf.b} B parameters, about ${gb4(p.m.hf.b)} GB at 4-bit` : ''}. ${dove(p.m)}` : '';
     }).filter(Boolean),
     '',
     '## Rankings',
@@ -98,7 +98,7 @@ export function scriviLlms(dati, modelli, blog) {
     ...nuovi.map((m) => `| ${m.primo || '—'} | ${cella(m.nome)} | ${cella(m.org)} | ${m.hf ? m.hf.b + ' B' : '—'} | ${m.hf ? gb4(m.hf.b) + ' GB' : '—'} | ${URL_SITO}${senzaHtml(m.href)} |`), '');
   const piccoli = modelli.filter((m) => m.senzaVoti && !m.nuovo);
   if (piccoli.length) parti.push('## Small models without Arena votes (ordered by downloads)', '', '| Model | Lab | Parameters | Downloads/month | 4-bit memory | Page |', '|---|---|---|---|---|---|',
-    ...piccoli.sort((a, b) => (b.download || 0) - (a.download || 0)).map((m) => `| ${cella(m.nome)} | ${cella(m.org)} | ${m.hf.b} B | ${m.download || 0} | ${gb4(m.hf.b)} GB | ${URL_SITO}${senzaHtml(m.href)} |`), '');
+    ...piccoli.sort((a, b) => (b.download || 0) - (a.download || 0)).map((m) => `| ${cella(m.nome)} | ${cella(m.org)} | ${m.hf.tot ?? m.hf.b} B | ${m.download || 0} | ${gb4(m.hf.b)} GB | ${URL_SITO}${senzaHtml(m.href)} |`), '');
   if (dec) parti.push(`## Decision models (Jev-style)`, '', `Source: Jev Decision Index (community leaderboard, ${dec.suite.versione}, updated ${dec.aggiornato}). ${dec.jev.nome} by TypeSafe AI scores ${dec.jev.punti}.`, '',
     '| Rank | Model | Lab | Decision Index | vs Jev | Type | Parameters | Downloadable | Time per decision |', '|---|---|---|---|---|---|---|---|---|',
     ...dec.modelli.map((m, i) => `| ${i + 1} | ${cella(m.nome)} | ${cella(m.org)} | ${m.punti} | ${(m.punti - dec.jev.punti).toFixed(1)} | ${cella(m.tipo)} | ${m.b ? m.b + ' B' : '—'} | ${m.repo ? 'https://huggingface.co/' + m.repo : 'no'} | ${m.ms != null ? Math.round(m.ms) + ' ms' : '—'} |`), '');

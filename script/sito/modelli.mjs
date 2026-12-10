@@ -156,8 +156,8 @@ export function pagineModelli(dati, storia, modelli, blog) {
 
     const tessere = [
       ['Arena score', c0 ? c0.punti : '—', c0 ? `#${c0.pos} of ${c0.totale} in ${nomiCat[m.categoriaMigliore]}, paid models included` : 'Not voted on Arena yet'],
-      ['Size', m.hf ? `${m.hf.b} B` : '—', m.hf?.att && m.hf.att < m.hf.b ? `${m.hf.att} B active per token (mixture of experts)` : m.hf ? 'parameters' : 'unknown'],
-      ['4-bit download', m.hf ? fmtGB(m.hf.b * 0.606) : '—', m.hf ? 'weights only, Q4_K_M' : ''],
+      ['Size', m.hf ? `${m.hf.tot ?? m.hf.b} B` : '—', m.hf?.att && m.hf.att < m.hf.b ? `${m.hf.att} B active per token (mixture of experts)${m.hf.tot ? `; ${m.hf.b} B go on the GPU (the rest is an n-gram lookup table)` : ''}` : m.hf ? 'parameters' : 'unknown'],
+      ['4-bit download', m.hf ? fmtGB((m.hf.tot ?? m.hf.b) * 0.606) : '—', m.hf ? 'weights only, Q4_K_M' : ''],
       ['Max context', m.hf?.ctx ? `${Math.round(m.hf.ctx / 1024)}K` : '—', m.hf?.ctx ? 'tokens, from the model config' : ''],
     ];
 
