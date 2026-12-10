@@ -22,7 +22,8 @@ const aggiorna = () => {
   let n = 0;
   for (const c of carte) {
     const s = Number(c.dataset.scheda);
-    const ok = (!filtro.scheda || (c.dataset.scheda !== '' && (filtro.modo === 'solo' ? s === max : s <= max))) && (!filtro.ragiona || c.dataset.ragiona === filtro.ragiona) && (!q || c.dataset.testo.includes(q));
+    const min = Number(c.dataset.min || c.dataset.scheda); // MoE: gira anche su schede più piccole con esperti in RAM
+    const ok = (!filtro.scheda || (c.dataset.scheda !== '' && (filtro.modo === 'solo' ? s === max : min <= max))) && (!filtro.ragiona || c.dataset.ragiona === filtro.ragiona) && (!q || c.dataset.testo.includes(q));
     c.style.display = ok ? '' : 'none';
     if (ok) n++;
   }

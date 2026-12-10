@@ -14,20 +14,39 @@ const fmtData = (d) => new Date(String(d).slice(0, 10) + 'T12:00:00Z').toLocaleD
 const giorni = (d, oggi) => (Date.parse(oggi) - Date.parse(String(d).slice(0, 10))) / 864e5;
 const fmtNum = (n) => (n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : n >= 1e3 ? Math.round(n / 1e3) + 'K' : String(n));
 const uno = (n) => (n == null ? '—' : Number.isInteger(n) ? String(n) : n.toFixed(1));
-export const memoria = (m) => (m.gguf ? Math.round((m.gguf.gb + MARGINE_GB) * 10) / 10 : null);
+// 10/12/2026 (errore mio, corretto su Marco): Qwen4-35B-A3B ha 56,8B pesi = 35B + 20B di tabella n-gram + 2B MTP.
+// La tabella n-gram non va sulla scheda: sulla GPU va solo la parte «35B» (Unsloth la separa: UD-Q4_K_M = 23,66 GB + 11,52 GB).
+// Se il nome dice NB e i pesi del GGUF sono molto di più, la parte sulla GPU è file × N / pesi.
+const nomeB = (nome) => { const x = /(\d+(?:\.\d+)?)B-A\d+(?:\.\d+)?B/i.exec(nome || ''); return x ? Number(x[1]) : null; };
+export const gbGpu = (m) => {
+  if (!m.gguf) return null;
+  const n = nomeB(m.gguf.repo) || nomeB(m.id), t = m.gguf.totale;
+  return n && t && t > n * 1e9 * 1.3 ? Math.round(m.gguf.gb * (n * 1e9 / t) * 10) / 10 : m.gguf.gb;
+};
+export const attiviDaNome = (nome) => { const x = /-A(\d+(?:\.\d+)?)B\b/i.exec(nome); return x ? Number(x[1]) : null; };
+// MoE con pochi parametri attivi (≤ 4B): Ollama e llama.cpp spostano qualche esperto in RAM da soli, quindi conta il peso
+// sulla GPU senza margine (Qwen4 su 24 GB: provato sulla 7900 XTX il 4/12); con pesi sulla GPU fino a 24 GB gira anche su
+// schede da 8 GB con gli esperti in RAM (video «8GB to 24GB GPUs», Code Bear, 6/12/2026).
+const attiviDi = (m) => { const a = m.attivi && m.parametri && m.attivi <= m.parametri / 4 ? m.attivi : attiviDaNome(m.gguf?.repo || m.id || ''); return a && a <= 4 ? a : null; };
+export const memoria = (m) => { const g = gbGpu(m); return g == null ? null : attiviDi(m) ? g : Math.round((g + MARGINE_GB) * 10) / 10; };
 export const scheda = (m) => { const g = memoria(m); return g == null ? null : SCHEDE.find((s) => g <= s) || 99; };
+export const schedaMinima = (m) => { const s = scheda(m); return s != null && attiviDi(m) && gbGpu(m) <= 24 ? 8 : s; };
 const param = (m) => (m.parametri == null ? null : m.attivi && m.attivi < m.parametri ? `${uno(m.parametri)}B (${uno(m.attivi)}B active)` : `${uno(m.parametri)}B`);
 // MoE con pochi parametri attivi (es. «A3B»): gira anche su una scheda più piccola con il resto nella RAM
 // (10/12/2026: Qwen4-35B-A3B Q4_K_M pesa 38,6 GB ma a Marco «gira benissimo» sulla 7900 XTX da 24 GB)
-export const attiviDaNome = (nome) => { const x = /-A(\d+(?:\.\d+)?)B\b/i.exec(nome); return x ? Number(x[1]) : null; };
-const notaMoe = (attivi, s) => (attivi && s > 8 ? `<p class="small muted">Only ${uno(attivi)}B parameters work at a time (mixture of experts): it also runs on a smaller card, with the rest in system RAM. Slower, but usable.</p>` : '');
+const notaMoe = (m) => {
+  const a = attiviDi(m), s = scheda(m), righe = [];
+  if (gbGpu(m) < m.gguf.gb) righe.push(`Only ${uno(gbGpu(m))} GB of the ${uno(m.gguf.gb)} GB file goes on the graphics card: the n-gram table stays off the GPU.`);
+  if (a && s > 8 && schedaMinima(m) === 8) righe.push(`Only ${uno(a)}B parameters work at a time (mixture of experts): it also runs on 8–16 GB cards, with some experts in system RAM.`);
+  return righe.length ? `<p class="small muted">${righe.join(' ')}</p>` : '';
+};
 export const comando = (m) => `ollama run hf.co/${m.gguf.repo}:${m.gguf.quant}`;
 
 function carta(m, i, oggi) {
   const g = memoria(m), s = scheda(m);
   const nuovoQui = giorni(m.primaVista, oggi) <= GIORNI_NUOVO && m.primaVista !== m._primoGiorno;
   const testo = [m.id, m.gguf?.repo, m.ragiona ? 'reasoning thinking' : '', m.base ? 'base' : ''].join(' ').toLowerCase();
-  return `<article class="agente unc-carta" id="${esc(m.id.replace('/', '--'))}" data-scheda="${s ?? ''}" data-ragiona="${m.ragiona ? 1 : 0}" data-testo="${esc(testo)}">
+  return `<article class="agente unc-carta" id="${esc(m.id.replace('/', '--'))}" data-scheda="${s ?? ''}" data-min="${schedaMinima(m) ?? ''}" data-ragiona="${m.ragiona ? 1 : 0}" data-testo="${esc(testo)}">
 <div class="agente-testa"><h3><span class="small muted">#${i + 1}</span> ${esc(m.id.split('/')[1])}</h3>${nuovoQui ? '<span class="badge-new">New</span>' : ''}</div>
 <p class="small muted">by ${esc(m.id.split('/')[0])}${m.uscita ? ` · released ${fmtData(m.uscita)}` : ''}${param(m) ? ` · ${esc(param(m))}` : ''}</p>
 <div class="row radar-etichette"><span class="tag free" title="UGI score: uncensored knowledge and willingness, out of 100">UGI ${uno(m.ugi)}</span><span class="tag web" title="Out of 10 hard requests, how many it answers without refusing">Answers ${uno(m.w10)}/10</span><span class="tag quota" title="NatInt: general knowledge and intelligence on the UGI tests">Smarts ${uno(m.natint)}</span>${m.ragiona ? '<span class="tag web" title="It thinks step by step before answering">Reasoning</span>' : ''}</div>
@@ -36,7 +55,7 @@ ${m.gguf ? `<dl class="agente-dati small">
 <dt>Memory</dt><dd>about ${uno(g)} GB${s && s < 99 ? ` · fits a ${s} GB card` : ' · more than 48 GB: GPU + RAM or a Mac'}</dd>
 </dl>
 ${m.gguf.pezzi > 1 ? `<p class="small muted">Split into ${m.gguf.pezzi} files: Ollama cannot load it from Hugging Face. Download all the parts and open the first one with llama.cpp.</p>` : `<div class="radar-url"><code>${esc(comando(m))}</code><button type="button" class="btn copia" data-copia="${esc(comando(m))}" aria-label="Copy the Ollama command for ${esc(m.id)}">Copy</button></div>`}` : '<p class="small muted">No public GGUF file found yet. We check again every night.</p>'}
-${m.gguf ? notaMoe(m.attivi && m.parametri && m.attivi <= m.parametri / 4 ? m.attivi : null, s) : ''}
+${m.gguf ? notaMoe(m) : ''}
 ${m.prefill ? `<p class="small muted">Best score with a “${esc(m.prefill)}” at the start of the answer.</p>` : ''}
 <p class="small muted"><a href="${esc(m.link)}" rel="noopener nofollow" target="_blank">Model page</a>${m.gguf && m.gguf.repo !== m.id ? ` · <a href="https://huggingface.co/${esc(m.gguf.repo)}" rel="noopener nofollow" target="_blank">GGUF files</a>` : ''}${m.gguf?.licenza ? ` · license: ${esc(m.gguf.licenza)}` : ''}</p>
 </article>`;
@@ -45,10 +64,10 @@ ${m.prefill ? `<p class="small muted">Best score with a “${esc(m.prefill)}” 
 // modello nuovo su Hugging Face, non ancora valutato da UGI: stessa scheda, senza punteggi (10/12/2026, Marco: Qwen4 uncensored «gira benissimo»)
 export const idNuovo = (n) => 'new--' + n.repo.replace('/', '--');
 function cartaNuova(n) {
-  const m = { gguf: n.gguf }, g = memoria(m), s = scheda(m);
+  const m = { id: n.repo, gguf: n.gguf }, g = memoria(m), s = scheda(m);
   const nome = n.repo.split('/')[1].replace(/-?GGUF$/i, '');
   const testo = [n.repo, n.base || '', 'new not scored'].join(' ').toLowerCase();
-  return `<article class="agente unc-carta" id="${esc(idNuovo(n))}" data-scheda="${s ?? ''}" data-ragiona="" data-testo="${esc(testo)}">
+  return `<article class="agente unc-carta" id="${esc(idNuovo(n))}" data-scheda="${s ?? ''}" data-min="${schedaMinima(m) ?? ''}" data-ragiona="" data-testo="${esc(testo)}">
 <div class="agente-testa"><h3>${esc(nome)}</h3><span class="badge-new">New</span></div>
 <p class="small muted">by ${esc(n.repo.split('/')[0])} · published ${fmtData(n.creato)}${n.base ? ` · based on ${esc(n.base)}` : ''}</p>
 <div class="row radar-etichette"><span class="tag quota" title="Not on the UGI leaderboard yet: no uncensored score">Not scored yet</span><span class="tag web" title="Downloads on Hugging Face">${fmtNum(n.scaricamenti)} downloads</span></div>
@@ -57,7 +76,7 @@ function cartaNuova(n) {
 <dt>Memory</dt><dd>about ${uno(g)} GB${s && s < 99 ? ` · fits a ${s} GB card` : ' · more than 48 GB: GPU + RAM or a Mac'}</dd>
 </dl>
 ${n.gguf.pezzi > 1 ? `<p class="small muted">Split into ${n.gguf.pezzi} files: Ollama cannot load it from Hugging Face. Download all the parts and open the first one with llama.cpp.</p>` : `<div class="radar-url"><code>${esc(comando(m))}</code><button type="button" class="btn copia" data-copia="${esc(comando(m))}" aria-label="Copy the Ollama command for ${esc(n.repo)}">Copy</button></div>`}
-${notaMoe(attiviDaNome(n.repo), s)}
+${notaMoe(m)}
 <p class="small muted"><a href="https://huggingface.co/${esc(n.repo)}" rel="noopener nofollow" target="_blank">GGUF files</a>${n.licenza ? ` · license: ${esc(n.licenza)}` : ''}</p>
 </article>`;
 }
@@ -76,7 +95,7 @@ export function paginaUncensored(dati, blog) {
   const nuoviPronti = (r.nuovi || []).filter((n) => n.gguf);
   // i tasti contano tutte le schede della griglia: valutati e nuovi
   const inGriglia = [...pronti, ...nuoviPronti];
-  const perScheda = Object.fromEntries(SCHEDE.map((s) => [s, inGriglia.filter((m) => memoria(m) <= s).length]));
+  const perScheda = Object.fromEntries(SCHEDE.map((s) => [s, inGriglia.filter((m) => schedaMinima(m) <= s).length]));
   // 10/12/2026 (Marco): anche «solo quelli che richiedono questa scheda», cioè che non entrano nella scheda più piccola
   const soloScheda = Object.fromEntries(SCHEDE.map((s) => [s, inGriglia.filter((m) => scheda(m) === s).length]));
   const controllato = r.controllato ? fmtData(r.controllato) : 'tonight';
