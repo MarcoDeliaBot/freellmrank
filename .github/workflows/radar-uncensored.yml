@@ -1,0 +1,41 @@
+# Ogni sera alle 22 di Roma: radar dei modelli uncensored (pagina /uncensored-models, script/radar-uncensored.mjs).
+# Legge la classifica UGI su Hugging Face, cerca i file GGUF dei modelli nuovi e i modelli appena usciti.
+# Se i dati cambiano fa un commit: Cloudflare Pages ripubblica.
+name: Radar modelli uncensored
+
+on:
+  schedule:
+    - cron: '7 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar-uncensored
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+      - run: node --test script/radar-uncensored.test.mjs
+      - run: node script/radar-uncensored.mjs
+      - name: Commit se il radar è cambiato
+        run: |
+          git add dati/uncensored.json
+          if git diff --cached --quiet; then echo "Nessun cambiamento"; exit 0; fi
+          git config user.name "freellmarena-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Radar modelli uncensored $(date -u +%F)"
+          for i in 1 2 3 4 5; do
+            git push && break
+            [ "$i" = 5 ] && exit 1
+            sleep $((i * 10))
+            git pull --rebase -X theirs origin main
+          done

@@ -1224,3 +1224,7 @@ dialog.cerca::backdrop{background:rgba(2,6,23,.55)}
 .menu-lato a[data-upd]:has(.badge-free)::after,.menu-pannello a[data-upd]:has(.badge-free)::after{right:3.2rem}
 .menu-lato a[data-upd]:has(.badge-hot)::after,.menu-pannello a[data-upd]:has(.badge-hot)::after{right:4.4rem}
 .menu-gruppo{color:var(--muted)}
+/* 10/12/2026: pagina /uncensored-models: i nomi dei modelli e i comandi sono lunghi e senza spazi, vanno a capo (a 360 px la pagina scorreva di lato) */
+.unc-carta{min-width:0}
+.unc-carta h3,.unc-carta code,.unc-carta dd,.unc-carta p,#tops li,#new li{overflow-wrap:anywhere}
+.unc-carta .radar-url code{min-width:0}
