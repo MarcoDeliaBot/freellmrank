@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-10-tether-ai-launches-transcribepsy2-a-more-accurate-multilingual-speech-",
+ "titolo": "Tether AI launches TranscribePsy2, a more accurate multilingual speech model",
+ "descr": "Two new models, 0.6B and 250M, outperform NVIDIA's Parakeet on Open ASR Leaderboard and run on phones, laptops and GPUs.",
+ "tema": "Research",
+ "paragrafi": [
+  "Tether AI Research released TranscribePsy2 on December 10, 2026 as the second generation of its open speech recognition family.",
+  "The family includes a 0.6B model covering 25 European languages and a 250M model for eight languages from Multilingual LibriSpeech.",
+  "Both models run on phones, laptops and workstations using GGUF builds and on GPUs via NVIDIA NeMo or TensorRT with fast-gpu-asr.",
+  "The 250M‑EU‑sub version improves over the first generation with 27% fewer English errors and 25% fewer multilingual errors at the same size."
+ ],
+ "perche": [
+  "The models provide higher transcription accuracy while remaining lightweight enough for edge devices, expanding options for developers who need free, locally runnable speech tools. Their open‑source licensing also supports research and educational use without vendor lock‑in."
+ ],
+ "pubblicato": "2026-12-10",
+ "titoloFonte": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+ "fonti": [
+  {
+   "nome": "Hugging Face",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "titolo": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "ufficiale": true,
+   "data": "2026-12-10"
+  }
+ ],
+ "frasiTolte": 1
+}

@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-10-nvidia-adds-active-and-ras-diagnostics-to-nccl-2-32-for-faster-issue-d",
+ "titolo": "NVIDIA adds active and RAS diagnostics to NCCL 2.32 for faster issue detection",
+ "descr": "NCCL 2.32 introduces bandwidth validation and new RAS checks to pinpoint hardware and configuration faults during multi‑GPU jobs.",
+ "tema": "Software",
+ "paragrafi": [
+  "NVIDIA released NCCL 2.32 with expanded runtime diagnostics aimed at reducing communication failures in multi‑GPU and multi‑node training.",
+  "RAS diagnostics add PCIe checks for ACS, ATS and IOMMU, GPU Xid and NVSwitch SXid collection, driver version consistency, NVLink link‑count and speed checks, and transport path detection.",
+  "Active checks run synchronously before any NCCL traffic, while RAS checks run asynchronously inside the RAS subsystem and can be queried on‑demand with ncclras -D."
+ ],
+ "perche": [
+  "These diagnostics let developers locate faulty hardware or misconfigurations before a training run fails, saving time and compute resources. For users of free or local models, more reliable multi‑GPU setups mean faster experimentation and lower risk of costly interruptions."
+ ],
+ "pubblicato": "2026-12-10",
+ "titoloFonte": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+   "titolo": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+   "ufficiale": true,
+   "data": "2026-12-09"
+  }
+ ],
+ "frasiTolte": 2
+}
