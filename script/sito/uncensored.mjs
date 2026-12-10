@@ -49,6 +49,8 @@ export function paginaUncensored(dati, blog) {
   const lista = [...r.modelli].sort((a, b) => (b.gguf ? 1 : 0) - (a.gguf ? 1 : 0) || b.ugi - a.ugi); // prima quelli che si possono avviare
   const pronti = lista.filter((m) => m.gguf);
   const perScheda = Object.fromEntries(SCHEDE.map((s) => [s, pronti.filter((m) => memoria(m) <= s).length]));
+  // 10/12/2026 (Marco): anche «solo quelli che richiedono questa scheda», cioè che non entrano nella scheda più piccola
+  const soloScheda = Object.fromEntries(SCHEDE.map((s) => [s, pronti.filter((m) => scheda(m) === s).length]));
   const controllato = r.controllato ? fmtData(r.controllato) : 'tonight';
   const cambi = (r.cambi || []).filter((c) => c.cosa === 'nuovo' && c.data !== primo && giorni(c.data, oggi) <= 30);
   const top = (fn, n = 5, filtro = () => true) => [...pronti].filter(filtro).sort(fn).slice(0, n);
@@ -83,7 +85,8 @@ export function paginaUncensored(dati, blog) {
 </div>
 ${barraSezioni([['models', 'Pick by GPU'], ['tops', 'Top lists'], ['new', 'New, not scored yet'], ['faq', 'FAQ'], ['how', 'How we check']])}
 <div class="panel" id="models"><h2>Pick a model for your graphics card</h2>
-<div class="row radar-filtri"><span class="small muted">GPU memory:</span><span class="tabs" role="group" aria-label="Filter by GPU memory">${[['', `Any (${lista.length})`], ...SCHEDE.map((s) => [String(s), `${s} GB (${perScheda[s]})`])].map(([k, n], i) => `<button type="button" aria-pressed="${i === 0}" data-scheda="${k}">${n}</button>`).join('')}</span></div>
+<div class="row radar-filtri"><span class="small muted">GPU memory:</span><span class="tabs" role="group" aria-label="Filter by GPU memory">${[['', `Any (${lista.length})`], ...SCHEDE.map((s) => [String(s), `${s} GB (<span class="unc-n">${perScheda[s]}</span>)`, ` data-tutti="${perScheda[s]}" data-solo="${soloScheda[s]}"`])].map(([k, n, d], i) => `<button type="button" aria-pressed="${i === 0}" data-scheda="${k}"${d || ''}>${n}</button>`).join('')}</span></div>
+<div class="row radar-filtri"><span class="small muted">Show:</span><span class="tabs" role="group" aria-label="Which models to show for the chosen card"><button type="button" aria-pressed="true" data-modo="">All that fit</button><button type="button" aria-pressed="false" data-modo="solo">Only models that need this card</button></span></div>
 <div class="row radar-filtri"><span class="small muted">Kind:</span><span class="tabs" role="group" aria-label="Filter by kind"><button type="button" aria-pressed="true" data-ragiona="">All</button><button type="button" aria-pressed="false" data-ragiona="1">Reasoning</button><button type="button" aria-pressed="false" data-ragiona="0">Fast, no reasoning</button></span>
 <input type="search" class="radar-cerca" placeholder="Search a model, e.g. gemma, qwen, heretic" aria-label="Search a model"></div>
 <p class="small muted" id="radar-conta" aria-live="polite">${lista.length} models shown</p>
