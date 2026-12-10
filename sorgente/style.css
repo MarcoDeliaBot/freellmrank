@@ -1219,3 +1219,8 @@ dialog.cerca::backdrop{background:rgba(2,6,23,.55)}
 .guida .g-piede{color:var(--g-muted);font-size:.92rem;border-top:1px solid var(--g-line);padding-top:18px;display:flex;flex-direction:column;gap:8px}
 @media (max-width:520px){.guida .option dl{grid-template-columns:1fr;gap:0}.guida .option dt{margin-top:8px;line-height:1.5}}
 @media (max-width:420px){.guida{font-size:17px;padding:8px 0 48px;gap:38px}.guida .items li{grid-template-columns:1fr}.guida .steps>li{grid-template-columns:32px minmax(0,1fr);padding:14px 12px}}
+/* 10/12/2026: bollini del menu a 11px (minimo leggibile), titoletti dei gruppi più scuri */
+.menu-lato .badge-new,.menu-pannello .badge-new,.menu-lato .badge-free,.menu-pannello .badge-free,.menu-lato .badge-hot,.menu-pannello .badge-hot,.menu-lato a[data-upd]::after,.menu-pannello a[data-upd]::after{font-size:.6875rem;top:-.65rem;padding:.18rem .38rem}
+.menu-lato a[data-upd]:has(.badge-free)::after,.menu-pannello a[data-upd]:has(.badge-free)::after{right:3.2rem}
+.menu-lato a[data-upd]:has(.badge-hot)::after,.menu-pannello a[data-upd]:has(.badge-hot)::after{right:4.4rem}
+.menu-gruppo{color:var(--muted)}
