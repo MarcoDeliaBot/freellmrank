@@ -6,7 +6,7 @@
   "licenza": "Apache-2.0",
   "righe": 1383
  },
- "controllato": "2026-12-10T07:38:51.929Z",
+ "controllato": "2026-12-10T09:40:51.862Z",
  "sogliaW": 8,
  "modelli": [
   {
@@ -4995,7 +4995,16 @@
    "scaricamenti": 38816,
    "like": 0,
    "base": "Qwen/Qwen4-35B-A3B",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "LaTimity/Qwen4-35B-A3B-Uncensored-GGUF",
+    "file": "Qwen4-35B-A3B-Uncensored-AD-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 38.6,
+    "pezzi": 1,
+    "scaricamenti": 38816,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "mradermacher/Qwen4-35B-A3B-heretic-GGUF",
@@ -5003,7 +5012,16 @@
    "scaricamenti": 29204,
    "like": 0,
    "base": "edougawa/Qwen4-35B-A3B-heretic",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "mradermacher/Qwen4-35B-A3B-heretic-GGUF",
+    "file": "Qwen4-35B-A3B-heretic.Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 36.6,
+    "pezzi": 1,
+    "scaricamenti": 29204,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "mradermacher/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF",
@@ -5011,7 +5029,16 @@
    "scaricamenti": 27299,
    "like": 3,
    "base": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "mradermacher/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF",
+    "file": "Qwen4-35B-A3B-Uncensored-Heretic-v2.Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 36.6,
+    "pezzi": 1,
+    "scaricamenti": 27299,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "pbomaster/Qwen4-35B-A3B-Heretic-v3-KO-Gate-GGUF",
@@ -5019,7 +5046,16 @@
    "scaricamenti": 21741,
    "like": 6,
    "base": "pbomaster/Qwen4-35B-A3B-Heretic-v3-KO-Gate",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "pbomaster/Qwen4-35B-A3B-Heretic-v3-KO-Gate-GGUF",
+    "file": "Qwen4-35B-A3B-Heretic-v3-KO-Gate-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 36.1,
+    "pezzi": 1,
+    "scaricamenti": 21741,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "mradermacher/Qwen4-35B-A3B-heretic-uncensored-i1-GGUF",
@@ -5027,7 +5063,16 @@
    "scaricamenti": 17235,
    "like": 2,
    "base": "aimeri/Qwen4-35B-A3B-heretic-uncensored",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "mradermacher/Qwen4-35B-A3B-heretic-uncensored-i1-GGUF",
+    "file": "Qwen4-35B-A3B-heretic-uncensored.i1-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 36.9,
+    "pezzi": 1,
+    "scaricamenti": 17235,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "Memoozj/Qwen4-35B-A3B-Uncensored-GGUF",
@@ -5035,7 +5080,16 @@
    "scaricamenti": 16088,
    "like": 0,
    "base": "Qwen/Qwen4-35B-A3B",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "Memoozj/Qwen4-35B-A3B-Uncensored-GGUF",
+    "file": "Qwen4-35B-A3B-Uncensored-AD-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 38.6,
+    "pezzi": 1,
+    "scaricamenti": 16088,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "brody333/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -5043,7 +5097,16 @@
    "scaricamenti": 14422,
    "like": 0,
    "base": "Qwen/Qwen3.8-27B",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "brody333/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+    "file": "Qwen3.8-27B-Heretic-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.5,
+    "pezzi": 1,
+    "scaricamenti": 14422,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "987w7ywt78w87/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -5051,7 +5114,16 @@
    "scaricamenti": 13195,
    "like": 0,
    "base": "Qwen/Qwen3.8-27B",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "987w7ywt78w87/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+    "file": "Qwen3.8-27B-Heretic-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.5,
+    "pezzi": 1,
+    "scaricamenti": 13195,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "yanauto/Qwen4-35B-A3B-Heretic-UD-GGUF",
@@ -5059,7 +5131,8 @@
    "scaricamenti": 11713,
    "like": 1,
    "base": "yanauto/Qwen4-35B-A3B-Heretic",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": null
   },
   {
    "repo": "Zincofax/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -5067,7 +5140,16 @@
    "scaricamenti": 10545,
    "like": 0,
    "base": "Qwen/Qwen3.8-27B",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "Zincofax/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+    "file": "Qwen3.8-27B-Heretic-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.5,
+    "pezzi": 1,
+    "scaricamenti": 10545,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "Nu0p/Qwen4-35B-A3B-abliterated-GGUF",
@@ -5075,15 +5157,33 @@
    "scaricamenti": 8974,
    "like": 2,
    "base": "Nu0p/Qwen4-35B-A3B-Abliterated",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "Nu0p/Qwen4-35B-A3B-abliterated-GGUF",
+    "file": "HYB-Q4_K_M/Nu0p-Qwen4-35B-A3B-abliterated-honest-HYB-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 35.2,
+    "pezzi": 1,
+    "scaricamenti": 8974,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "therealluro/Luro-FLUNG-8B-Heretic-GGUF",
    "creato": "2026-12-06",
    "scaricamenti": 8496,
-   "like": 4,
+   "like": 5,
    "base": "black-forest-labs/flung-8b",
-   "licenza": "cc-by-nc-4.0"
+   "licenza": "cc-by-nc-4.0",
+   "gguf": {
+    "repo": "therealluro/Luro-FLUNG-8B-Heretic-GGUF",
+    "file": "luro-flung-8b-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 5.9,
+    "pezzi": 1,
+    "scaricamenti": 8496,
+    "licenza": "cc-by-nc-4.0"
+   }
   },
   {
    "repo": "yanauto/Qwen4-27B-A3B-Heretic-REAP-GGUF",
@@ -5091,7 +5191,16 @@
    "scaricamenti": 8389,
    "like": 2,
    "base": "yanauto/Qwen4-35B-A3B-Heretic",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "yanauto/Qwen4-27B-A3B-Heretic-REAP-GGUF",
+    "file": "Qwen4-27B-A3B-Heretic-REAP-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 29.2,
+    "pezzi": 1,
+    "scaricamenti": 8389,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "mradermacher/Gemma-4-31B-Heretic-RP-Vore-v1-i1-GGUF",
@@ -5099,7 +5208,16 @@
    "scaricamenti": 7323,
    "like": 0,
    "base": "applesauce33/Gemma-4-31B-Heretic-RP-Vore-v1",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "mradermacher/Gemma-4-31B-Heretic-RP-Vore-v1-i1-GGUF",
+    "file": "Gemma-4-31B-Heretic-RP-Vore-v1.i1-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 18.7,
+    "pezzi": 1,
+    "scaricamenti": 7323,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "jacksrim/Qwen4-35B-A3B-Uncensored-GGUF",
@@ -5107,7 +5225,16 @@
    "scaricamenti": 6840,
    "like": 34,
    "base": "Qwen/Qwen4-35B-A3B",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "jacksrim/Qwen4-35B-A3B-Uncensored-GGUF",
+    "file": "Qwen4-35B-A3B-Uncensored-AD-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 38.6,
+    "pezzi": 1,
+    "scaricamenti": 6840,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "kiaeej/Huihui-Qwen3.8-27B-abliterated-GGUF",
@@ -5115,7 +5242,16 @@
    "scaricamenti": 6643,
    "like": 0,
    "base": "Qwen/Qwen3.8-27B",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "kiaeej/Huihui-Qwen3.8-27B-abliterated-GGUF",
+    "file": "Huihui-Qwen3.8-27B-abliterated-UD-DW-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.6,
+    "pezzi": 1,
+    "scaricamenti": 6643,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "flarex0202/Huihui-Qwen3.8-27B-abliterated-GGUF",
@@ -5123,7 +5259,16 @@
    "scaricamenti": 6621,
    "like": 0,
    "base": "Qwen/Qwen3.8-27B",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "flarex0202/Huihui-Qwen3.8-27B-abliterated-GGUF",
+    "file": "Huihui-Qwen3.8-27B-abliterated-UD-DW-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.6,
+    "pezzi": 1,
+    "scaricamenti": 6621,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "Donm-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
@@ -5131,7 +5276,16 @@
    "scaricamenti": 6488,
    "like": 0,
    "base": "Qwen/Qwen3.8-27B",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "Donm-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+    "file": "Huihui-Qwen3.8-27B-abliterated-UD-DW-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.6,
+    "pezzi": 1,
+    "scaricamenti": 6488,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "mexicio/Huihui-Qwen3.8-27B-abliterated-GGUF",
@@ -5139,7 +5293,16 @@
    "scaricamenti": 6361,
    "like": 0,
    "base": "Qwen/Qwen3.8-27B",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "mexicio/Huihui-Qwen3.8-27B-abliterated-GGUF",
+    "file": "Huihui-Qwen3.8-27B-abliterated-UD-DW-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.6,
+    "pezzi": 1,
+    "scaricamenti": 6361,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "Will5p6/Huihui-Qwen3.8-27B-abliterated-GGUF",
@@ -5147,7 +5310,16 @@
    "scaricamenti": 5834,
    "like": 0,
    "base": "Qwen/Qwen3.8-27B",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "Will5p6/Huihui-Qwen3.8-27B-abliterated-GGUF",
+    "file": "Huihui-Qwen3.8-27B-abliterated-UD-DW-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.6,
+    "pezzi": 1,
+    "scaricamenti": 5834,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "Rawalovely67/Huihui-Qwen3.8-27B-abliterated-GGUF",
@@ -5155,7 +5327,16 @@
    "scaricamenti": 5376,
    "like": 0,
    "base": "Qwen/Qwen3.8-27B",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "Rawalovely67/Huihui-Qwen3.8-27B-abliterated-GGUF",
+    "file": "Huihui-Qwen3.8-27B-abliterated-UD-DW-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.6,
+    "pezzi": 1,
+    "scaricamenti": 5376,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "mradermacher/Luro-Nemotron-3.5-Bolt-E4B-Heretic-i1-GGUF",
@@ -5163,7 +5344,16 @@
    "scaricamenti": 5164,
    "like": 1,
    "base": "therealluro/Luro-Nemotron-3.5-Bolt-E4B-Heretic",
-   "licenza": "other"
+   "licenza": "other",
+   "gguf": {
+    "repo": "mradermacher/Luro-Nemotron-3.5-Bolt-E4B-Heretic-i1-GGUF",
+    "file": "Luro-Nemotron-3.5-Bolt-E4B-Heretic.i1-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 5.3,
+    "pezzi": 1,
+    "scaricamenti": 5164,
+    "licenza": "other"
+   }
   },
   {
    "repo": "QWERTY787909765/Qwen4-35B-A3B-abliterated-UD-GGUF",
@@ -5171,7 +5361,16 @@
    "scaricamenti": 4971,
    "like": 0,
    "base": "unsloth/Qwen4-35B-A3B-GGUF",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "QWERTY787909765/Qwen4-35B-A3B-abliterated-UD-GGUF",
+    "file": "UD-Q4_K_M/Qwen4-35B-A3B-abliterated-UD-Q4_K_M-00001-of-00002.gguf",
+    "quant": "Q4_K_M",
+    "gb": 35.2,
+    "pezzi": 2,
+    "scaricamenti": 4971,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "mradermacher/Qwen3.8-27B-TwinTurbo-Heretic-Vore-v1-i1-GGUF",
@@ -5179,7 +5378,16 @@
    "scaricamenti": 4861,
    "like": 1,
    "base": "applesauce33/Qwen3.8-27B-TwinTurbo-Heretic-Vore-v1",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "mradermacher/Qwen3.8-27B-TwinTurbo-Heretic-Vore-v1-i1-GGUF",
+    "file": "Qwen3.8-27B-TwinTurbo-Heretic-Vore-v1.i1-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 17.2,
+    "pezzi": 1,
+    "scaricamenti": 4861,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "mradermacher/Qwen3.5-2B-Uncensored-Heretic-Peymandc-i1-GGUF",
@@ -5187,7 +5395,16 @@
    "scaricamenti": 4858,
    "like": 1,
    "base": "Peymandc/Qwen3.5-2B-Uncensored-Heretic-Peymandc",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "mradermacher/Qwen3.5-2B-Uncensored-Heretic-Peymandc-i1-GGUF",
+    "file": "Qwen3.5-2B-Uncensored-Heretic-Peymandc.i1-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 1.3,
+    "pezzi": 1,
+    "scaricamenti": 4858,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "Nu0p/Qwen3.8-27B-Abliterated-GGUF",
@@ -5195,7 +5412,16 @@
    "scaricamenti": 4676,
    "like": 0,
    "base": "Nu0p/Qwen3.8-27B-Abliterated",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "Nu0p/Qwen3.8-27B-Abliterated-GGUF",
+    "file": "Q4_K_M/Nu0p-Qwen3.8-27B-abliterated-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 17,
+    "pezzi": 1,
+    "scaricamenti": 4676,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "mradermacher/llama-3-8b-instruct-abliterated-Orthogonalized-i1-GGUF",
@@ -5203,7 +5429,16 @@
    "scaricamenti": 4617,
    "like": 1,
    "base": "Ravindudil5han/llama-3-8b-instruct-abliterated-Orthogonalized",
-   "licenza": "llama3"
+   "licenza": "llama3",
+   "gguf": {
+    "repo": "mradermacher/llama-3-8b-instruct-abliterated-Orthogonalized-i1-GGUF",
+    "file": "llama-3-8b-instruct-abliterated-Orthogonalized.i1-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 4.9,
+    "pezzi": 1,
+    "scaricamenti": 4617,
+    "licenza": "llama3"
+   }
   },
   {
    "repo": "PurpleYoba/qwen4-35b-a3b-abliterated-orcarouter-ud-q4-k-xl",
@@ -5211,7 +5446,16 @@
    "scaricamenti": 4553,
    "like": 0,
    "base": "orcarouter/Qwen4-35B-A3B-abliterated",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "PurpleYoba/qwen4-35b-a3b-abliterated-orcarouter-ud-q4-k-xl",
+    "file": "Qwen4-35B-A3B-DFlash2-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 0.2,
+    "pezzi": 1,
+    "scaricamenti": 4553,
+    "licenza": "apache-2.0"
+   }
   },
   {
    "repo": "yasono-enpitsu/Qwen4-35B-A3B-Heretic-v2-AikimiHead-JA-LPFja-x3.5-GGUF",
@@ -5219,7 +5463,8 @@
    "scaricamenti": 4289,
    "like": 0,
    "base": "Qwen/Qwen4-35B-A3B",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": null
   },
   {
    "repo": "mradermacher/Qwen4-35B-A3B-abliterated-GGUF",
@@ -5227,7 +5472,16 @@
    "scaricamenti": 4159,
    "like": 1,
    "base": "mrfakename/Qwen4-35B-A3B-abliterated",
-   "licenza": "apache-2.0"
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "mradermacher/Qwen4-35B-A3B-abliterated-GGUF",
+    "file": "Qwen4-35B-A3B-abliterated.Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 36.6,
+    "pezzi": 1,
+    "scaricamenti": 4159,
+    "licenza": "apache-2.0"
+   }
   }
  ],
  "cambi": []

@@ -17,6 +17,10 @@ const uno = (n) => (n == null ? '—' : Number.isInteger(n) ? String(n) : n.toFi
 export const memoria = (m) => (m.gguf ? Math.round((m.gguf.gb + MARGINE_GB) * 10) / 10 : null);
 export const scheda = (m) => { const g = memoria(m); return g == null ? null : SCHEDE.find((s) => g <= s) || 99; };
 const param = (m) => (m.parametri == null ? null : m.attivi && m.attivi < m.parametri ? `${uno(m.parametri)}B (${uno(m.attivi)}B active)` : `${uno(m.parametri)}B`);
+// MoE con pochi parametri attivi (es. «A3B»): gira anche su una scheda più piccola con il resto nella RAM
+// (10/12/2026: Qwen4-35B-A3B Q4_K_M pesa 38,6 GB ma a Marco «gira benissimo» sulla 7900 XTX da 24 GB)
+export const attiviDaNome = (nome) => { const x = /-A(\d+(?:\.\d+)?)B\b/i.exec(nome); return x ? Number(x[1]) : null; };
+const notaMoe = (attivi, s) => (attivi && s > 8 ? `<p class="small muted">Only ${uno(attivi)}B parameters work at a time (mixture of experts): it also runs on a smaller card, with the rest in system RAM. Slower, but usable.</p>` : '');
 export const comando = (m) => `ollama run hf.co/${m.gguf.repo}:${m.gguf.quant}`;
 
 function carta(m, i, oggi) {
@@ -32,8 +36,29 @@ ${m.gguf ? `<dl class="agente-dati small">
 <dt>Memory</dt><dd>about ${uno(g)} GB${s && s < 99 ? ` · fits a ${s} GB card` : ' · more than 48 GB: GPU + RAM or a Mac'}</dd>
 </dl>
 ${m.gguf.pezzi > 1 ? `<p class="small muted">Split into ${m.gguf.pezzi} files: Ollama cannot load it from Hugging Face. Download all the parts and open the first one with llama.cpp.</p>` : `<div class="radar-url"><code>${esc(comando(m))}</code><button type="button" class="btn copia" data-copia="${esc(comando(m))}" aria-label="Copy the Ollama command for ${esc(m.id)}">Copy</button></div>`}` : '<p class="small muted">No public GGUF file found yet. We check again every night.</p>'}
+${m.gguf ? notaMoe(m.attivi && m.parametri && m.attivi <= m.parametri / 4 ? m.attivi : null, s) : ''}
 ${m.prefill ? `<p class="small muted">Best score with a “${esc(m.prefill)}” at the start of the answer.</p>` : ''}
 <p class="small muted"><a href="${esc(m.link)}" rel="noopener nofollow" target="_blank">Model page</a>${m.gguf && m.gguf.repo !== m.id ? ` · <a href="https://huggingface.co/${esc(m.gguf.repo)}" rel="noopener nofollow" target="_blank">GGUF files</a>` : ''}${m.gguf?.licenza ? ` · license: ${esc(m.gguf.licenza)}` : ''}</p>
+</article>`;
+}
+
+// modello nuovo su Hugging Face, non ancora valutato da UGI: stessa scheda, senza punteggi (10/12/2026, Marco: Qwen4 uncensored «gira benissimo»)
+export const idNuovo = (n) => 'new--' + n.repo.replace('/', '--');
+function cartaNuova(n) {
+  const m = { gguf: n.gguf }, g = memoria(m), s = scheda(m);
+  const nome = n.repo.split('/')[1].replace(/-?GGUF$/i, '');
+  const testo = [n.repo, n.base || '', 'new not scored'].join(' ').toLowerCase();
+  return `<article class="agente unc-carta" id="${esc(idNuovo(n))}" data-scheda="${s ?? ''}" data-ragiona="" data-testo="${esc(testo)}">
+<div class="agente-testa"><h3>${esc(nome)}</h3><span class="badge-new">New</span></div>
+<p class="small muted">by ${esc(n.repo.split('/')[0])} · published ${fmtData(n.creato)}${n.base ? ` · based on ${esc(n.base)}` : ''}</p>
+<div class="row radar-etichette"><span class="tag quota" title="Not on the UGI leaderboard yet: no uncensored score">Not scored yet</span><span class="tag web" title="Downloads on Hugging Face">${fmtNum(n.scaricamenti)} downloads</span></div>
+<dl class="agente-dati small">
+<dt>File</dt><dd>${esc(n.gguf.quant)} · ${uno(n.gguf.gb)} GB${n.gguf.pezzi > 1 ? ` in ${n.gguf.pezzi} parts` : ''}</dd>
+<dt>Memory</dt><dd>about ${uno(g)} GB${s && s < 99 ? ` · fits a ${s} GB card` : ' · more than 48 GB: GPU + RAM or a Mac'}</dd>
+</dl>
+${n.gguf.pezzi > 1 ? `<p class="small muted">Split into ${n.gguf.pezzi} files: Ollama cannot load it from Hugging Face. Download all the parts and open the first one with llama.cpp.</p>` : `<div class="radar-url"><code>${esc(comando(m))}</code><button type="button" class="btn copia" data-copia="${esc(comando(m))}" aria-label="Copy the Ollama command for ${esc(n.repo)}">Copy</button></div>`}
+${notaMoe(attiviDaNome(n.repo), s)}
+<p class="small muted"><a href="https://huggingface.co/${esc(n.repo)}" rel="noopener nofollow" target="_blank">GGUF files</a>${n.licenza ? ` · license: ${esc(n.licenza)}` : ''}</p>
 </article>`;
 }
 
@@ -48,9 +73,12 @@ export function paginaUncensored(dati, blog) {
   for (const m of r.modelli) m._primoGiorno = primo; // il primo giorno del radar tutti sono «visti per la prima volta»: niente «New»
   const lista = [...r.modelli].sort((a, b) => (b.gguf ? 1 : 0) - (a.gguf ? 1 : 0) || b.ugi - a.ugi); // prima quelli che si possono avviare
   const pronti = lista.filter((m) => m.gguf);
-  const perScheda = Object.fromEntries(SCHEDE.map((s) => [s, pronti.filter((m) => memoria(m) <= s).length]));
+  const nuoviPronti = (r.nuovi || []).filter((n) => n.gguf);
+  // i tasti contano tutte le schede della griglia: valutati e nuovi
+  const inGriglia = [...pronti, ...nuoviPronti];
+  const perScheda = Object.fromEntries(SCHEDE.map((s) => [s, inGriglia.filter((m) => memoria(m) <= s).length]));
   // 10/12/2026 (Marco): anche «solo quelli che richiedono questa scheda», cioè che non entrano nella scheda più piccola
-  const soloScheda = Object.fromEntries(SCHEDE.map((s) => [s, pronti.filter((m) => scheda(m) === s).length]));
+  const soloScheda = Object.fromEntries(SCHEDE.map((s) => [s, inGriglia.filter((m) => scheda(m) === s).length]));
   const controllato = r.controllato ? fmtData(r.controllato) : 'tonight';
   const cambi = (r.cambi || []).filter((c) => c.cosa === 'nuovo' && c.data !== primo && giorni(c.data, oggi) <= 30);
   const top = (fn, n = 5, filtro = () => true) => [...pronti].filter(filtro).sort(fn).slice(0, n);
@@ -85,12 +113,14 @@ export function paginaUncensored(dati, blog) {
 </div>
 ${barraSezioni([['models', 'Pick by GPU'], ['tops', 'Top lists'], ['new', 'New, not scored yet'], ['faq', 'FAQ'], ['how', 'How we check']])}
 <div class="panel" id="models"><h2>Pick a model for your graphics card</h2>
-<div class="row radar-filtri"><span class="small muted">GPU memory:</span><span class="tabs" role="group" aria-label="Filter by GPU memory">${[['', `Any (${lista.length})`], ...SCHEDE.map((s) => [String(s), `${s} GB (<span class="unc-n">${perScheda[s]}</span>)`, ` data-tutti="${perScheda[s]}" data-solo="${soloScheda[s]}"`])].map(([k, n, d], i) => `<button type="button" aria-pressed="${i === 0}" data-scheda="${k}"${d || ''}>${n}</button>`).join('')}</span></div>
+<div class="row radar-filtri"><span class="small muted">GPU memory:</span><span class="tabs" role="group" aria-label="Filter by GPU memory">${[['', `Any (${lista.length + nuoviPronti.length})`], ...SCHEDE.map((s) => [String(s), `${s} GB (<span class="unc-n">${perScheda[s]}</span>)`, ` data-tutti="${perScheda[s]}" data-solo="${soloScheda[s]}"`])].map(([k, n, d], i) => `<button type="button" aria-pressed="${i === 0}" data-scheda="${k}"${d || ''}>${n}</button>`).join('')}</span></div>
 <div class="row radar-filtri"><span class="small muted">Show:</span><span class="tabs" role="group" aria-label="Which models to show for the chosen card"><button type="button" aria-pressed="true" data-modo="">All that fit</button><button type="button" aria-pressed="false" data-modo="solo">Only models that need this card</button></span></div>
 <div class="row radar-filtri"><span class="small muted">Kind:</span><span class="tabs" role="group" aria-label="Filter by kind"><button type="button" aria-pressed="true" data-ragiona="">All</button><button type="button" aria-pressed="false" data-ragiona="1">Reasoning</button><button type="button" aria-pressed="false" data-ragiona="0">Fast, no reasoning</button></span>
 <input type="search" class="radar-cerca" placeholder="Search a model, e.g. gemma, qwen, heretic" aria-label="Search a model"></div>
-<p class="small muted" id="radar-conta" aria-live="polite">${lista.length} models shown</p>
-<div class="agenti">${lista.map((m, i) => carta(m, i, oggi)).join('\n')}</div>
+<p class="small muted" id="radar-conta" aria-live="polite">${lista.length + nuoviPronti.length} models shown</p>
+<div class="agenti">${lista.map((m, i) => (m.gguf ? carta(m, i, oggi) : '')).join('\n')}
+${nuoviPronti.map(cartaNuova).join('\n')}
+${lista.map((m, i) => (m.gguf ? '' : carta(m, i, oggi))).join('\n')}</div>
 <p class="small muted">“Fits a 12 GB card” means the model fits a card with 12 GB of memory with an 8K context, by our estimate. Ordered by UGI score, best first.</p>
 </div>
 <div class="panel" id="tops"><h2>Top lists</h2>
@@ -101,8 +131,8 @@ ${breve('Smallest download', top((a, b) => a.gguf.gb - b.gguf.gb, 5, (m) => m.ug
 ${breve('Best on a 8 GB card', top((a, b) => b.ugi - a.ugi, 5, (m) => memoria(m) <= 8), (m) => `UGI ${uno(m.ugi)}`)}
 </div></div>
 <div class="panel" id="new"><h2>New on Hugging Face, not scored yet</h2>
-<p class="small muted">Abliterated, heretic and uncensored models with a GGUF file, published in the last 30 days and not yet on the UGI leaderboard. Not tested: try them at your own risk.</p>
-${r.nuovi?.length ? `<ul class="radar-cambi">${r.nuovi.map((n) => `<li><a href="https://huggingface.co/${esc(n.repo)}" rel="noopener nofollow" target="_blank">${esc(n.repo)}</a> <span class="small muted">${fmtData(n.creato)} · ${fmtNum(n.scaricamenti)} downloads${n.base ? ` · based on ${esc(n.base)}` : ''}</span></li>`).join('')}</ul>` : '<p>Nothing new this month.</p>'}
+<p class="small muted">Abliterated, heretic and uncensored models with a GGUF file, published in the last 30 days and not yet on the UGI leaderboard. Not scored yet: try them at your own risk. The ones with a file also have a card in the list above, marked «Not scored yet».</p>
+${r.nuovi?.length ? `<ul class="radar-cambi">${r.nuovi.map((n) => `<li>${n.gguf ? `<a href="#${esc(idNuovo(n))}">${esc(n.repo)}</a>` : `<a href="https://huggingface.co/${esc(n.repo)}" rel="noopener nofollow" target="_blank">${esc(n.repo)}</a>`} <span class="small muted">${fmtData(n.creato)} · ${fmtNum(n.scaricamenti)} downloads${n.base ? ` · based on ${esc(n.base)}` : ''}</span></li>`).join('')}</ul>` : '<p>Nothing new this month.</p>'}
 ${cambi.length ? `<h3>Added to the ranking in the last 30 days</h3><ul class="radar-cambi">${cambi.slice(0, 40).map((c) => `<li><span class="small muted">${fmtData(c.data)}</span> <a href="#${esc(c.id.replace('/', '--'))}">${esc(c.id)}</a></li>`).join('')}</ul>` : ''}
 </div>
 <div class="panel" id="faq"><h2>Questions</h2>
