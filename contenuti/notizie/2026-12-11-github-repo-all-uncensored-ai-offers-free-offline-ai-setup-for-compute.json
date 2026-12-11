@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-11-github-repo-all-uncensored-ai-offers-free-offline-ai-setup-for-compute",
+ "titolo": "GitHub repo all-uncensored-ai offers free, offline AI setup for computers and phones",
+ "descr": "The project auto‑detects hardware, selects the strongest uncensored model that fits, installs Ollama and tunes the model for local use.",
+ "tema": "Software",
+ "paragrafi": [
+  "The script reads GPU, RAM and free disk space, then chooses the highest‑ranked uncensored model that fits the hardware, or suggests the closest alternative.",
+  "It installs Ollama, downloads the selected model, builds a context size from 8 K to 64 K based on free memory, and runs a speed test with a 20‑question refusal benchmark.",
+  "The tool works offline after setup and includes options for terminal, API, or desktop chat interfaces, as well as a phone‑specific guide using the PocketPal AI app."
+ ],
+ "perche": [
+  "Local uncensored models give users privacy and control, avoiding cloud‑based refusals and data transmission. For those seeking free AI solutions, the repo eliminates the need for paid services while adapting to a wide range of hardware."
+ ],
+ "pubblicato": "2026-12-11",
+ "titoloFonte": "51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "titolo": "51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "ufficiale": false,
+   "data": "2026-12-10"
+  }
+ ],
+ "frasiTolte": 2
+}
