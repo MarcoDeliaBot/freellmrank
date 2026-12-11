@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-11-zyphra-releases-zaya1-5-8b-diffusion-a-self-speculative-moe-diffusion-",
+ "titolo": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up ",
+ "descr": "The open‑weight 8.8 B model runs up to 2.1 × faster than autoregressive decoding and scores 61.1 % on SWE‑bench Verified.",
+ "tema": "LLMs",
+ "paragrafi": [
+  "Zyphra released ZAYA1.5-8B-Diffusion, an open‑source diffusion language model built on the ZAYA1 architecture. It has 8.8 B total parameters and 1.3 B active parameters in a mixture‑of‑experts design with 16 experts per layer.",
+  "The speed gain drops to 1.4 × at that concurrency level.",
+  "In Zyphra’s internal evaluation, ZAYA1.5-8B-Diffusion reaches 61.1 % on SWE‑bench Verified, 49.5 % average across 16 coding, agentic and reasoning benchmarks, and 57.7 % on AA‑LCR long‑context reasoning, tying Nemotron 3.5 Lightning on the 16‑eval average.",
+  "The model is released under Apache 2.0, supports vLLM on NVIDIA Blackwell, H200, DGX Spark and AMD Instinct MI355X, and ships with BF16 weights. It is intended for coding, agentic work and long‑context reasoning."
+ ],
+ "perche": [
+  "ZAYA1.5-8B-Diffusion offers a fast, open‑weight alternative for developers who need high‑throughput token generation without a separate draft model. Its modest active‑parameter count makes it feasible to run on a single modern GPU, enabling local or edge deployments of agentic applications."
+ ],
+ "pubblicato": "2026-12-11",
+ "titoloFonte": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+   "titolo": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+   "ufficiale": false,
+   "data": "2026-12-11"
+  },
+  {
+   "nome": "zyphra.com",
+   "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+   "titolo": "ZAYA1.5-8B-Diffusion | Zyphra",
+   "ufficiale": true,
+   "data": "2026-12-10"
+  }
+ ],
+ "frasiTolte": 4
+}
