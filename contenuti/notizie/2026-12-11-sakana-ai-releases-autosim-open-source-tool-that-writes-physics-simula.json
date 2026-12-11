@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-11-sakana-ai-releases-autosim-open-source-tool-that-writes-physics-simula",
+ "titolo": "Sakana AI releases AutoSim, open‑source tool that writes physics simulators from data",
+ "descr": "AutoSim lets coding agents generate readable simulation code from observations, achieving the lowest final‑step error on nine of twenty benchmark datasets.",
+ "tema": "Research",
+ "paragrafi": [
+  "Sakana AI has launched AutoSim, an open‑source system where coding agents create full simulation programs from observed physical data.",
+  "The framework performs programmatic regression: an agent selects a parent program, modifies equations or discretization, evaluates rollouts in isolation, and records analysis in a local SQLite knowledge base.",
+  "On a benchmark of twenty datasets AutoSim attained the best final‑step error on nine datasets, surpassing neural surrogates and symbolic regression, while ShinkaEvolve performed better on short horizons.",
+  "Each search used a median of ten hours on eight CPU cores and processed about ninety million provider‑counted tokens, so no GPU is required for the search phase.",
+  "AutoSim is released under the Apache 2.0 license, installs via npm as @sakana-ai/autosim, and works with seven coding‑agent harnesses including Claude Code, Codex CLI and Gemini CLI."
+ ],
+ "perche": [
+  "The tool gives scientists an auditable, editable simulator instead of a black‑box model, which simplifies validation and further development."
+ ],
+ "pubblicato": "2026-12-11",
+ "titoloFonte": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+   "titolo": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+   "ufficiale": false,
+   "data": "2026-12-11"
+  },
+  {
+   "nome": "pub.sakana.ai",
+   "url": "https://pub.sakana.ai/autosim/",
+   "titolo": "AutoSim: Agents that write simulators from data",
+   "ufficiale": true,
+   "data": "2026-12-09"
+  }
+ ],
+ "frasiTolte": 1
+}
