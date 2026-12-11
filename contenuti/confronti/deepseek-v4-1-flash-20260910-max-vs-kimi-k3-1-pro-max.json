@@ -1,0 +1,29 @@
+{
+  "versione": 2,
+  "coppia": [
+    "DeepSeek-V4.1-Flash-20260910 (Max)",
+    "Kimi K3.1 Pro (Max)"
+  ],
+  "descr": "Kimi K3.1 Pro vs DeepSeek-V4.1-Flash-20260910: they are about even in Arena chat scores.",
+  "risposta": "The two models are about even in the Arena chat ranking. DeepSeek-V4.1-Flash-20260910 scores 1474 while Kimi K3.1 Pro scores 1483. The nine-point difference is considered too close to call, so neither model clearly beats the other.",
+  "dimensioni": "DeepSeek-V4.1-Flash-20260910 does not publish its size, and its weights are not open. Kimi K3.1 Pro is 2 780.1 B total, with 104.8 B active, and requires about 1 686 GB to download in a 4-bit format.",
+  "velocita": "Both models need more memory than any listed home GPU can accommodate. On RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB they are marked as online-only and do not fit in RAM for 4-bit, 8K context generation.",
+  "gratisA": "DeepSeek-V4.1-Flash-20260910 is released under an MIT license, but the site notes it cannot be tried for free on FreeLLMArena and its weights are not open, so free use is limited to the license terms.",
+  "gratisB": "Kimi K3.1 Pro offers open weights and can be downloaded and run at home under the Kimi K3.1 Pro License. It is not available for a free trial on FreeLLMArena, but the download option lets users run it locally without cost.",
+  "sceglieA": "Choose DeepSeek-V4.1-Flash-20260910 if you prefer a model from deepseek that is covered by an MIT license and you do not need to download the weights. It may suit projects that can rely on an online-only setup.",
+  "sceglieB": "Pick Kimi K3.1 Pro when you need open weights and want to run the model locally, accepting the large download size. It is suitable for users with ample storage and who can manage the licensing requirements.",
+  "categorie": {
+    "Chat": "In the Chat category DeepSeek-V4.1-Flash-20260910 scores 1474 and Kimi K3.1 Pro scores 1483, making the results about even."
+  },
+  "scritto": "2026-12-11",
+  "aggiornato": "2026-12-11",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "MIT license",
+    "gratisB": "download and run at home · Kimi K3.1 Pro License",
+    "puntiA": 1474,
+    "puntiB": 1483,
+    "dataArena": "2026-11-22"
+  }
+}

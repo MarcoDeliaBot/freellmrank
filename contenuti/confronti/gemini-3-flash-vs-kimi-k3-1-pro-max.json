@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3 Flash",
+    "Kimi K3.1 Pro (Max)"
+  ],
+  "descr": "Kimi K3.1 Pro leads Gemini 3 Flash by 10 points in Arena chat score.",
+  "risposta": "Kimi K3.1 Pro is the better model in the Arena comparison. It scores 1483 while Gemini 3 Flash scores 1473. The ten point gap counts as a real lead. Kimi K3.1 Pro sits at rank 27 of 427 models and Gemini 3 Flash is at rank 50. Voters prefer Kimi K3.1 Pro about 51 percent of the time.",
+  "dimensioni": "Gemini 3 Flash does not publish its model size. Kimi K3.1 Pro weighs 2780.1 B with 104.8 B active parameters. The 4 bit version needs roughly 1686 GB to download. Kimi K3.1 Pro provides open weights while Gemini 3 Flash does not.",
+  "velocita": "Neither model fits on the listed home GPUs. Gemini 3 Flash runs only via an online service on RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB and Ryzen AI Max+ 395 128 GB. Kimi K3.1 Pro also does not fit on any of those tested hardware.",
+  "gratisA": "Gemini 3 Flash can be accessed through Google’s free API tier. The service runs under a proprietary license. It cannot be tried free on FreeLLMArena.",
+  "gratisB": "Kimi K3.1 Pro can be downloaded and run on a personal machine. The model is released under the Kimi K3.1 Pro License. It cannot be tried free on FreeLLMArena.",
+  "sceglieA": "Choose Gemini 3 Flash if you prefer a cloud API with no local installation. It works with Google’s free tier and requires no storage. This option avoids the large download size of Kimi K3.1 Pro.",
+  "sceglieB": "Choose Kimi K3.1 Pro if you need open weights and the option to run locally. It can be run at home provided you can accommodate the large download. The model is suitable for users who want full control over the weights.",
+  "categorie": {
+    "Chat": "In the Chat arena Kimi K3.1 Pro scores 1483 against Gemini 3 Flash’s 1473. Kimi K3.1 Pro sits at rank 27 while Gemini 3 Flash is at rank 50. The lead belongs to Kimi K3.1 Pro. Gemini 3 Flash collected 31096 votes and Kimi K3.1 Pro collected 7378 votes.",
+    "WebDev (coding)": "For WebDev coding Kimi K3.1 Pro reaches 1681 while Gemini 3 Flash gets 1440. Kimi K3.1 Pro is ahead in this category. The scores reflect Kimi K3.1 Pro’s stronger performance in coding tasks."
+  },
+  "scritto": "2026-12-11",
+  "aggiornato": "2026-12-11",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "Kimi K3.1 Pro (Max)",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "download and run at home · Kimi K3.1 Pro License",
+    "puntiA": 1473,
+    "puntiB": 1483,
+    "dataArena": "2026-11-22"
+  }
+}
