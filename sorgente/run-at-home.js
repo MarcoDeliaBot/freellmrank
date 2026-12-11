@@ -12,6 +12,10 @@ const SOLO_PESI = new Set(['image', 'video', 'edit', 'i2v', 'vedit']); // modell
 let dati = null;
 let categoria = 'chat';
 let fuoco = null; // repository del modello da spiegare (clic su "Explain")
+// 11/12/2026, Marco: la tabella si mette in ordine con un clic (punteggio, velocità, memoria, dimensione).
+// verso: -1 = dal più grande, 1 = dal più piccolo. «punti» dal più grande = l'ordine di sempre (Arena, poi gli altri gruppi).
+let ordine = { col: 'punti', verso: -1 };
+const VERSO_INIZIALE = { punti: -1, vel: -1, serve: 1, taglia: 1 };
 const PAROLE = 500, TOKEN_PER_PAROLA = 1.3; // una risposta lunga: circa 650 token
 
 // Spiegazione a parole + tabella di tutti i livelli di quantizzazione per un modello
@@ -135,6 +139,56 @@ function tessere(h) {
   $('tiles').innerHTML = righe.map(([a, b, c]) => `<div class="tile"><span class="small muted">${a}</span><b>${b}</b><span class="small muted">${esc(c)}</span></div>`).join('');
 }
 
+// ---------- ordine della tabella ----------
+// Le righe che non entrano («Troppo grande») restano sempre in fondo. Senza valore (velocità per immagini, punteggio dei
+// modelli senza voti) in fondo al loro gruppo. Il punteggio del Chat Index è su un'altra scala: si ordina a parte, dopo i votati.
+function ordina(righe) {
+  const { col, verso } = ordine;
+  if (col === 'punti' && verso === -1) return righe; // l'ordine di sempre
+  const gruppoPunti = (m) => (m.senzaVoti ? 2 : m.indice ? 1 : 0);
+  const valore = ({ m, r }) => (col === 'vel' ? r.vel : col === 'serve' ? r.serve : col === 'taglia' ? m.hf.b : m.senzaVoti ? null : m.punti);
+  const indice = new Map(righe.map((x, i) => [x, i]));
+  const pos = righe.filter((x) => x.r.dove !== 'no'), no = righe.filter((x) => x.r.dove === 'no');
+  pos.sort((a, b) => {
+    if (col === 'punti' && gruppoPunti(a.m) !== gruppoPunti(b.m)) return gruppoPunti(a.m) - gruppoPunti(b.m);
+    const va = valore(a), vb = valore(b);
+    if (va == null || vb == null) return (va == null) - (vb == null) || indice.get(a) - indice.get(b);
+    return verso * (va - vb) || indice.get(a) - indice.get(b);
+  });
+  righe.splice(0, righe.length, ...pos, ...no);
+  return righe;
+}
+function thOrdina(col, nome) {
+  const attivo = ordine.col === col;
+  const freccia = attivo ? (ordine.verso === -1 ? '↓' : '↑') : '↕';
+  return `<th data-etichetta="${esc(nome)}"${attivo ? ` aria-sort="${ordine.verso === -1 ? 'descending' : 'ascending'}"` : ''}><button type="button" class="th-ordina${attivo ? ' attivo' : ''}" data-ordina="${col}">${nome} <span aria-hidden="true">${freccia}</span></button></th>`;
+}
+// sopra la tabella: quale punteggio (categoria) e in che ordine. Serve anche sul telefono, dove i titoli delle colonne non si vedono.
+function barraOrdine() {
+  const cats = [...document.querySelectorAll('.tabs button[data-cat]')].map((b) => [b.dataset.cat, b.textContent.trim()]);
+  const colonne = [['punti', t('thPunti')], ['vel', t('thVelocita')], ['serve', t('thServe')], ['taglia', t('thTaglia')]];
+  return `<div class="ordina-barra">
+<label>${t('tabMostra')} <select id="tab-cat">${cats.map(([id, nome]) => `<option value="${id}"${id === categoria ? ' selected' : ''}>${esc(nome)}</option>`).join('')}</select></label>
+<label>${t('tabOrdina')} <select id="tab-ordina">${colonne.map(([id, nome]) => `<option value="${id}"${id === ordine.col ? ' selected' : ''}>${esc(nome)}</option>`).join('')}</select></label>
+<button type="button" class="btn piccolo" id="tab-verso" aria-label="${esc(t('tabVerso'))}" title="${esc(t('tabVerso'))}">${ordine.verso === -1 ? '↓' : '↑'} ${ordine.verso === -1 ? t('tabGiu') : t('tabCresce')}</button>
+</div>
+<p class="small muted">${t('tabSpiegaPunti')}</p>`;
+}
+function cambiaOrdine(col, verso, focus) {
+  ordine = { col, verso: verso ?? VERSO_INIZIALE[col] };
+  calcola();
+  document.getElementById(focus)?.focus();
+}
+document.addEventListener('click', (e) => {
+  const th = e.target.closest('[data-ordina]');
+  if (th) { const col = th.dataset.ordina; cambiaOrdine(col, ordine.col === col ? -ordine.verso : undefined); document.querySelector(`[data-ordina="${col}"]`)?.focus(); return; }
+  if (e.target.closest('#tab-verso')) cambiaOrdine(ordine.col, -ordine.verso, 'tab-verso');
+});
+document.addEventListener('change', (e) => {
+  if (e.target.id === 'tab-ordina') cambiaOrdine(e.target.value, undefined, 'tab-ordina');
+  if (e.target.id === 'tab-cat') { document.querySelector(`.tabs button[data-cat="${e.target.value}"]`)?.click(); $('tab-cat')?.focus(); }
+});
+
 function calcola() {
   if (!dati) return;
   const h = hardware();
@@ -248,6 +302,7 @@ ${conVel.map(({ m, r }) => `<div class="vg-riga" tabindex="0" data-tip="${esc(t(
     .concat(nuoviOk.slice(0, 12))
     .concat(senza.filter((x) => x.r.dove !== 'no').slice(0, 15))
     .concat(votati.filter((x) => x.r.dove === 'no').slice(0, 5));
+  ordina(righe);
   const maxPunti = Math.max(...votati.map((x) => x.m.punti)), minPunti = Math.min(...votati.map((x) => x.m.punti));
   const cellaPunti = (m) => (m.indice
     ? `<span class="tag indice" title="${esc(t('tipIndice', { p: m.punti }))}">${t('indice')}</span><div class="org">${m.punti} · #${m.pos}</div>`
@@ -261,13 +316,14 @@ ${conVel.map(({ m, r }) => `<div class="vg-riga" tabindex="0" data-tip="${esc(t(
   $('tabella').innerHTML = `<div class="panel"><h2>${t('tabTitolo')}</h2>
 <p>${t('tabSu', { hw: `<b>${esc(hwTab)}</b>`, ram: h.ram ? t('gRam', { ram: h.ram }) : '' })}</p>
 <div class="legenda small"><span><i class="p-gpu"></i>${t('gBlu')}</span><span><i class="p-ram"></i>${t('gArancio')}</span></div>
-<div class="tw"><table><thead><tr><th>${t('thModello')}</th><th>${t('thDove')}</th><th>${t('thPunti')}</th><th>${t('thTaglia')}</th><th>${t('thServe')}</th><th>${t('thVelocita')}</th><th></th></tr></thead><tbody>
+${barraOrdine()}
+<div class="tw"><table><thead><tr><th>${t('thModello')}</th><th>${t('thDove')}</th>${thOrdina('serve', t('thServe'))}${thOrdina('vel', t('thVelocita'))}${thOrdina('taglia', t('thTaglia'))}${thOrdina('punti', t('thPunti'))}<th></th></tr></thead><tbody>
 ${righe.map(({ m, r }) => `<tr${r.dove === 'no' ? ' class="spento"' : ''}><td class="m"><b>${esc(m.nome)}</b><div class="org">${esc(m.org)} · <a href="https://huggingface.co/${esc(m.hf.repo)}" rel="noopener">${t('modello')}</a>${m.gated ? t('licenza') : ''}</div></td>
 <td>${chip(r)}</td>
-<td class="n">${cellaPunti(m)}</td>
-<td class="n">${numB(m.hf.b)} B${m.hf.att && m.hf.att < m.hf.b ? `<div class="org">${t('attiviRiga', { a: numB(m.hf.att) })}</div>` : ''}</td>
 <td class="cella-mem"><span class="n">${fmtGB(r.serve)}</span>${barraMemoria(r, h, false)}</td>
 <td class="n">${r.vel != null ? fmtVel(r.vel) + ' tok/s' : '—'}</td>
+<td class="n">${numB(m.hf.b)} B${m.hf.att && m.hf.att < m.hf.b ? `<div class="org">${t('attiviRiga', { a: numB(m.hf.att) })}</div>` : ''}</td>
+<td class="n">${cellaPunti(m)}</td>
 <td><button type="button" class="btn piccolo" data-spiega="${esc(m.hf.repo)}">${t('spiega')}</button></td></tr>`).join('')}
 </tbody></table></div>
 <p class="small muted">${t('tabNota')}${conIndice.length ? ` ${t('tabNotaIndice')}` : ''}</p></div>`;
