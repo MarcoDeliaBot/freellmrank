@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-11-hugging-face-launches-hf-s3ream-for-petabyte-scale-s3-to-hub-transfers",
+ "titolo": "Hugging Face launches hf‑s3ream for petabyte‑scale S3 to Hub transfers",
+ "descr": "The new open‑source tool moves over 1,000 TiB from Amazon S3 to Hugging Face Buckets in under six hours, costing less than $1 per TiB.",
+ "tema": "Software",
+ "paragrafi": [
+  "Hugging Face announced hf‑s3ream, a streaming copy utility that transfers data directly from an AWS S3 bucket to a Hugging Face Storage Bucket.",
+  "The copy runs on Hugging Face Jobs, billed by the minute, and can be started from a terminal or a browser‑based Space without installing additional software on the user’s machine.",
+  "The tool splits the work into many parallel copier jobs, each reading from S3 and writing with Xet, the Hub’s chunk‑based storage system, which avoids re‑uploading existing chunks.",
+  "hf‑s3ream is positioned for datasets of many terabytes or petabytes, where traditional methods like mount‑s3, hf sync, or rclone become limited by local machine bandwidth and uptime."
+ ],
+ "perche": [
+  "For AI developers and researchers, hf‑s3ream removes the need for a high‑capacity intermediary server, speeding up large dataset migrations and reducing operational overhead. The open‑source nature aligns with the free‑model community, enabling easier access to massive data without relying on costly local storage solutions."
+ ],
+ "pubblicato": "2026-12-11",
+ "titoloFonte": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+ "fonti": [
+  {
+   "nome": "Hugging Face",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "titolo": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "ufficiale": true,
+   "data": "2026-12-11"
+  }
+ ],
+ "frasiTolte": 1
+}

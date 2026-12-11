@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-11-qwen-paper-qwen-svg-unified-vision-language-audio-generation-via-pure-",
+ "titolo": "Qwen paper: Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+ "descr": "Qwen-SVG uses pure code to generate images, text and sound from a shared representation.",
+ "tema": "Research",
+ "paragrafi": [
+  "A new paper titled Qwen-SVG proposes a unified approach to multimodal generation by representing vision, language and audio as executable code.",
+  "The system draws images and video frames with SVG elements such as <path>, <linearGradient> and <animateTransform>.",
+  "Multilingual text is rendered using <text> tags, while calligraphic strokes are traced with <path> elements.",
+  "Audio synthesis relies on <cosine> for quantized cosine coefficients and <band> for low‑level noise, decoded by a JavaScript module.",
+  "The authors provide a GitHub repository, a project page and a technical report for further exploration."
+ ],
+ "perche": [
+  "For developers, Qwen-SVG offers a transparent, code‑centric way to produce multimodal content without hidden latent spaces. Researchers can study explicit semantic alignment across modalities, and the open‑source release supports free experimentation with unified generation."
+ ],
+ "pubblicato": "2026-12-11",
+ "titoloFonte": "Qwen paper: Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.15631",
+   "titolo": "Qwen paper: Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+   "ufficiale": true,
+   "data": "2026-12-08"
+  }
+ ],
+ "frasiTolte": 1
+}
