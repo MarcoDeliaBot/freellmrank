@@ -1,0 +1,258 @@
+{
+ "tipo": "skill",
+ "slug": "obsidianmd-obsidian-skills-obsidian-markdown",
+ "key": "agent skill obsidianmd/obsidian-skills obsidian-markdown",
+ "name": "obsidian-markdown",
+ "repository": "obsidianmd/obsidian-skills",
+ "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+ "skillPath": "plugins/obsidian/skills/obsidian-markdown/SKILL.md",
+ "installSelection": "In the installer, select only obsidian-markdown. This review covers plugins/obsidian/skills/obsidian-markdown.",
+ "titolo": "obsidian-markdown: Agent Skill",
+ "date": "2026-12-11",
+ "descr": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax.",
+ "problem": "Need images?",
+ "problemEvidence": "images",
+ "audience": [
+  "Claude Code",
+  "Codex",
+  "Gemini CLI",
+  "Cursor",
+  "OpenCode"
+ ],
+ "install": "npx skills add https://github.com/obsidianmd/obsidian-skills",
+ "example": "[[Note Name]]                          Link to note\n[[Note Name|Display Text]]             Custom display text\n[[Note Name#Heading]]                  Link to heading\n[[Note Name#^block-id]]                Link to block\n[[#Heading in same note]]              Same-note heading link",
+ "exampleSource": {
+  "file": "plugins/obsidian/skills/obsidian-markdown/SKILL.md",
+  "line": 24
+ },
+ "features": [
+  {
+   "label": "Obsidian Flavored Markdown Skill",
+   "detail": "Create and edit valid Obsidian Flavored Markdown.",
+   "evidence": {
+    "quote": "Create and edit valid Obsidian Flavored Markdown. Obsidian extends CommonMark and GFM with wikilinks, embeds, callouts, properties, comments, and other syntax. This skill covers only Obsidian-specific extensions -- standard Markdown (headings, bold, italic, lists, quotes, code blocks, tables) is assumed knowledge.",
+    "url": "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-markdown/SKILL.md"
+   }
+  },
+  {
+   "label": "Obsidian Flavored Markdown Skill",
+   "detail": "Obsidian extends CommonMark and GFM with wikilinks, embeds, callouts, properties, comments, and other syntax.",
+   "evidence": {
+    "quote": "Create and edit valid Obsidian Flavored Markdown. Obsidian extends CommonMark and GFM with wikilinks, embeds, callouts, properties, comments, and other syntax. This skill covers only Obsidian-specific extensions -- standard Markdown (headings, bold, italic, lists, quotes, code blocks, tables) is assumed knowledge.",
+    "url": "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-markdown/SKILL.md"
+   }
+  },
+  {
+   "label": "Obsidian Flavored Markdown Skill",
+   "detail": "This skill covers only Obsidian-specific extensions -- standard Markdown (headings, bold, italic, lists, quotes, code blocks, tables) is assumed knowledge.",
+   "evidence": {
+    "quote": "Create and edit valid Obsidian Flavored Markdown. Obsidian extends CommonMark and GFM with wikilinks, embeds, callouts, properties, comments, and other syntax. This skill covers only Obsidian-specific extensions -- standard Markdown (headings, bold, italic, lists, quotes, code blocks, tables) is assumed knowledge.",
+    "url": "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-markdown/SKILL.md"
+   }
+  }
+ ],
+ "limits": [
+  "The README does not state a hardware requirement for this skill. Assistant costs and permissions depend on your setup.",
+  "Static checks cannot prove that a skill is safe. Review the pinned source and its dependencies before installing. Updates require a new check."
+ ],
+ "screenshots": [],
+ "fonti": [
+  {
+   "url": "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/README.md",
+   "testo": "Agent Skills for use with Obsidian.\n\nThese skills follow the [Agent Skills specification](https://agentskills.io/specification), so they work with any agent that supports skills, including Claude Code, Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes Agent, Kiro, Muse, OpenCode, and [many more](https://agentskills.io/clients).\n\n## Installation\n\nObsidian is an official plugin for Claude, ChatGPT, Dots, Cursor, Grok Bot, Hermes, and Kiro. Most other agents can install the skills from GitHub.\n\n### Claude\n\nAdd [Obsidian](https://claude.ai/customize/plugins/id/a38fa062-ebd3-48e0-9a0a-1875a6e94ad5%40anthropic-plugin-directory) from the official Claude plugin directory.\n\nFor the Claude Code CLI use:\n\n```sh\nclaude plugin marketplace add obsidianmd/obsidian-skills\nclaude plugin install obsidian@obsidian-skills\n```\n\nFrom within a Claude Code session:\n\n```sh\n/plugin marketplace add obsidianmd/obsidian-skills\n/plugin install obsidian@obsidian-skills\n```\n\nTo get new skills later, run `claude plugin update obsidian@obsidian-skills`.\n\n### ChatGPT\n\nAdd [Obsidian](https://chatgpt.com/plugins/plugins_6aee4fde227881919d61b034b1c31096) from the ChatGPT plugin directory. The plugin works in ChatGPT, Codex, and Dots.\n\nTo install from this repo instead:\n\n```sh\ncodex plugin marketplace add obsidianmd/obsidian-skills\n```\n\nThen install Obsidian from the plugin directory in Codex or the ChatGPT desktop app.\n\n### Antigravity\n\nIn the Antigravity CLI, run:\n\n```sh\nagy plugin install https://github.com/obsidianmd/obsidian-skills\n```\n\n### Grok Bot\n\nOpen [Obsidian for Grok Bot](https://x.ai/bot/plugin/88871845) and select **Add to Grok Bot**.\n\n### Muse\n\nAsk Muse to install the skills from https://github.com/obsidianmd/obsidian-skills.\n\nMuse runs in Meta's cloud, so the `obsidian-cli` skill doesn't work there. If you use Obsidian Headless in Muse, you sign in and sync your vault in Meta's cloud.\n\n### Cursor\n\nInstall [Obsidian](https://cursor.com/marketplace/obsidian) from the Cursor Marketplace.\n\n### Hermes Agent\n\nInstall [Obsidian](https://hermes-agent.nousresearch.com/marketplace/obsidian) from the Hermes Marketplace, or run:\n\n```sh\nhermes plugins install obsidian\n```\n\n### Kiro\n\n```sh\nkiro-cli powers install obsidian\n```\n\n### GitHub Copilot, OpenCode, and other agents\n\nInstall with [npx skills](https://github.com/vercel-labs/skills), which asks which agents to install into:\n\n```sh\nnpx skills add https://github.com/obsidianmd/obsidian-skills\n```\n\nTo install by hand, copy the folders in `plugins/obsidian/skills/` into your agent's skills folder, e.g. `~/.copilot/skills/` for GitHub Copilot.\n\n## Release maintenance\n\nUpdate the plugin version in every manifest with:\n\n```sh\n./scripts/bump.sh patch\n```\n\nThe script also accepts `major`, `minor`, or an explicit version like `1.1.0`.\n\nGemini CLI installs from the latest GitHub release, so publish a release for each version, tagged with the version number. The `Gemini release archive` workflow then attaches `obsidian-gemini.tar.gz`, which has real copies of the skills. Don't attach other files to a release, because Gemini CLI only picks a file when there's exactly one; otherwise it falls back to the source archive, which has no Gemini manifest. To build the archive locally, run `./scripts/package-gemini.sh`.\n\n## Skills\n\n| Skill                                                          | Description                                                                                                                                                                                |\n| -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |\n| [obsidian-markdown](plugins/obsidian/skills/obsidian-markdown) | Create and edit [Obsidian Flavored Markdown](https://help.obsidian.md/obsidian-flavored-markdown) (`.md`) with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax |\n| [obsidian-bases](plugins/obsidian/skills/obsidian-bases)       | Create and edit [Obsidian Bases](https://help.obsidian.md/bases/syntax) (`.base`) with views, filters, formulas, and summaries                                                             |\n| [json-canvas](plugins/obsidian/skills/json-canvas)             | Create and edit [JSON Canvas](https://jsoncanvas.org/) files (`.canvas`) with nodes, edges, groups, and connections                                                                        |\n| [obsidian-cli](plugins/obsidian/skills/obsidian-cli)           | Interact with Obsidian vaults via the [Obsidian CLI](https://help.obsidian.md/cli) including plugin and theme development                                                                  |\n| [obsidian-headless](plugins/obsidian/skills/obsidian-headless) | Sync and publish vaults from the command line with [Obsidian Headless](https://help.obsidian.md/headless), without the desktop app                                                         |\n| [defuddle](plugins/obsidian/skills/defuddle)                   | Extract clean markdown from web pages using [Defuddle](https://github.com/kepano/defuddle), removing clutter to save tokens                                                                |\n| [knap](plugins/obsidian/skills/knap)                           | Render Markdown templates from JSON or CSV data using [Knap](https://github.com/obsidianmd/knap), including batch file generation                                                          |\n",
+   "sha256": "c0691010d98796838a25f6a4e767e610b70e52b59dc7eeafeb2b9a37579565c7",
+   "tipo": "README"
+  },
+  {
+   "url": "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-markdown/SKILL.md",
+   "testo": "---\nname: obsidian-markdown\ndescription: Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes.\n---\n\n# Obsidian Flavored Markdown Skill\n\nCreate and edit valid Obsidian Flavored Markdown. Obsidian extends CommonMark and GFM with wikilinks, embeds, callouts, properties, comments, and other syntax. This skill covers only Obsidian-specific extensions -- standard Markdown (headings, bold, italic, lists, quotes, code blocks, tables) is assumed knowledge.\n\n## Workflow: Creating an Obsidian Note\n\n1. **Add frontmatter** with properties (title, tags, aliases) at the top of the file. See [PROPERTIES.md](references/PROPERTIES.md) for all property types.\n2. **Write content** using standard Markdown for structure, plus Obsidian-specific syntax below.\n3. **Link related notes** using wikilinks (`[[Note]]`) for internal vault connections, or standard Markdown links for external URLs.\n4. **Embed content** from other notes, images, or PDFs using the `![[embed]]` syntax. See [EMBEDS.md](references/EMBEDS.md) for all embed types.\n5. **Add callouts** for highlighted information using `> [!type]` syntax. See [CALLOUTS.md](references/CALLOUTS.md) for all callout types.\n6. **Verify** the note renders correctly in Obsidian's reading view.\n\n> When choosing between wikilinks and Markdown links: use `[[wikilinks]]` for notes within the vault (Obsidian tracks renames automatically) and `[text](url)` for external URLs only.\n\n## Internal Links (Wikilinks)\n\n```markdown\n[[Note Name]]                          Link to note\n[[Note Name|Display Text]]             Custom display text\n[[Note Name#Heading]]                  Link to heading\n[[Note Name#^block-id]]                Link to block\n[[#Heading in same note]]              Same-note heading link\n```\nInside Markdown tables, escape wikilink alias pipes as `[[Note\\|Alias]]` so the alias separator is not parsed as a table cell delimiter. When a table follows a paragraph, leave a blank line above it, or it renders as plain text.\n\nLinks resolve by file name, not by the `aliases` property. A bare `[[Alias]]` stays unresolved; write `[[Note|Alias]]` to show an alias.\n\nDefine a block ID by appending `^block-id` to any paragraph:\n\n```markdown\nThis paragraph can be linked to. ^my-block-id\n```\n\nFor lists and quotes, place the block ID on a separate line after the block:\n\n```markdown\n> A quote block\n\n^quote-id\n```\n\n## Embeds\n\nPrefix any wikilink with `!` to embed its content inline:\n\n```markdown\n![[Note Name]]                         Embed full note\n![[Note Name#Heading]]                 Embed section\n![[image.png]]                         Embed image\n![[image.png|300]]                     Embed image with width\n![[document.pdf#page=3]]               Embed PDF page\n```\n\nSee [EMBEDS.md](references/EMBEDS.md) for audio, video, search embeds, and external images.\n\n## Callouts\n\n```markdown\n> [!note]\n> Basic callout.\n\n> [!warning] Custom Title\n> Callout with a custom title.\n\n> [!faq]- Collapsed by default\n> Foldable callout (- collapsed, + expanded).\n```\n\nCommon types: `note`, `tip`, `warning`, `info`, `example`, `quote`, `bug`, `danger`, `success`, `failure`, `question`, `abstract`, `todo`.\n\nSee [CALLOUTS.md](references/CALLOUTS.md) for the full list with aliases, nesting, and custom CSS callouts.\n\n## Properties (Frontmatter)\n\n```yaml\n---\ntitle: My Note\ndate: 2024-01-15\ntags:\n  - project\n  - active\naliases:\n  - Alternative Name\ncssclasses:\n  - custom-class\n---\n```\n\nDefault properties: `tags` (searchable labels), `aliases` (alternative names offered in link suggestions; links still use the file name), `cssclasses` (CSS classes for styling).\n\nSee [PROPERTIES.md](references/PROPERTIES.md) for all property types, tag syntax rules, and advanced usage.\n\n## Tags\n\n```markdown\n#tag                    Inline tag\n#nested/tag             Nested tag with hierarchy\n```\n\nTags can contain letters, numbers, underscores, hyphens, and forward slashes, but must include at least one non-numerical character (`#1984` is invalid, `#1984book` is valid). A space ends a tag, so `#my tag` is the tag `#my`. Tags can also be defined in frontmatter under the `tags` property.\n\n## Comments\n\n```markdown\nThis is visible %%but this is hidden%% text.\n\n%%\nThis entire block is hidden in reading view.\n%%\n```\n\n## Obsidian-Specific Formatting\n\n```markdown\n==Highlighted text==                   Highlight syntax\n==🔴Highlighted text==                 Colored highlight (Obsidian 1.14.1 and later)\n```\n\nA colored highlight starts with 🔴, 🟠, 🟡, 🟢, 🔵 or 🟣 (or the matching square) right after `==`. Other emoji stay as text.\n\n## Math (LaTeX)\n\n```markdown\nInline: $e^{i\\pi} + 1 = 0$\n\nBlock:\n$$\n\\frac{a}{b} = c\n$$\n```\n\n## Diagrams (Mermaid)\n\n````markdown\n```mermaid\ngraph TD\n    A[Start] --> B{Decision}\n    B -->|Yes| C[Do this]\n    B -->|No| D[Do that]\n```\n````\n\nTo link Mermaid nodes to Obsidian notes, add `class NodeName internal-link;`.\n\n## Footnotes\n\n```markdown\nText with a footnote[^1].\n\n[^1]: Footnote content.\n\nInline footnote.^[This is inline.]\n```\n\n## Complete Example\n\n````markdown\n---\ntitle: Project Alpha\ndate: 2024-01-15\ntags:\n  - project\n  - active\nstatus: in-progress\n---\n\n# Project Alpha\n\nThis project aims to [[improve workflow]] using modern techniques.\n\n> [!important] Key Deadline\n> The first milestone is due on ==January 30th==.\n\n## Tasks\n\n- [x] Initial planning\n- [ ] Development phase\n  - [ ] Backend implementation\n  - [ ] Frontend design\n\n## Notes\n\nThe algorithm uses $O(n \\log n)$ sorting. See [[Algorithm Notes#Sorting]] for details.\n\n![[Architecture Diagram.png|600]]\n\nReviewed in [[Meeting Notes 2024-01-10#Decisions]].\n````\n\n## References\n\n- [Obsidian Flavored Markdown](https://help.obsidian.md/obsidian-flavored-markdown)\n- [Internal links](https://help.obsidian.md/links)\n- [Embed files](https://help.obsidian.md/embeds)\n- [Callouts](https://help.obsidian.md/callouts)\n- [Properties](https://help.obsidian.md/properties)\n",
+   "sha256": "f1c4ff5257d3f9743af797d755cabeef129f553704d5ff67ebf1239f9569f081",
+   "tipo": "SKILL.md"
+  },
+  {
+   "url": "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-markdown/references/CALLOUTS.md",
+   "testo": "# Callouts Reference\n\n## Basic Callout\n\n```markdown\n> [!note]\n> This is a note callout.\n\n> [!info] Custom Title\n> This callout has a custom title.\n\n> [!tip] Title Only\n```\n\n## Foldable Callouts\n\n```markdown\n> [!faq]- Collapsed by default\n> This content is hidden until expanded.\n\n> [!faq]+ Expanded by default\n> This content is visible but can be collapsed.\n```\n\n## Nested Callouts\n\n```markdown\n> [!question] Outer callout\n> > [!note] Inner callout\n> > Nested content\n```\n\n## Supported Callout Types\n\n| Type | Aliases | Color / Icon |\n|------|---------|-------------|\n| `note` | - | Blue, pencil |\n| `abstract` | `summary`, `tldr` | Teal, clipboard |\n| `info` | - | Blue, info |\n| `todo` | - | Blue, checkbox |\n| `tip` | `hint`, `important` | Cyan, flame |\n| `success` | `check`, `done` | Green, checkmark |\n| `question` | `help`, `faq` | Yellow, question mark |\n| `warning` | `caution`, `attention` | Orange, warning |\n| `failure` | `fail`, `missing` | Red, X |\n| `danger` | `error` | Red, zap |\n| `bug` | - | Red, bug |\n| `example` | - | Purple, list |\n| `quote` | `cite` | Gray, quote |\n\n## Custom Callouts (CSS)\n\n```css\n.callout[data-callout=\"custom-type\"] {\n  --callout-color: 255, 0, 0;\n  --callout-icon: lucide-alert-circle;\n}\n```\n",
+   "sha256": "9912ec2e3f8711f65b8ceb82cc19cbffc5e6f8ccf2ab627e18926c522c383d8b",
+   "tipo": "Skill reference"
+  },
+  {
+   "url": "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-markdown/references/EMBEDS.md",
+   "testo": "# Embeds Reference\n\n## Embed Notes\n\n```markdown\n![[Note Name]]\n![[Note Name#Heading]]\n![[Note Name#^block-id]]\n```\n\n## Embed Images\n\n```markdown\n![[image.png]]\n![[image.png|640x480]]    Width x Height\n![[image.png|300]]        Width only (maintains aspect ratio)\n```\n\n## External Images\n\n```markdown\n![Alt text](https://example.com/image.png)\n![Alt text|300](https://example.com/image.png)\n```\n\n## Embed Audio\n\n```markdown\n![[audio.mp3]]\n![[audio.ogg]]\n```\n\n## Embed PDF\n\n```markdown\n![[document.pdf]]\n![[document.pdf#page=3]]\n![[document.pdf#height=400]]\n```\n\n## Embed Bases\n\n```markdown\n![[BaseFile.base]]\n![[BaseFile.base#View Name]]\n```\n\n## Embed Lists\n\n```markdown\n![[Note#^list-id]]\n```\n\nWhere the list has a block ID:\n\n```markdown\n- Item 1\n- Item 2\n- Item 3\n\n^list-id\n```\n\n## Embed Search Results\n\n````markdown\n```query\ntag:#project status:done\n```\n````\n",
+   "sha256": "63b6205507e28fb58cf200bc348a2b139e50ae739743e2e6316732148973cb7a",
+   "tipo": "Skill reference"
+  },
+  {
+   "url": "https://github.com/obsidianmd/obsidian-skills/blob/9c9560a870fd490b0e1a847f2c8401a50e2d931d/plugins/obsidian/skills/obsidian-markdown/references/PROPERTIES.md",
+   "testo": "# Properties (Frontmatter) Reference\n\nProperties use YAML frontmatter at the start of a note:\n\n```yaml\n---\ntitle: My Note Title\ndate: 2024-01-15\ntags:\n  - project\n  - important\naliases:\n  - My Note\n  - Alternative Name\ncssclasses:\n  - custom-class\nstatus: in-progress\nrating: 4.5\ncompleted: false\ndue: 2024-02-01T14:30:00\n---\n```\n\n## Property Types\n\n| Type | Example |\n|------|---------|\n| Text | `title: My Title` |\n| Number | `rating: 4.5` |\n| Checkbox | `completed: true` |\n| Date | `date: 2024-01-15` |\n| Date & Time | `due: 2024-01-15T14:30:00` |\n| List | `tags: [one, two]` or YAML list |\n| Tags | Only for the `tags` property |\n\nLinks go in Text or List properties: `related: \"[[Other Note]]\"`. Always quote wikilinks in YAML, because an unquoted `[[Other Note]]` is read as a nested list, not a link.\n\n## Default Properties\n\n- `tags` - Note tags (searchable, shown in graph view)\n- `aliases` - Alternative names for the note, offered in link suggestions. A bare `[[Alias]]` doesn't resolve; write `[[Note|Alias]]`\n- `cssclasses` - CSS classes applied to the note in reading/editing view\n\n## Tags\n\n```markdown\n#tag\n#nested/tag\n#tag-with-dashes\n#tag_with_underscores\n```\n\nTags can contain: letters (any language), numbers, underscores `_`, hyphens `-`, forward slashes `/` (for nesting). A tag needs at least one non-numerical character (`#1984book`, not `#1984`), and a space ends it.\n\nIn frontmatter:\n\n```yaml\n---\ntags:\n  - tag1\n  - nested/tag2\n---\n```\n",
+   "sha256": "f2d01b096a1c981a675e86b6a8c46bab271b278497646d465467b8120043b87c",
+   "tipo": "Skill reference"
+  }
+ ],
+ "claims": [
+  "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax.",
+  "npx skills add https://github.com/obsidianmd/obsidian-skills",
+  "[[Note Name]]                          Link to note\n[[Note Name|Display Text]]             Custom display text\n[[Note Name#Heading]]                  Link to heading\n[[Note Name#^block-id]]                Link to block\n[[#Heading in same note]]              Same-note heading link",
+  "Obsidian Flavored Markdown Skill",
+  "Create and edit valid Obsidian Flavored Markdown.",
+  "Obsidian Flavored Markdown Skill",
+  "Obsidian extends CommonMark and GFM with wikilinks, embeds, callouts, properties, comments, and other syntax.",
+  "Obsidian Flavored Markdown Skill",
+  "This skill covers only Obsidian-specific extensions -- standard Markdown (headings, bold, italic, lists, quotes, code blocks, tables) is assumed knowledge."
+ ],
+ "flow": [
+  "Add frontmatter with properties (title, tags, aliases) at the top of the file. See PROPERTIES.md for all property types.",
+  "Write content using standard Markdown for structure, plus Obsidian-specific syntax below.",
+  "Link related notes using wikilinks ([[Note]]) for internal vault connections, or standard Markdown links for external URLs."
+ ],
+ "topics": [
+  "agents",
+  "agentskills",
+  "bases",
+  "chatgpt",
+  "claude",
+  "claude-code",
+  "claude-skills",
+  "cli",
+  "codex",
+  "defuddle",
+  "grok-bot",
+  "hermes",
+  "jsoncanvas",
+  "knap",
+  "markdown",
+  "md",
+  "obsidian",
+  "openclaw",
+  "opencode",
+  "skills"
+ ],
+ "metrics": {
+  "date": "2026-12-11",
+  "stars": 57976,
+  "growth7d": null,
+  "installs": 104483,
+  "installs24h": null,
+  "license": "MIT",
+  "lastCommit": "2026-11-26T17:43:18Z"
+ },
+ "security": {
+  "passed": true,
+  "complete": true,
+  "date": "2026-12-11",
+  "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+  "scope": "plugins/obsidian/skills/obsidian-markdown",
+  "skillPath": "plugins/obsidian/skills/obsidian-markdown/SKILL.md",
+  "files": 4,
+  "checked": [
+   "download-and-execute",
+   "remote-eval",
+   "obfuscation",
+   "sensitive-read",
+   "external-data-send",
+   "postinstall",
+   "remote-code-load",
+   "environment-secret-read",
+   "multiline-data-send",
+   "all-files",
+   "installation-scope",
+   "symlinks",
+   "size-limits"
+  ],
+  "errors": [],
+  "warnings": [],
+  "status": "passed",
+  "version": "3-scoped",
+  "policySha256": "4bafac39932b847e561faff67bbd1deea0b6b8a5dd47bb82a08635d471d9dbf6",
+  "manifest": [
+   {
+    "file": "plugins/obsidian/skills/obsidian-markdown/SKILL.md",
+    "sha256": "f1c4ff5257d3f9743af797d755cabeef129f553704d5ff67ebf1239f9569f081",
+    "bytes": 6120
+   },
+   {
+    "file": "plugins/obsidian/skills/obsidian-markdown/references/CALLOUTS.md",
+    "sha256": "9912ec2e3f8711f65b8ceb82cc19cbffc5e6f8ccf2ab627e18926c522c383d8b",
+    "bytes": 1238
+   },
+   {
+    "file": "plugins/obsidian/skills/obsidian-markdown/references/EMBEDS.md",
+    "sha256": "63b6205507e28fb58cf200bc348a2b139e50ae739743e2e6316732148973cb7a",
+    "bytes": 861
+   },
+   {
+    "file": "plugins/obsidian/skills/obsidian-markdown/references/PROPERTIES.md",
+    "sha256": "f2d01b096a1c981a675e86b6a8c46bab271b278497646d465467b8120043b87c",
+    "bytes": 1461
+   }
+  ]
+ },
+ "writing": {
+  "scope": "skill",
+  "dailyCap": 200,
+  "calls": 1,
+  "neurons": 0,
+  "tokens": 0,
+  "accepted": 0,
+  "fallback": 9,
+  "writer": "deterministic",
+  "attempts": [
+   {
+    "provider": "workers",
+    "model": "gpt-oss-120b",
+    "max": 3200,
+    "usage": null,
+    "tokens": 0,
+    "neurons": 0,
+    "accepted": 0,
+    "error": "/api/scrivi 429: Daily writing budget used. Try tomorrow.",
+    "status": 429
+   }
+  ],
+  "endpoint": "https://freellmarena.com",
+  "error": "/api/scrivi 429: Daily writing budget used. Try tomorrow.",
+  "status": 429,
+  "factsHash": "639a4902cf2078d73cc60af977c7b839c6080b2b05d6702d5da6b98e59ecf94a"
+ },
+ "videoVerified": {
+  "date": "2026-12-11T04:53:08.949Z",
+  "cardHash": "fc170ecff389afcd84cc39673350deb02d52079e0b7257ba583ee5d1295e0c9c",
+  "formats": [
+   {
+    "release": "video-skill-obsidianmd-obsidian-skills-obsidian-markdown",
+    "seconds": 111.18,
+    "frames": [
+     "fotogrammi/scena-01.jpg",
+     "fotogrammi/scena-02.jpg",
+     "fotogrammi/scena-03.jpg",
+     "fotogrammi/scena-04.jpg",
+     "fotogrammi/scena-05.jpg",
+     "fotogrammi/scena-06.jpg",
+     "fotogrammi/scena-07.jpg",
+     "fotogrammi/scena-08.jpg",
+     "fotogrammi/scena-09.jpg",
+     "fotogrammi/scena-10.jpg"
+    ]
+   },
+   {
+    "release": "video-breve-skill-obsidianmd-obsidian-skills-obsidian-markdown",
+    "seconds": 20,
+    "frames": [
+     "fotogrammi/scena-01.jpg",
+     "fotogrammi/scena-02.jpg",
+     "fotogrammi/scena-03.jpg",
+     "fotogrammi/scena-04.jpg"
+    ]
+   }
+  ]
+ },
+ "category": "coding",
+ "archiveMetrics": {
+  "date": "2026-12-11",
+  "stars": 57976,
+  "growth7d": null,
+  "installs": 104483,
+  "installs24h": null,
+  "license": "MIT",
+  "lastCommit": "2026-11-26T17:43:18Z"
+ }
+}

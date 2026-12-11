@@ -398,7 +398,13 @@
   "lastCommit": "2026-12-09T22:14:25Z"
  },
  "licenseReview": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "spdx": "MIT"
- }
+ },
+ "retirement": {
+  "reason": "security",
+  "date": "2026-12-11",
+  "evidence": "undocumented-network-host; undocumented-network-host; undocumented-network-host; undocumented-network-host; undocumented-network-host; undocumented-network-host; undocumented-network-host; undocumented-network-host; undocumented-network-host; undocumented-network-host"
+ },
+ "revoked": false
 }
