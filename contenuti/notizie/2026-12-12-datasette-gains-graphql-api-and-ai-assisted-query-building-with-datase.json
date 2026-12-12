@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-12-datasette-gains-graphql-api-and-ai-assisted-query-building-with-datase",
+ "titolo": "Datasette gains GraphQL API and AI‑assisted query building with datasette-graphql",
+ "descr": "The new datasette-graphql plugin adds a /graphql endpoint to SQLite‑based Datasette and integrates with Datasette Agent for AI‑driven GraphQL query construction.",
+ "tema": "Software",
+ "paragrafi": [
+  "On 11 December 2026 Simon Willison released the datasette-graphql plugin, which automatically creates a GraphQL endpoint for each attached SQLite database in Datasette.",
+  "By default the endpoint lives at /graphql, and developers can change the path via metadata.json settings.",
+  "The latest version also supports Datasette Agent, allowing users to receive AI assistance—demonstrated by GPT‑6.3 Astra offering a creative workaround for denormalized data.",
+  "The plugin enables typical GraphQL operations such as fetching tables, single records, nested objects, filtering, sorting, pagination and full‑text search, all mapped to underlying SQLite queries.",
+  "This release is part of the Datasette Advent 2026 series, following previous days that introduced JSON API, local LLMs, and schema migrations."
+ ],
+ "perche": [
+  "The integration lets developers query SQLite data with GraphQL without manual schema work, while AI assistance can speed up query creation, especially for complex or imperfect datasets. Users seeking free or locally hosted models can combine this with open‑source LLMs to keep the workflow entirely on‑premise."
+ ],
+ "pubblicato": "2026-12-12",
+ "titoloFonte": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+ "fonti": [
+  {
+   "nome": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "titolo": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "ufficiale": false,
+   "data": "2026-12-11"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/simonw/datasette-graphql",
+   "titolo": "GitHub - simonw/datasette-graphql: Datasette plugin providing an automatic GraphQL API for your SQLite databases · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-11"
+  }
+ ],
+ "frasiTolte": 0
+}
