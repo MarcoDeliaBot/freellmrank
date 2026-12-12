@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-12-openai-google-and-anthropic-depend-on-same-small-group-of-data-supplie",
+ "titolo": "OpenAI, Google and Anthropic depend on same small group of data suppliers, study finds",
+ "descr": "Research mapping 1,950 supplier links shows leading LLM developers share key data providers, raising risk of outages or data poisoning.",
+ "tema": "Business",
+ "paragrafi": [
+  "The study reconstructed the commercial data supply network for large language models using public reports, company disclosures and technical documents, uncovering 1,950 typed supply relationships among 1,386 companies.",
+  "It revealed that OpenAI, Google and Anthropic share a larger than expected set of direct data and labour suppliers, with Scale AI and Mercor identified as the biggest single points of failure.",
+  "Network analysis showed clusters aligned with national borders, the two largest centred on US and Chinese firms; US developers rely more on independent overseas suppliers, while Chinese firms mainly use domestic workers and in‑house sources.",
+  "The authors warn that \"A disruption at a shared supplier could affect several developers\" and note that faulty or poisoned data could propagate downstream through model reuse.",
+  "Direct ties between US and Chinese firms are sparse; US firms mainly provide model access to Chinese buyers, whereas Chinese firms primarily supply data or annotation services to US buyers."
+ ],
+ "perche": [
+  "For users, the common data backbone means that an outage or malicious tampering at a single supplier could degrade many popular models, both paid and free. Developers of free or locally hosted models may try to lessen reliance on these shared vendors by curating their own data or using alternative pipelines, thereby reducing exposure to systemic supply‑chain risks."
+ ],
+ "pubblicato": "2026-12-12",
+ "titoloFonte": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+ "fonti": [
+  {
+   "nome": "The Decoder",
+   "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+   "titolo": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+   "ufficiale": false,
+   "data": "2026-12-12"
+  },
+  {
+   "nome": "arxiv.org",
+   "url": "https://arxiv.org/html/2612.15301v1",
+   "titolo": "Shared roots, national divides: Mapping the commercial data supply network for large language models",
+   "ufficiale": true,
+   "data": "2026-12-12"
+  }
+ ],
+ "frasiTolte": 0
+}
