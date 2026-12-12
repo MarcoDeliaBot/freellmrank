@@ -1,0 +1,43 @@
+{
+ "nome": "2026-12-12-openai-adds-persistent-mode-to-gpt-6-3-astra-boosts-usage-limits",
+ "titolo": "OpenAI adds Persistent Mode to GPT-6.3 Astra, boosts usage limits",
+ "descr": "GPT-6.3 Astra launches with Persistent Mode, 3× higher usage for Plus users, API pricing unchanged, and new audio‑video support.",
+ "tema": "LLMs",
+ "paragrafi": [
+  "OpenAI released GPT-6.3 Astra, its latest flagship model for coding, visual design and professional work. It is live in ChatGPT desktop, Codex and the API as gpt-6.3-astra.",
+  "The launch adds Persistent Mode, which is off by default. Users can turn it on in desktop settings or use the /persistent or /goal commands. In the API it is a beta setting that accepts a JSON deadline up to 24 hours.",
+  "Persistent Mode lets the model keep working without new prompts. Between checks it enters a resting state that uses no tokens, but OpenAI warns overall token use can rise and users may reach limits sooner.",
+  "Benchmarks show GPT-6.3 Astra leads on Terminal-Bench 4.1, outperforming Gemini 4 Neon and Claude Fable 5.2. OpenAI reports 67.3% accuracy at $4.40 per task, far lower than Fable’s $49.98.",
+  "Plus, Pro and Business plans get three times the usage allowance of the prior model, and serving speeds are 25% faster.",
+  "The model also processes audio and video directly, treating sound as tokens and encoding video frames together, expanding its multimodal capabilities."
+ ],
+ "perche": [
+  "For paid ChatGPT users, Persistent Mode can automate long‑running tasks such as code migration or 3D design, but higher token consumption may increase costs. The three‑fold usage boost makes the model more reachable for Plus, Pro and Business customers. Free or locally hosted models lack built‑in persistent reasoning and have smaller context windows, so they remain less suited for multi‑hour autonomous work. The new features highlight the advantage of OpenAI’s cloud service over free alternatives."
+ ],
+ "pubblicato": "2026-12-12",
+ "titoloFonte": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+ "fonti": [
+  {
+   "nome": "The Decoder",
+   "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+   "titolo": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+   "ufficiale": false,
+   "data": "2026-12-12"
+  },
+  {
+   "nome": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "titolo": "GPT-6.3 Astra",
+   "ufficiale": false,
+   "data": "2026-12-11"
+  },
+  {
+   "nome": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode/",
+   "titolo": "OpenAI launches GPT-6.3 Astra with Persistent mode",
+   "ufficiale": false,
+   "data": "2026-12-11"
+  }
+ ],
+ "frasiTolte": 1
+}

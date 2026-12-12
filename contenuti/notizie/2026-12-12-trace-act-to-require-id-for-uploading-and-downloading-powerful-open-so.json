@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-12-trace-act-to-require-id-for-uploading-and-downloading-powerful-open-so",
+ "titolo": "TRACE Act to require ID for uploading and downloading powerful open‑source AI models",
+ "descr": "Bipartisan bill by Reps. Gottheimer and Moolenaar would force platforms like Hugging Face and GitHub to verify users who share or obtain high‑parameter AI models from foreign adversaries.",
+ "tema": "Policy",
+ "paragrafi": [
+  "On December 9, 2026 Congress members Josh Gottheimer and John Moolenaar introduced the TRACE Act, a bipartisan proposal aimed at tracking open‑weight AI models.",
+  "The bill would obligate open‑source platforms such as Hugging Face and GitHub to collect identity information from anyone who uploads or downloads powerful AI models, agents, or hacking tools that come from foreign adversaries, with a primary focus on Chinese‑developed software.",
+  "Uploaders must present a government ID, while downloaders must supply name, country, affiliation, verified email, phone number and, if required, payment details; downloading weights via the command line also counts.",
+  "Commerce would set a parameter‑based threshold to define a covered model; any model above that limit or derived from a foreign entity of concern would trigger the registration rules, and quantized or distilled versions would still be treated as frontier models.",
+  "Penalties include fines up to $50,000 for platforms and $10,000 for individual users, with separate provisions allowing daily fines of $1 million to $10 million for prohibited releases. Industry leaders such as Clement Delangue and John Carmack have expressed opposition, noting concerns for open‑source innovation."
+ ],
+ "perche": [
+  "The act adds a compliance layer for AI developers and users, making anonymous access to high‑capacity open‑source models harder and potentially slowing rapid experimentation.,For users who rely on free or locally hosted models, the requirement may push them toward self‑hosted solutions that stay off regulated platforms or encourage the community to create models that remain below the commerce‑set threshold."
+ ],
+ "pubblicato": "2026-12-12",
+ "titoloFonte": "[AINews] TRACE Act tracks Open Weights Downloads",
+ "fonti": [
+  {
+   "nome": "Latent Space",
+   "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+   "titolo": "[AINews] TRACE Act tracks Open Weights Downloads",
+   "ufficiale": false,
+   "data": "2026-12-12"
+  },
+  {
+   "nome": "gottheimer.house.gov",
+   "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+   "titolo": "RELEASE: Gottheimer, Moolenaar Introduce Bipartisan Legislation to Stop Cybercriminals from Using Open Source AI Hacking Tools",
+   "ufficiale": true,
+   "data": "2026-12-09"
+  }
+ ],
+ "frasiTolte": 0
+}
