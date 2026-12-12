@@ -1,14 +1,14 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "https://skills.sh/trending",
- "observedAt": "2026-12-11T04:46:07.543Z",
+ "observedAt": "2026-12-12T04:43:00.189Z",
  "entries": [
   {
    "rank": 1,
    "repository": "beltsh/superpowers",
    "skill": "ai-video-generation",
-   "date": "2026-12-11",
-   "commit": "2c9b2027e90007e04e908bfbc7a88c5e934d9aa9",
+   "date": "2026-12-12",
+   "commit": "ca81c95c6d8ec8cf99ba5114a38b89090bcf75f9",
    "skillPath": "tools/video/ai-video-generation/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -75,8 +75,8 @@
    "rank": 2,
    "repository": "beltsh/superpowers",
    "skill": "ai-image-generation",
-   "date": "2026-12-11",
-   "commit": "2c9b2027e90007e04e908bfbc7a88c5e934d9aa9",
+   "date": "2026-12-12",
+   "commit": "ca81c95c6d8ec8cf99ba5114a38b89090bcf75f9",
    "skillPath": "tools/image/ai-image-generation/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -138,8 +138,8 @@
    "rank": 3,
    "repository": "beltsh/superpowers",
    "skill": "twitter-automation",
-   "date": "2026-12-11",
-   "commit": "2c9b2027e90007e04e908bfbc7a88c5e934d9aa9",
+   "date": "2026-12-12",
+   "commit": "ca81c95c6d8ec8cf99ba5114a38b89090bcf75f9",
    "skillPath": "tools/social/twitter-automation/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -181,8 +181,8 @@
    "rank": 4,
    "repository": "beltsh/superpowers",
    "skill": "ai-avatar-video",
-   "date": "2026-12-11",
-   "commit": "2c9b2027e90007e04e908bfbc7a88c5e934d9aa9",
+   "date": "2026-12-12",
+   "commit": "ca81c95c6d8ec8cf99ba5114a38b89090bcf75f9",
    "skillPath": "tools/video/ai-avatar-video/SKILL.md",
    "status": "warning",
    "reasons": [
@@ -232,20 +232,9 @@
   },
   {
    "rank": 5,
-   "repository": "vercel-labs/agent-browser",
-   "skill": "agent-browser",
-   "date": "2026-12-11",
-   "commit": "ddf1e81cacfaf5c1e3fc2c004e4372875e03f38c",
-   "skillPath": "skills/agent-browser/SKILL.md",
-   "status": "passed",
-   "reasons": [],
-   "publishable": true
-  },
-  {
-   "rank": 6,
    "repository": "designed-by-ai/skills",
    "skill": "design-mobile-apps",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
    "skillPath": "skills/design-mobile-apps/SKILL.md",
    "status": "warning",
@@ -285,10 +274,49 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
+   "rank": 6,
+   "repository": "vercel-labs/agent-browser",
+   "skill": "agent-browser",
+   "date": "2026-12-12",
+   "commit": "ba0a27f66c7a6e592a80c537e40495503f1880c9",
+   "skillPath": "skills/agent-browser/SKILL.md",
+   "status": "passed",
+   "reasons": [],
+   "publishable": true
+  },
+  {
    "rank": 7,
+   "repository": "vercel-labs/skills",
+   "skill": "find-skills",
+   "date": "2026-12-12",
+   "commit": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3",
+   "skillPath": "skills/find-skills/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "skills/find-skills/SKILL.md",
+     "line": 28,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/find-skills/SKILL.md",
+     "line": 90,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/find-skills/SKILL.md",
+     "line": 100,
+     "reason": "documented-installer"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 8,
    "repository": "microsoft/azure-skills",
    "skill": "microsoft-foundry",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
    "skillPath": "skills/microsoft-foundry/SKILL.md",
    "status": "blocked",
@@ -806,22 +834,283 @@
    ]
   },
   {
-   "rank": 8,
+   "rank": 9,
    "repository": "microsoft/azure-skills",
-   "skill": "azure-reliability",
-   "date": "2026-12-11",
+   "skill": "azure-diagnostics",
+   "date": "2026-12-12",
    "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
-   "skillPath": "skills/azure-reliability/SKILL.md",
-   "status": "passed",
-   "reasons": [],
+   "skillPath": "skills/azure-diagnostics/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "skills/azure-diagnostics/troubleshooting/messaging/azure-eventhubs-py.md",
+     "line": 11,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-diagnostics/troubleshooting/messaging/azure-servicebus-py.md",
+     "line": 9,
+     "reason": "sensitive-read"
+    }
+   ],
    "publishable": false,
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 9,
+   "rank": 10,
+   "repository": "microsoft/azure-skills",
+   "skill": "azure-storage",
+   "date": "2026-12-12",
+   "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+   "skillPath": "skills/azure-storage/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "skills/azure-storage/references/sdk-usage.md",
+     "line": 22,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-storage/references/sdk-usage.md",
+     "line": 23,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-storage/references/sdk/azure-data-tables-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-storage/references/sdk/azure-storage-blob-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-storage/references/sdk/azure-storage-blob-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-storage/references/sdk/azure-storage-file-datalake-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-storage/references/sdk/azure-storage-file-share-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-storage/references/sdk/azure-storage-file-share-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-storage/references/sdk/azure-storage-queue-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-storage/references/sdk/azure-storage-queue-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 11,
+   "repository": "microsoft/azure-skills",
+   "skill": "appinsights-instrumentation",
+   "date": "2026-12-12",
+   "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+   "skillPath": "skills/appinsights-instrumentation/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "skills/appinsights-instrumentation/references/nodejs.md",
+     "line": 7,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/appinsights-instrumentation/references/python.md",
+     "line": 7,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/appinsights-instrumentation/references/sdk/azure-monitor-opentelemetry-exporter-py.md",
+     "line": 9,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/appinsights-instrumentation/references/sdk/azure-monitor-opentelemetry-py.md",
+     "line": 9,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/appinsights-instrumentation/references/sdk/azure-monitor-opentelemetry-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 12,
+   "repository": "microsoft/azure-skills",
+   "skill": "azure-deploy",
+   "date": "2026-12-12",
+   "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+   "skillPath": "skills/azure-deploy/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "skills/azure-deploy/references/recipes/azd/errors.md",
+     "line": 16,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-deploy/references/recipes/azd/functions-deploy.md",
+     "line": 80,
+     "reason": "external-data-send"
+    },
+    {
+     "file": "skills/azure-deploy/references/recipes/cicd/errors.md",
+     "line": 5,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-deploy/references/sdk/azd-deployment.md",
+     "line": 8,
+     "reason": "download-and-execute"
+    },
+    {
+     "file": "skills/azure-deploy/references/sdk/azure-identity-dotnet.md",
+     "line": 4,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/azure-deploy/references/sdk/azure-identity-py.md",
+     "line": 9,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-deploy/references/sdk/azure-identity-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 13,
+   "repository": "microsoft/azure-skills",
+   "skill": "azure-compliance",
+   "date": "2026-12-12",
+   "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+   "skillPath": "skills/azure-compliance/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "skills/azure-compliance/references/sdk/azure-keyvault-keys-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-compliance/references/sdk/azure-keyvault-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/azure-compliance/references/sdk/azure-keyvault-secrets-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 14,
+   "repository": "microsoft/azure-skills",
+   "skill": "entra-app-registration",
+   "date": "2026-12-12",
+   "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+   "skillPath": "skills/entra-app-registration/SKILL.md",
+   "status": "warning",
+   "reasons": [
+    {
+     "file": "skills/entra-app-registration/SKILL.md",
+     "line": 83,
+     "reason": "external-data-send"
+    },
+    {
+     "file": "skills/entra-app-registration/references/console-app-example.md",
+     "line": 128,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/entra-app-registration/references/console-app-example.md",
+     "line": 257,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/entra-app-registration/references/console-app-example.md",
+     "line": 85,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/azure-identity-dotnet.md",
+     "line": 4,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/azure-identity-py.md",
+     "line": 9,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/azure-identity-rust.md",
+     "line": 4,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/azure-identity-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/azure-keyvault-py.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/azure-keyvault-secrets-ts.md",
+     "line": 8,
+     "reason": "documented-installer"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/microsoft-azure-webjobs-extensions-authentication-events-dotnet.md",
+     "line": 13,
+     "reason": "sensitive-read"
+    },
+    {
+     "file": "skills/entra-app-registration/references/sdk/microsoft-azure-webjobs-extensions-authentication-events-dotnet.md",
+     "line": 17,
+     "reason": "sensitive-read"
+    }
+   ],
+   "publishable": false,
+   "contentReason": "no exact installation command for this repository in README"
+  },
+  {
+   "rank": 15,
    "repository": "microsoft/azure-skills",
    "skill": "azure-prepare",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
    "skillPath": "skills/azure-prepare/SKILL.md",
    "status": "warning",
@@ -996,94 +1285,22 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 10,
+   "rank": 16,
    "repository": "microsoft/azure-skills",
-   "skill": "airunway-aks-setup",
-   "date": "2026-12-11",
+   "skill": "azure-kusto",
+   "date": "2026-12-12",
    "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
-   "skillPath": "skills/airunway-aks-setup/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "skills/airunway-aks-setup/references/powershell-notes.md",
-     "line": 51,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/airunway-aks-setup/references/powershell-notes.md",
-     "line": 52,
-     "reason": "environment-secret-read"
-    },
-    {
-     "file": "skills/airunway-aks-setup/references/steps/step-5-deploy.md",
-     "line": 34,
-     "reason": "environment-secret-read"
-    }
-   ],
+   "skillPath": "skills/azure-kusto/SKILL.md",
+   "status": "passed",
+   "reasons": [],
    "publishable": false,
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 11,
-   "repository": "microsoft/azure-skills",
-   "skill": "azure-validate",
-   "date": "2026-12-11",
-   "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
-   "skillPath": "skills/azure-validate/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "skills/azure-validate/references/recipes/azcli/README.md",
-     "line": 69,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-validate/references/recipes/azcli/errors.md",
-     "line": 9,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-validate/references/recipes/azd/README.md",
-     "line": 137,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-validate/references/recipes/azd/errors.md",
-     "line": 17,
-     "reason": "documented-installer"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 12,
-   "repository": "microsoft/azure-skills",
-   "skill": "azure-diagnostics",
-   "date": "2026-12-11",
-   "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
-   "skillPath": "skills/azure-diagnostics/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "skills/azure-diagnostics/troubleshooting/messaging/azure-eventhubs-py.md",
-     "line": 11,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/azure-diagnostics/troubleshooting/messaging/azure-servicebus-py.md",
-     "line": 9,
-     "reason": "sensitive-read"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 13,
+   "rank": 17,
    "repository": "microsoft/azure-skills",
    "skill": "azure-ai",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
    "skillPath": "skills/azure-ai/SKILL.md",
    "status": "blocked",
@@ -1166,10 +1383,10 @@
    ]
   },
   {
-   "rank": 14,
+   "rank": 18,
    "repository": "microsoft/azure-skills",
    "skill": "azure-enterprise-infra-planner",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
    "skillPath": "skills/azure-enterprise-infra-planner/SKILL.md",
    "status": "warning",
@@ -1189,307 +1406,33 @@
    "contentReason": "no exact installation command for this repository in README"
   },
   {
-   "rank": 15,
-   "repository": "microsoft/azure-skills",
-   "skill": "azure-storage",
-   "date": "2026-12-11",
-   "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
-   "skillPath": "skills/azure-storage/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "skills/azure-storage/references/sdk-usage.md",
-     "line": 22,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-storage/references/sdk-usage.md",
-     "line": 23,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-storage/references/sdk/azure-data-tables-py.md",
-     "line": 8,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-storage/references/sdk/azure-storage-blob-py.md",
-     "line": 8,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-storage/references/sdk/azure-storage-blob-ts.md",
-     "line": 8,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-storage/references/sdk/azure-storage-file-datalake-py.md",
-     "line": 8,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-storage/references/sdk/azure-storage-file-share-py.md",
-     "line": 8,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-storage/references/sdk/azure-storage-file-share-ts.md",
-     "line": 8,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-storage/references/sdk/azure-storage-queue-py.md",
-     "line": 8,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-storage/references/sdk/azure-storage-queue-ts.md",
-     "line": 8,
-     "reason": "documented-installer"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 16,
-   "repository": "microsoft/azure-skills",
-   "skill": "azure-compliance",
-   "date": "2026-12-11",
-   "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
-   "skillPath": "skills/azure-compliance/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "skills/azure-compliance/references/sdk/azure-keyvault-keys-ts.md",
-     "line": 8,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-compliance/references/sdk/azure-keyvault-py.md",
-     "line": 8,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-compliance/references/sdk/azure-keyvault-secrets-ts.md",
-     "line": 8,
-     "reason": "documented-installer"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 17,
-   "repository": "microsoft/azure-skills",
-   "skill": "appinsights-instrumentation",
-   "date": "2026-12-11",
-   "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
-   "skillPath": "skills/appinsights-instrumentation/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "skills/appinsights-instrumentation/references/nodejs.md",
-     "line": 7,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/appinsights-instrumentation/references/python.md",
-     "line": 7,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/appinsights-instrumentation/references/sdk/azure-monitor-opentelemetry-exporter-py.md",
-     "line": 9,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/appinsights-instrumentation/references/sdk/azure-monitor-opentelemetry-py.md",
-     "line": 9,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/appinsights-instrumentation/references/sdk/azure-monitor-opentelemetry-ts.md",
-     "line": 8,
-     "reason": "documented-installer"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
-   "rank": 18,
-   "repository": "microsoft/azure-skills",
-   "skill": "entra-app-registration",
-   "date": "2026-12-11",
-   "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
-   "skillPath": "skills/entra-app-registration/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "skills/entra-app-registration/SKILL.md",
-     "line": 83,
-     "reason": "external-data-send"
-    },
-    {
-     "file": "skills/entra-app-registration/references/console-app-example.md",
-     "line": 128,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/entra-app-registration/references/console-app-example.md",
-     "line": 257,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/entra-app-registration/references/console-app-example.md",
-     "line": 85,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/entra-app-registration/references/sdk/azure-identity-dotnet.md",
-     "line": 4,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/entra-app-registration/references/sdk/azure-identity-py.md",
-     "line": 9,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/entra-app-registration/references/sdk/azure-identity-rust.md",
-     "line": 4,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/entra-app-registration/references/sdk/azure-identity-ts.md",
-     "line": 8,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/entra-app-registration/references/sdk/azure-keyvault-py.md",
-     "line": 8,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/entra-app-registration/references/sdk/azure-keyvault-secrets-ts.md",
-     "line": 8,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/entra-app-registration/references/sdk/microsoft-azure-webjobs-extensions-authentication-events-dotnet.md",
-     "line": 13,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/entra-app-registration/references/sdk/microsoft-azure-webjobs-extensions-authentication-events-dotnet.md",
-     "line": 17,
-     "reason": "sensitive-read"
-    }
-   ],
-   "publishable": false,
-   "contentReason": "no exact installation command for this repository in README"
-  },
-  {
    "rank": 19,
    "repository": "microsoft/azure-skills",
-   "skill": "azure-kubernetes",
-   "date": "2026-12-11",
+   "skill": "azure-quotas",
+   "date": "2026-12-12",
    "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
-   "skillPath": "skills/azure-kubernetes/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "skills/azure-kubernetes/azure-kubernetes-app-deploy/knowledge-packs/frameworks/aspnet-core.md",
-     "line": 148,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/azure-kubernetes/azure-kubernetes-app-deploy/knowledge-packs/frameworks/django.md",
-     "line": 23,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-kubernetes/azure-kubernetes-app-deploy/knowledge-packs/frameworks/express.md",
-     "line": 118,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/azure-kubernetes/azure-kubernetes-app-deploy/knowledge-packs/frameworks/fastapi.md",
-     "line": 165,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-kubernetes/azure-kubernetes-app-deploy/knowledge-packs/frameworks/flask.md",
-     "line": 180,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-kubernetes/azure-kubernetes-app-deploy/knowledge-packs/frameworks/nestjs.md",
-     "line": 37,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-kubernetes/azure-kubernetes-app-deploy/knowledge-packs/frameworks/spring-boot.md",
-     "line": 97,
-     "reason": "sensitive-read"
-    }
-   ],
+   "skillPath": "skills/azure-quotas/SKILL.md",
+   "status": "passed",
+   "reasons": [],
    "publishable": false,
    "contentReason": "no exact installation command for this repository in README"
   },
   {
    "rank": 20,
    "repository": "microsoft/azure-skills",
-   "skill": "azure-deploy",
-   "date": "2026-12-11",
+   "skill": "discover-azure-skills",
+   "date": "2026-12-12",
    "commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
-   "skillPath": "skills/azure-deploy/SKILL.md",
-   "status": "warning",
-   "reasons": [
-    {
-     "file": "skills/azure-deploy/references/recipes/azd/errors.md",
-     "line": 16,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/azure-deploy/references/recipes/azd/functions-deploy.md",
-     "line": 80,
-     "reason": "external-data-send"
-    },
-    {
-     "file": "skills/azure-deploy/references/recipes/cicd/errors.md",
-     "line": 5,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/azure-deploy/references/sdk/azd-deployment.md",
-     "line": 8,
-     "reason": "download-and-execute"
-    },
-    {
-     "file": "skills/azure-deploy/references/sdk/azure-identity-dotnet.md",
-     "line": 4,
-     "reason": "sensitive-read"
-    },
-    {
-     "file": "skills/azure-deploy/references/sdk/azure-identity-py.md",
-     "line": 9,
-     "reason": "documented-installer"
-    },
-    {
-     "file": "skills/azure-deploy/references/sdk/azure-identity-ts.md",
-     "line": 8,
-     "reason": "documented-installer"
-    }
-   ],
+   "skillPath": "skills/discover-azure-skills/SKILL.md",
+   "status": "passed",
+   "reasons": [],
    "publishable": false,
    "contentReason": "no exact installation command for this repository in README"
   }
  ],
  "counts": {
-  "passed": 2,
-  "warning": 16,
+  "passed": 4,
+  "warning": 14,
   "blocked": 2
  }
 }
