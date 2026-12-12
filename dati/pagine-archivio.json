@@ -29840,6 +29840,30 @@
     "tipo": "News"
    },
    "data": "2026-12-11"
+  },
+  "/blog/news-2026-12-12-mozilla-finds-146-firefox-bugs-using-openai-gpt-6-cyber-in-three-weeks.html": {
+   "post": {
+    "slug": "news-2026-12-12-mozilla-finds-146-firefox-bugs-using-openai-gpt-6-cyber-in-three-weeks",
+    "titolo": "Mozilla finds 146 Firefox bugs using OpenAI GPT‑6 Cyber in three weeks",
+    "descr": "An agentic GPT‑6 Cyber workflow uncovered 146 bugs, including 17 high‑severity, boosting Mozilla's security program eightfold.",
+    "data": "2026-12-12",
+    "tema": "Research",
+    "corpo": "Mozilla built an agentic workflow around OpenAI's GPT‑6 Cyber model to scan Firefox code.\n\nIn about three weeks of live testing the system identified 146 bugs, 17 of which were high‑severity.\n\nThe pipeline combines code scans, commit scans and pattern searches, then uses virtual‑machine agents to generate test cases and suggested patches.\n\nFindings pass two verification gates before engineers review, patch and merge them, keeping a low false‑positive rate.\n\nMozilla reports an eight‑fold increase in both bug discovery and fixes compared with 2025, and the approach helped prevent successful attacks at the 2026 Pwn2Own competition.\n\n## What it means for you\n\nFor users of free or locally hosted models, it highlights the performance gap with cutting‑edge commercial AI and may steer interest toward hybrid workflows that combine open tools with specialized services.\n\n## Sources\n\n- [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security), OpenAI (official), 11 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-12-mozilla-finds-146-firefox-bugs-using-openai-gpt-6-cyber-in-three-weeks).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-11"
+  },
+  "/blog/news-2026-12-12-serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia.html": {
+   "post": {
+    "slug": "news-2026-12-12-serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia",
+    "titolo": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+    "descr": "Benchmarking Nemotron 3.5 Super VL with prefix caching yields 5.4 requests per second per four‑GPU server, guiding GPU sizing for retailers.",
+    "data": "2026-12-12",
+    "tema": "Guides",
+    "corpo": "NVIDIA released a technical blog detailing how retailers can scale an AI shopping assistant built on Nemotron 3.5 Super VL and LangChain Deep Agents.\n\nThe blueprint records every model call and replays scripted shopper journeys on four H100 GPUs using vLLM and the AIPerf benchmark tool.\n\nWith prefix caching enabled, about 60% of prompt tokens are served from cache, cutting prefill work by roughly 2.5× and raising throughput to 1.4‑1.7×, reaching 5.4 requests per second per four‑GPU server.\n\nNVIDIA suggests further gains of up to 8× more users and an 85% drop in first‑token latency on B200 GPUs when using Dynamo KV‑aware routing with session affinity.\n\n## What it means for you\n\nRetailers can estimate GPU needs and control inference costs by following the blueprint, which may lower barriers for deploying custom assistants. For users of free or locally hosted models, the study highlights how caching and routing optimizations can dramatically improve performance, a lesson applicable to open‑source LLM deployments.\n\n## Sources\n\n- [Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/), NVIDIA Developer (official), 11 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-12-serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-11"
   }
  },
  "ricostruzione": {

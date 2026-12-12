@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-12-mozilla-finds-146-firefox-bugs-using-openai-gpt-6-cyber-in-three-weeks",
+ "titolo": "Mozilla finds 146 Firefox bugs using OpenAI GPT‑6 Cyber in three weeks",
+ "descr": "An agentic GPT‑6 Cyber workflow uncovered 146 bugs, including 17 high‑severity, boosting Mozilla's security program eightfold.",
+ "tema": "Research",
+ "paragrafi": [
+  "Mozilla built an agentic workflow around OpenAI's GPT‑6 Cyber model to scan Firefox code.",
+  "In about three weeks of live testing the system identified 146 bugs, 17 of which were high‑severity.",
+  "The pipeline combines code scans, commit scans and pattern searches, then uses virtual‑machine agents to generate test cases and suggested patches.",
+  "Findings pass two verification gates before engineers review, patch and merge them, keeping a low false‑positive rate.",
+  "Mozilla reports an eight‑fold increase in both bug discovery and fixes compared with 2025, and the approach helped prevent successful attacks at the 2026 Pwn2Own competition."
+ ],
+ "perche": [
+  "For users of free or locally hosted models, it highlights the performance gap with cutting‑edge commercial AI and may steer interest toward hybrid workflows that combine open tools with specialized services."
+ ],
+ "pubblicato": "2026-12-12",
+ "titoloFonte": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+ "fonti": [
+  {
+   "nome": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "titolo": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "ufficiale": true,
+   "data": "2026-12-11"
+  }
+ ],
+ "frasiTolte": 1
+}
