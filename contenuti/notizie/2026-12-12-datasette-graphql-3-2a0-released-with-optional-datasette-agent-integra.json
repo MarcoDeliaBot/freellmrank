@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-12-datasette-graphql-3-2a0-released-with-optional-datasette-agent-integra",
+ "titolo": "datasette-graphql 3.2a0 released with optional Datasette Agent integration",
+ "descr": "The new pre‑release adds GraphQL API generation for SQLite and can work with Datasette Agent to aid query composition.",
+ "tema": "Software",
+ "paragrafi": [
+  "Simon Willison announced the 3.2a0 pre‑release of the datasette-graphql plugin on 11 December 2026.",
+  "The plugin automatically creates a GraphQL endpoint for any SQLite database managed by Datasette.",
+  "An optional integration with Datasette Agent is included; when both are installed, the agent receives tools to help compose and test GraphQL queries.",
+  "The release is tagged 3.2a0 on GitHub with commit hash 5af7558 and was signed with a verified GPG key.",
+  "The announcement references issue #110 and mentions a demonstration video posted alongside the release."
+ ],
+ "perche": [
+  "Developers can now expose SQLite data via GraphQL without writing schema code, speeding up API creation. The Agent integration offers a low‑code way to explore queries, benefiting users who prefer lightweight, open‑source tooling over proprietary solutions."
+ ],
+ "pubblicato": "2026-12-12",
+ "titoloFonte": "datasette-graphql 3.2a0",
+ "fonti": [
+  {
+   "nome": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+   "titolo": "datasette-graphql 3.2a0",
+   "ufficiale": false,
+   "data": "2026-12-11"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/simonw/datasette-graphql/releases/tag/3.2a0",
+   "titolo": "Release 3.2a0 · simonw/datasette-graphql · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-11"
+  }
+ ],
+ "frasiTolte": 0
+}
