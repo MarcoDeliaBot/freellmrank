@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-12",
  "suite": {
   "versione": "decision-index-0.3",
   "test": 42,
@@ -2274,6 +2274,32 @@
    },
    "vision": null,
    "licenza": null
+  },
+  {
+   "id": "clef-2",
+   "nome": "clef-2",
+   "org": "Cloudflare",
+   "tipo": "full fine-tune",
+   "b": 56.9,
+   "stimato": false,
+   "repo": "Cloudflare/clef-2",
+   "base": "Qwen/Qwen4-35B-A3B",
+   "nota": null,
+   "punti": 61.73,
+   "pubblico": 76.8,
+   "ms": 327.7,
+   "p95": 722.6,
+   "ece": 0.0317,
+   "acc": 0.8547,
+   "aree": {
+    "knowledge": 73.5,
+    "language": 69.6,
+    "retrieval": 80.3,
+    "tools": 88.5,
+    "arts": 75.6
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
   },
   {
    "id": "starlord-9b-v2.1-preview",
