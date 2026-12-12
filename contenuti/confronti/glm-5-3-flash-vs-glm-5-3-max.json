@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "GLM-5.3-Flash",
+    "GLM-5.3 (Max)"
+  ],
+  "descr": "GLM-5.3-Flash and GLM-5.3 are about even in Arena scores and both need massive hardware.",
+  "risposta": "The two models are essentially tied in the Arena chat test. Their scores differ by only five points, which the Arena calls too close to call. Neither model shows a clear advantage over the other. Choose based on other factors such as size or coding performance.",
+  "dimensioni": "GLM-5.3-Flash weighs in at 321.3 B total, with 24.7 B active parameters, and requires about 196 GB to download in 4-bit mode. GLM-5.3 is larger at 753.3 B total, 50.2 B active, and needs roughly 458 GB for a 4-bit download. The size gap is noticeable for anyone with bandwidth limits.",
+  "velocita": "Both models exceed the memory limits of the listed home hardware. They do not fit on RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, or Ryzen AI Max+ 395 128 GB when run in 4-bit mode with an 8K context. Running them locally would require larger systems.",
+  "gratisA": "GLM-5.3-Flash can be downloaded and run at home under an MIT license. It is also available for free trial on FreeLLMArena’s Try & Compare page, letting users test it without any cost.",
+  "gratisB": "GLM-5.3 can be downloaded and run at home under an MIT license as well. However, it cannot be tried for free on FreeLLMArena’s Try & Compare page, so users must set it up themselves to evaluate it.",
+  "sceglieA": "Pick GLM-5.3-Flash if you prefer a smaller model and a lower download size. Its reduced footprint may make it easier to store and transfer. It also offers a comparable chat experience to its larger sibling.",
+  "sceglieB": "Pick GLM-5.3 when you need the best coding performance, as it scores higher in the WebDev category. It also holds a slightly better overall chat score. The larger active parameter count may benefit more demanding tasks.",
+  "categorie": {
+    "Chat": "In the Chat arena both models score almost the same, with GLM-5.3 at 1481 and GLM-5.3-Flash at 1476. The difference is minor enough to be considered a tie.",
+    "WebDev (coding)": "GLM-5.3 leads in the WebDev (coding) arena with a score of 1622 versus 1612 for GLM-5.3-Flash. The advantage suggests better performance on coding tasks."
+  },
+  "scritto": "2026-12-12",
+  "aggiornato": "2026-12-12",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "download and run at home · MIT license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1476,
+    "puntiB": 1481,
+    "dataArena": "2026-11-22"
+  }
+}

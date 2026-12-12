@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "GLM-5.2 (Max)",
+    "MiMo-V2.6-Pro"
+  ],
+  "descr": "Both score similarly in Arena and need more than typical home hardware to run.",
+  "risposta": "The models are about even in the Arena chat score. The small difference of six points is too close to call.",
+  "dimensioni": "GLM-5.2 occupies 753.3 B overall with 50.3 B active parameters, and its 4-bit compressed download is about 458 GB. MiMo-V2.6-Pro is larger at 1024.2 B total and 43.9 B active, requiring roughly 622 GB for a 4-bit download. Both models provide open weights under an MIT license.",
+  "velocita": "When run at 4-bit precision with an 8K context, neither GLM-5.2 nor MiMo-V2.6-Pro fits into the memory of any listed home GPU or CPU configuration. The RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB all report that the models do not fit. Running them locally would therefore require larger memory than these typical high-end consumer machines provide.",
+  "gratisA": "GLM-5.2 can be accessed for free by downloading its open weights, which are released under an MIT license, and running the model on your own hardware. The model is not available for interactive trial on the FreeLLMArena Try & compare page, but the source can be obtained and used without cost.",
+  "gratisB": "MiMo-V2.6-Pro is also free to use via a direct download of its open weights under an MIT license, allowing you to run the model locally. Like GLM-5.2, it does not have a free interactive demo on FreeLLMArena’s Try & compare page, but the weights are publicly available for unrestricted use.",
+  "sceglieA": "Choose GLM-5.2 if you want a slightly smaller model and a lower download requirement. It holds rank 40 of 427 in the overall Arena, with a chat score of 1475 collected from 53 923 votes. Its size of 753.3 B may be easier to store and transfer compared with larger alternatives.",
+  "sceglieB": "Pick MiMo-V2.6-Pro when you need a marginally higher overall standing and superior performance in coding tasks. It ranks 31 of 427 with a chat score of 1481 from 4 047 votes, and it leads the WebDev (coding) category with a score of 1626. Although its download is larger, the model offers the best coding benchmark among the two.",
+  "categorie": {
+    "Chat": "In the Chat category GLM-5.2 scores 1475 while MiMo-V2.6-Pro scores 1481, making their results about even. Both models received thousands of votes, indicating strong community engagement.",
+    "WebDev (coding)": "For WebDev (coding), GLM-5.2 achieves a score of 1608 compared with MiMo-V2.6-Pro’s 1626. The latter therefore leads this category, offering a modest advantage for programming-related queries."
+  },
+  "scritto": "2026-12-12",
+  "aggiornato": "2026-12-12",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "download and run at home · MIT license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1475,
+    "puntiB": 1481,
+    "dataArena": "2026-11-22"
+  }
+}
