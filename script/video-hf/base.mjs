@@ -16,6 +16,31 @@ export const C = {
   marchio: '#0d7a47', aloneRgb: '217,119,87', aloneScuroRgb: '227,158,134',
   pillola: '#ffffff', futura: '#b0aea5',
 };
+// Tema «crema» degli Short (13/12/2026, Marco: «Sì, adotta lo stile crema negli Short» dopo l'analisi dello Short
+// N2gGOdaR3E4 e la prova in C:\analisi-video\stile-N2gGOdaR3E4\). Colori misurati sui pixel di quello Short: fondo
+// #F6F6EF piatto, testo #171717, verde #05917E per il protagonista, arancio #DF7D54 per il rivale, giallo #F6CE58 per
+// bollini e numeri chiave, schede bianche con un'ombra morbida. Caratteri: Inter 800/900 al posto del serif.
+// Vale solo per il formato verticale; usaTema() lo accende per un processo (monta.mjs lo chiama prima delle scene).
+export const CREMA = {
+  fondo: '#F6F6EF', pannello: '#FFFFFF', scuro: '#EEEEE7',
+  accento: '#05917E', accentoScuro: '#7CC4B8',
+  crema: '#171717', crema2: '#6B6B66', inchiostro: '#171717',
+  marchio: '#05917E', aloneRgb: '5,145,126', aloneScuroRgb: '124,196,184',
+  pillola: '#FFFFFF', futura: '#171717',
+  rivale: '#DF7D54', giallo: '#F6CE58', rosso: '#D25549', blu: '#3D84F6',
+};
+export const OMBRA_CREMA = '0 2px 6px rgba(23,23,23,0.05), 0 18px 40px rgba(23,23,23,0.07)';
+export const TEMA = { nome: 'classico' };
+const CLASSICO = { ...C };
+export function usaTema(nome) {
+  TEMA.nome = nome === 'crema' ? 'crema' : 'classico';
+  for (const k of Object.keys(C)) delete C[k];
+  Object.assign(C, TEMA.nome === 'crema' ? CREMA : CLASSICO);
+  return TEMA.nome;
+}
+// tema di un piano: gli Short (verticale) sono crema salvo «tema: "classico"»; i video lunghi restano classici
+export const temaDi = (piano) => (piano?.formato === 'verticale' && piano?.tema !== 'classico' ? 'crema' : 'classico');
+
 // il logo del sito (quadrato verde con tre barre), in linea nella barra in alto e nella chiusura
 export const LOGO = fs.readFileSync(new URL('../../sorgente/favicon.svg', import.meta.url), 'utf8').trim();
 export const W = 1920;
@@ -59,6 +84,18 @@ const FONT = `@font-face { font-family: "Source Serif 4"; src: url("assets/fonts
     @font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/JetBrains_Mono.ttf") format("truetype"); font-weight: 100 800; font-style: normal; font-display: block; }
     @font-face { font-family: "Inter"; src: url("assets/fonts/Inter_700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: block; }
     @font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat_700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: block; }`;
+// nel tema crema il nome «Source Serif 4» degli stampi punta a Inter: 200-499 → ExtraBold, 500-900 → Black.
+// Così i 19 stampi cambiano carattere senza toccarli uno per uno. size-adjust: Inter è più largo del serif (circa 1,2 volte),
+// rimpicciolito così occupa la stessa larghezza e le misure degli stampi (misura(), font-size fissi) restano giuste.
+export const FONT_CREMA = `@font-face { font-family: "Source Serif 4"; src: url("assets/fonts/Inter_800.woff2") format("woff2"); font-weight: 200 499; font-style: normal; font-display: block; size-adjust: 84%; }
+    @font-face { font-family: "Source Serif 4"; src: url("assets/fonts/Inter_900.woff2") format("woff2"); font-weight: 500 900; font-style: normal; font-display: block; size-adjust: 82%; }
+    @font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/JetBrains_Mono.ttf") format("truetype"); font-weight: 100 800; font-style: normal; font-display: block; }
+    @font-face { font-family: "Inter"; src: url("assets/fonts/Inter_700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: block; }
+    @font-face { font-family: "Inter"; src: url("assets/fonts/Inter_800.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: block; }
+    @font-face { font-family: "Inter"; src: url("assets/fonts/Inter_900.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: block; }
+    @font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat_700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: block; }`;
+// i pannelli bianchi degli stampi diventano schede con l'ombra morbida dello stile crema
+const conOmbre = (css) => css.replace(/background(?:-color)?:\s*#ffffff\s*;/gi, (m) => `${m} box-shadow: ${OMBRA_CREMA}; border-color: transparent;`);
 
 // Stampi «carta» (12/11/2026, Marco: «Sì, fai gli stampi» dopo la prova dei movimenti del video EarnixLab iO2sNuzaCxU):
 // fondo di cartone con grana, oggetti come adesivi di carta (bordo crema e ombra). Colori propri, fissi: la carta resta carta.
@@ -92,11 +129,13 @@ export function scena({ id, px, durata, etichetta = '', numero = '', css = '', c
   const D = s3(durata);
   const { W, H, margine: M } = formatoDi(formato);
   const alto = formato === 'verticale' ? 72 : 56;
+  const crema = TEMA.nome === 'crema' && !carta;
+  if (crema) css = conOmbre(css);
   return `<template>
   <style>
-    ${FONT}
+    ${crema ? FONT_CREMA : FONT}
     #root { position: absolute; inset: 0; width: ${W}px; height: ${H}px; overflow: hidden; container-type: size; color: ${C.crema}; font-family: "Source Serif 4", Georgia, serif; }
-    #${px}fondo { position: absolute; inset: 0; background: ${carta ? CARTA.fondo : `linear-gradient(to bottom, ${C.fondo} 0%, ${C.fondo} 50%, ${C.pannello} 100%)`}; }
+    #${px}fondo { position: absolute; inset: 0; background: ${carta ? (TEMA.nome === 'crema' ? C.fondo : CARTA.fondo) : crema ? C.fondo : `linear-gradient(to bottom, ${C.fondo} 0%, ${C.fondo} 50%, ${C.pannello} 100%)`}; }
     #${px}palco { position: absolute; inset: 0; }
     .${px}barra { position: absolute; left: ${M}px; right: ${M}px; top: ${alto}px; display: flex; justify-content: space-between; align-items: center;
       font-family: "JetBrains Mono", monospace; font-weight: 500; font-size: 28px; letter-spacing: 0.18em; text-transform: uppercase; color: ${C.crema2}; }

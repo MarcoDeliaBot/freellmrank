@@ -1,4 +1,4 @@
-import { C, formatoDi } from './base.mjs';
+import { C, formatoDi, TEMA, OMBRA_CREMA } from './base.mjs';
 // Sottotitoli dei video a stampi (24/10/2026): una pillola chiara in basso, una frase corta alla volta, la parola detta
 // si accende nel colore dell'accento (verde fino al 3/11/2026, arancio con i colori chiari; C in base.mjs). Si costruiscono dalle parole del copione con i tempi di voce.mjs.
 // Scrive anche il file .srt per YouTube, con lo stesso testo.
@@ -24,6 +24,15 @@ export function gruppi(parole) {
   return out;
 }
 
+// tema crema (13/12/2026): pillola bianca senza bordo con ombra morbida, Inter ExtraBold; tutta la frase scura,
+// la parola detta in verde (niente riquadro colorato), come nello Short N2gGOdaR3E4
+const CSS_CREMA = (vert) => `
+  @font-face { font-family: 'Inter'; src: url('assets/fonts/Inter_800.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: block; }
+  .cap-pillola { border: 0; border-radius: 22px; padding: 16px 32px 20px; box-shadow: ${OMBRA_CREMA}; }
+  .cap-riga { font-family: "Inter", sans-serif; font-weight: 800; font-size: ${vert ? 62 : 56}px; letter-spacing: -0.01em; gap: 0.1em 0.26em; }
+  .cap-parola, .cap-parola.detta { color: ${C.inchiostro}; background: transparent; box-shadow: none; }
+  .cap-parola.attiva { color: ${C.accento}; background: transparent; box-shadow: none; }
+`;
 export function composizione(lista, durata, formato = 'orizzontale', {teaching=false}={}) {
   const { W, H, capTop:baseTop, capH } = formatoDi(formato);
   const capTop=teaching&&formato==='verticale'?1660:baseTop;
@@ -43,7 +52,7 @@ export function composizione(lista, durata, formato = 'orizzontale', {teaching=f
   .cap-parola { display: inline-block; padding: 0 0.06em; color: ${C.futura}; }
   .cap-parola.attiva { color: ${C.inchiostro}; background: ${C.accento}; box-shadow: 0 0 0 0.05em ${C.accento}; border-radius: 6px; }
   .cap-parola.detta { color: ${C.inchiostro}; background: transparent; box-shadow: none; }
-</style>
+${TEMA.nome === 'crema' ? CSS_CREMA(vert) : ''}</style>
 <div id="captions-root" data-composition-id="captions" data-timeline-locked data-start="0" data-duration="${durata}" data-fps="30" data-width="${W}" data-height="${H}">
   <div class="cap-strato" aria-hidden="true"><div id="cap-fascia" class="cap-fascia"></div></div>
 </div>

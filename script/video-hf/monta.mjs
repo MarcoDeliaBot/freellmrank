@@ -10,7 +10,7 @@ import { parla, ascolta, allinea, quando, hf } from './voce.mjs';
 import { gruppi, composizione, srt } from './sottotitoli.mjs';
 import { composizione as bitCheParla } from './bit.mjs';
 import { aperture } from './bocca.mjs';
-import { C, formatoDi } from './base.mjs';
+import { C, formatoDi, usaTema, temaDi } from './base.mjs';
 import { fitWindow } from './tempo.mjs';
 import { conIscrizione, filtroShort } from './iscrizione.mjs';
 
@@ -23,9 +23,12 @@ export async function monta(piano, dir) {
   piano = conIscrizione(piano);
   const formato = piano.formato === 'verticale' ? 'verticale' : 'orizzontale';
   const F = formatoDi(formato);
+  // 13/12/2026: gli Short hanno il tema crema (base.mjs); prima di qualunque scena, perché gli stampi leggono C
+  const tema = usaTema(temaDi(piano));
+  console.log(`tema: ${tema}`);
   const d = (...p) => path.join(dir, ...p);
   for (const c of ['assets/voice', 'assets/fonts', 'compositions/frames', 'lavoro']) fs.mkdirSync(d(c), { recursive: true });
-  for (const f of ['Source_Serif_4.ttf', 'JetBrains_Mono.ttf', 'Inter_700.woff2', 'Caveat_700.woff2']) fs.copyFileSync(path.join(QUI, 'fonti', f), d('assets/fonts', f));
+  for (const f of ['Source_Serif_4.ttf', 'JetBrains_Mono.ttf', 'Inter_700.woff2', 'Inter_800.woff2', 'Inter_900.woff2', 'Caveat_700.woff2']) fs.copyFileSync(path.join(QUI, 'fonti', f), d('assets/fonts', f));
   // immagini e clip delle scene «immagine» (26/10/2026): il piano dà il percorso del file, lo stampo usa assets/media/<nome>
   for (const sc of piano.scene) {
     // anche le immagini della «griglia» (5/11/2026)

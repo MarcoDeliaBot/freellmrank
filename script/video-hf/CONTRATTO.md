@@ -148,3 +148,18 @@ node script/video-hf/monta.mjs <piano.json> <cartella-nuova>
 Piano di prova: `{ "scene": [{ "stampo": "numero", "etichetta": "The number", "voce": "...", "dati": { ... } }], "copertina": 0 }`.
 Per il verticale aggiungere `"formato": "verticale"` al piano.
 Poi guardare i fotogrammi (ffmpeg `-ss <t> -frames:v 1`) a metà e alla fine di ogni entrata.
+
+## Tema «crema» degli Short (13/12/2026)
+
+Marco: «Sì, adotta lo stile crema negli Short», dopo l'analisi dello Short YouTube N2gGOdaR3E4 (schede di interfaccia
+disegnate in codice, colori pieni, carattere grassissimo). `monta.mjs` chiama `usaTema(temaDi(piano))` prima delle scene:
+ogni piano `formato: "verticale"` è crema, salvo `tema: "classico"`; i video orizzontali restano classici.
+
+- Colori `CREMA` di `base.mjs` (misurati sui pixel): fondo `#F6F6EF` piatto, testo `#171717`, accento verde `#05917E`
+  (noi), `rivale` arancio `#DF7D54`, `giallo` `#F6CE58`, pannelli bianchi `#FFFFFF`. `usaTema` riscrive `C`, quindi gli
+  stampi non cambiano: un pannello `background: #ffffff` prende da solo l'ombra morbida `OMBRA_CREMA`.
+- Caratteri: nel tema crema «Source Serif 4» punta a Inter 800 (pesi 200-499) e Inter 900 (500-900), con `size-adjust`
+  per occupare la stessa larghezza del serif: `misura()` e le dimensioni fisse degli stampi restano giuste.
+- Gli stampi «carta» tengono gli adesivi ma prendono il fondo crema.
+- Sottotitoli: pillola bianca senza bordo con ombra, Inter 800, parola detta in verde (niente riquadro colorato).
+- Uno stampo nuovo che vuole un colore del rivale usa `TEMA.nome === 'crema' ? C.rivale : <colore classico>`.
