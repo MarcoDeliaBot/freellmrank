@@ -29976,6 +29976,30 @@
     "copertina": "/video/settimana-2026-12-13.jpg"
    },
    "data": "2026-12-13"
+  },
+  "/blog/news-2026-12-13-cloudflare-launches-clef-2-a-57b-open-weight-decision-model-on-workers.html": {
+   "post": {
+    "slug": "news-2026-12-13-cloudflare-launches-clef-2-a-57b-open-weight-decision-model-on-workers",
+    "titolo": "Cloudflare launches Clef 2, a 57B open‑weight decision model on Workers AI",
+    "descr": "The model has 57 billion total parameters, runs on a Qwen4‑35B‑A3B mixture‑of‑experts backbone and supports text, JSON and up to 32 images per request, with a 6",
+    "data": "2026-12-13",
+    "tema": "Software",
+    "corpo": "The model has 57 billion total parameters, runs on a Qwen4‑35B‑A3B mixture‑of‑experts backbone and supports text, JSON and up to 32 images per request, with a 65,536‑token context window.\n\nClef 2 scores higher than competing models on most decision benchmarks, leading 9 of 12 in Cloudflare’s own table, with notable accuracy of 99.8 % on PhishNChips and 91.0 % on MMLU‑Pro.\n\nLatency is about 100 ms for typical requests and up to 2.7× faster than the original Clef on long inputs, according to Cloudflare’s measurements.\n\nThe weights are released on Hugging Face under an Apache 2.0 license, and the model can be run on Workers AI or self‑hosted via Transformers or vLLM, priced at $0.24 per million input tokens with output tokens free.\n\n## What it means for you\n\nIts open licensing and competitive pricing make it attractive for projects that need free or self‑hosted models while still requiring strong classification and reasoning performance.\n\n## Sources\n\n- [Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI](https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/), MarkTechPost, 13 Dec 2026\n- [Introducing Clef 2: our most accurate decision model, now on Workers AI · Changelog](https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/), developers.cloudflare.com (official), 11 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-13-cloudflare-launches-clef-2-a-57b-open-weight-decision-model-on-workers).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-13"
+  },
+  "/blog/news-2026-12-13-openai-details-australian-user-data-practices-amid-rising-free-model-p.html": {
+   "post": {
+    "slug": "news-2026-12-13-openai-details-australian-user-data-practices-amid-rising-free-model-p",
+    "titolo": "OpenAI details Australian user data practices amid rising free model popularity",
+    "descr": "OpenAI explains how it uses Australian users' personal data for enforcement, safety and personalization, as free chat models gain traction.",
+    "data": "2026-12-13",
+    "tema": "Policy",
+    "corpo": "On December 10, 2026 OpenAI released an Australian‑specific privacy notice outlining how it handles personal information.\n\nThe notice says the company’s systems may analyse account details, usage data, prompts, uploaded files and payment information to decide on enforcement actions, flag harmful activity, apply age protections and manage access to models and limits.\n\nIt also states that the data can be used to personalize services, including tailored responses and advertising.\n\nThe update comes as free chat models such as Gemini 3.8 Flash and Kimi K3 rank at the top of FreeLLMArena’s latest blind vote, highlighting growing user interest in alternatives to paid services.\n\nOpenAI’s clarification aligns with Australian privacy law requirements and aims to increase transparency for users choosing between free and paid AI options.\n\n## What it means for you\n\nAustralian users now know exactly which data points influence account actions and personalized outputs, helping them assess privacy risks. For users exploring free or locally hosted models, the notice underscores the trade‑off between convenience of a hosted service and the data collection practices it entails.\n\n## On FreeLLMArena\n\nFrom our rankings on 13 Dec 2026, based on Arena's blind votes:\n\n- [Gemini 3.8 Flash (High)](/model/gemini-3-8-flash-high.html): #1 among free chat models\n- [Kimi K3 (Max)](/model/kimi-k3-max.html): #2 among free chat models\n\n## Sources\n\n- [Additional privacy information for Australian users](https://openai.com/policies/au-privacy-information), OpenAI (official), 10 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-13-openai-details-australian-user-data-practices-amid-rising-free-model-p).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-13"
   }
  },
  "ricostruzione": {

@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-13-cloudflare-launches-clef-2-a-57b-open-weight-decision-model-on-workers",
+ "titolo": "Cloudflare launches Clef 2, a 57B open‑weight decision model on Workers AI",
+ "descr": "The model has 57 billion total parameters, runs on a Qwen4‑35B‑A3B mixture‑of‑experts backbone and supports text, JSON and up to 32 images per request, with a 6",
+ "tema": "Software",
+ "paragrafi": [
+  "The model has 57 billion total parameters, runs on a Qwen4‑35B‑A3B mixture‑of‑experts backbone and supports text, JSON and up to 32 images per request, with a 65,536‑token context window.",
+  "Clef 2 scores higher than competing models on most decision benchmarks, leading 9 of 12 in Cloudflare’s own table, with notable accuracy of 99.8 % on PhishNChips and 91.0 % on MMLU‑Pro.",
+  "Latency is about 100 ms for typical requests and up to 2.7× faster than the original Clef on long inputs, according to Cloudflare’s measurements.",
+  "The weights are released on Hugging Face under an Apache 2.0 license, and the model can be run on Workers AI or self‑hosted via Transformers or vLLM, priced at $0.24 per million input tokens with output tokens free."
+ ],
+ "perche": [
+  "Its open licensing and competitive pricing make it attractive for projects that need free or self‑hosted models while still requiring strong classification and reasoning performance."
+ ],
+ "pubblicato": "2026-12-13",
+ "titoloFonte": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+   "titolo": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+   "ufficiale": false,
+   "data": "2026-12-13"
+  },
+  {
+   "nome": "developers.cloudflare.com",
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+   "titolo": "Introducing Clef 2: our most accurate decision model, now on Workers AI · Changelog",
+   "ufficiale": true,
+   "data": "2026-12-11"
+  }
+ ],
+ "frasiTolte": 3
+}
