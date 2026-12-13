@@ -91,6 +91,21 @@ export function cardFrom(repo, entry, result, date, history) {
   return taught;
 }
 
+// The top20 is always audited, including entries that are not GitHub repositories:
+// they stay recorded as blocked. Such entries cost no download and must not take
+// review slots: on 2026-12-13 surge.sh sites filled trending ranks 5-32 and left
+// no slot for a real repository, so the night published nothing.
+export const GITHUB_REPO=/^[\w.-]+\/[\w.-]+$/;
+export function pickRepos({top,trending,github=[],maxRepos=24}) {
+  const audited=[...new Set(top.map(x=>x.source))];
+  const valid=s=>GITHUB_REPO.test(s)&&!audited.includes(s);
+  // as before, the next twelve trending entries: only real repositories count toward the twelve
+  const fromTrending=trending.slice(20).filter(x=>GITHUB_REPO.test(x.source)).slice(0,12).map(x=>x.source).filter(valid);
+  const extra=[...new Set([...fromTrending,...github.map(x=>x.source).filter(valid)])];
+  const slots=Math.max(0,maxRepos-audited.filter(s=>GITHUB_REPO.test(s)).length);
+  return [...audited,...extra.slice(0,slots)];
+}
+
 export async function collect({maxRepos=24,date=new Date().toISOString().slice(0,10)}={}) {
   const warnings=[],rejected=[],audit=[];
   const all=directory(await text('https://skills.sh/')),trending=directory(await text('https://skills.sh/trending'));
@@ -103,12 +118,12 @@ export async function collect({maxRepos=24,date=new Date().toISOString().slice(0
     try{github.push(...(await api(`search/repositories?q=${encodeURIComponent(`topic:${topic} archived:false`)}&sort=stars&per_page=10`)).items.map(r=>({source:r.full_name})));}
     catch(e){warnings.push(e.message);}
   }
-  const repos=[...new Set([...top.map(x=>x.source),...trending.slice(20,32).map(x=>x.source),...github.map(x=>x.source)])].slice(0,maxRepos);
+  const repos=pickRepos({top,trending,github,maxRepos});
   const cards=[],stars={},observed=new Map();
   for(const repo of repos) {
     const choices=trending.filter(x=>x.source===repo);
     try {
-      if(!/^[\w.-]+\/[\w.-]+$/.test(repo))throw Error('directory entry is not a GitHub skill repository');
+      if(!GITHUB_REPO.test(repo))throw Error('directory entry is not a GitHub skill repository');
       const result=await scanRepository(repo,choices.map(c=>c.skillId));
       observed.set(repo,result);
       if(result.meta.archived)throw Error('repository is archived');
