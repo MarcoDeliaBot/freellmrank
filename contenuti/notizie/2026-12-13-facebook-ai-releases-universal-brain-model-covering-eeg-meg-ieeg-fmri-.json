@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-13-facebook-ai-releases-universal-brain-model-covering-eeg-meg-ieeg-fmri-",
+ "titolo": "Facebook AI releases Universal Brain Model covering EEG, MEG, iEEG, fMRI and fNIRS",
+ "descr": "The new foundation model supports five neuroimaging modalities and tops the NeuralBench benchmark across 74 tasks.",
+ "tema": "Research",
+ "paragrafi": [
+  "Facebook Research announced the Universal Brain Model, a single foundation model that can process recordings from EEG, MEG, intracranial EEG, fMRI and fNIRS.",
+  "Four released sizes—xtiny (1.6 M parameters), tiny (5.3 M), small (21 M) and base (85 M)—all include an input projection layer, bringing total parameters to 46 M, 50 M, 66 M and 130 M respectively.",
+  "On the NeuralBench suite of 74 tasks across the five devices, Universal Brain achieved the highest mean score among 60 competing models, with performance scaling with model size.",
+  "The code and weights are available on GitHub and Hugging Face; installation requires Python 3.12+, pip install universal-brain, and the weights download on first use."
+ ],
+ "perche": [
+  "The model lets researchers run multimodal brain decoding on a single architecture, simplifying pipelines that previously needed separate tools for each modality. For users seeking free or locally runnable AI, the smallest xtiny checkpoint can run on a CPU in minutes, offering a no‑cost entry point to advanced neuroimaging analysis."
+ ],
+ "pubblicato": "2026-12-13",
+ "titoloFonte": "facebookresearch/universal-brain: Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "titolo": "facebookresearch/universal-brain: Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+   "ufficiale": true,
+   "data": "2026-12-09"
+  }
+ ],
+ "frasiTolte": 1
+}

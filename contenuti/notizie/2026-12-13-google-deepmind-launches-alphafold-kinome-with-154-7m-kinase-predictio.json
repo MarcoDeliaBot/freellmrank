@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-13-google-deepmind-launches-alphafold-kinome-with-154-7m-kinase-predictio",
+ "titolo": "Google DeepMind launches AlphaFold Kinome with 154.7M kinase predictions",
+ "descr": "AlphaFold Kinome, built on AlphaFold 3, maps kinase‑protein interactions across six species, offering confidence‑scored rankings.",
+ "tema": "Research",
+ "paragrafi": [
+  "Google DeepMind announced AlphaFold Kinome, a new model based on AlphaFold 3 that predicts which serine/threonine kinase phosphorylates a given protein site.",
+  "The release adds 154.7 million kinase signaling predictions for humans and five model organisms to the AlphaFold Database.",
+  "The model evaluates full‑length target proteins, kinases and essential cofactors together in 3D, producing interaction probability and site trust scores.",
+  "In tests on unseen human sites, AlphaFold Kinome ranked the correct kinase within the top 12 of 372 candidates on average, improving on wet‑lab peptide screens that rank within the top 33.",
+  "High‑trust predictions cover roughly 80 % of catalogued human sites, with the Very High tier delivering a median rank of five for the true kinase."
+ ],
+ "perche": [
+  "Researchers can now prioritize kinase‑target pairs with confidence scores, reducing experimental workload by up to two‑thirds. The expanded dataset and model may also aid developers of free or local AI tools seeking high‑quality biological data for downstream applications."
+ ],
+ "pubblicato": "2026-12-13",
+ "titoloFonte": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+   "titolo": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+   "ufficiale": false,
+   "data": "2026-12-13"
+  },
+  {
+   "nome": "deepmind.google",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "titolo": "AlphaFold Kinome: Mapping the internal wiring of the cell — Google DeepMind",
+   "ufficiale": true,
+   "data": "2026-12-10"
+  }
+ ],
+ "frasiTolte": 0
+}
