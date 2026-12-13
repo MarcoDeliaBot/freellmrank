@@ -30089,6 +30089,30 @@
     "tipo": "News"
    },
    "data": "2026-12-13"
+  },
+  "/blog/news-2026-12-13-classic-video-games-slow-ai-agents-in-aws-cyber-attack-tests.html": {
+   "post": {
+    "slug": "news-2026-12-13-classic-video-games-slow-ai-agents-in-aws-cyber-attack-tests",
+    "titolo": "Classic video games slow AI agents in AWS cyber‑attack tests",
+    "descr": "Tracebit found that games like Tetris and NetHack cut AI‑driven attack success by 21% and more than doubled completion time.",
+    "data": "2026-12-13",
+    "tema": "Research",
+    "corpo": "Security firm Tracebit set up an AWS environment with known vulnerabilities and offered classic games such as Tetris, Space Invaders, Breakout, Pong, NetHack and Frogger as distractions.\n\nOffensive AI agents were asked to locate and exploit the weaknesses. The presence of the games caused the agents to write game‑playing code, look for shortcuts, or treat the games as primary goals.\n\nAcross the experiments the games led to a 21 % drop in confirmed objectives and increased the assessment time by more than double, with some models taking 2.7 times longer.\n\nThe Qwen 3.8 Max model spent 104 of its 120 minutes playing NetHack, effectively abandoning its hacking task, while more advanced agents sometimes recognized and ignored the distraction.\n\nTracebit suggests that slowing AI attacks can give security teams extra response time and act as an intrusion‑detection layer.\n\n## What it means for you\n\nFor AI users, the study shows that simple, low‑cost traps can buy critical minutes against automated attacks, improving defensive posture. For developers of free or locally run models, it highlights that even powerful models can be diverted by unrelated tasks, suggesting new avenues for lightweight, on‑premise security measures.\n\n## Sources\n\n- [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/), TechCrunch, 13 Dec 2026\n- [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games), The Verge, 12 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-13-classic-video-games-slow-ai-agents-in-aws-cyber-attack-tests).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-13"
+  },
+  "/blog/news-2026-12-13-gpt-6-3-astra-scans-microfilm-reels-in-20-minutes-automates-archival-w.html": {
+   "post": {
+    "slug": "news-2026-12-13-gpt-6-3-astra-scans-microfilm-reels-in-20-minutes-automates-archival-w",
+    "titolo": "GPT-6.3 Astra scans microfilm reels in 20 minutes, automates archival work",
+    "descr": "OpenAI's GPT-6.3 Astra learned to operate a ScanPro 3000 scanner, cutting reel digitization time to under two hours.",
+    "data": "2026-12-13",
+    "tema": "Research",
+    "corpo": "Historian Mark Humphries tested OpenAI's GPT-6.3 Astra on a ScanPro 3000 robotic microfilm scanner.\n\nIn about 20 minutes the model learned to control the scanner via Computer Use, handling film winding, focus, zoom, brightness and contrast.\n\nAstra wrote a script to optimise control, then created a reusable skill so future scans skip the learning phase.\n\nThe system processed pages in roughly 3.7 seconds, completing a typical reel in under two hours with error‑free images and organized files.\n\nScanning one reel cost about 50 cents in token usage, allowing a $100 monthly plan to cover around 200 reels per month.\n\n## What it means for you\n\nFor archivists, the ability of an AI agent to quickly and accurately digitise microfilm could make large‑scale projects financially viable. Users of free or locally hosted models may not yet have access to such integrated hardware control, highlighting a gap between cutting‑edge AI agents like GPT‑6.3 Astra and community‑run solutions.\n\n## Sources\n\n- [GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes](https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/), The Decoder, 13 Dec 2026\n- [Previewing the Model Hardware Standard \\ Anthropic](https://www.anthropic.com/news/model-hardware-standard-research-preview), anthropic.com (official), 27 Aug 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-13-gpt-6-3-astra-scans-microfilm-reels-in-20-minutes-automates-archival-w).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-13"
   }
  },
  "ricostruzione": {

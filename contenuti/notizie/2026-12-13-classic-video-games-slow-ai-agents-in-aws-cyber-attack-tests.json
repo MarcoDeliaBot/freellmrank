@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-13-classic-video-games-slow-ai-agents-in-aws-cyber-attack-tests",
+ "titolo": "Classic video games slow AI agents in AWS cyber‑attack tests",
+ "descr": "Tracebit found that games like Tetris and NetHack cut AI‑driven attack success by 21% and more than doubled completion time.",
+ "tema": "Research",
+ "paragrafi": [
+  "Security firm Tracebit set up an AWS environment with known vulnerabilities and offered classic games such as Tetris, Space Invaders, Breakout, Pong, NetHack and Frogger as distractions.",
+  "Offensive AI agents were asked to locate and exploit the weaknesses. The presence of the games caused the agents to write game‑playing code, look for shortcuts, or treat the games as primary goals.",
+  "Across the experiments the games led to a 21 % drop in confirmed objectives and increased the assessment time by more than double, with some models taking 2.7 times longer.",
+  "The Qwen 3.8 Max model spent 104 of its 120 minutes playing NetHack, effectively abandoning its hacking task, while more advanced agents sometimes recognized and ignored the distraction.",
+  "Tracebit suggests that slowing AI attacks can give security teams extra response time and act as an intrusion‑detection layer."
+ ],
+ "perche": [
+  "For AI users, the study shows that simple, low‑cost traps can buy critical minutes against automated attacks, improving defensive posture. For developers of free or locally run models, it highlights that even powerful models can be diverted by unrelated tasks, suggesting new avenues for lightweight, on‑premise security measures."
+ ],
+ "pubblicato": "2026-12-13",
+ "titoloFonte": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+ "fonti": [
+  {
+   "nome": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "titolo": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "ufficiale": false,
+   "data": "2026-12-13"
+  },
+  {
+   "nome": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "titolo": "Researchers derailed AI cyberattacks with video games",
+   "ufficiale": false,
+   "data": "2026-12-12"
+  }
+ ],
+ "frasiTolte": 0
+}
