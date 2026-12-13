@@ -1,0 +1,160 @@
+{
+ "nome": "modello-asenavln-4b",
+ "titolo": "asenavln-4b: What's New, Hardware Needed, How to Run It Free",
+ "miniatura": [
+  "~5 GB memory",
+  "4.4B parameters"
+ ],
+ "descrizione": "ASENA-VLN-4B is a free, open-weight vision-language navigation model that predicts metric waypoints from instructions and video frames. Ideal for hobbyists and researchers interested in embodied navigation.\n\nSize: 4.4B parameters · context 256K · memory at 4-bit about 5 GB.\nRTX 3060 12 GB + 32 GB RAM: about 68 tokens/s\nRTX 4090 + 64 GB RAM: about 169 tokens/s\nRTX 5090 + 64 GB RAM: about 265 tokens/s\nMac M4 Max 128 GB: about 79 tokens/s\nNVIDIA DGX Spark 128 GB: about 52 tokens/s\nRyzen AI Max+ 395 128 GB: about 49 tokens/s\nMac Studio M3 Ultra 512 GB: about 105 tokens/s\nModel card: https://huggingface.co/nvidia/asenavln-4b\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "asenavln-4b",
+  "NVIDIA"
+ ],
+ "condividi": "asenavln-4b by NVIDIA: 4.4B parameters, about 5 GB at 4-bit; smallest home machine that holds it: GTX 1660 Super. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "asenavln-4b: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "asenavln-4b: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "asenavln-4b: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "asenavln-4b : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "asenavln-4b: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "asenavln-4b",
+    "gb": 5,
+    "scheda": {
+     "id": "gtx1660s",
+     "nome": "GTX 1660 Super",
+     "gb": 6,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "asenavln-4b",
+    "vel": 68,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "asenavln-4b",
+    "vel": 169,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "asenavln-4b",
+    "vel": 265,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "asenavln-4b",
+    "vel": 79,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "asenavln-4b",
+    "vel": 52,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "asenavln-4b",
+    "vel": 49,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "asenavln-4b",
+    "vel": 105,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "miniaturaFatta": "~5 GB memory",
+ "voce": [
+  "ASENA-VLN-4B predicts metric waypoints in the agent's body frame from egocentric RGB video. It reads a natural-language navigation instruction and up to eight frames to output a goal pixel and a trajectory.",
+  "According to the model card, ASENA-VLN-4B is a vision-language navigation model. It takes a natural language navigation instruction and the egocentric RGB frames captured so far in an episode. The model then predicts the route ahead as metric waypoints expressed in the agent's body frame, and it also decides whether the route ends there. The response is a token sequence that contains a pixel-goal head, telling where the goal appears in the current view and its heading, and a trajectory block with up to eight cumulative (x, y, θ) poses. This makes the model capable of planning navigation paths directly from visual input.",
+  "The model card says ASENA-VLN-4B builds on the base model Qwen3-VL-4B-Instruct and adds a specialized token set, 1,343 new tokens, focused on navigation. It constructs a prompt that places the instruction first, then includes up to eight frames from the episode, selecting the current frame and seven earlier ones spread evenly. Later frames receive more visual tokens, giving the model a sense of temporal progression. Generation proceeds greedily, allowing up to 48 new tokens to form the pixel-goal head and the trajectory. These changes tailor the base vision-language model for embodied navigation tasks.",
+  "The model card describes a 100-episode R2R (Room-to-Room) evaluation performed in the Habitat simulator using Matterport3D scenes. This benchmark checks how well the model predicts routes based on the provided instructions and visual history. While the card does not list quantitative scores, it notes the overlap between training and validation scenes and provides details on how the model's predictions are measured. The evaluation is meant for non-commercial research and serves as a reference point for future work on embodied navigation.",
+  "According to NVIDIA, ASENA-VLN-4B excels at turning visual input into precise metric waypoints, using a camera setup of 720 by 720 pixels, a 120-degree field of view, and a height of 0.88 meters above the floor. The model is released under an NVIDIA license for non-commercial research, making it freely downloadable for academic projects. However, the card warns that the model is not intended for physical deployment; real-world robots would need additional safety and robustness checks. Users should also be aware that the model’s performance is tied to the specific camera geometry it was trained with.",
+  "If you run AI projects at home and are interested in navigation, ASENA-VLN-4B offers a free, open-weight option that works with modest hardware. Researchers focusing on embodied navigation can use the model as a baseline for experiments in instruction-following and waypoint prediction. Because the weights are hosted on Hugging Face and the license permits non-commercial research, anyone needing a vision-language navigation model without a commercial fee can give it a try. Just make sure you accept the NVIDIA license terms before using the model in your work.",
+  "What do you need to run it at home? At 4-bit it takes about 5 gigabytes of memory. The smallest home machine that holds it fully is an GTX 16 60 Super. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 68 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 169 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face, under the license written in its model card. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare asenavln 4b with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-asenavln-4b",
+ "pubblicato": "2026-12-13"
+}
