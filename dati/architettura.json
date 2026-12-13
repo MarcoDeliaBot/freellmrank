@@ -2561,5 +2561,27 @@
   "contestoMax": 131072,
   "moe": false,
   "attivi": 5123178051
+ },
+ "inclusionAI/Qwen3.8-27B-UBTree": {
+  "strati": 5,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 5,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 1841887774
+ },
+ "nvidia/asenavln-4b": {
+  "strati": 36,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 36,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 4441253888
  }
 }
