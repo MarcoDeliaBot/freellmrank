@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-13-datasette-adds-bluesky-at-protocol-sign-in-plugin-version-0-1-released",
+ "titolo": "Datasette adds Bluesky AT Protocol sign‑in plugin, version 0.1 released",
+ "descr": "A new Datasette plugin lets users log in with Bluesky or AT Protocol identifiers without extra setup.",
+ "tema": "Software",
+ "paragrafi": [
+  "Simon Willison announced the release of datasette-auth-atproto 0.1 on 12 December 2026.",
+  "It uses a Bluesky or AT Protocol DID as the identity, removing the need for OAuth configuration with services like GitHub or Google.",
+  "The GitHub release page confirms the initial version (commit 3b072aa) was published at 23:35 on the same day.",
+  "Willison describes the experience as similar to OpenAI’s sign‑in flow, noting the simplicity of just installing the plugin."
+ ],
+ "perche": [
+  "This plugin simplifies authentication for Datasette users who prefer decentralized identities, lowering the barrier to secure access. It may encourage adoption of AT Protocol for web apps, offering a free, easy‑to‑deploy sign‑in method without relying on traditional OAuth providers."
+ ],
+ "pubblicato": "2026-12-13",
+ "titoloFonte": "datasette-auth-atproto 0.1",
+ "fonti": [
+  {
+   "nome": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+   "titolo": "datasette-auth-atproto 0.1",
+   "ufficiale": false,
+   "data": "2026-12-12"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1",
+   "titolo": "Release 0.1 · datasette/datasette-auth-atproto · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-12"
+  }
+ ],
+ "frasiTolte": 1
+}

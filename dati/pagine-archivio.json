@@ -29924,6 +29924,30 @@
     "tipo": "News"
    },
    "data": "2026-12-12"
+  },
+  "/blog/news-2026-12-13-datasette-adds-bluesky-at-protocol-sign-in-plugin-version-0-1-released.html": {
+   "post": {
+    "slug": "news-2026-12-13-datasette-adds-bluesky-at-protocol-sign-in-plugin-version-0-1-released",
+    "titolo": "Datasette adds Bluesky AT Protocol sign‑in plugin, version 0.1 released",
+    "descr": "A new Datasette plugin lets users log in with Bluesky or AT Protocol identifiers without extra setup.",
+    "data": "2026-12-13",
+    "tema": "Software",
+    "corpo": "Simon Willison announced the release of datasette-auth-atproto 0.1 on 12 December 2026.\n\nIt uses a Bluesky or AT Protocol DID as the identity, removing the need for OAuth configuration with services like GitHub or Google.\n\nThe GitHub release page confirms the initial version (commit 3b072aa) was published at 23:35 on the same day.\n\nWillison describes the experience as similar to OpenAI’s sign‑in flow, noting the simplicity of just installing the plugin.\n\n## What it means for you\n\nThis plugin simplifies authentication for Datasette users who prefer decentralized identities, lowering the barrier to secure access. It may encourage adoption of AT Protocol for web apps, offering a free, easy‑to‑deploy sign‑in method without relying on traditional OAuth providers.\n\n## Sources\n\n- [datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/), Simon Willison, 12 Dec 2026\n- [Release 0.1 · datasette/datasette-auth-atproto · GitHub](https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1), github.com (official), 12 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-13-datasette-adds-bluesky-at-protocol-sign-in-plugin-version-0-1-released).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-12"
+  },
+  "/blog/news-2026-12-13-github-repo-offers-free-ai-driven-quant-trading-course-and-live-paper-.html": {
+   "post": {
+    "slug": "news-2026-12-13-github-repo-offers-free-ai-driven-quant-trading-course-and-live-paper-",
+    "titolo": "GitHub repo offers free AI‑driven quant trading course and live‑paper desk with GPT‑6.3 Astra",
+    "descr": "The open‑source ‘awesome‑chatgpt‑trading’ repo lets users learn quant trading from scratch or run AI agents for paper and live trading using GPT‑6.3 Astra.",
+    "data": "2026-12-13",
+    "tema": "Guides",
+    "corpo": "The repository 51bodila/awesome‑chatgpt‑trading provides two distinct paths: a 30‑day learning map with 44 strategies, 13 backtests and 100 ChatGPT prompts, or a ready‑to‑trade desk powered by GPT‑6.3 Astra.\n\nThe learning path delivers a step‑by‑step curriculum, a learning map, runnable Python backtests and a tutor role for ChatGPT or Codex, allowing users to study quant concepts without installing software.\n\nThe trading desk combines three open‑source repos—Vibe‑Trading, TradingAgents and an AI hedge‑fund—under GPT‑6.3 Astra, which generates trade ideas, runs backtests, and issues GO, GO SMALLER or NO‑GO decisions with entry, stop, targets and size.\n\nPaper trading runs by default on Alpaca; live trading stays disabled until the user enables it via a guide in desk/LIVE.md. The system works on macOS, Linux and Windows with a simple install script and requires an OpenAI API key for GPT‑6.3 Astra.\n\n## What it means for you\n\nThe project makes sophisticated quant‑trading tools accessible to anyone with a free OpenAI account, lowering the barrier to entry for hobbyist traders and students.\n\n## Sources\n\n- [51bodila/awesome-chatgpt-trading: Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra](https://github.com/51bodila/awesome-chatgpt-trading), GitHub trending, 11 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-13-github-repo-offers-free-ai-driven-quant-trading-course-and-live-paper-).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-12"
   }
  },
  "ricostruzione": {
