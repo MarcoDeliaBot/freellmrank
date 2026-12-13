@@ -1,0 +1,32 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3.6 Flash (High)",
+    "Gemini 3 Flash"
+  ],
+  "descr": "Gemini 3.6 Flash and Gemini 3 Flash are about even, with 3.6 slightly better for coding.",
+  "risposta": "They perform at a similar level. The chat scores differ by only nine points, which the Arena marks as too close to call. In coding, Gemini 3.6 Flash scores a bit higher, but overall the gap is minimal.",
+  "dimensioni": "Both models keep their size private. No public download link is provided for either. They also cannot be tried directly on FreeLLMArena.",
+  "velocita": "Neither model can run fully on a typical home GPU. All listed hardware shows online only, meaning generation must happen in the cloud.",
+  "gratisA": "Gemini 3.6 Flash can be accessed through Google’s free API tier. The model is under a proprietary license and is not available for a free trial on FreeLLMArena.",
+  "gratisB": "Gemini 3 Flash is also reachable via Google’s free API tier. It carries a proprietary license and cannot be tried for free on FreeLLMArena.",
+  "sceglieA": "Choose Gemini 3.6 Flash if you need the strongest performance in coding and document tasks. It leads the Arena in WebDev and Documents categories. The model remains comparable in chat and vision.",
+  "sceglieB": "Pick Gemini 3 Flash when you are comfortable with a model that matches the leader in chat and vision while offering similar overall ability. It provides a solid baseline without the slight edge in coding scores.",
+  "categorie": {
+    "Chat": "Gemini 3.6 Flash scored 1482 and Gemini 3 Flash scored 1473. The difference is small and the Arena marks them as about even.",
+    "WebDev (coding)": "Gemini 3.6 Flash achieved 1538, while Gemini 3 Flash reached 1440. The newer model leads in coding performance.",
+    "Vision": "Gemini 3.6 Flash obtained 1280 and Gemini 3 Flash got 1272. The scores are close enough to be considered about even.",
+    "Documents": "Gemini 3.6 Flash earned 1453 compared with Gemini 3 Flash’s 1440. The newer version holds a slight advantage in document handling."
+  },
+  "scritto": "2026-12-13",
+  "aggiornato": "2026-12-13",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "free API from Google (Gemini API free tier) · Proprietary license",
+    "puntiA": 1482,
+    "puntiB": 1473,
+    "dataArena": "2026-11-22"
+  }
+}
