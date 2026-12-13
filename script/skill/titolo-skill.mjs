@@ -8,7 +8,10 @@ export function cosaFa(descr) {
   const prima = String(descr || '').split(/(?<=[.!?])\s+/)[0].replace(/[.!?]+$/, '').replace(/\s+/g, ' ').trim();
   const quando = prima.match(/^(?:When|Use (?:this(?: skill)? )?when) (?:the |a |your )?(?:user|you) (?:wants?|needs?|asks?)(?: to)? (.+)$/i);
   let cosa = quando ? quando[1].split(/,? or (?:asks|wants|needs)\b|:\s| \(|; /)[0].replace(/,\s*$/, '').trim() : prima;
-  if (/^(?:When |Use (?:this|when|it)|You |Your |Router for|This skill)/i.test(cosa)) return '';
+  // «Router for all Remotion skills» (13/12/2026): una skill che smista alle altre è un indice
+  const router = cosa.match(/^Router for (?:the )?(.+)$/i);
+  if (router) cosa = `Index of ${router[1]}`;
+  if (/^(?:When |Use (?:this|when|it)|You |Your |This skill)/i.test(cosa)) return '';
   return cosa ? cosa[0].toUpperCase() + cosa.slice(1) : '';
 }
 

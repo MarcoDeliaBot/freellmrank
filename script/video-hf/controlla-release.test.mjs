@@ -57,6 +57,7 @@ test('cosa fa una skill: dalla frase «When the user wants…» si prende il cos
   assert.equal(cosaFa('When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type.'), 'Add, fix, or validate schema markup');
   assert.equal(cosaFa('Simplifies code for clarity.'), 'Simplifies code for clarity');
   assert.equal(cosaFa('You are an expert marketer.'), '');
+  assert.equal(cosaFa('Router for all Remotion skills'), 'Index of all Remotion skills');
 });
 
 test('nessuna scheda vera esce con «nome: Agent Skill»', async () => {
