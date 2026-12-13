@@ -6,7 +6,7 @@
 // Due formati: orizzontale (nome a sinistra della barra) e verticale (nome sopra la barra; con molte righe, nome a sinistra
 // in righe compatte). Tutte le misure si decidono qui con impagina(), che valida() prova in entrambi i formati: se una cosa
 // non entra in uno dei due, valida() la rifiuta.
-import { C, scena, s3, esc, misura, attacchi, formatoDi } from '../base.mjs';
+import { C, scena, s3, esc, misura, attacchi, formatoDi, TEMA } from '../base.mjs';
 
 const MONO = 0.6; // JetBrains Mono: ogni carattere 0.6 em
 const SERIF = 0.55; // Source Serif 4, media prudente per testi misti
@@ -291,7 +291,7 @@ export default {
       <div id="${px}nome-${k}" class="${px}nome${accesa ? ` ${px}acceso` : ''}" style="left:${M + G.segW}px;top:${yNome}px;font-size:${G.fN}px;line-height:${G.lhN}px">${esc(nome)}</div>
       ${segno ? `<div id="${px}segno-${k}" class="${px}segno" style="left:${M}px;top:${yNome + r((G.lhN - fSeg) / 2)}px;width:${fSeg}px;height:${fSeg}px">${segno === 'si' ? SPUNTA(fSeg, C.accento) : CROCE(fSeg, C.crema2)}</div>` : ''}
       ${nota ? `<div id="${px}nota-${k}" class="${px}nota" style="left:${xNota}px;top:${yNota}px;font-size:${G.fNota}px;line-height:${lhNotaRiga}px">${esc(nota)}</div>` : ''}
-      <div id="${px}barra-${k}" class="${px}barra${accesa ? ` ${px}barra-accesa` : ''}" style="left:${G.asseX}px;top:${yBar}px;width:${lung}px;height:${G.b}px"></div>
+      <div id="${px}barra-${k}" class="${px}sbarra${accesa ? ` ${px}sbarra-accesa` : ''}" style="left:${G.asseX}px;top:${yBar}px;width:${lung}px;height:${G.b}px"></div>
       <div id="${px}valore-${k}" class="${px}valore${accesa ? ` ${px}valore-acceso` : ''}" style="left:${valX}px;top:${yVal}px;font-size:${G.fV}px;line-height:${G.lhV}px">${esc(G.testi[i])}</div>`;
       const a = arrivi[i];
       const durBarra = Math.max(0.7, Math.min(1.2, durata - a - 0.2));
@@ -314,13 +314,14 @@ export default {
       letter-spacing: -0.015em; color: ${C.crema}; ${G.righeT === 1 ? 'white-space: nowrap;' : ''} }
     #${px}sotto { position: absolute; left: ${M}px; right: ${M}px; top: ${G.yS}px; font-family: "JetBrains Mono", monospace; font-weight: 500;
       font-size: ${G.fS}px; line-height: ${G.lhS}px; letter-spacing: 0.02em; color: ${C.crema2}; ${G.righeS === 1 ? 'white-space: nowrap;' : ''} }
-    .${px}nome, .${px}nota, .${px}valore, .${px}segno, .${px}barra, .${px}etichetta { position: absolute; }
+    .${px}nome, .${px}nota, .${px}valore, .${px}segno, .${px}sbarra, .${px}etichetta { position: absolute; }
     .${px}nome { font-family: "JetBrains Mono", monospace; font-weight: 500; color: ${C.crema}; white-space: nowrap; }
     .${px}acceso { color: ${C.accento}; font-weight: 700; }
     .${px}nota { font-weight: 400; font-style: italic; color: ${C.crema2}; white-space: nowrap; }
     .${px}segno svg { display: block; }
-    .${px}barra { background: ${C.pannello}; border-radius: 0 6px 6px 0; transform-origin: left center; }
-    .${px}barra-accesa { background: ${C.accento}; }
+    /* 13/12/2026: «sbarra», non «barra»: .${px}barra è anche la barra in alto di scena(), che prendeva questo fondo */
+    .${px}sbarra { background: ${TEMA.nome === 'crema' ? C.rivale : C.pannello}; border-radius: 0 6px 6px 0; transform-origin: left center; }
+    .${px}sbarra-accesa { background: ${C.accento}; }
     .${px}valore { font-weight: 600; color: ${C.crema}; white-space: nowrap; font-variant-numeric: tabular-nums; }
     .${px}valore-acceso { color: ${C.accento}; }
     #${px}asse { position: absolute; left: ${G.asseX - 2}px; top: ${lineaDa}px; width: 2px; height: ${lineaA - lineaDa}px; background: ${C.crema2}; opacity: 0.55; transform-origin: center top; }
