@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-13-aleph-alpha-releases-bienenelfe-mini-an-11-9b-english-german-moe-model",
+ "titolo": "Aleph Alpha releases Bienenelfe-Mini, an 11.9B English‑German MoE model with open weights",
+ "descr": "The 11.9 B‑parameter model activates only 0.65 B per token, runs on a single GPU, and scores 65.5 on Aleph Alpha’s suite, surpassing Qwen3.5 4B.",
+ "tema": "LLMs",
+ "paragrafi": [
+  "Aleph Alpha announced Bienenelfe-Mini, a sparse mixture‑of‑experts language model for English and German. The model is released under an Apache 2.0 license with all checkpoints open.",
+  "Bienenelfe-Mini has 11.9 B total parameters but activates only 0.65 B per token. It consists of 50 MoE layers, each with 384 routed experts and one shared expert, selecting six experts per token. The native context window is 262,144 tokens and can be extrapolated to about one million tokens.",
+  "Quantization Q4_K_M drops about 2 points on the overall score.",
+  "In Aleph Alpha’s own evaluation, Bienenelfe‑Mini scores 65.5 overall, ahead of Qwen3.5 4B (59.4) and below Inkling 2 Mini (77.5). Selected benchmark results include AIME 2026 (EN) 86.9 and GPQA Diamond (EN) 73.9.",
+  "Training used about 10 T tokens for pre‑training, an additional 2 T for mid‑training, and 100 B long‑context tokens. Reported compute is roughly 5.05×10²² FLOPs, with synthetic data generation adding another 1.35×10²³ FLOPs. RL training fits on one node of eight A100 or H100 GPUs."
+ ],
+ "perche": [
+  "The open‑weight release lets developers run a bilingual model on a single consumer‑grade GPU, offering a free alternative for English‑German tasks. With available quantized builds, hobbyists can also deploy it on laptops or CPUs, expanding access to capable local AI without cloud costs."
+ ],
+ "pubblicato": "2026-12-13",
+ "titoloFonte": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+   "titolo": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+   "ufficiale": false,
+   "data": "2026-12-13"
+  },
+  {
+   "nome": "huggingface.co",
+   "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+   "titolo": "Aleph-Alpha/Bienenelfe-Mini · Hugging Face",
+   "ufficiale": true,
+   "data": "2026-06-18"
+  }
+ ],
+ "frasiTolte": 1
+}
