@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "GLM-5.2 (Max)",
+    "GLM-5.3 (Max)"
+  ],
+  "descr": "GLM-5.3 vs GLM-5.2: The two models are about even in Arena scores.",
+  "risposta": "Both GLM-5.3 and GLM-5.2 perform at the same level in blind human voting. The chat scores differ by only six points, which the Arena treats as too close to call. Neither model shows a decisive advantage overall. You can consider them interchangeable for most chat tasks.",
+  "dimensioni": "GLM-5.2 and GLM-5.3 share the same total size of 753.3 B. The active portion is 50.3 B for GLM-5.2 and 50.2 B for GLM-5.3. Both require a 4-bit download of about 458 GB. The models are identical in storage footprint, differing only in the tiny active-parameter count.",
+  "velocita": "At 4-bit precision with an 8K context and 64 GB of system RAM, neither GLM-5.2 nor GLM-5.3 fits on any of the listed home machines. The RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB all report that the models do not fit. Running either model locally therefore requires larger or more specialized hardware than those options.",
+  "gratisA": "GLM-5.2 can be used for free by downloading the open weights and running the model on your own hardware. The MIT license permits unrestricted use, modification, and distribution. The model cannot be tried directly on the FreeLLMArena Try & Compare page, so you must set it up yourself after download.",
+  "gratisB": "GLM-5.3 is also available under an MIT license, allowing free download and local execution. As with GLM-5.2, the model does not appear on the FreeLLMArena Try & Compare page, so you need to install it yourself after obtaining the weights.",
+  "sceglieA": "Pick GLM-5.2 when you need a model with the same overall size and a chat performance that is virtually identical to its successor. The slight difference in active parameters may matter for niche use cases that favor the larger count. It is a solid choice for general conversation tasks.",
+  "sceglieB": "Choose GLM-5.3 if you value the modest lead it has in the WebDev (coding) category. The higher score suggests better assistance with programming questions. Its chat ability matches GLM-5.2, making it the better option for users who also code.",
+  "categorie": {
+    "Chat": "Both models score within six points of each other in the Chat arena, making them effectively tied for conversational quality. Their performance is indistinguishable for most users.",
+    "WebDev (coding)": "GLM-5.3 leads with a higher score in the WebDev (coding) arena, indicating stronger coding assistance. GLM-5.2 trails slightly behind in this specific category."
+  },
+  "scritto": "2026-12-14",
+  "aggiornato": "2026-12-14",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "download and run at home · MIT license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1475,
+    "puntiB": 1481,
+    "dataArena": "2026-11-22"
+  }
+}

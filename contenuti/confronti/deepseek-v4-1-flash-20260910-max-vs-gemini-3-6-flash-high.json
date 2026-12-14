@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "DeepSeek-V4.1-Flash-20260910 (Max)",
+    "Gemini 3.6 Flash (High)"
+  ],
+  "descr": "Gemini 3.6 Flash vs DeepSeek-V4.1-Flash-20260910: about even scores, free options differ.",
+  "risposta": "The two models are about even in the Arena. Gemini 3.6 Flash has a chat score of 1482 and is ranked 28 of 427, while DeepSeek-V4.1-Flash-20260910 scores 1474 and sits at rank 43 of 427. Each wins roughly half of the blind votes, so there is no clear winner.",
+  "dimensioni": "Both models hide their file size. The size field is listed as not public for DeepSeek-V4.1-Flash-20260910 and also for Gemini 3.6 Flash. Because the sizes are undisclosed, no download size can be quoted.",
+  "velocita": "Neither model fits on any of the listed home machines. The speed table marks both as online-only for RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB and Ryzen AI Max+ 395 128 GB. Users must call an external service to generate text, as no local hardware can run the models.",
+  "gratisA": "DeepSeek-V4.1-Flash-20260910 is released under an MIT license. The licence allows unrestricted use, modification and distribution without payment. The model is not listed on the FreeLLMArena try-and-compare page, so you must obtain it elsewhere under the MIT terms.",
+  "gratisB": "Gemini 3.6 Flash can be accessed through Google’s free API tier. The service runs under a proprietary license but does not charge for the basic tier. Like DeepSeek, Gemini is not available on the FreeLLMArena try page, so you must use the Google API to run it for free.",
+  "sceglieA": "Pick DeepSeek-V4.1-Flash-20260910 if a permissive MIT licence is important for your project. The licence lets you embed the model in commercial or private code without extra constraints. It may suit developers who prefer an open-source style, even though execution still requires an online endpoint.",
+  "sceglieB": "Choose Gemini 3.6 Flash when you want immediate access via a free Google API. The tier provides a ready-to-use endpoint without handling model files. It works well for users who rely on Google’s cloud services and accept a proprietary licence.",
+  "categorie": {
+    "Chat": "In the Chat category DeepSeek scores 1474 while Gemini scores 1482. The eight-point gap is described as about even by the Arena, and both models gathered thousands of votes.",
+    "Vision": "For Vision, DeepSeek reaches 1262 points and Gemini attains 1280 points. Gemini leads in this category, showing a small advantage over DeepSeek."
+  },
+  "scritto": "2026-12-14",
+  "aggiornato": "2026-12-14",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "MIT license",
+    "gratisB": "free API from Google (Gemini API free tier) · Proprietary license",
+    "puntiA": 1474,
+    "puntiB": 1482,
+    "dataArena": "2026-11-22"
+  }
+}

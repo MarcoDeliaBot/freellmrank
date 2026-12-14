@@ -1,0 +1,29 @@
+{
+  "versione": 2,
+  "coppia": [
+    "DeepSeek-V4.1-Flash-20260910 (Max)",
+    "Kimi K3 (Max)"
+  ],
+  "descr": "Kimi K3 edges DeepSeek-V4.1-Flash-20260910 in Arena chat scores; both are free-access models.",
+  "risposta": "Kimi K3 is better. In the blind Arena vote it earned a chat score of 1488 while DeepSeek-V4.1-Flash-20260910 scored 1474, a 14-point difference. Kimi holds rank 22 of 427 models with 45 111 votes, versus DeepSeek’s rank 43 with 13 471 votes. Voters chose Kimi about 52 % of the time. The lead counts as a real lead for Kimi.",
+  "dimensioni": "DeepSeek-V4.1-Flash-20260910 does not disclose its model size. Kimi K3 reports a total size of 2779.9 B, of which 104.6 B are active parameters. The 4-bit version requires about 1686 GB to download. These figures show the large storage demand of Kimi’s weights.",
+  "velocita": "The speed estimate lists several home GPUs and CPUs. For DeepSeek-V4.1-Flash-20260910 the entry is “online only”, meaning it cannot be run locally on RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, or Ryzen AI Max+ 395 128 GB. Kimi K3 is marked “does not fit” on all the same hardware, so no local speed figure is available for either model.",
+  "gratisA": "DeepSeek-V4.1-Flash-20260910 is released under an MIT license, which permits free use of the model code. The model does not have open weights, and FreeLLMArena does not host a free try-out page, so you must obtain it through the license terms.",
+  "gratisB": "Kimi K3 provides open weights and is covered by a Kimi K3 license. You can download the model and run it at home for free. FreeLLMArena does not offer a trial version, but the open-weight distribution lets you use the model without cost.",
+  "sceglieA": "Select DeepSeek-V4.1-Flash-20260910 when you prefer an online-only model and cannot store a multi-gigabyte download. Its rank of 43 and a respectable chat score of 1474 may suit lightweight or remote-service scenarios. It works for users who accept the MIT-licensed, non-open-weight package.",
+  "sceglieB": "Choose Kimi K3 if a higher Arena ranking and open-weight access are important. With rank 22, a chat score of 1488, and 45 111 votes, it outperforms DeepSeek in blind voting. The model requires a massive 1686 GB download, so it fits users who have ample storage and need the best chat performance.",
+  "categorie": {
+    "Chat": "In the Chat category Kimi K3 scores 1488 while DeepSeek-V4.1-Flash-20260910 scores 1474; Kimi holds the lead."
+  },
+  "scritto": "2026-12-14",
+  "aggiornato": "2026-12-14",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "Kimi K3 (Max)",
+    "gratisA": "MIT license",
+    "gratisB": "download and run at home · Kimi K3 license",
+    "puntiA": 1474,
+    "puntiB": 1488,
+    "dataArena": "2026-11-22"
+  }
+}
