@@ -30208,6 +30208,43 @@
     "tipo": "News"
    },
    "data": "2026-12-14"
+  },
+  "/blog/best-free-chat-models.html": {
+   "post": {
+    "slug": "best-free-chat-models",
+    "titolo": "Arena ranking of top free chat models and hardware requirements",
+    "descr": "Arena ranks free chat models; Gemini 3.8 Flash leads, followed by Kimi K3, Qwen 3.8-Max and GLM-5.3-Flash, the only top model fitting a Mac Studio M3 Ultra.",
+    "data": "2026-12-14",
+    "tema": "",
+    "corpo": "\nThe Arena’s blind human votes put a handful of free chat models at the top of the leaderboard. Gemini 3.8 Flash leads the free tier, followed by Kimi K3, Qwen 3.8-Max and several GLM-5.x variants. All of these models are either free-API only or have open weights, and most require more GPU memory than a typical home machine can provide.\n\n## How the ranking works\n\nArena ranks models by human votes collected during conversations. The list below shows the free models that ranked highest among the 427 models in the Chat category (data from 2026-11-22).\n\n## Top free chat models by Arena score\n\n| Rank | Model | Lab | Score | Weights | Params (B) | Approx. 4-bit size | Fits fully on |\n|------|-------|-----|-------|---------|------------|-------------------|---------------|\n| 11 | Gemini 3.8 Flash (High) | google | 1498 | free API only | n/a | n/a | n/a |\n| 22 | Kimi K3 (Max) | moonshot | 1488 | open weights | 2779.9 | ~1687 GB | no single home machine |\n| 26 | Qwen 3.8-Max | alibaba | 1484 | free API only | n/a | n/a | n/a |\n| 27 | Kimi K3.1 Pro (Max) | moonshot | 1483 | open weights | 2780.1 | ~1687 GB | no single home machine |\n| 28 | Gemini 3.6 Flash (High) | google | 1482 | free API only | n/a | n/a | n/a |\n| 31 | MiMo-V2.6-Pro | xiaomi | 1481 | open weights | 1024.2 | ~623 GB | no single home machine |\n| 33 | GLM-5.3 (Max) | zai | 1481 | open weights | 753.3 | ~459 GB | no single home machine |\n| 37 | GLM-5.3-Flash | zai | 1476 | open weights | 321.3 | ~197 GB | Mac Studio M3 Ultra 512 GB or bigger |\n| 40 | GLM-5.2 (Max) | zai | 1475 | open weights | 753.3 | ~459 GB | no single home machine |\n| 43 | DeepSeek-V4.1-Flash-20260910 (Max) | deepseek | 1474 | open weights | n/a | n/a | n/a |\n| 50 | Gemini 3 Flash | google | 1473 | free API only | n/a | n/a | n/a |\n| 58 | MiMo-V2.5-Pro | xiaomi | 1466 | open weights | 1023.2 | ~623 GB | no single home machine |\n\n## What “free API only” means\n\nModels listed as **free API only** can be accessed without a license fee, but the weights are not downloadable. You must send requests to the provider’s servers.\n\n## Open-weight models and hardware requirements\n\nOpen-weight models let you download the files and run them locally. The table shows the approximate memory needed when the model is quantized to 4-bit. Most of the top-ranked open-weight models require substantial VRAM. GLM-5.3-Flash fits on a Mac Studio M3 Ultra with 512 GB of unified memory.\n\n## Choosing a model for your needs\n\n1. **No hardware, just quick access**: Use a free-API model such as Gemini 3.8 Flash or Qwen 3.8-Max. You only need an internet connection and an API key.  \n2. **Local inference on a high-end consumer machine**: GLM-5.3-Flash is the only top-ranked model that fits on a Mac Studio M3 Ultra 512 GB.  \n3. **Experimentation with open weights**: If you have a machine that meets the listed memory requirements, models such as MiMo-V2.6-Pro, GLM-5.3 (Max) or Kimi K3 are options.\n\n## Where to find more details\n\nFreeLLMArena lists all ranked models, their scores, and hardware compatibility. Visit the **Chat** section for a full view of the free chat models and the **GPU** page for a quick hardware lookup.\n",
+    "tipo": "Guide",
+    "automatico": false
+   },
+   "data": "2026-12-14"
+  },
+  "/blog/news-2026-12-14-google-launches-magenta-realtime-3-music-generation-model-on-hugging-f.html": {
+   "post": {
+    "slug": "news-2026-12-14-google-launches-magenta-realtime-3-music-generation-model-on-hugging-f",
+    "titolo": "Google launches Magenta RealTime 3 music generation model on Hugging Face",
+    "descr": "Google's Magenta RealTime 3 offers on‑device, real‑time music accompaniment with a 2.3 B parameter encoder‑decoder LLM.",
+    "data": "2026-12-14",
+    "tema": "Software",
+    "corpo": "The model combines an Apache‑2.0 codebase with CC‑BY‑4.0 weights and is intended for real‑time, on‑device music accompaniment.\n\nIt uses a 2.3 B‑parameter streaming encoder‑decoder Transformer, processing audio tokens at 25 Hz and generating 40 ms stereo frames at 48 kHz.\n\nInputs include live audio tokens, style prompts, role selection and guidance values; outputs are generated audio tokens decoded by SpectroStream.\n\nPotential uses span live performance, music therapy, research, personalization and education, while the terms of use prohibit infringing content.\n\n## What it means for you\n\nFor creators, the model enables interactive AI‑driven jamming without needing cloud resources. For those seeking free or locally run AI tools, Magenta RealTime 3 shows how open‑source licensing can support on‑device generative audio, expanding options beyond large LLM chat services.\n\n## Sources\n\n- [Google releases magenta-realtime-3 on Hugging Face](https://huggingface.co/google/magenta-realtime-3), Hugging Face trending (official), 7 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-14-google-launches-magenta-realtime-3-music-generation-model-on-hugging-f).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-14"
+  },
+  "/blog/news-2026-12-14-how-llms-are-trained-a-step-by-step-guide-from-raw-web-text-to-reasoni.html": {
+   "post": {
+    "slug": "news-2026-12-14-how-llms-are-trained-a-step-by-step-guide-from-raw-web-text-to-reasoni",
+    "titolo": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+    "descr": "Meta trained the Llama 3 405B model in two phases: massive pretraining followed by supervised and reinforcement learning fine‑tuning.",
+    "data": "2026-12-14",
+    "tema": "Research",
+    "corpo": "Meta trained the Llama 3 405B model in two phases: massive pretraining followed by supervised and reinforcement learning fine‑tuning.\n\nThe base model processed 15.6 trillion text tokens and performed about 3.8×10²⁵ floating‑point operations.\n\nThe pretraining dataset was built from the FineWeb collection, a 15‑trillion token corpus derived from 96 Common Crawl snapshots.\n\nFineWeb‑Edu, a 1.3‑trillion token subset of educational text, was shown to improve knowledge and reasoning benchmarks such as MMLU and ARC.\n\n## What it means for you\n\nThe scale of Llama 3’s training highlights the compute intensity required for state‑of‑the‑art LLMs, reinforcing the need for powerful GPU clusters. Researchers and developers using free or locally‑run models can look to FineWeb‑Edu as a high‑quality, openly available dataset to improve smaller models without the massive hardware budget.\n\n## Sources\n\n- [How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models](https://www.marktechpost.com/2026/12/13/how-llms-are-trained/), MarkTechPost, 13 Dec 2026\n- [\\[2406.17557\\] The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale](https://arxiv.org/abs/2406.17557), arxiv.org (official), 13 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-14-how-llms-are-trained-a-step-by-step-guide-from-raw-web-text-to-reasoni).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-14"
   }
  },
  "ricostruzione": {

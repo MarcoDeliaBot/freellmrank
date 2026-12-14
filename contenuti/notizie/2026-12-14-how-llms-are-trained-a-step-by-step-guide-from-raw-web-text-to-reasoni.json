@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-14-how-llms-are-trained-a-step-by-step-guide-from-raw-web-text-to-reasoni",
+ "titolo": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+ "descr": "Meta trained the Llama 3 405B model in two phases: massive pretraining followed by supervised and reinforcement learning fine‑tuning.",
+ "tema": "Research",
+ "paragrafi": [
+  "Meta trained the Llama 3 405B model in two phases: massive pretraining followed by supervised and reinforcement learning fine‑tuning.",
+  "The base model processed 15.6 trillion text tokens and performed about 3.8×10²⁵ floating‑point operations.",
+  "The pretraining dataset was built from the FineWeb collection, a 15‑trillion token corpus derived from 96 Common Crawl snapshots.",
+  "FineWeb‑Edu, a 1.3‑trillion token subset of educational text, was shown to improve knowledge and reasoning benchmarks such as MMLU and ARC."
+ ],
+ "perche": [
+  "The scale of Llama 3’s training highlights the compute intensity required for state‑of‑the‑art LLMs, reinforcing the need for powerful GPU clusters. Researchers and developers using free or locally‑run models can look to FineWeb‑Edu as a high‑quality, openly available dataset to improve smaller models without the massive hardware budget."
+ ],
+ "pubblicato": "2026-12-14",
+ "titoloFonte": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+   "titolo": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+   "ufficiale": false,
+   "data": "2026-12-13"
+  },
+  {
+   "nome": "arxiv.org",
+   "url": "https://arxiv.org/abs/2406.17557",
+   "titolo": "[2406.17557] The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+   "ufficiale": true,
+   "data": "2026-12-13"
+  }
+ ],
+ "frasiTolte": 3
+}

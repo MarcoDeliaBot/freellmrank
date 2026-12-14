@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-14-google-launches-magenta-realtime-3-music-generation-model-on-hugging-f",
+ "titolo": "Google launches Magenta RealTime 3 music generation model on Hugging Face",
+ "descr": "Google's Magenta RealTime 3 offers on‑device, real‑time music accompaniment with a 2.3 B parameter encoder‑decoder LLM.",
+ "tema": "Software",
+ "paragrafi": [
+  "The model combines an Apache‑2.0 codebase with CC‑BY‑4.0 weights and is intended for real‑time, on‑device music accompaniment.",
+  "It uses a 2.3 B‑parameter streaming encoder‑decoder Transformer, processing audio tokens at 25 Hz and generating 40 ms stereo frames at 48 kHz.",
+  "Inputs include live audio tokens, style prompts, role selection and guidance values; outputs are generated audio tokens decoded by SpectroStream.",
+  "Potential uses span live performance, music therapy, research, personalization and education, while the terms of use prohibit infringing content."
+ ],
+ "perche": [
+  "For creators, the model enables interactive AI‑driven jamming without needing cloud resources. For those seeking free or locally run AI tools, Magenta RealTime 3 shows how open‑source licensing can support on‑device generative audio, expanding options beyond large LLM chat services."
+ ],
+ "pubblicato": "2026-12-14",
+ "titoloFonte": "Google releases magenta-realtime-3 on Hugging Face",
+ "fonti": [
+  {
+   "nome": "Hugging Face trending",
+   "url": "https://huggingface.co/google/magenta-realtime-3",
+   "titolo": "Google releases magenta-realtime-3 on Hugging Face",
+   "ufficiale": true,
+   "data": "2026-12-07"
+  }
+ ],
+ "frasiTolte": 1
+}
