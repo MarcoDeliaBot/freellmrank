@@ -2594,5 +2594,27 @@
   "contestoMax": 131072,
   "moe": false,
   "attivi": 8791592960
+ },
+ "deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+  "strati": 40,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 40,
+  "finestra": 0,
+  "larghezzaFinestra": 128,
+  "contestoMax": 1048576,
+  "moe": true,
+  "attivi": 227455069394
+ },
+ "microsoft/Sico-GUI-2B": {
+  "strati": 24,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 6,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 2213241664
  }
 }
