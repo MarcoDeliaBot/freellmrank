@@ -37,7 +37,7 @@
   "org": "black-forest-labs",
   "parametri": 9032087168,
   "download": 6390,
-  "like": 615,
+  "like": 622,
   "tipo": "text-generation",
   "creato": "2026-12-04",
   "gated": false,
@@ -100,7 +100,7 @@
   "org": "google",
   "parametri": 25805936206,
   "download": 12527,
-  "like": 906,
+  "like": 920,
   "tipo": "image-text-to-text",
   "creato": "2026-12-01",
   "gated": true,
@@ -147,7 +147,7 @@
   "org": "kandinskylab",
   "parametri": 3958950976,
   "download": 13798,
-  "like": 1468,
+  "like": 1485,
   "tipo": "image-to-image",
   "creato": "2026-11-24",
   "gated": false,
@@ -162,7 +162,7 @@
   "org": "ibm-granite",
   "parametri": 2683522544,
   "download": 36306,
-  "like": 1153,
+  "like": 1172,
   "tipo": "image-text-to-text",
   "creato": "2026-11-23",
   "gated": false,
@@ -194,7 +194,7 @@
   "org": "inclusionAI",
   "parametri": 572120680768,
   "download": 5735,
-  "like": 219,
+  "like": 221,
   "tipo": "text-generation",
   "creato": "2026-11-19",
   "gated": false,
@@ -391,74 +391,13 @@
   "org": "deepseek-ai",
   "parametri": 763205315794,
   "download": 508849,
-  "like": 5899,
+  "like": 5911,
   "tipo": "image-text-to-text",
   "creato": "2026-10-17",
   "gated": false,
   "cat": [
    "chat",
    "vision"
-  ],
-  "fonte": "hf"
- },
- {
-  "repo": "ibm-granite/granite-switch-4.1-8b",
-  "nome": "granite-switch-4.1-8b",
-  "org": "ibm-granite",
-  "parametri": 8776400896,
-  "download": 4725,
-  "like": 60,
-  "tipo": "text-generation",
-  "creato": "2026-10-14",
-  "gated": false,
-  "cat": [
-   "chat"
-  ],
-  "fonte": "hf"
- },
- {
-  "repo": "ibm-granite/granite-switch-4.1-30b",
-  "nome": "granite-switch-4.1-30b",
-  "org": "ibm-granite",
-  "parametri": 29989814272,
-  "download": 2910,
-  "like": 48,
-  "tipo": "text-generation",
-  "creato": "2026-10-14",
-  "gated": false,
-  "cat": [
-   "chat"
-  ],
-  "fonte": "hf"
- },
- {
-  "repo": "ibm-granite/granite-vision-5.0-4b",
-  "nome": "granite-vision-5.0-4b",
-  "org": "ibm-granite",
-  "parametri": 3997203904,
-  "download": 3394,
-  "like": 90,
-  "tipo": "image-text-to-text",
-  "creato": "2026-10-14",
-  "gated": false,
-  "cat": [
-   "chat",
-   "vision"
-  ],
-  "fonte": "hf"
- },
- {
-  "repo": "black-forest-labs/flux-3-image-klein-pup",
-  "nome": "flux-3-image-klein-pup",
-  "org": "black-forest-labs",
-  "parametri": 9409813744,
-  "download": 17655,
-  "like": 86,
-  "tipo": "image-text-to-text",
-  "creato": "2026-10-14",
-  "gated": false,
-  "cat": [
-   "image"
   ],
   "fonte": "hf"
  },
