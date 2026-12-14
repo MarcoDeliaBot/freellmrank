@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-14-opusetta-launches-as-lsposed-android-module-for-device-region-and-envi",
+ "titolo": "Opusetta launches as LSPosed Android module for device region and environment masking",
+ "descr": "Opusetta offers Android apps a 3 MB LSPosed module to spoof SIM, language, GPS, device model and network data, targeting region‑sensitive services.",
+ "tema": "Software",
+ "paragrafi": [
+  "The Opusetta project, hosted on GitHub, provides an LSPosed (API 102) module for Android that masks device region and environment signals.",
+  "It can alter telecom/SIM data, language, time zone, GPS with micro‑drift, build properties, deterministic ANDROID_ID, Wi‑Fi info, and hide VPN or proxy traces.",
+  "A pre‑launch guard checks system baselines and proxy status before an app starts, blocking launch if high‑risk leaks are detected.",
+  "The module supports hot reload, works with JingMatrix LSPosed and Vector v2.2+, and includes dual UI engines (Miuix and Material 3 Expressive)."
+ ],
+ "perche": [
+  "Opusetta lets users protect privacy and bypass regional restrictions on Android without external servers. It adds a lightweight, open‑source option for those seeking free, on‑device solutions to mask device identity for AI services."
+ ],
+ "pubblicato": "2026-12-14",
+ "titoloFonte": "ShintoKosei/Opusetta: LSPosed (API 102) Device Region & Environment Guard Module for Android",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/ShintoKosei/Opusetta",
+   "titolo": "ShintoKosei/Opusetta: LSPosed (API 102) Device Region & Environment Guard Module for Android",
+   "ufficiale": false,
+   "data": "2026-12-11"
+  }
+ ],
+ "frasiTolte": 1
+}
