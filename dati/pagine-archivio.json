@@ -30350,6 +30350,18 @@
     "tipo": "News"
    },
    "data": "2026-12-14"
+  },
+  "/blog/news-2026-12-14-claude-code-plugin-atlas-visualizes-codebases-as-interactive-nested-bo.html": {
+   "post": {
+    "slug": "news-2026-12-14-claude-code-plugin-atlas-visualizes-codebases-as-interactive-nested-bo",
+    "titolo": "Claude Code plugin Atlas visualizes codebases as interactive nested boxes",
+    "descr": "Atlas lets Claude read, group, and map repository files, showing structure, changes, and database links in a single page.",
+    "data": "2026-12-14",
+    "tema": "Software",
+    "corpo": "The open‑source project Atlas adds a Claude Code plugin that turns a repository into an interactive diagram of nested boxes.\n\nRunning the /atlas command makes Claude read the code, group it by function, and display real imports, database tables, external services, and git history.\n\nUsers can drill down into any box, see arrows indicating HTTPS, SQL or other connections, and view a timeline of recent commits with added or removed line counts.\n\nThe plugin records each Claude turn that modifies code, marking them on a purple row above the commit list and allowing users to ask Claude about specific changes.\n\n## What it means for you\n\nFor developers, Atlas offers a visual way to understand large codebases and track Claude‑generated edits without leaving the repository. It also keeps prompts and diffs local, supporting privacy‑focused workflows and those who prefer free, open‑source tooling.\n\n## Sources\n\n- [papapitufo/atlas: Claude Code plugin: see a codebase as nested boxes, and what changed](https://github.com/papapitufo/atlas), GitHub trending, 7 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-14-claude-code-plugin-atlas-visualizes-codebases-as-interactive-nested-bo).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-14"
   }
  },
  "ricostruzione": {
