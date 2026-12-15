@@ -2616,5 +2616,16 @@
   "contestoMax": 262144,
   "moe": false,
   "attivi": 2213241664
+ },
+ "microsoft/Phi-4-reasoning-vision-15B": {
+  "strati": 40,
+  "tipo": "GQA",
+  "kvPerStrato": 5120,
+  "pieni": 40,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 32768,
+  "moe": false,
+  "attivi": 15119518144
  }
 }
