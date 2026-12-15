@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-15-ibm-research-launches-programmatic-inference-to-improve-model-answer-r",
+ "titolo": "IBM Research launches Programmatic Inference to improve model answer reliability",
+ "descr": "ProgInf adds Python‑based checks and automatic repair to Granite models, boosting benchmark scores by up to 5.3 points.",
+ "tema": "Research",
+ "paragrafi": [
+  "IBM Research announced Programmatic Inference (ProgInf), a system that compiles user requests into Python programs containing model calls, checks, and repair logic.",
+  "ProgInf consists of a Program Generator trained with a lightweight LoRA adapter and an Executor that runs the generated program using the Granite base model without further training.",
+  "Demonstrations with Granite 4.1 at 3 B and 8 B parameters show average score gains of 4.7 and 5.3 points respectively on seven instruction‑following benchmarks, and the 3 B model with ProgInf matches the direct performance of the 8 B model (42.1 vs. 41.0).",
+  "The approach writes checks derived from request requirements, retries failed calls within a fixed attempt budget, and returns the answer together with the program and execution trace for inspection.",
+  "ProgInf builds on earlier code‑generation reasoning methods and integrates with frameworks like DSPy, LMQL and SGLang, while offering developers requirement checking, automatic repair, and transparent answer traces."
+ ],
+ "perche": [
+  "For AI developers, ProgInf provides a way to catch and fix errors during inference, reducing the need for post‑processing logic. Users of free or locally hosted models can benefit from similar check‑and‑repair pipelines without relying on large cloud services, aligning with the growing interest in open‑source, self‑contained AI solutions."
+ ],
+ "pubblicato": "2026-12-15",
+ "titoloFonte": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+ "fonti": [
+  {
+   "nome": "Hugging Face",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "titolo": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "ufficiale": true,
+   "data": "2026-12-14"
+  }
+ ],
+ "frasiTolte": 0
+}
