@@ -1,0 +1,29 @@
+{
+ "nome": "2026-12-15-nvidia-releases-open-source-tabular-language-prediction-model-on-huggi",
+ "titolo": "NVIDIA releases open‑source Tabular Language Prediction model on Hugging Face",
+ "descr": "The Kumo‑Labs Tabular Language Prediction model merges a tabular encoder with Nemotron 3 Nano, and is offered under an open‑source license.",
+ "tema": "Research",
+ "paragrafi": [
+  "On December 15, 2026 NVIDIA announced the Kumo‑Labs Tabular Language Prediction (TLP) model.",
+  "The model pairs the NVIDIA KumoTabular encoder with the Nemotron 3 Nano language model, linking them through a trained projector.",
+  "Training used only synthetic tables and descriptions, with low‑rank adapters (LoRA) applied to both components while the projector was trained fully.",
+  "Soft prompt tokens are added before the table description and after each column, helping the model weigh textual guidance against data patterns.",
+  "In tests the system processed a 71,000‑row table that would require over 21 million tokens as plain text, roughly 80 times the 262 K‑token window of Nemotron 3 Nano.",
+  "The model and its code are hosted on Hugging Face and GitHub, released under the OpenMDW‑1.1 license that permits commercial use."
+ ],
+ "perche": [
+  "The open‑source release lets developers experiment with tabular in‑context learning without building a model from scratch. Because the license allows commercial deployment, it offers a free alternative for teams that need table‑based predictions while avoiding large feature‑engineering pipelines."
+ ],
+ "pubblicato": "2026-12-15",
+ "titoloFonte": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+ "fonti": [
+  {
+   "nome": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "titolo": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "ufficiale": true,
+   "data": "2026-12-15"
+  }
+ ],
+ "frasiTolte": 0
+}
