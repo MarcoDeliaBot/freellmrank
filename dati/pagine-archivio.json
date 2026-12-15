@@ -30558,6 +30558,42 @@
     "tipo": "News"
    },
    "data": "2026-12-15"
+  },
+  "/blog/news-2026-12-15-google-study-finds-94-of-scientific-subfields-now-use-ai-saving-resear.html": {
+   "post": {
+    "slug": "news-2026-12-15-google-study-finds-94-of-scientific-subfields-now-use-ai-saving-resear",
+    "titolo": "Google study finds 94% of scientific subfields now use AI, saving researchers 8 hours weekly",
+    "descr": "Survey of 1,600 scientists shows AI cuts research time, expands questions, but shifts bottlenecks to experiments.",
+    "data": "2026-12-15",
+    "tema": "Research",
+    "corpo": "Google, DeepMind and MIT FutureTech analysed over a million Gemini interactions and 185,000 Antigravity workflows to map AI use in science.\n\nScientists report an average saving of eight hours per week, with 79% of common research tasks now assisted by AI.\n\nChatbots help generate hypotheses, code, and write, while specialised tools like AlphaFold handle domain‑specific predictions.\n\nAdoption varies: computer science and mathematics see AI in up to eight of ten tasks, whereas lab‑based fields such as pharmacology use it in three of ten.\n\nThe faster analysis has moved bottlenecks downstream to physical experiments, validation and manuscript preparation.\n\n## What it means for you\n\nThe findings highlight why free, high‑performing models like Gemini 3.8 Flash rank top on FreeLLMArena – they deliver the speed researchers need without cost. Users seeking local or open models can look to the same Gemini family, which now powers the majority of scientific AI workflows.\n\n## On FreeLLMArena\n\nFrom our rankings on 15 Dec 2026, based on Arena's blind votes:\n\n- [Gemini 3.8 Flash (High)](/model/gemini-3-8-flash-high.html): #1 among free chat models\n\n## Sources\n\n- [How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/), Google (official), 15 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-15-google-study-finds-94-of-scientific-subfields-now-use-ai-saving-resear).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-15"
+  },
+  "/blog/news-2026-12-15-nvidia-pauses-shipments-of-four-ai-chips-to-china-cancels-rtx-pro-5500.html": {
+   "post": {
+    "slug": "news-2026-12-15-nvidia-pauses-shipments-of-four-ai-chips-to-china-cancels-rtx-pro-5500",
+    "titolo": "Nvidia pauses shipments of four AI chips to China, cancels RTX Pro 5500 orders",
+    "descr": "Nvidia halted sales of L20, RTX Pro 5000, RTX Pro 6000D and scrapped RTX Pro 5500 shipments, affecting Chinese giants with $35 billion in orders.",
+    "data": "2026-12-15",
+    "tema": "Policy",
+    "corpo": "Nvidia announced a pause on shipments of four AI chips to China, despite the chips meeting current U.S. export rules.\n\nThe halted products are the L20, RTX Pro 5000 and RTX Pro 6000D, and the company also cancelled planned December deliveries of the new RTX Pro 5500.\n\nChinese firms ByteDance, Alibaba and Tencent had ordered more than three million RTX Pro 5500 cards, valued at over $35 billion.\n\nThe move follows bipartisan U.S. investigations into Nvidia and CEO Jensen Huang over alleged diversion of high‑performance chips to China.\n\nNvidia previously emphasized selling chips to China under limited conditions, claiming compliance with all export and national‑security laws.\n\n## What it means for you\n\nFor AI developers and enterprises, the pause limits access to Nvidia’s mid‑range AI hardware, potentially slowing model training and inference in China. Users of free or locally run models may turn to alternatives that run on less restricted hardware, increasing interest in open‑source solutions such as Gemini 3.8 Flash or Kimi K3, which rank highest on FreeLLMArena.\n\n## On FreeLLMArena\n\nFrom our rankings on 15 Dec 2026, based on Arena's blind votes:\n\n- [Gemini 3.8 Flash (High)](/model/gemini-3-8-flash-high.html): #1 among free chat models\n- [Kimi K3 (Max)](/model/kimi-k3-max.html): #2 among free chat models\n\n## Sources\n\n- [Nvidia reportedly pauses AI chip shipments to China](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/), TechCrunch, 15 Dec 2026\n- [Nvidia halts shipments of four US-compliant AI chips to China](https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/), The Decoder, 15 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-15-nvidia-pauses-shipments-of-four-ai-chips-to-china-cancels-rtx-pro-5500).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-15"
+  },
+  "/blog/news-2026-12-15-openai-launches-skydive-a-real-time-ai-desktop-assistant-for-macos.html": {
+   "post": {
+    "slug": "news-2026-12-15-openai-launches-skydive-a-real-time-ai-desktop-assistant-for-macos",
+    "titolo": "OpenAI launches Skydive, a real‑time AI desktop assistant for macOS",
+    "descr": "Skydive lets ChatGPT users control their Mac by voice or text, operating up to 26× faster than previous computer‑use features.",
+    "data": "2026-12-15",
+    "tema": "Software",
+    "corpo": "OpenAI announced Skydive on 14 December 2026 as a new interface that turns spoken or typed commands into desktop actions.\n\nSkydive runs on the GPT‑6 model family and streams live video of the screen, audio, and video to the model, allowing it to act while you describe a task.\n\nOpenAI reports a response time 17× faster on the Default tier and 26× faster on the Fastest tier, completing benchmark tasks in about two minutes versus eleven minutes previously.\n\nUsage limits tie to existing ChatGPT plans: Pro 100 users get roughly five hours per week, Pro 200 ten hours, Pro 500 (Default) 25 hours, and Pro 500 (Fastest) about 2.7 hours per week.\n\n## What it means for you\n\nSkydive shows how tightly integrated AI can accelerate routine computer work, but it relies on OpenAI’s cloud models, not on locally run or free alternatives. Users seeking free or offline solutions will still need to rely on community‑driven models such as Gemini 3.8 Flash or Kimi K3, which rank highest in FreeLLMArena’s recent blind vote.\n\n## On FreeLLMArena\n\nFrom our rankings on 15 Dec 2026, based on Arena's blind votes:\n\n- [Gemini 3.8 Flash (High)](/model/gemini-3-8-flash-high.html): #1 among free chat models\n- [Kimi K3 (Max)](/model/kimi-k3-max.html): #2 among free chat models\n\n## Sources\n\n- [Meet Skydive](https://openai.com/index/meet-skydive), OpenAI (official), 14 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-15-openai-launches-skydive-a-real-time-ai-desktop-assistant-for-macos).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-15"
   }
  },
  "ricostruzione": {
