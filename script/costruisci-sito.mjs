@@ -318,6 +318,13 @@ pagina({
   script: 'compare.js',
 });
 
+// schede del catalogo per marca, per i menu del simulatore e del confronto fra due PC
+function opzioniSchede(scelta, custom) {
+  const gruppi = {};
+  for (const s of dati.schede.schede) (gruppi[s.marca] ||= []).push(s);
+  return Object.entries(gruppi).map(([m, l]) => `<optgroup label="${esc(m)}">${l.map((s) => `<option value="${s.id}"${s.id === scelta ? ' selected' : ''}>${esc(s.nome)} · ${s.gb} GB</option>`).join('')}</optgroup>`).join('') + (custom ? '<optgroup label="Other"><option value="custom">Custom card…</option></optgroup>' : '');
+}
+
 // ---------- in casa ----------
 pagina({
   file: 'home.html', attiva: '/home.html', dati, blog,
@@ -331,11 +338,7 @@ pagina({
 <div class="panel sim">
 <div class="rileva"><button class="btn primary" type="button" id="rileva">Detect my graphics card</button><span class="small" id="rileva-esito">Or pick it from the list. Your browser cannot tell us your system RAM, so set that yourself.</span></div>
 <div class="campi">
-<label>Graphics card<select id="scheda">${(() => {
-    const gruppi = {};
-    for (const s of dati.schede.schede) (gruppi[s.marca] ||= []).push(s);
-    return Object.entries(gruppi).map(([m, l]) => `<optgroup label="${esc(m)}">${l.map((s) => `<option value="${s.id}"${s.id === 'rtx4090' ? ' selected' : ''}>${esc(s.nome)} · ${s.gb} GB</option>`).join('')}</optgroup>`).join('') + '<optgroup label="Other"><option value="custom">Custom card…</option></optgroup>';
-  })()}</select></label>
+<label>Graphics card<select id="scheda">${opzioniSchede('rtx4090', true)}</select></label>
 <label>How many<select id="n-gpu">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => `<option${n === 1 ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
 <label id="campo-gb" hidden>Memory per card (GB)<input type="number" id="gb-custom" min="2" max="512" value="24" inputmode="numeric"></label>
 <label id="campo-banda" hidden>Bandwidth (GB/s)<input type="number" id="banda-custom" min="50" max="8000" value="1000" inputmode="numeric"></label>
@@ -352,7 +355,14 @@ pagina({
 <div class="tabs" role="group" aria-label="Category">${dati.categorie.map((c, i) => `<button type="button" data-cat="${c.id}" aria-pressed="${i === 0}">${esc(c.nome)}</button>`).join('')}</div>
 </div>
 <div class="tiles" id="tiles"></div>
+<div id="riepilogo"></div>
 <div id="migliore"></div>
+<div class="panel" id="hf-controllo"><h2>Check any Hugging Face model</h2>
+<p class="small">Paste a model name or link from Hugging Face, for example <code>Qwen/Qwen3-8B</code>. We read its size and architecture from Hugging Face and run the same estimate on your hardware.</p>
+<form class="hf-riga" id="hf-form"><input type="text" id="hf-repo" placeholder="owner/model" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Hugging Face model name or link"><button class="btn primary" type="submit">Check</button></form>
+<p class="small" id="hf-esito" aria-live="polite"></p>
+</div>
+<p class="small"><a href="/compare-pcs.html">Compare two PCs side by side →</a></p>
 <div id="spiega"></div>
 <div id="grafico"></div>
 <div class="panel" id="un-comando"><h2>Or ask your own PC, in one command</h2>
@@ -367,6 +377,46 @@ pagina({
 <p>Apple, AMD Ryzen AI Max and DGX Spark share memory with the system: we count 75% of it.</p>
 </details>`,
   script: 'run-at-home.js',
+});
+
+// ---------- confronto fra due PC (16/12/2026, Marco: «le prime tre» funzioni viste su canirun.ai) ----------
+pagina({
+  file: 'compare-pcs.html', attiva: '/home.html', dati, blog,
+  jsonld: { '@type': 'WebApplication', name: `${NOME_PIENO} Compare two PCs`, url: URL_SITO + '/compare-pcs', applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any (web browser)', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: 'Pick two graphics cards or computers and see, model by model, which one runs free open AI models better and how fast.' },
+  titolo: `Compare Two PCs for Local AI: Which GPU Runs Models Better? · ${NOME_PIENO}`,
+  descr: 'Pick two graphics cards or computers. See, model by model, which one runs free open AI models, how fast, and which one wins.',
+  corpo: `<div style="display:grid;gap:.5rem">
+<h1>Compare two PCs for local AI</h1>
+<p class="lead">Pick two graphics cards or computers. For every free open model we track, see how it runs on each one and which is faster.</p>
+</div>
+<div class="panel">
+<div class="rileva"><button class="btn primary" type="button" id="rileva">Use my graphics card for PC A</button><span class="small" id="rileva-esito">Or pick both from the lists.</span></div>
+<div class="cp-pc">
+<fieldset id="pc-a"><legend>PC A</legend>
+<label>Graphics card<select id="a-scheda">${opzioniSchede('rtx4090', false)}</select></label>
+<label>How many<select id="a-n">${[1, 2, 3, 4, 6, 8].map((n) => `<option${n === 1 ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
+<label>System RAM<select id="a-ram">${[0, 16, 32, 64, 96, 128, 192, 256].map((g) => `<option value="${g}"${g === 64 ? ' selected' : ''}>${g ? g + ' GB' : 'Do not use'}</option>`).join('')}</select></label>
+</fieldset>
+<fieldset id="pc-b"><legend>PC B</legend>
+<label>Graphics card<select id="b-scheda">${opzioniSchede('m4max-128', false)}</select></label>
+<label>How many<select id="b-n">${[1, 2, 3, 4, 6, 8].map((n) => `<option${n === 1 ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
+<label>System RAM<select id="b-ram">${[0, 16, 32, 64, 96, 128, 192, 256].map((g) => `<option value="${g}"${g === 0 ? ' selected' : ''}>${g ? g + ' GB' : 'Do not use'}</option>`).join('')}</select></label>
+</fieldset>
+</div>
+<div class="campi">
+<label>Models<select id="cp-cat">${dati.categorie.map((c, i) => `<option value="${c.id}"${i === 0 ? ' selected' : ''}>${esc(c.nome)}</option>`).join('')}</select></label>
+<label>Precision<select id="quant"><option value="0.606" selected>4-bit · Q4_K_M</option><option value="0.711">5-bit · Q5_K_M</option><option value="0.82">6-bit · Q6_K</option><option value="1.0625">8-bit · Q8_0</option><option value="2">16-bit · full</option></select></label>
+<label>Context length<select id="cp-ctx">${[[4096, '4K'], [8192, '8K'], [32768, '32K'], [131072, '128K']].map(([v, n]) => `<option value="${v}"${v === 8192 ? ' selected' : ''}>${n} tokens</option>`).join('')}</select></label>
+</div>
+</div>
+<div id="cp-riepilogo"></div>
+<div id="cp-tabella"></div>
+<p class="small"><a href="/home.html">Back to the simulator for one PC →</a> · <a href="/gpus.html">All GPUs compared</a></p>
+<details class="panel small"><summary><b>How we compare</b></summary>
+<p>Both PCs use the same estimate as the simulator: memory needed (weights at the chosen precision, context cache, runtime) and writing speed from memory bandwidth, calibrated on 44 real llama.cpp tests (typical error about ±10%). A PC wins a model when the model runs there and not on the other one, or when it writes more than 10% faster. Within 10% it is a tie. Models that run on neither PC are left out of the count. Image and video models have no speed estimate: running fully on the GPU beats needing system RAM.</p>
+<p>The letters are the same grades as in the simulator: S and A run well, B, C and D work but slowly, F is too big.</p>
+</details>`,
+  script: 'compare-pcs.js',
 });
 
 // ---------- metodo, fonti, FAQ ----------
