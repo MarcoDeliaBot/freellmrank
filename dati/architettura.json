@@ -2638,5 +2638,49 @@
   "contestoMax": 1048576,
   "moe": true,
   "attivi": 75944075686
+ },
+ "inclusionAI/SingVL_S1_27B": {
+  "strati": 64,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 16,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 27781427952
+ },
+ "allenai/molmoweb2_4B": {
+  "strati": 32,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 8,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 4539265536
+ },
+ "allenai/molmoweb2_9B": {
+  "strati": 32,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 8,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 9409813744
+ },
+ "ServiceNow-AI/Apriel-Agent-26B-A4B-Preview": {
+  "strati": 30,
+  "tipo": "GQA",
+  "kvPerStrato": 8192,
+  "pieni": 5,
+  "finestra": 25,
+  "larghezzaFinestra": 1024,
+  "contestoMax": 262144,
+  "moe": true,
+  "attivi": 4000000000
  }
 }
