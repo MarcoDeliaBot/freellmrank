@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-16-alibaba-releases-openguardrail-an-open-source-evidence-gate-for-ai-age",
+ "titolo": "Alibaba releases OpenGuardrail, an open‑source evidence gate for AI agents",
+ "descr": "OpenGuardrail lets AI agents submit evidence for deterministic ALLOW or DENY decisions on actions like tool calls and rollouts.",
+ "tema": "Software",
+ "paragrafi": [
+  "Alibaba has open‑sourced OpenGuardrail, a service that evaluates evidence from AI agents before they perform actions.",
+  "The system returns an ALLOW or DENY decision, gating tool calls, file deletions and production rollouts.",
+  "OpenGuardrail runs as a standalone service with a CLI and embedded console, supporting SQLite or PostgreSQL back‑ends.",
+  "The project is in an alpha preview; no benchmarks have been published and the API may change.",
+  "The repository includes a demo that simulates a production rollout, showing how a failed write path triggers a DENY response."
+ ],
+ "perche": [
+  "OpenGuardrail provides a deterministic safety layer for developers deploying AI agents, reducing the risk of unintended actions. For users of free or locally hosted models, the tool offers a way to enforce policy without relying on proprietary services."
+ ],
+ "pubblicato": "2026-12-16",
+ "titoloFonte": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+   "titolo": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+   "ufficiale": false,
+   "data": "2026-12-16"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/alibaba/open-guardrail",
+   "titolo": "GitHub - alibaba/open-guardrail: Don't just filter what AI agents say — gate what they do. Deterministic, evidence-based action guardrails for AI agents & production workflows. · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-16"
+  }
+ ],
+ "frasiTolte": 0
+}

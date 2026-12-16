@@ -30850,6 +30850,42 @@
     "copertina": "/video/gpu-m4pro-64-2026-12-16.jpg"
    },
    "data": "2026-12-16"
+  },
+  "/blog/news-2026-12-16-alibaba-releases-openguardrail-an-open-source-evidence-gate-for-ai-age.html": {
+   "post": {
+    "slug": "news-2026-12-16-alibaba-releases-openguardrail-an-open-source-evidence-gate-for-ai-age",
+    "titolo": "Alibaba releases OpenGuardrail, an open‑source evidence gate for AI agents",
+    "descr": "OpenGuardrail lets AI agents submit evidence for deterministic ALLOW or DENY decisions on actions like tool calls and rollouts.",
+    "data": "2026-12-16",
+    "tema": "Software",
+    "corpo": "Alibaba has open‑sourced OpenGuardrail, a service that evaluates evidence from AI agents before they perform actions.\n\nThe system returns an ALLOW or DENY decision, gating tool calls, file deletions and production rollouts.\n\nOpenGuardrail runs as a standalone service with a CLI and embedded console, supporting SQLite or PostgreSQL back‑ends.\n\nThe project is in an alpha preview; no benchmarks have been published and the API may change.\n\nThe repository includes a demo that simulates a production rollout, showing how a failed write path triggers a DENY response.\n\n## What it means for you\n\nOpenGuardrail provides a deterministic safety layer for developers deploying AI agents, reducing the risk of unintended actions. For users of free or locally hosted models, the tool offers a way to enforce policy without relying on proprietary services.\n\n## Sources\n\n- [Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents](https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/), MarkTechPost, 16 Dec 2026\n- [GitHub - alibaba/open-guardrail: Don't just filter what AI agents say — gate what they do. Deterministic, evidence-based action guardrails for AI agents & production workflows. · GitHub](https://github.com/alibaba/open-guardrail), github.com (official), 16 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-16-alibaba-releases-openguardrail-an-open-source-evidence-gate-for-ai-age).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-16"
+  },
+  "/blog/news-2026-12-16-google-flow-adds-multi-shot-60-second-video-creation-in-early-access.html": {
+   "post": {
+    "slug": "news-2026-12-16-google-flow-adds-multi-shot-60-second-video-creation-in-early-access",
+    "titolo": "Google Flow adds multi‑shot 60‑second video creation in early access",
+    "descr": "Google expands Flow’s AI agent to plan, generate, edit and export 60‑second multi‑shot videos for eligible AI Ultra subscribers.",
+    "data": "2026-12-16",
+    "tema": "Software",
+    "corpo": "Google announced a redesigned Flow agent that can handle longer, multi‑step video projects up to 60 seconds.\n\nThe agent lets users map shot lists, generate visuals, voiceovers, motion graphics and background music, all within a single chat thread.\n\nTargeted fixes such as swapping a shot or adjusting voice‑over timing can be made without re‑creating the whole video.\n\nThe update includes Standard and Deep Thinking modes and supports export to 16:9, 9:16 and 1:1 formats.\n\n## What it means for you\n\nThe new Flow capabilities give creators a faster, chat‑driven way to produce short videos, reducing the need for separate editing tools. For users preferring free or locally run models, the update highlights the growing gap between subscription‑based AI services and open‑source alternatives, underscoring the importance of evaluating cost and control when choosing AI tools.\n\n## Sources\n\n- [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/), Google (official), 15 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-16-google-flow-adds-multi-shot-60-second-video-creation-in-early-access).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-16"
+  },
+  "/blog/news-2026-12-16-nvidia-launches-nemotron-3-5-decision-an-8b-model-for-fast-ai-agent-ch.html": {
+   "post": {
+    "slug": "news-2026-12-16-nvidia-launches-nemotron-3-5-decision-an-8b-model-for-fast-ai-agent-ch",
+    "titolo": "NVIDIA launches Nemotron 3.5 Decision, an 8B model for fast AI agent choices",
+    "descr": "Nemotron 3.5 Decision offers sub‑20 ms latency on RTX PRO 6000 and excels in security, routing and reranking tasks for enterprise agents.",
+    "data": "2026-12-16",
+    "tema": "Research",
+    "corpo": "NVIDIA announced Nemotron 3.5 Decision, an open 8‑billion‑parameter decision model designed for AI agents that need to choose from a short list of options.\n\nThe model reads a state, a question and the possible options together and returns a probability for each option without generating text, reducing compute and cost.\n\nOn the Decision Index leaderboard, Nemotron 3.5 Decision shows a median latency of about 18 ms per decision on an NVIDIA RTX PRO 6000, the fastest among models with 5‑10 billion parameters.\n\nIn EXO Labs’ local.ai benchmark on NVIDIA DGX Spark, the model sits on the speed‑accuracy frontier, confirming its efficiency on high‑end hardware.\n\nEarly adopters such as CrowdStrike, Harvey, Thoughtworks, Factory and ServiceNow report improvements in security triage, lower false‑positive rates and faster routing decisions compared with larger reasoning models.\n\n## What it means for you\n\nFor AI developers, Nemotron 3.5 Decision provides a low‑latency option to handle routine judgment calls, freeing larger models for complex tasks. Users of free or locally run models can see the benefit of specialized decision models that run efficiently on a single RTX PRO 6000, offering a cost‑effective alternative to full‑scale LLM inference.\n\n## Sources\n\n- [NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/), NVIDIA Developer (official), 15 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-16-nvidia-launches-nemotron-3-5-decision-an-8b-model-for-fast-ai-agent-ch).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-16"
   }
  },
  "ricostruzione": {

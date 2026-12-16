@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-16-nvidia-launches-nemotron-3-5-decision-an-8b-model-for-fast-ai-agent-ch",
+ "titolo": "NVIDIA launches Nemotron 3.5 Decision, an 8B model for fast AI agent choices",
+ "descr": "Nemotron 3.5 Decision offers sub‑20 ms latency on RTX PRO 6000 and excels in security, routing and reranking tasks for enterprise agents.",
+ "tema": "Research",
+ "paragrafi": [
+  "NVIDIA announced Nemotron 3.5 Decision, an open 8‑billion‑parameter decision model designed for AI agents that need to choose from a short list of options.",
+  "The model reads a state, a question and the possible options together and returns a probability for each option without generating text, reducing compute and cost.",
+  "On the Decision Index leaderboard, Nemotron 3.5 Decision shows a median latency of about 18 ms per decision on an NVIDIA RTX PRO 6000, the fastest among models with 5‑10 billion parameters.",
+  "In EXO Labs’ local.ai benchmark on NVIDIA DGX Spark, the model sits on the speed‑accuracy frontier, confirming its efficiency on high‑end hardware.",
+  "Early adopters such as CrowdStrike, Harvey, Thoughtworks, Factory and ServiceNow report improvements in security triage, lower false‑positive rates and faster routing decisions compared with larger reasoning models."
+ ],
+ "perche": [
+  "For AI developers, Nemotron 3.5 Decision provides a low‑latency option to handle routine judgment calls, freeing larger models for complex tasks. Users of free or locally run models can see the benefit of specialized decision models that run efficiently on a single RTX PRO 6000, offering a cost‑effective alternative to full‑scale LLM inference."
+ ],
+ "pubblicato": "2026-12-16",
+ "titoloFonte": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+   "titolo": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+   "ufficiale": true,
+   "data": "2026-12-15"
+  }
+ ],
+ "frasiTolte": 0
+}
