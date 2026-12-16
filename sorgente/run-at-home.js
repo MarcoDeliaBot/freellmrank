@@ -2,16 +2,15 @@
 // come si divide la memoria e quanto vanno veloci. Tutto nel browser.
 import { simula as simulaHf, QUANTI, perditaQualita, giudizio as giudizioEn } from './calc.mjs';
 import { t, num, numB, giudizioT, radice, LINGUA } from './run-at-home-testi.mjs';
+import { LETTURA, SOLO_PESI, CONTESTI, VOTI, voto, gruppoVoto, elencoModelli, leggiGpu, trovaScheda, SOFTWARE, sembraIntegrata, repoDa, leggiModelloHf } from './simulatore-comune.mjs';
 const giudizio = (p) => giudizioT(giudizioEn(p));
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const CONTESTI = [2048, 4096, 8192, 16384, 32768, 65536, 131072, 262144];
-const LETTURA = 8; // token al secondo: una persona legge comoda più o meno a questa velocità
-const SOLO_PESI = new Set(['image', 'video', 'edit', 'i2v', 'vedit']); // modelli di immagini e video: niente contesto testuale
 
 let dati = null;
 let categoria = 'chat';
 let fuoco = null; // repository del modello da spiegare (clic su "Explain")
+let esterno = null; // 16/12/2026: modello letto da Hugging Face con «Check any Hugging Face model» ({ m, ... })
 // 11/12/2026, Marco: la tabella si mette in ordine con un clic (punteggio, velocità, memoria, dimensione).
 // verso: -1 = dal più grande, 1 = dal più piccolo. «punti» dal più grande = l'ordine di sempre (Arena, poi gli altri gruppi).
 let ordine = { col: 'punti', verso: -1 };
@@ -19,8 +18,7 @@ const VERSO_INIZIALE = { punti: -1, vel: -1, serve: 1, taglia: 1 };
 const PAROLE = 500, TOKEN_PER_PAROLA = 1.3; // una risposta lunga: circa 650 token
 
 // Spiegazione a parole + tabella di tutti i livelli di quantizzazione per un modello
-function spiega(m, h, cat) {
-  const soloPesi = SOLO_PESI.has(categoria);
+function spiega(m, h, cat, soloPesi = SOLO_PESI.has(categoria)) {
   const righe = QUANTI.map((q) => {
     const r = simulaHf(m.hf, { ...h, bpp: q.bpp }, soloPesi);
     const perdita = perditaQualita(q, m.hf.b);
@@ -68,7 +66,7 @@ function spiega(m, h, cat) {
 <div class="spiega-testo">${testo}</div>
 <div class="tw"><table><thead><tr><th>${t('thLivello')}</th><th>${t('thMemoria')}</th><th>${t('thDove')}</th>${soloPesi ? '' : `<th>${t('thVelocita')}</th><th>${t('thRisposta', { n: PAROLE })}</th>`}<th>${t('thQualita')}</th></tr></thead><tbody>
 ${righe.map((x) => `<tr class="${x === consigliato ? 'consigliato' : ''}${x.r.dove === 'no' ? ' spento' : ''}"><td class="n"><b>${x.q.id}</b>${x === consigliato ? ` <span class="tag chip-gpu">${t('perTe')}</span>` : ''}</td>
-<td class="n">${fmtGB(x.r.serve)}</td><td>${chip(x.r)}</td>
+<td class="n">${fmtGB(x.r.serve)}</td><td>${chip(x.r, soloPesi)}</td>
 ${soloPesi ? '' : `<td class="n">${x.r.vel != null ? fmtVel(x.r.vel) + ' tok/s' : '—'}</td><td class="n">${x.r.vel != null ? fmtTempo(secondi(x.r.vel)) : '—'}</td>`}
 <td>${soloPesi ? `<span class="small muted">${t('nonMisurato')}</span>` : `<span class="n">${x.perdita < 0.1 ? '≈ 0%' : '+' + num(x.perdita, 1) + '%'}</span> <span class="small muted">${giudizio(x.perdita)}</span>`}</td></tr>`).join('')}
 </tbody></table></div>
@@ -123,10 +121,32 @@ function barraMemoria(r, h, grande) {
 </div>`;
 }
 
-function chip(r) {
-  if (r.dove === 'gpu') return `<span class="tag chip-gpu">${t('chipGpu')}</span>`;
-  if (r.dove === 'ram') return `<span class="tag chip-ram">${t('chipRam')}</span>`;
-  return `<span class="tag bad">${t('chipNo')}</span>`;
+// 16/12/2026: davanti alla scritta, il voto a lettere (S…F) di simulatore-comune.mjs
+function lettera(r, soloPesi = SOLO_PESI.has(categoria)) {
+  const v = voto(r, soloPesi);
+  return `<span class="voto voto-${v.toLowerCase()}" title="${esc(t('votoTip', { v, spiega: t('voto' + v) }))}" aria-label="${esc(t('votoAria', { v }))}">${v}</span>`;
+}
+function chip(r, soloPesi = SOLO_PESI.has(categoria)) {
+  const testo = r.dove === 'gpu' ? `<span class="tag chip-gpu">${t('chipGpu')}</span>` : r.dove === 'ram' ? `<span class="tag chip-ram">${t('chipRam')}</span>` : `<span class="tag bad">${t('chipNo')}</span>`;
+  return `<span class="chip-voto">${lettera(r, soloPesi)}${testo}</span>`;
+}
+
+// riga di riepilogo sopra i risultati: quanti modelli della categoria vanno bene, lenti, troppo grandi, e quanti per voto
+function riepilogo(lista) {
+  const soloPesi = SOLO_PESI.has(categoria);
+  const conta = Object.fromEntries(VOTI.map((v) => [v, 0]));
+  for (const x of lista) conta[voto(x.r, soloPesi)]++;
+  const gruppi = { ok: 0, lento: 0, no: 0 };
+  for (const v of VOTI) gruppi[gruppoVoto(v)] += conta[v];
+  const tot = lista.length;
+  if (!tot) return '';
+  const pct = (n) => (100 * n) / tot;
+  return `<div class="panel riepilogo" aria-live="polite">
+<p class="riep-frase">${t('riepFrase', { ok: `<b>${gruppi.ok}</b>`, tot, lenti: gruppi.lento, no: gruppi.no })}</p>
+<div class="riep-barra" role="img" aria-label="${esc(t('riepAria', { ok: gruppi.ok, lenti: gruppi.lento, no: gruppi.no }))}"><span class="r-ok" style="width:${pct(gruppi.ok)}%"></span><span class="r-lento" style="width:${pct(gruppi.lento)}%"></span><span class="r-no" style="width:${pct(gruppi.no)}%"></span></div>
+<p class="riep-voti small">${VOTI.filter((v) => conta[v]).map((v) => `<span class="voto voto-${v.toLowerCase()}">${v}</span>&nbsp;${conta[v]}`).join(' · ')}</p>
+<details class="small"><summary>${t('votiCosa')}</summary><ul class="riep-legenda">${VOTI.filter((v) => !soloPesi || v === 'S' || v === 'C' || v === 'F').map((v) => `<li><span class="voto voto-${v.toLowerCase()}">${v}</span> ${t((soloPesi ? 'votoImg' : 'voto') + v, { n: LETTURA, n3: 3 * LETTURA })}</li>`).join('')}</ul><p class="muted">${t(soloPesi ? 'votiNotaImg' : 'votiNota')}</p></details>
+</div>`;
 }
 
 function tessere(h) {
@@ -195,40 +215,9 @@ function calcola() {
   $('ctx-val').textContent = fmtCtx(h.ctx);
   $('riga-contesto').hidden = SOLO_PESI.has(categoria);
   tessere(h);
-  const cat = dati.categorie.find((c) => c.id === categoria);
-  const visti = new Set();
-  const lista = [];
-  for (const m of cat.modelli) {
-    if (!m.aperto || !m.hf || visti.has(m.hf.repo)) continue;
-    visti.add(m.hf.repo);
-    lista.push({ m, r: simula(m, h) });
-  }
-  // 9/12/2026: nella vista Chat, i modelli aperti che la classifica Text non ha ancora votato ma il «Chat Index» degli agenti
-  // di Arena sì (es. Qwen4-35B-A3B). Altra scala: dopo i votati in Text, segnati, mai confrontati coi loro punti.
-  if (categoria === 'chat') for (const p of dati.chatIndice?.modelli || []) {
-    if (!p.hf || visti.has(p.hf.repo)) continue;
-    visti.add(p.hf.repo);
-    const m = { ...p, indice: true };
-    lista.push({ m, r: simula(m, h) });
-  }
-  // modelli piccoli senza voti Arena: dopo quelli votati, in ordine di download su Hugging Face
-  // senza voti non sappiamo chi è meglio: fra i 25 più scaricati, prima i più grandi
-  // (nella stessa famiglia, più parametri di solito vuol dire più qualità)
-  const ammessi = (p) => p.cat.includes(categoria) || (categoria === 'code' && p.cat.includes('chat'));
-  const popolari = (dati.piccoli || []).filter((p) => ammessi(p) && !visti.has(p.hf.repo)).slice(0, 25)
-    .sort((a, b) => b.hf.b - a.hf.b);
-  for (const p of popolari) {
-    visti.add(p.hf.repo);
-    const m = { ...p, senzaVoti: true, licenza: '' };
-    lista.push({ m, r: simula(m, h) });
-  }
-  // modelli nuovi, non ancora votati da Arena (solo quelli scaricabili)
-  for (const p of dati.nuovi || []) {
-    if (!p.hf || !ammessi(p) || visti.has(p.hf.repo)) continue;
-    visti.add(p.hf.repo);
-    const m = { ...p, senzaVoti: true, nuovo: true, licenza: '' };
-    lista.push({ m, r: simula(m, h) });
-  }
+  const { cat, lista: modelli } = elencoModelli(dati, categoria);
+  const lista = modelli.map((m) => ({ m, r: simula(m, h) }));
+  $('riepilogo').innerHTML = riepilogo(lista);
   const entrano = lista.filter((x) => x.r.dove !== 'no');
   const best = entrano.find((x) => x.r.dove === 'gpu' && !x.m.senzaVoti && !x.m.indice)
     || entrano.find((x) => x.r.dove === 'gpu' && !x.m.senzaVoti)
@@ -260,8 +249,12 @@ ${schede}
   }
 
   // spiegazione automatica: il modello scelto (clic nella tabella) o il migliore
-  const scelto = (fuoco && lista.find((x) => x.m.hf.repo === fuoco)) || best;
-  $('spiega').innerHTML = scelto ? spiega(scelto.m, h, cat) : '';
+  // il modello letto da Hugging Face è sempre un modello di testo, anche se la categoria scelta è immagini o video
+  if (esterno && fuoco === esterno.m.hf.repo) $('spiega').innerHTML = spiega(esterno.m, h, cat, false);
+  else {
+    const scelto = (fuoco && lista.find((x) => x.m.hf.repo === fuoco)) || best;
+    $('spiega').innerHTML = scelto ? spiega(scelto.m, h, cat) : '';
+  }
 
   // grafico della velocità (solo testo)
   // prima i votati; se sono pochi, si completa con i piccoli senza voti (segnati nel nome)
@@ -348,76 +341,50 @@ document.addEventListener('pointerover', mostraTip);
 document.addEventListener('focusin', mostraTip);
 document.addEventListener('pointerout', (e) => { if (!e.relatedTarget?.closest?.('[data-tip]')) tip.hidden = true; });
 
-// ---------- riconoscimento della scheda video ----------
-// Il browser dichiara il nome della GPU attraverso WebGL (es. "ANGLE (AMD, AMD Radeon RX 7900 XTX ...)").
-// Chiediamo la GPU potente: sui PC con grafica integrata altrimenti risponde quella.
-function nomeGpu() {
-  try {
-    const c = document.createElement('canvas');
-    const gl = c.getContext('webgl', { powerPreference: 'high-performance' }) || c.getContext('experimental-webgl');
-    if (!gl) return null;
-    const ext = gl.getExtension('WEBGL_debug_renderer_info');
-    return ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER);
-  } catch { return null; }
-}
-const norma = (s) => s.toLowerCase().replace(/geforce|radeon|nvidia|amd|intel|\(tm\)|graphics/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
-function trovaScheda(nome) {
-  const n = ' ' + norma(nome) + ' ';
-  // «RTX 3050 Laptop GPU»: la versione da portatile ha memoria e banda sue
-  const portatile = /\b(laptop|mobile)\b/.test(n);
-  const codici = [
-    /\b(rtx\s?(?:pro\s)?\d{4}(?:\s?ti)?(?:\s?super)?(?:\sada)?)\b/, /\b(gtx\s?\d{4}(?:\s?ti)?(?:\s?super)?)\b/, /\b(rtx\s?a\d{4})\b/, /\b(rx\s?\d{4}(?:\s?(?:xtx|xt|gre))?)\b/,
-    /\b(arc\s?[ab]\d{3})\b/, /\b(m\d\s?(?:pro|max|ultra)?)\b/, /\b([ah]\d{3})\b/,
-  ];
-  for (const re of codici) {
-    const k = re.exec(n);
-    if (!k) continue;
-    // la scheda del catalogo il cui nome contiene il codice; se non c'è, si accorcia il codice
-    // ("rtx 4070 super" → "rtx 4070", che nel catalogo è "RTX 4070 / 4070 Super", stessi dati)
-    const parole = k[1].split(/\s+/);
-    for (let fine = parole.length; fine >= Math.min(2, parole.length); fine--) {
-      const codice = parole.slice(0, fine).join(' ');
-      const cand = dati.schede.schede.filter((s) => (' ' + norma(s.nome) + ' ').includes(' ' + codice + ' ') || norma(s.nome).replace(/ /g, '').includes(codice.replace(/ /g, '')));
-      // vince chi aggiunge meno varianti (ti, super, xt…) che il browser non ha dichiarato
-      const extra = (s) => {
-        const w = norma(s.nome).match(/\b(ti|super|xtx|xt|gre|ada|pro|max|ultra|laptop)\b/g) || [];
-        return w.filter((x) => !parole.includes(x) && !(portatile && x === 'laptop')).length + (portatile && !w.includes('laptop') ? 1 : 0);
-      };
-      // a parità vince il nome più corto, senza contare la memoria («RTX 3060 12 GB» e «8 GB»: resta la prima del catalogo)
-      const lung = (s) => s.nome.replace(/\s\d+ GB$/, '').length;
-      if (cand.length) return cand.sort((a, b) => extra(a) - extra(b) || lung(a) - lung(b))[0];
-    }
-  }
-  return null;
-}
-// 24/10/2026, PC di Marco: Chrome rispondeva «Microsoft Basic Render Driver» (accelerazione hardware spenta o driver
-// non usato dal browser). È un disegnatore software, non la scheda: proviamo WebGPU e, se niente, lo diciamo chiaro
-const SOFTWARE = /basic render driver|swiftshader|llvmpipe|software rasterizer|microsoft basic/i;
-async function nomeWebGpu() {
-  try {
-    const a = await navigator.gpu?.requestAdapter({ powerPreference: 'high-performance' });
-    const i = a?.info || (await a?.requestAdapterInfo?.());
-    return i ? [i.vendor, i.architecture, i.device, i.description].filter(Boolean).join(' ') : null;
-  } catch { return null; }
-}
+// ---------- riconoscimento della scheda video (simulatore-comune.mjs) ----------
 $('rileva').addEventListener('click', async () => {
   const esito = $('rileva-esito');
-  let nome = nomeGpu();
-  if (!nome || SOFTWARE.test(nome)) nome = (await nomeWebGpu()) || nome;
+  const nome = await leggiGpu();
   if (!nome) { esito.textContent = t('rNome'); return; }
   if (SOFTWARE.test(nome)) {
     esito.innerHTML = t('rSoftware');
     return;
   }
-  const s = dati && trovaScheda(nome);
+  const s = dati && trovaScheda(nome, dati.schede.schede);
   if (s) {
     $('scheda').value = s.id;
     aggiornaCampi(); calcola(); comandoWhichllm();
     esito.innerHTML = t('rTrovata', { nome: esc(s.nome), gb: s.gb });
   } else {
-    esito.innerHTML = t('rNonInLista', { nome: esc(nome), integrata: /integrated|radeon\(tm\) graphics|uhd|iris|apple gpu/i.test(nome) ? t('rIntegrata') : '' });
+    esito.innerHTML = t('rNonInLista', { nome: esc(nome), integrata: sembraIntegrata(nome) ? t('rIntegrata') : '' });
   }
 });
+
+// ---------- un modello qualsiasi di Hugging Face (16/12/2026) ----------
+// Si legge dal browser del visitatore (api/models e config.json di Hugging Face) e si spiega nel riquadro «What you get».
+async function controllaHf(testo) {
+  const esito = $('hf-esito');
+  const repo = repoDa(testo);
+  if (!repo) { esito.textContent = t('hfFormato'); return; }
+  esito.textContent = t('hfLeggo', { repo });
+  try {
+    const x = await leggiModelloHf(repo);
+    esterno = x;
+    fuoco = x.m.hf.repo;
+    const hf = x.m.hf;
+    const note = [t('hfTrovato', { nome: `<b>${esc(hf.repo)}</b>`, b: numB(hf.b) }) + (hf.att && hf.att < hf.b ? t('hfAttivi', { a: numB(hf.att) }) : '') + (hf.ctx ? t('hfContesto', { n: Math.round(hf.ctx / 1024) + 'K' }) : '') + '.'];
+    if (!x.architettura) note.push(t('hfSenzaConfig'));
+    if (x.giaCompresso) note.push(t('hfCompresso'));
+    if (x.m.gated) note.push(t('hfLicenza'));
+    note.push(t('hfSotto'));
+    esito.innerHTML = note.join(' ');
+    calcola();
+    $('spiega').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  } catch (err) {
+    esito.textContent = t({ nonTrovato: 'hfNonTrovato', senzaParametri: 'hfSenzaParametri', nonTesto: 'hfNonTesto' }[err.codice] || 'hfRete', { repo });
+  }
+}
+$('hf-form')?.addEventListener('submit', (e) => { e.preventDefault(); controllaHf($('hf-repo').value); });
 
 // ---------- comandi ----------
 document.addEventListener('click', (e) => {
@@ -472,5 +439,8 @@ fetch('/data.json').then((r) => r.json()).then((d) => {
   const scelta = new URLSearchParams(location.search).get('gpu');
   if (scelta && d.schede.schede.some((s) => s.id === scelta)) $('scheda').value = scelta;
   aggiornaCampi(); calcola(); comandoWhichllm();
+  // ?hf=owner/model: controlla subito quel modello (link da condividere)
+  const hf = new URLSearchParams(location.search).get('hf');
+  if (hf && $('hf-repo')) { $('hf-repo').value = hf; controllaHf(hf); }
 })
   .catch(() => { $('migliore').innerHTML = `<div class="panel"><p>${t('errore')}</p></div>`; });
