@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-16-steelman-labs-launches-dexter-1-0-8b-vision-language-action-model-on-h",
+ "titolo": "Steelman Labs launches Dexter-1 0.8B Vision-Language-Action model on Hugging Face",
+ "descr": "Dexter-1 0.8B, a 0.8‑billion‑parameter VLM that can control a computer cursor, is now available with Apache 2.0 licensing.",
+ "tema": "Research",
+ "paragrafi": [
+  "Steelman Labs released Dexter-1 0.8B on Hugging Face on 2026-12-10. The model combines vision, language and action capabilities to manipulate a computer interface.",
+  "Built on the Hcompany/Holo-3.1-0.8B base, which derives from Qwen 3.5 0.8B, Dexter-1 runs a server‑client stack from a GitHub repo. Local inference on Apple silicon is possible but slow, while a 4090‑class GPU provides faster performance.",
+  "ComponentBench shows the same combo reaching a 98.9% pass rate with an average of 9.1 s per task, far ahead of the next best Gemini‑3‑flash at 95.2% and 46.2 s.",
+  "The model processes each step by reading the current instruction, two screen frames, a cursor‑centered crop and recent mouse states, then predicts cursor actions every 133 ms."
+ ],
+ "perche": [
+  "Dexter-1 enables developers to add visual‑action capabilities to LLM planners without building a custom interface layer. Its open Apache 2.0 license allows free experimentation, though real‑time use still needs a powerful GPU, limiting local deployment for most users."
+ ],
+ "pubblicato": "2026-12-16",
+ "titoloFonte": "SteelmanLabs releases Dexter-1-0.8B on Hugging Face",
+ "fonti": [
+  {
+   "nome": "Hugging Face trending",
+   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+   "titolo": "SteelmanLabs releases Dexter-1-0.8B on Hugging Face",
+   "ufficiale": true,
+   "data": "2026-12-10"
+  }
+ ],
+ "frasiTolte": 1
+}

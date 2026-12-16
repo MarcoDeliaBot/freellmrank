@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-16-blacklight-science-flags-500-papers-with-rng-generated-data-using-ai",
+ "titolo": "Blacklight Science flags 500 papers with RNG‑generated data using AI",
+ "descr": "AI scans of over a million studies uncovered 500 published papers that present random‑number‑generator outputs as real measurements.",
+ "tema": "Research",
+ "paragrafi": [
+  "Startup Blacklight Science used an AI system to examine source data from more than a million scientific papers.",
+  "The analysis identified 500 papers where numbers match the output of common pseudorandom generators, yet the articles give no indication that the data were simulated.",
+  "Journals most represented include Nature Communications (168 papers), PLOS One (47) and Nature (20), reflecting their requirement for machine‑readable source data.",
+  "Blacklight estimates that over one percent of empirical studies may be affected and notes the proportion of flagged papers has doubled in the past year.",
+  "Critics say the company has not disclosed enough detail about its AI methods or human oversight, while founder Derik Kauffman says the code will be shared."
+ ],
+ "perche": [
+  "The findings show how AI can help detect data fabrication but also highlight the need for transparency in AI‑driven screening tools. Researchers and publishers may adopt similar checks to protect scientific integrity, while developers of free or local models should consider how to incorporate reproducible data‑validation pipelines."
+ ],
+ "pubblicato": "2026-12-16",
+ "titoloFonte": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
+ "fonti": [
+  {
+   "nome": "The Decoder",
+   "url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
+   "titolo": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
+   "ufficiale": false,
+   "data": "2026-12-16"
+  },
+  {
+   "nome": "blacklight.science",
+   "url": "https://blacklight.science/posts/papers-report-rng-data/",
+   "titolo": "Hundreds of papers report randomly generated numbers as data · Blacklight",
+   "ufficiale": true,
+   "data": "2026-12-10"
+  }
+ ],
+ "frasiTolte": 0
+}
