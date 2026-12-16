@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-16-geminidock-lets-macos-gemini-app-run-as-a-zero-popup-cli-and-mcp-sub-a",
+ "titolo": "GeminiDock lets macOS Gemini.app run as a zero‑popup CLI and MCP sub‑agent",
+ "descr": "GeminiDock version 1.4.0 is an MIT‑licensed bridge that converts the native macOS Gemini.app task mode into a pure‑background CLI and standard MCP sub‑agent.",
+ "tema": "Software",
+ "paragrafi": [
+  "GeminiDock version 1.4.0 is an MIT‑licensed bridge that converts the native macOS Gemini.app task mode into a pure‑background CLI and standard MCP sub‑agent.",
+  "It works only on Apple Silicon (M1–M4+) machines running macOS 15 (Sequoia) or newer, because it relies on the official Google Gemini client located at /Applications/Gemini.app.",
+  "Installation requires cloning the repository, running install.sh to compile a Swift helper, and adding the binaries to the user’s PATH. After granting accessibility permission, users can link GeminiDock to host agents such as Antigravity, Codex, Claude Code, or Cursor."
+ ],
+ "perche": [
+  "For developers who rely on Gemini’s task mode, GeminiDock provides a seamless way to integrate the model into automated workflows without disrupting the desktop."
+ ],
+ "pubblicato": "2026-12-16",
+ "titoloFonte": "hejingzhouai/geminidock: GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent ",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/hejingzhouai/geminidock",
+   "titolo": "hejingzhouai/geminidock: GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent ",
+   "ufficiale": false,
+   "data": "2026-12-12"
+  }
+ ],
+ "frasiTolte": 4
+}

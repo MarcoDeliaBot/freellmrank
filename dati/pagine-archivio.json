@@ -30630,6 +30630,42 @@
     "tipo": "News"
    },
    "data": "2026-12-15"
+  },
+  "/blog/news-2026-12-16-geminidock-lets-macos-gemini-app-run-as-a-zero-popup-cli-and-mcp-sub-a.html": {
+   "post": {
+    "slug": "news-2026-12-16-geminidock-lets-macos-gemini-app-run-as-a-zero-popup-cli-and-mcp-sub-a",
+    "titolo": "GeminiDock lets macOS Gemini.app run as a zero‑popup CLI and MCP sub‑agent",
+    "descr": "GeminiDock version 1.4.0 is an MIT‑licensed bridge that converts the native macOS Gemini.app task mode into a pure‑background CLI and standard MCP sub‑agent.",
+    "data": "2026-12-16",
+    "tema": "Software",
+    "corpo": "GeminiDock version 1.4.0 is an MIT‑licensed bridge that converts the native macOS Gemini.app task mode into a pure‑background CLI and standard MCP sub‑agent.\n\nIt works only on Apple Silicon (M1–M4+) machines running macOS 15 (Sequoia) or newer, because it relies on the official Google Gemini client located at /Applications/Gemini.app.\n\nInstallation requires cloning the repository, running install.sh to compile a Swift helper, and adding the binaries to the user’s PATH. After granting accessibility permission, users can link GeminiDock to host agents such as Antigravity, Codex, Claude Code, or Cursor.\n\n## What it means for you\n\nFor developers who rely on Gemini’s task mode, GeminiDock provides a seamless way to integrate the model into automated workflows without disrupting the desktop.\n\n## Sources\n\n- [hejingzhouai/geminidock: GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent ](https://github.com/hejingzhouai/geminidock), GitHub trending, 12 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-16-geminidock-lets-macos-gemini-app-run-as-a-zero-popup-cli-and-mcp-sub-a).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-15"
+  },
+  "/blog/news-2026-12-16-google-launches-lyria-4-music-ai-with-song-wide-planning-and-editing-t.html": {
+   "post": {
+    "slug": "news-2026-12-16-google-launches-lyria-4-music-ai-with-song-wide-planning-and-editing-t",
+    "titolo": "Google launches Lyria 4 music AI with song‑wide planning and editing tools",
+    "descr": "Lyria 4 can outline tempo, instrumentation, lyrics and transitions before generating audio, allowing selective edits and genre changes.",
+    "data": "2026-12-16",
+    "tema": "Software",
+    "corpo": "Google announced Lyria 4, the latest version of its AI music generation model, on December 15, 2026. The model creates a timestamped song plan that includes tempo, instrumentation, transitions, styling and lyrics before any audio is produced.\n\nTracks can now run from 45 seconds up to five minutes, extending the three‑minute limit of Lyria 3 Pro. Users may upload drum beats, guitar loops, synth lines, vocals or hummed melodies, and Lyria 4 builds a full arrangement around the clip.\n\nThe new editing features let creators rework selected sections, rewrite lyrics, swap instruments via text prompts, and move an entire song into a different genre while preserving the original melody and vocals. Lyric translation is supported for Spanish, French, Italian, Portuguese and Japanese.\n\nDevelopers using the Gemini API are charged 10 cents per song, with each edit billed as a separate request.\n\nGoogle says the model carries an imperceptible SynthID watermark and uses filters to check generated tracks against existing content. The launch follows a lawsuit alleging earlier Lyria versions were trained on YouTube recordings without permission.\n\n## What it means for you\n\nFor creators, Lyria 4 offers finer control over AI‑generated music, reducing the need to regenerate entire tracks for minor tweaks. For users of free or locally hosted models, the rollout highlights the growing gap between cloud‑based AI music services and open‑source alternatives, emphasizing the importance of evaluating cost, licensing and watermarking when adopting AI‑driven music tools.\n\n## Sources\n\n- [Google launches Lyria 4, an AI music model that plans a song before producing any audio](https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/), SiliconANGLE, 15 Dec 2026\n- [Google’s Lyria 4 lays out a song’s structure before generating it](https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music), The Verge, 15 Dec 2026\n- [Google prepares Lyria 4 music model and Gemini Decision 2](https://www.testingcatalog.com/google-prepares-lyria-4-music-model-and-gemini-decision-2/), TestingCatalog, 15 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-16-google-launches-lyria-4-music-ai-with-song-wide-planning-and-editing-t).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-15"
+  },
+  "/blog/news-2026-12-16-openai-demonstrates-ai-driven-dynamic-weird-machine-programming-for-ex.html": {
+   "post": {
+    "slug": "news-2026-12-16-openai-demonstrates-ai-driven-dynamic-weird-machine-programming-for-ex",
+    "titolo": "OpenAI demonstrates AI‑driven dynamic weird machine programming for exploit automation",
+    "descr": "GPT‑6 Cyber achieved code execution on every trial against an NGINX HTTP/2 bug, showing AI can tailor exploits to live target states.",
+    "data": "2026-12-16",
+    "tema": "Research",
+    "corpo": "OpenAI released a paper on dynamic weird machine programming, a technique where a reasoning model customises exploit payloads in real time.\n\nThe study used GPT‑6 Cyber against an NGINX HTTP/2 vulnerability and achieved code execution in every trial, where traditional exploits often failed.\n\nDynamic weird machine programming lets the model read live heap memory, adjust its actions based on the target’s current state, and abort if unsafe conditions appear.\n\nOpenAI suggests defenders should reassess exploitability scores and incorporate AI‑assisted testing into vulnerability triage.\n\nThe approach builds on OpenAI’s Aardvark and Codex Security projects, aiming to measure exploit reliability, impact, and the number of vulnerable systems.\n\n## What it means for you\n\nFor security teams, AI‑driven exploit generation means faster, more reliable testing of vulnerabilities, raising the bar for defensive priorities. For users of free or locally run models, the research highlights a growing gap where high‑capacity models like GPT‑6 can automate complex attacks, underscoring the need for robust open‑source defenses and monitoring.\n\n## Sources\n\n- [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming), OpenAI (official), 15 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-16-openai-demonstrates-ai-driven-dynamic-weird-machine-programming-for-ex).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-15"
   }
  },
  "ricostruzione": {

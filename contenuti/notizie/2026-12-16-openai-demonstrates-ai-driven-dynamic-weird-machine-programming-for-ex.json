@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-16-openai-demonstrates-ai-driven-dynamic-weird-machine-programming-for-ex",
+ "titolo": "OpenAI demonstrates AI‑driven dynamic weird machine programming for exploit automation",
+ "descr": "GPT‑6 Cyber achieved code execution on every trial against an NGINX HTTP/2 bug, showing AI can tailor exploits to live target states.",
+ "tema": "Research",
+ "paragrafi": [
+  "OpenAI released a paper on dynamic weird machine programming, a technique where a reasoning model customises exploit payloads in real time.",
+  "The study used GPT‑6 Cyber against an NGINX HTTP/2 vulnerability and achieved code execution in every trial, where traditional exploits often failed.",
+  "Dynamic weird machine programming lets the model read live heap memory, adjust its actions based on the target’s current state, and abort if unsafe conditions appear.",
+  "OpenAI suggests defenders should reassess exploitability scores and incorporate AI‑assisted testing into vulnerability triage.",
+  "The approach builds on OpenAI’s Aardvark and Codex Security projects, aiming to measure exploit reliability, impact, and the number of vulnerable systems."
+ ],
+ "perche": [
+  "For security teams, AI‑driven exploit generation means faster, more reliable testing of vulnerabilities, raising the bar for defensive priorities. For users of free or locally run models, the research highlights a growing gap where high‑capacity models like GPT‑6 can automate complex attacks, underscoring the need for robust open‑source defenses and monitoring."
+ ],
+ "pubblicato": "2026-12-16",
+ "titoloFonte": "Dynamic Weird Machine Programming",
+ "fonti": [
+  {
+   "nome": "OpenAI",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "titolo": "Dynamic Weird Machine Programming",
+   "ufficiale": true,
+   "data": "2026-12-15"
+  }
+ ],
+ "frasiTolte": 0
+}
