@@ -31150,6 +31150,18 @@
     "tipo": "News"
    },
    "data": "2026-12-16"
+  },
+  "/blog/news-2026-12-17-nvidia-launches-holoscan-finance-sdk-for-gpu-accelerated-market-data-s.html": {
+   "post": {
+    "slug": "news-2026-12-17-nvidia-launches-holoscan-finance-sdk-for-gpu-accelerated-market-data-s",
+    "titolo": "NVIDIA launches Holoscan Finance SDK for GPU‑accelerated market data streaming",
+    "descr": "Holoscan Finance adds reusable Python operators and example apps to process synthetic equity data on GPUs with real‑time risk analytics.",
+    "data": "2026-12-17",
+    "tema": "Software",
+    "corpo": "NVIDIA announced Holoscan Finance, a set of Python operators and example applications built on Holoscan SDK 5.0 for streaming market data and running risk analytics on GPUs.\n\nThe equity analytics pipeline decodes synthetic FIX SBE packets, constructs quote bars, and computes rolling volatility, covariance and correlation, validating results against CPU references with tight tolerances.\n\nA paced benchmark processes 200,000 packets per second, targeting lossless ingestion, real‑time progress and a 99th‑percentile replay lag of 5 ms or less.\n\nThe solution runs on a Linux host with a supported NVIDIA GPU, CUDA 13 drivers, Docker, and Python 3.12+, requiring about 8 GB of free disk space for data and container images.\n\nUsers can start the demo with the command holoscan run equity_analytics replay, which replays a synthetic trading day at 2,000 packets per second and displays a dashboard at http://localhost:8080/.\n\n## What it means for you\n\nDevelopers and quant teams can prototype GPU‑based market‑data pipelines without dedicated exchange connections, speeding up risk calculations. The open‑source Python operators also lower the barrier for researchers and hobbyists who prefer free or locally run AI tools.\n\n## Sources\n\n- [Streaming Market Data at Scale with NVIDIA Holoscan Finance](https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/), NVIDIA Developer (official), 16 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-17-nvidia-launches-holoscan-finance-sdk-for-gpu-accelerated-market-data-s).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-16"
   }
  },
  "ricostruzione": {
