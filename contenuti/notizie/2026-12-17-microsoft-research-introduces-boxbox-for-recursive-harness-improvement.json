@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-17-microsoft-research-introduces-boxbox-for-recursive-harness-improvement",
+ "titolo": "Microsoft Research introduces BOXBOX for recursive harness improvement in long‑running code optimization",
+ "descr": "BOXBOX lets agents revise their own task harnesses during execution, achieving a 1.70× speedup on the new PerfRace benchmark.",
+ "tema": "Research",
+ "paragrafi": [
+  "The method enables an agent to modify its task guidance, tools, memory and execution control while a task is running, then test the changes with task‑specific experiments.",
+  "Against baselines such as Frozen Harness, offline Harness Evolution and Harness Scaling, BOXBOX reached a Speedup@4h of 1.70×, surpassing the strongest baseline’s 1.54×.",
+  "The authors provide a project page, code repository and the PerfRace dataset for further research."
+ ],
+ "perche": [
+  "For AI practitioners, BOXBOX shows that agents can adapt their own execution environment in real time, potentially reducing development time for performance tuning. For developers of free or locally‑run models, the approach highlights a path to improve efficiency without relying on large external compute, though the current experiments use Microsoft‑scale resources."
+ ],
+ "pubblicato": "2026-12-17",
+ "titoloFonte": "Microsoft Research paper: BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2611.09218",
+   "titolo": "Microsoft Research paper: BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+   "ufficiale": true,
+   "data": "2026-12-13"
+  }
+ ],
+ "frasiTolte": 2
+}
