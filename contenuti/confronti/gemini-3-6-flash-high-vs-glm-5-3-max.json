@@ -4,27 +4,27 @@
     "Gemini 3.6 Flash (High)",
     "GLM-5.3 (Max)"
   ],
-  "descr": "Gemini 3.6 Flash and GLM-5.3 are virtually tied in Arena scores, making the choice depend on your needs.",
-  "risposta": "The two models are about even in overall chat performance, with Gemini 3.6 Flash scoring 1482 and GLM-5.3 scoring 1481. Neither model has a clear overall lead. Your decision should hinge on specific use-cases such as coding assistance or licensing preferences.",
-  "dimensioni": "Gemini 3.6 Flash does not disclose its size, and its weights are not publicly available. GLM-5.3 is 753.3 B total, of which 50.2 B are active, and requires about 458 GB to download in a 4-bit format.",
-  "velocita": "Both models exceed the memory limits of common home GPUs and do not fit on RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, or Ryzen AI Max+ 395 128 GB. They are therefore only usable through online services on typical consumer hardware.",
-  "gratisA": "Gemini 3.6 Flash can be accessed for free via Google’s Gemini API free tier, which operates under a proprietary license. The model cannot be downloaded or run locally.",
-  "gratisB": "GLM-5.3 is released under an MIT license and can be downloaded and run at home for free. The open weights allow offline experimentation without any API fees.",
-  "sceglieA": "Choose Gemini 3.6 Flash if you prefer a fully managed cloud service and do not need to host the model yourself. Its proprietary API may simplify integration for developers who want a ready-to-use endpoint. The model also benefits from Google’s infrastructure for reliability.",
-  "sceglieB": "Pick GLM-5.3 when you want full control over the model and prefer an open-source license. Running it locally avoids API rate limits and gives you the ability to fine-tune or modify the weights. It is especially attractive for users with large storage capacity willing to handle a 458 GB download.",
+  "descr": "Both Gemini 3.6 Flash and GLM-5.3 score almost identically in Arena, with near-equal chat performance.",
+  "risposta": "The Arena scores for the two models are essentially tied. Gemini 3.6 Flash earned 1482 points while GLM-5.3 earned 1481. With only one point separating them, the gap is too small to declare a clear winner. In blind votes each model wins roughly half the time.",
+  "dimensioni": "Gemini 3.6 Flash does not publish its model size, so no download estimate is available. Because the size is undisclosed, users cannot estimate storage needs for Gemini 3.6 Flash. GLM-5.3 consists of 753.3 B total parameters, of which 50.2 B are active, and its 4-bit representation requires about 458 GB to download.",
+  "velocita": "Both models exceed the memory capacity of typical consumer hardware. They are listed as online-only and do not fit on RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, or Ryzen AI Max+ 395 128 GB, meaning home inference would need external off-load. Consequently, both models must be used through their respective cloud APIs for practical inference.",
+  "gratisA": "Gemini 3.6 Flash can be accessed through Google’s free Gemini API tier. The model remains under a proprietary license and cannot be downloaded or run locally, and it is not available for trial on FreeLLMArena. Since the weights are not open, there is no option to download the model.",
+  "gratisB": "GLM-5.3 provides a free OpenRouter API and also distributes open weights that users can download and run on their own machines. It is released under an MIT license, allowing unrestricted local use.",
+  "sceglieA": "Choose Gemini 3.6 Flash if you prefer a model delivered via Google’s infrastructure and value its marginally higher chat score. The proprietary license may suit users who do not need to host the model themselves. It is ideal for quick API-based experiments.",
+  "sceglieB": "Select GLM-5.3 when programming assistance is a priority, as it outperforms Gemini 3.6 Flash in the WebDev (coding) category. Its open weights let you run the model locally if you can accommodate the 458 GB download. The MIT license also gives full freedom to integrate it into custom projects.",
   "categorie": {
-    "Chat": "In the Chat category Gemini 3.6 Flash scores 1482 and GLM-5.3 scores 1481, indicating virtually identical performance. Users can expect comparable conversational quality from either model.",
-    "WebDev (coding)": "For coding assistance GLM-5.3 leads with a score of 1623 versus Gemini 3.6 Flash’s 1538. If code generation is a priority, GLM-5.3 shows a clear advantage."
+    "Chat": "In the Chat arena Gemini 3.6 Flash scores 1482 points and GLM-5.3 scores 1481 points. Their results are virtually identical, reflecting an almost even preference among voters.",
+    "WebDev (coding)": "For coding tasks GLM-5.3 leads with 1622 points versus Gemini 3.6 Flash’s 1538. This advantage makes GLM-5.3 the stronger choice for development-oriented conversations."
   },
   "scritto": "2026-12-02",
-  "aggiornato": "2026-12-02",
-  "scrittore": "workers",
+  "aggiornato": "2026-12-17",
+  "scrittore": "groq",
   "fatti": {
     "leader": "even",
     "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
-    "gratisB": "download and run at home · MIT license",
+    "gratisB": "free API on OpenRouter · download and run at home · MIT license",
     "puntiA": 1482,
     "puntiB": 1481,
-    "dataArena": "2026-11-22"
+    "dataArena": "2026-12-15"
   }
 }
