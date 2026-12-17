@@ -1,0 +1,42 @@
+{
+ "nome": "2026-12-17-mistral-unveils-nano-and-flash-open-weight-models-in-mistral-5-family",
+ "titolo": "Mistral unveils Nano and Flash open-weight models in Mistral 5 family",
+ "descr": "Mistral releases two ultra‑efficient models—Nano (95 B/7 B active) and Flash (422 B/24 B active)—with preview pricing and open‑weight licenses.",
+ "tema": "LLMs",
+ "paragrafi": [
+  "On 17 December 2026 Mistral AI announced the Mistral 5 family, starting with two models called Nano and Flash, nicknamed the “NemoChonks.”",
+  "Nano has 95 billion parameters with 7 billion active, while Flash carries 422 billion parameters and 24 billion active, both described as “pound‑for‑pound” the best open models released.",
+  "The models were co‑developed with NVIDIA on the DSX AI Factory Platform and the Nemotron Coalition, and are available today in preview via API or direct download under an open‑weight license.",
+  "Pricing for the preview is $0.105 per million input tokens, $0.0125 per million cached input tokens, and $0.30 per million output tokens for Nano; Flash costs $0.21 per million input tokens, $0.025 per million cached input tokens, and $0.60 per million output tokens.",
+  "Nano can run on a single NVIDIA Hopper GPU, and both models claim strong performance on cyber‑defense benchmarks and high refusal rates for malicious requests."
+ ],
+ "perche": [
+  "For users seeking free or locally hosted AI, Nano offers frontier‑class intelligence at a fraction of typical model size, making it feasible on modest GPU hardware. Flash provides a higher‑capacity alternative while still being smaller than comparable open models, giving developers more options for cost‑effective, high‑performance workloads."
+ ],
+ "pubblicato": "2026-12-17",
+ "titoloFonte": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models",
+ "fonti": [
+  {
+   "nome": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/",
+   "titolo": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models",
+   "ufficiale": false,
+   "data": "2026-12-17"
+  },
+  {
+   "nome": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/mistral-released-nemochonk-nano-flash-open-weight-models/",
+   "titolo": "Mistral released NemoChonk Nano & Flash open-weight models",
+   "ufficiale": false,
+   "data": "2026-12-17"
+  },
+  {
+   "nome": "Mistral",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "titolo": "Mistral 5. Nano and Flash",
+   "ufficiale": true,
+   "data": "2026-12-17"
+  }
+ ],
+ "frasiTolte": 0
+}
