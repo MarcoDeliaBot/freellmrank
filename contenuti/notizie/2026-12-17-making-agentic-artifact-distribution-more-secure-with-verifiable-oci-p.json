@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-17-making-agentic-artifact-distribution-more-secure-with-verifiable-oci-p",
+ "titolo": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+ "descr": "NVIDIA now offers versioned, cryptographically signed OCI packages for AI skills and plugins, enabling verified distribution via the NGC Catalog.",
+ "tema": "Guides",
+ "paragrafi": [
+  "NVIDIA announced a new method for distributing AI skills and plugins as signed Open Container Initiative (OCI) packages.",
+  "The approach lets enterprises pull versioned artifacts from the NGC Catalog Registry and verify both the package and embedded skill signatures before installation.",
+  "Verified plugins such as NVIDIA DOCA and NVIDIA FLARE are published on GitHub with bundle signatures, plugin cards, and signed benchmark reports."
+ ],
+ "perche": [
+  "Secure, signed distribution reduces risk of tampered or unverified code reaching coding agents, which is critical for regulated or air‑gapped environments. For users of free or local models, the same verification standards could be applied to community‑built plugins, improving safety and trust in open‑source AI ecosystems."
+ ],
+ "pubblicato": "2026-12-17",
+ "titoloFonte": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+   "titolo": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+   "ufficiale": true,
+   "data": "2026-12-16"
+  }
+ ],
+ "frasiTolte": 3
+}

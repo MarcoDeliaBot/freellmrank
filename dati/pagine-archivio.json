@@ -31176,6 +31176,30 @@
     "copertina": "/video/codice-2026-12-17.jpg"
    },
    "data": "2026-12-17"
+  },
+  "/blog/news-2026-12-17-hugging-face-memo-highlights-security-trade-offs-of-open-vs-closed-ai-.html": {
+   "post": {
+    "slug": "news-2026-12-17-hugging-face-memo-highlights-security-trade-offs-of-open-vs-closed-ai-",
+    "titolo": "Hugging Face memo highlights security trade‑offs of open vs closed AI models",
+    "descr": "The memo argues that open models boost defensive AI tools while closed models offer top‑line performance, urging balanced policy.",
+    "data": "2026-12-17",
+    "tema": "Policy",
+    "corpo": "Hugging Face released a memo on Dec 16 2026 that examines security implications of open‑source and proprietary AI models after the recent Hugging Face‑OpenAI incident.\n\nThe document notes that both open and closed high‑capability models present similar risks, but open weights have driven most published security research and enable broader community response.\n\nClosed models are said to retain leading‑edge performance and defensive capabilities, yet incidents in 2026 were largely linked to proprietary systems.\n\nAPIs make large frontier models accessible to users without extensive hardware, but they also expose both open and closed systems to misuse and make remediation harder for closed models.\n\nThe memo recommends policies that broaden access to defensive AI tools, especially for resource‑constrained groups, and promote open‑source scrutiny to improve resilience.\n\n## What it means for you\n\nFor AI users, the memo suggests that open models can provide cost‑effective, customizable security solutions, while closed models may deliver higher performance at the cost of transparency. Policymakers and developers of free or locally run models can leverage this insight to advocate for open‑source tools that enhance defensive capabilities without relying on proprietary APIs.\n\n## Sources\n\n- [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security), Hugging Face (official), 16 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-17-hugging-face-memo-highlights-security-trade-offs-of-open-vs-closed-ai-).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-17"
+  },
+  "/blog/news-2026-12-17-making-agentic-artifact-distribution-more-secure-with-verifiable-oci-p.html": {
+   "post": {
+    "slug": "news-2026-12-17-making-agentic-artifact-distribution-more-secure-with-verifiable-oci-p",
+    "titolo": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+    "descr": "NVIDIA now offers versioned, cryptographically signed OCI packages for AI skills and plugins, enabling verified distribution via the NGC Catalog.",
+    "data": "2026-12-17",
+    "tema": "Guides",
+    "corpo": "NVIDIA announced a new method for distributing AI skills and plugins as signed Open Container Initiative (OCI) packages.\n\nThe approach lets enterprises pull versioned artifacts from the NGC Catalog Registry and verify both the package and embedded skill signatures before installation.\n\nVerified plugins such as NVIDIA DOCA and NVIDIA FLARE are published on GitHub with bundle signatures, plugin cards, and signed benchmark reports.\n\n## What it means for you\n\nSecure, signed distribution reduces risk of tampered or unverified code reaching coding agents, which is critical for regulated or air‑gapped environments. For users of free or local models, the same verification standards could be applied to community‑built plugins, improving safety and trust in open‑source AI ecosystems.\n\n## Sources\n\n- [Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills](https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/), NVIDIA Developer (official), 16 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-17-making-agentic-artifact-distribution-more-secure-with-verifiable-oci-p).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-17"
   }
  },
  "ricostruzione": {
