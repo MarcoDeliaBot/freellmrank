@@ -1272,5 +1272,11 @@ dialog.cerca::backdrop{background:rgba(2,6,23,.55)}
   .cp-esito tr{display:grid;grid-template-columns:1fr 1fr;gap:.3rem .6rem;padding:.6rem .2rem;border-bottom:1px solid var(--line)}
   .cp-esito td{display:block;border:0;padding:0;white-space:normal}
   .cp-esito td.m,.cp-esito td:last-child{grid-column:1/-1}
-  .cp-esito td[data-etichetta]::before{content:attr(data-etichetta);display:block;font-size:.75rem;color:var(--muted);margin-bottom:.15rem}
+  .cp-esito td[data-etichetta]::before{content:attr(data-etichetta);display:block;font-size:.875rem;color:var(--muted);margin-bottom:.15rem}
+  /* testo leggibile sul telefono: nomi e tok/s almeno 15 px, il resto almeno 14 px */
+  .cp-esito{font-size:1rem}
+  .cp-esito td.m b{font-size:1.06rem}
+  .cp-esito .org,.cp-esito .small{font-size:.875rem}
+  .cp-esito .voto{font-size:.9rem}
+  .cp-esito .tag{font-size:.875rem}
 }
