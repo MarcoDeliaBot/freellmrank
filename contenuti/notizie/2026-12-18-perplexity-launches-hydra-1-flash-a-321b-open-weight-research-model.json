@@ -1,0 +1,36 @@
+{
+ "nome": "2026-12-18-perplexity-launches-hydra-1-flash-a-321b-open-weight-research-model",
+ "titolo": "Perplexity launches Hydra 1 Flash, a 321B open‑weight research model",
+ "descr": "Hydra 1 Flash offers low‑cost web research with 55.77% accuracy on legal benchmarks, running on multi‑GPU servers or via API.",
+ "tema": "Research",
+ "paragrafi": [
+  "Perplexity released Hydra 1 Flash, a 321‑billion‑parameter mixture‑of‑experts model built on Z.ai's GLM‑5.3‑Flash.",
+  "The model runs on multi‑GPU servers using about 328 GB of FP8 weights, or through the Perplexity API; no minimum hardware is disclosed.",
+  "Independent testing by Vals AI shows a single Hydra agent achieving 55.77% on the Legal Research Bench v2, improving over its base model by 8.17 points and reducing task time from 48 minutes to 4 minutes 41 seconds.",
+  "Costs per legal research task are $0.09, compared with $0.23 for the base model; finance tasks score 63.52% at $0.06 per task.",
+  "Hydra supports multi‑agent operation, with four agents raising performance to 80.6% on WANDR tasks and sixteen agents reaching 87.3% at $5.58 per task.",
+  "Developers can use the Hydra CLI on macOS or Linux, or self‑host the 328 GB weight files via vLLM or SGLang, though consumer‑grade GPUs lack sufficient memory."
+ ],
+ "perche": [
+  "Hydra 1 Flash provides a cost‑effective option for web‑research workloads, especially legal tasks, making high‑quality results accessible via API or self‑hosted setups. Users seeking free or locally runnable models must consider the large memory requirement, which limits deployment to high‑end hardware, but the open MIT license and low per‑task cost may encourage broader experimentation."
+ ],
+ "pubblicato": "2026-12-18",
+ "titoloFonte": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+   "titolo": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+   "ufficiale": false,
+   "data": "2026-12-17"
+  },
+  {
+   "nome": "perplexity.ai",
+   "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research",
+   "titolo": "Hydra: Multi-agent reinforcement learning for research",
+   "ufficiale": true,
+   "data": "2026-12-16"
+  }
+ ],
+ "frasiTolte": 0
+}
