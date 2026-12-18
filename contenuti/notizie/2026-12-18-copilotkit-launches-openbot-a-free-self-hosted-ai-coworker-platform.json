@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-18-copilotkit-launches-openbot-a-free-self-hosted-ai-coworker-platform",
+ "titolo": "CopilotKit launches OpenBot, a free, self‑hosted AI coworker platform",
+ "descr": "OpenBot offers enterprises an open‑source, customizable AI agent workspace with sandboxed bots and full model flexibility.",
+ "tema": "Business",
+ "paragrafi": [
+  "CopilotKit announced OpenBot, an MIT‑licensed agent workspace that can be self‑hosted or run on OpenBot Cloud.",
+  "Each bot runs in its own gVisor sandbox with a browser, shell and file system, and can access over 1,000 apps via MCP.",
+  "OpenBot supports any model that uses an OpenAI‑compatible endpoint, including OpenAI, Claude, Gemini, Kimi, DeepSeek, Qwen, Nemotron and Mistral.",
+  "Enterprise features include SSO, SCIM provisioning, role‑based controls, audit trails and SIEM export, with white‑labeling options.",
+  "Deployment options cover Mac, Windows, web, iOS and Android, and teams can install via a single Helm chart on any Kubernetes cluster."
+ ],
+ "perche": [
+  "OpenBot lets companies keep data on‑premises and choose cheaper or stronger models as needed, addressing security and cost concerns of closed AI coworker services. It also provides a free entry point for developers who prefer local or open models over proprietary cloud‑only options."
+ ],
+ "pubblicato": "2026-12-18",
+ "titoloFonte": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+   "titolo": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+   "ufficiale": false,
+   "data": "2026-12-18"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/CopilotKit/OpenBot",
+   "titolo": "GitHub - CopilotKit/OpenBot: The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-18"
+  }
+ ],
+ "frasiTolte": 0
+}

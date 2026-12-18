@@ -31336,6 +31336,42 @@
     "tipo": "News"
    },
    "data": "2026-12-18"
+  },
+  "/blog/news-2026-12-18-copilotkit-launches-openbot-a-free-self-hosted-ai-coworker-platform.html": {
+   "post": {
+    "slug": "news-2026-12-18-copilotkit-launches-openbot-a-free-self-hosted-ai-coworker-platform",
+    "titolo": "CopilotKit launches OpenBot, a free, self‑hosted AI coworker platform",
+    "descr": "OpenBot offers enterprises an open‑source, customizable AI agent workspace with sandboxed bots and full model flexibility.",
+    "data": "2026-12-18",
+    "tema": "Business",
+    "corpo": "CopilotKit announced OpenBot, an MIT‑licensed agent workspace that can be self‑hosted or run on OpenBot Cloud.\n\nEach bot runs in its own gVisor sandbox with a browser, shell and file system, and can access over 1,000 apps via MCP.\n\nOpenBot supports any model that uses an OpenAI‑compatible endpoint, including OpenAI, Claude, Gemini, Kimi, DeepSeek, Qwen, Nemotron and Mistral.\n\nEnterprise features include SSO, SCIM provisioning, role‑based controls, audit trails and SIEM export, with white‑labeling options.\n\nDeployment options cover Mac, Windows, web, iOS and Android, and teams can install via a single Helm chart on any Kubernetes cluster.\n\n## What it means for you\n\nOpenBot lets companies keep data on‑premises and choose cheaper or stronger models as needed, addressing security and cost concerns of closed AI coworker services. It also provides a free entry point for developers who prefer local or open models over proprietary cloud‑only options.\n\n## Sources\n\n- [CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises](https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/), MarkTechPost, 18 Dec 2026\n- [GitHub - CopilotKit/OpenBot: The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. · GitHub](https://github.com/CopilotKit/OpenBot), github.com (official), 18 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-18-copilotkit-launches-openbot-a-free-self-hosted-ai-coworker-platform).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-18"
+  },
+  "/blog/news-2026-12-18-nvidia-auto-ontology-ranks-top-on-beaver-benchmark-second-on-bird-inte.html": {
+   "post": {
+    "slug": "news-2026-12-18-nvidia-auto-ontology-ranks-top-on-beaver-benchmark-second-on-bird-inte",
+    "titolo": "NVIDIA Auto-Ontology ranks top on BEAVER benchmark, second on BIRD-Interact",
+    "descr": "Auto-Ontology, powered by Nemotron, achieved 14.1% execution accuracy on BEAVER and 24.9% success on BIRD-Interact.",
+    "data": "2026-12-18",
+    "tema": "Business",
+    "corpo": "NVIDIA announced that its Auto-Ontology tool placed first on the BEAVER benchmark with a 14.1% execution accuracy score.\n\nOn the BIRD-Interact benchmark, the same system ranked second, achieving a 24.9% success rate.\n\nThe tool builds reusable business context by generating draft ontologies from database metadata and exposing them via MCP or REST.\n\nAuto-Ontology includes four open toolkits—Build, Answer, Evaluate, and Exchange—to integrate with existing data workflows.\n\n## What it means for you\n\nFor enterprises, the results show that structured ontologies can improve agent accuracy on complex data queries.\n\n## Sources\n\n- [Ground Agents in Business Context with NVIDIA Auto-Ontology](https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/), NVIDIA Developer (official), 17 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-18-nvidia-auto-ontology-ranks-top-on-beaver-benchmark-second-on-bird-inte).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-18"
+  },
+  "/blog/news-2026-12-18-perplexity-launches-engineering-coding-agent-tops-ai-coding-benchmark.html": {
+   "post": {
+    "slug": "news-2026-12-18-perplexity-launches-engineering-coding-agent-tops-ai-coding-benchmark",
+    "titolo": "Perplexity launches Engineering coding agent, tops AI coding benchmark",
+    "descr": "Perplexity AI Inc. introduced Perplexity for Engineering, a coding agent that works across local macOS, Linux, remote Linux and GPU servers, and the cloud.",
+    "data": "2026-12-18",
+    "tema": "Software",
+    "corpo": "Perplexity AI Inc. introduced Perplexity for Engineering, a coding agent that works across local macOS, Linux, remote Linux and GPU servers, and the cloud.\n\nThe tool is available today for Pro, Max and Enterprise subscribers via a Mac app and a command‑line interface, with Windows and browser versions promised later.\n\nIt links devices through a Connected Devices feature, lets developers switch models mid‑session, and supports paired models where one writes code and another reviews it.\n\nPerplexity’s persistent agents, called Teammates, continue long‑running tasks after a laptop is closed and can be monitored via web, Slack, iOS or Android.\n\nIn the independent Artificial Analysis Coding Agent Index v2.1, Perplexity CLI scored 60.2, the highest rank, using Gemini 4 Carbon for generation and Claude Opus 5.5 as a reviewer.\n\n## What it means for you\n\nDevelopers gain a unified workspace to orchestrate frontier models and offload heavy compute to remote servers, potentially accelerating pull‑request cycles. For users of free or locally hosted models, the launch highlights the growing performance gap of multi‑model agents, underscoring why many still prefer open‑source alternatives such as Gemini 3.8 Flash or Kimi K3, which lead the FreeLLMArena free chat rankings.\n\n## On FreeLLMArena\n\nFrom our rankings on 18 Dec 2026, based on Arena's blind votes:\n\n- [Gemini 3.8 Flash (High)](/model/gemini-3-8-flash-high.html): #1 among free chat models\n- [Kimi K3 (Max)](/model/kimi-k3-max.html): #2 among free chat models\n\n## Sources\n\n- [Perplexity moves into vibe coding with its rival to Claude Code and Cursor](https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/), SiliconANGLE, 18 Dec 2026\n- [Introducing Perplexity for Engineering](https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering), perplexity.ai (official), 17 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-18-perplexity-launches-engineering-coding-agent-tops-ai-coding-benchmark).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-18"
   }
  },
  "ricostruzione": {
