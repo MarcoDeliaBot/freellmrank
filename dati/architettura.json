@@ -2682,5 +2682,16 @@
   "contestoMax": 262144,
   "moe": true,
   "attivi": 4000000000
+ },
+ "allenai/molmoweb2_2B": {
+  "strati": 24,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 6,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 2213241664
  }
 }
