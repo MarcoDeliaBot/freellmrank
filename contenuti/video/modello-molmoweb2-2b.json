@@ -1,0 +1,160 @@
+{
+ "nome": "modello-molmoweb2-2b",
+ "titolo": "molmoweb2_2B: Hardware Needed and How to Run It Free",
+ "miniatura": [
+  "~4 GB memory",
+  "2.2B parameters"
+ ],
+ "descrizione": "MolmoWeb2-2B is a fully open 2.2 billion-parameter visual web-agent that matches the performance of models twelve times larger. It can be run on modest consumer GPUs and is released under an Apache 2.0 license.\n\nSize: 2.2B parameters · context 256K · memory at 4-bit about 4 GB.\nRTX 3060 12 GB + 32 GB RAM: about 164 tokens/s\nRTX 4090 + 64 GB RAM: about 354 tokens/s\nRTX 5090 + 64 GB RAM: about 494 tokens/s\nMac M4 Max 128 GB: about 146 tokens/s\nNVIDIA DGX Spark 128 GB: about 129 tokens/s\nRyzen AI Max+ 395 128 GB: about 122 tokens/s\nMac Studio M3 Ultra 512 GB: about 174 tokens/s\nModel card: https://huggingface.co/allenai/molmoweb2_2B\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "molmoweb2_2B",
+  "Allenai"
+ ],
+ "condividi": "molmoweb2_2B by Allenai: 2.2B parameters, about 4 GB at 4-bit; smallest home machine that holds it: GTX 1650. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "molmoweb2_2B: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "molmoweb2_2B: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "molmoweb2_2B: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "molmoweb2_2B : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "molmoweb2_2B: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "molmoweb2_2B",
+    "gb": 4,
+    "scheda": {
+     "id": "gtx1650",
+     "nome": "GTX 1650",
+     "gb": 4,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "molmoweb2_2B",
+    "vel": 164,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "molmoweb2_2B",
+    "vel": 354,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "molmoweb2_2B",
+    "vel": 494,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "molmoweb2_2B",
+    "vel": 146,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "molmoweb2_2B",
+    "vel": 129,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "molmoweb2_2B",
+    "vel": 122,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "molmoweb2_2B",
+    "vel": 174,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "miniaturaFatta": "~4 GB memory",
+ "voce": [
+  "MolmoWeb2-2B is a 2.2 billion-parameter visual web-agent that can navigate a page from a single screenshot. It reaches the same success rates as models roughly twelve times larger on standard web-task benchmarks.",
+  "MolmoWeb2-2B is a specialized multimodal model that acts as a visual web-browsing assistant. You give it a natural-language instruction and a screenshot of the current page, and it replies with a short thought followed by a tool call such as left_click, type, scroll, or visit_url. The model repeats this loop until the task is finished. Because it follows Qwen’s standard tool-call format, it can be served through any OpenAI-compatible endpoint that supports tool calls.",
+  "According to the model card, MolmoWeb2-2B is the final reinforcement-learning version of the 2 billion-parameter family. It first undergoes two stages of supervised fine-tuning on distilled web-browsing trajectories, then an online RL phase on live websites. All training data, the generation pipeline, and the code are released openly.",
+  "The model card lists task success rates for the RL checkpoint. On WebVoyager the model solves 68.4 % of tasks. On the DeepShop shopping benchmark it reaches 40.9 % success. For the outcome metric of WebTailBench2 it achieves 16.8 %, and on the Odysseys long-horizon benchmark it scores a rubric average of 21.9 and perfect solutions on 6.5 % of tasks. These numbers place MolmoWeb2-2B ahead of all prior open-weight agents of comparable size.",
+  "MolmoWeb2-2B outperforms every previously released open web agent of similar size and is on par with models roughly twelve times larger, according to the authors. Its safety stage raises the refusal rate on harmful requests to 93.4 % on the WebTailBench-Refusals benchmark. However, the model is trained only on single-instruction tasks, cannot read new tool definitions, and does not handle login or payment flows. Errors can compound over multiple steps, and live-web results may vary.",
+  "MolmoWeb2-2B is released under Apache 2.0 and can be downloaded from Hugging Face. The smallest home machine that can hold it fully in memory is a GTX 1650, and a RTX 3060 can run it at about 164 tokens per second. It is ideal for researchers exploring visual web agents, hobbyists who want a free model that fits on consumer GPUs, and any project that can sandbox the browser and monitor the agent’s actions.",
+  "What do you need to run it at home? At 4-bit it takes about 4 gigabytes of memory. The smallest home machine that holds it fully is an GTX 16 50. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 164 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 354 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the Apache 2.0 license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare molmoweb2 2B with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-molmoweb2-2b",
+ "pubblicato": "2026-12-18"
+}
