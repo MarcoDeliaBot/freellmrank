@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-18-mistral-launches-95b-nemochonk-nano-preview-runs-on-a-single-h100-h200",
+ "titolo": "Mistral launches 95B NemoChonk‑Nano preview, runs on a single H100/H200 GPU",
+ "descr": "Mistral 5 Nano Preview offers frontier‑class language and vision AI with 6.7B active parameters and a 1M‑token context window.",
+ "tema": "LLMs",
+ "paragrafi": [
+  "The model contains 95.2 billion total parameters but only 6.7 billion are active, allowing inference on one NVIDIA H100 or H200 GPU using FP8 precision.",
+  "It supports text and image inputs, outputs text, and provides a 1‑million‑token context window for long‑document and agentic tasks.",
+  "Mistral offers three reasoning effort levels—low, high (default), and max—letting users trade latency for accuracy.",
+  "The model is licensed under Mistral 5 Ecosystem Open‑Weight terms and is aimed at developers, enterprises, and researchers, but not at high‑stakes medical or legal use."
+ ],
+ "perche": [
+  "The small GPU footprint lets developers run a frontier‑class multimodal model locally, reducing cloud costs for high‑volume chat, code, or translation workloads. For the free‑model community, it provides a powerful open‑weight alternative that can be fine‑tuned without large‑scale hardware."
+ ],
+ "pubblicato": "2026-12-18",
+ "titoloFonte": "Mistral AI releases NemoChonk-Nano-95B-A7B-Preview on Hugging Face",
+ "fonti": [
+  {
+   "nome": "Hugging Face trending",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "titolo": "Mistral AI releases NemoChonk-Nano-95B-A7B-Preview on Hugging Face",
+   "ufficiale": true,
+   "data": "2026-12-16"
+  }
+ ],
+ "frasiTolte": 1
+}
