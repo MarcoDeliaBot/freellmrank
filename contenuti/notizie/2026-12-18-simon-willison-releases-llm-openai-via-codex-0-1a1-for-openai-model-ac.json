@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-18-simon-willison-releases-llm-openai-via-codex-0-1a1-for-openai-model-ac",
+ "titolo": "Simon Willison releases llm-openai-via-codex 0.1a1 for OpenAI model access via Codex",
+ "descr": "The new pre‑release fixes compatibility bugs and adds reasoning effort options for supported models.",
+ "tema": "Software",
+ "paragrafi": [
+  "Simon Willison announced the 0.1a1 release of llm-openai-via-codex on 18 December 2026.",
+  "The plugin lets users access OpenAI models through an existing Codex or ChatGPT subscription, billing to the same account.",
+  "Updates include a fix for empty prompts that affected tools like Datasette Agent and compatibility with llm version 0.32 or later.",
+  "Two new command‑line options, -o reasoning_effort none and -o reasoning_effort max, were added for models that support configurable reasoning effort.",
+  "The release also corrects schema handling errors where Codex rejected schemas lacking additionalProperties."
+ ],
+ "perche": [
+  "Users can now integrate OpenAI models into workflows that already rely on Codex without extra billing accounts, simplifying access. The added reasoning controls give developers more flexibility in managing model performance and cost."
+ ],
+ "pubblicato": "2026-12-18",
+ "titoloFonte": "llm-openai-via-codex 0.1a1",
+ "fonti": [
+  {
+   "nome": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+   "titolo": "llm-openai-via-codex 0.1a1",
+   "ufficiale": false,
+   "data": "2026-12-18"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1",
+   "titolo": "Release 0.1a1 · simonw/llm-openai-via-codex · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-18"
+  }
+ ],
+ "frasiTolte": 0
+}

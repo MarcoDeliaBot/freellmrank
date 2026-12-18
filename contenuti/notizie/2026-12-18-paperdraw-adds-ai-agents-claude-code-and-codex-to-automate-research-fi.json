@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-18-paperdraw-adds-ai-agents-claude-code-and-codex-to-automate-research-fi",
+ "titolo": "PaperDraw adds AI agents Claude Code and Codex to automate research figure creation",
+ "descr": "The open‑source PaperDraw tool uses Claude Code and Codex agents to draw, refine and install figures and tables for research papers.",
+ "tema": "Software",
+ "paragrafi": [
+  "PaperDraw is an open‑source harness that automates drawing figures and tables for research papers.",
+  "The system runs agents such as Claude Code and Codex, which each generate independent versions of a figure.",
+  "Authors compare the four initial versions, select one, and then the chosen version is refined, proofread and installed into the LaTeX source.",
+  "The workflow includes steps for planning, drawing, refining, proofreading, and installing both main‑text displays and appendix material.",
+  "PaperDraw supports macOS, Linux or WSL, requires Python 3.10+, Chrome/Chromium and a LaTeX build tool like tectonic or latexmk."
+ ],
+ "perche": [
+  "For researchers, PaperDraw speeds up the repetitive task of figure creation while preserving artistic control. Users of free or locally run AI models can integrate Claude Code or Codex via API keys, keeping the process inexpensive and adaptable to personal aesthetic preferences."
+ ],
+ "pubblicato": "2026-12-18",
+ "titoloFonte": "xzx34/PaperDraw: PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/xzx34/PaperDraw",
+   "titolo": "xzx34/PaperDraw: PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+   "ufficiale": false,
+   "data": "2026-12-16"
+  }
+ ],
+ "frasiTolte": 0
+}
