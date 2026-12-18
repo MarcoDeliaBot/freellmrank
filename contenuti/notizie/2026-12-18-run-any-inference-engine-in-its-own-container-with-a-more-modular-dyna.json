@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-18-run-any-inference-engine-in-its-own-container-with-a-more-modular-dyna",
+ "titolo": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+ "descr": "The new sidecar runs unmodified engine containers beside Dynamo, boosting token throughput by 20% on GB200 NVL72.",
+ "tema": "Software",
+ "paragrafi": [
+  "NVIDIA released Dynamo 1.8.0, introducing a sidecar deployment option for inference engines in Kubernetes pods.",
+  "By moving request handling out of the Python process, the sidecar eliminates the GIL bottleneck and streams tokens across multiple CPU cores.",
+  "Separate logs and health checks for the sidecar and engine simplify failure isolation, and teams can upgrade Dynamo or the engine independently."
+ ],
+ "perche": [
+  "The sidecar lets operators use existing engine images without rewriting code, easing deployment of both commercial and open‑source models. For users of free or locally hosted models, the modular approach can reduce integration effort and improve throughput on shared GPU resources."
+ ],
+ "pubblicato": "2026-12-18",
+ "titoloFonte": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+   "titolo": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+   "ufficiale": true,
+   "data": "2026-12-18"
+  }
+ ],
+ "frasiTolte": 3
+}
