@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-19-liquid-ai-unveils-parattt-a-340m-model-that-trains-7-3-faster-than-ttt",
+ "titolo": "Liquid AI unveils ParaTTT, a 340M model that trains 7.3× faster than TTT‑MLP",
+ "descr": "ParaTTT parallelizes test‑time training layers with deep MLP memories, achieving speed gains while improving recall on document extraction tasks.",
+ "tema": "Research",
+ "paragrafi": [
+  "Liquid AI announced ParaTTT, a new method for parallelizing test‑time training (TTT) layers that uses deep multilayer perceptron (MLP) memories.",
+  "The approach estimates token updates in parallel, then refines them iteratively until the estimates converge, matching the result of sequential training.",
+  "A 340‑million‑parameter ParaTTT model trains 7.3× faster than the earlier TTT‑MLP method, according to both the company blog and a MarkTechPost report.",
+  "ParaTTT also outperforms Gated DeltaNet and Mamba‑2 on the SWDE benchmark and FDA document extraction, showing stronger recall while maintaining speed.",
+  "The technique builds on linear memory updates used by models like Mamba‑2 and DeltaNet, extending them to nonlinear MLP layers through iterative gradient refinement."
+ ],
+ "perche": [
+  "For AI users, ParaTTT offers faster inference when models need to learn from each token, reducing latency in applications such as real‑time document analysis. Developers of free or locally hosted models can explore the parallel update strategy to improve training efficiency without scaling hardware, potentially narrowing the gap with larger paid services."
+ ],
+ "pubblicato": "2026-12-19",
+ "titoloFonte": "Liquid AI's ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+   "titolo": "Liquid AI's ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+   "ufficiale": false,
+   "data": "2026-12-19"
+  },
+  {
+   "nome": "liquid.ai",
+   "url": "https://www.liquid.ai/blog/parattt",
+   "titolo": "ParaTTT: Parallelizing Test-Time Training Layers with Deep Memories | Blog | Liquid AI",
+   "ufficiale": true,
+   "data": "2026-12-18"
+  }
+ ],
+ "frasiTolte": 0
+}
