@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-19-anthropic-releases-rattle-a-rust-inspired-language-for-formal-verifica",
+ "titolo": "Anthropic releases Rattle, a Rust‑inspired language for formal verification",
+ "descr": "Anthropic unveils Rattle, a research‑preview language that lets developers prove code correctness down to machine bytes, with fast incremental compilation.",
+ "tema": "Research",
+ "paragrafi": [
+  "Anthropic has open‑sourced Rattle on GitHub as a research preview. The language is Rust‑like but adds dependent types and a proof system called AnTT.",
+  "Rattle enables developers—or AI models assisting them—to write specifications and proofs alongside code, which the compiler checks automatically for end‑to‑end correctness.",
+  "The team targets rapid builds, claiming incremental compilation under 100 ms after small edits and debug builds ten times faster than Rust’s.",
+  "Two demos accompany the release: a fast data‑compression tool and a formal x86 CPU model that can boot Linux and run Doom.",
+  "Anthropic warns that Rattle is not security‑audited, has known gaps, and still relies on an unverified Rust toolchain for its own compilation."
+ ],
+ "perche": [
+  "Rattle shows how formal verification could keep software safe when AI generates most code, offering a path for developers who need strong correctness guarantees. However, its research‑preview status and lack of audit mean it is unsuitable for production or for protecting free and local models that require proven security."
+ ],
+ "pubblicato": "2026-12-19",
+ "titoloFonte": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+ "fonti": [
+  {
+   "nome": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+   "titolo": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+   "ufficiale": false,
+   "data": "2026-12-19"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/anthropics/rattle",
+   "titolo": "GitHub - anthropics/rattle · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-19"
+  }
+ ],
+ "frasiTolte": 0
+}

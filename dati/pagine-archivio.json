@@ -31874,6 +31874,42 @@
     "copertina": "/video/nuovo-intellect-4.jpg"
    },
    "data": "2026-12-19"
+  },
+  "/blog/news-2026-12-19-abundance-wealth-counselors-automates-finance-workflow-with-chatgpt-co.html": {
+   "post": {
+    "slug": "news-2026-12-19-abundance-wealth-counselors-automates-finance-workflow-with-chatgpt-co",
+    "titolo": "Abundance Wealth Counselors automates finance workflow with ChatGPT, Codex and AI dot",
+    "descr": "Small wealth firm uses OpenAI tools to split tax PDFs, streamline emails, manage tasks and catch errors with a personal AI assistant.",
+    "data": "2026-12-19",
+    "tema": "Business",
+    "corpo": "The firm first used ChatGPT to separate K‑1 tax PDFs, rename files, and transfer data from retirement‑plan emails into custodian forms, cutting manual copy‑paste work.\n\nA workflow was created to pull Mailchimp campaign data, combine it with Excel templates and store the results in Box; later a Python script removed the need for an API call each run.\n\nCEO Ryan Ohlson also built ChatGPT skills to prepare interview packets for market‑update videos, creating two guide versions and a producer packet, reducing hours of work to minutes.\n\nThe team employs an AI dot named Cayde that monitors email, flags time‑sensitive messages, catches spreadsheet errors, tracks document envelopes and updates availability tables, acting as an extra set of eyes.\n\n## What it means for you\n\nFor finance professionals, the case shows how OpenAI’s models can streamline compliance‑heavy tasks and improve productivity without large IT teams. Users of free or locally hosted models may need to build similar pipelines themselves, as the described automation relies on OpenAI’s ChatGPT, Codex and a proprietary dot service.\n\n## Sources\n\n- [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors), OpenAI (official), 18 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-19-abundance-wealth-counselors-automates-finance-workflow-with-chatgpt-co).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-19"
+  },
+  "/blog/news-2026-12-19-anthropic-blocks-llm-pretraining-on-upcoming-opus-model-to-curb-ai-res.html": {
+   "post": {
+    "slug": "news-2026-12-19-anthropic-blocks-llm-pretraining-on-upcoming-opus-model-to-curb-ai-res",
+    "titolo": "Anthropic blocks LLM pretraining on upcoming Opus model to curb AI research risks",
+    "descr": "Anthropic will block Claude Opus from helping pre‑training, tokenizers, architectures and scaling, limiting its use in AI research while allowing other coding tasks.",
+    "data": "2026-12-19",
+    "tema": "Research",
+    "corpo": "Anthropic announced new safeguards for its Claude series, starting with the next Opus model.\n\nThe company will block any work that involves LLM pretraining, tokenizers, model architectures, optimizers and scaling when using Claude Opus.\n\nCoding and other machine‑learning tasks that do not involve LLM training, such as financial models or fraud detection, remain unaffected.\n\nWhen a block occurs, users will see a visible fallback to an earlier Claude version, allowing them to continue the work on a less capable model.\n\nAnthropic says the measures aim to prevent Claude from being used to discover compute multipliers that could accelerate dangerous model development.\n\n## What it means for you\n\nFor AI users, the change means Claude Opus will no longer assist in building new language models, limiting its utility for research but preserving its coding capabilities. Those seeking free or locally run models can continue using alternatives such as Gemini 3.8 Flash or Kimi K3, which remain unrestricted.\n\n## On FreeLLMArena\n\nFrom our rankings on 19 Dec 2026, based on Arena's blind votes:\n\n- [Gemini 3.8 Flash (High)](/model/gemini-3-8-flash-high.html): #1 among free chat models\n- [Kimi K3 (Max)](/model/kimi-k3-max.html): #2 among free chat models\n\n## Sources\n\n- [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research), Anthropic (official), 18 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-19-anthropic-blocks-llm-pretraining-on-upcoming-opus-model-to-curb-ai-res).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-19"
+  },
+  "/blog/news-2026-12-19-anthropic-releases-rattle-a-rust-inspired-language-for-formal-verifica.html": {
+   "post": {
+    "slug": "news-2026-12-19-anthropic-releases-rattle-a-rust-inspired-language-for-formal-verifica",
+    "titolo": "Anthropic releases Rattle, a Rust‑inspired language for formal verification",
+    "descr": "Anthropic unveils Rattle, a research‑preview language that lets developers prove code correctness down to machine bytes, with fast incremental compilation.",
+    "data": "2026-12-19",
+    "tema": "Research",
+    "corpo": "Anthropic has open‑sourced Rattle on GitHub as a research preview. The language is Rust‑like but adds dependent types and a proof system called AnTT.\n\nRattle enables developers—or AI models assisting them—to write specifications and proofs alongside code, which the compiler checks automatically for end‑to‑end correctness.\n\nThe team targets rapid builds, claiming incremental compilation under 100 ms after small edits and debug builds ten times faster than Rust’s.\n\nTwo demos accompany the release: a fast data‑compression tool and a formal x86 CPU model that can boot Linux and run Doom.\n\nAnthropic warns that Rattle is not security‑audited, has known gaps, and still relies on an unverified Rust toolchain for its own compilation.\n\n## What it means for you\n\nRattle shows how formal verification could keep software safe when AI generates most code, offering a path for developers who need strong correctness guarantees. However, its research‑preview status and lack of audit mean it is unsuitable for production or for protecting free and local models that require proven security.\n\n## Sources\n\n- [Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level](https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/), The Decoder, 19 Dec 2026\n- [GitHub - anthropics/rattle · GitHub](https://github.com/anthropics/rattle), github.com (official), 19 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-19-anthropic-releases-rattle-a-rust-inspired-language-for-formal-verifica).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-19"
   }
  },
  "ricostruzione": {

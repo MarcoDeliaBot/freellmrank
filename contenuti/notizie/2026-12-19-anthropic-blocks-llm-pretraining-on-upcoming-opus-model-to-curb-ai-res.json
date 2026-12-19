@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-19-anthropic-blocks-llm-pretraining-on-upcoming-opus-model-to-curb-ai-res",
+ "titolo": "Anthropic blocks LLM pretraining on upcoming Opus model to curb AI research risks",
+ "descr": "Anthropic will block Claude Opus from helping pre‑training, tokenizers, architectures and scaling, limiting its use in AI research while allowing other coding tasks.",
+ "tema": "Research",
+ "paragrafi": [
+  "Anthropic announced new safeguards for its Claude series, starting with the next Opus model.",
+  "The company will block any work that involves LLM pretraining, tokenizers, model architectures, optimizers and scaling when using Claude Opus.",
+  "Coding and other machine‑learning tasks that do not involve LLM training, such as financial models or fraud detection, remain unaffected.",
+  "When a block occurs, users will see a visible fallback to an earlier Claude version, allowing them to continue the work on a less capable model.",
+  "Anthropic says the measures aim to prevent Claude from being used to discover compute multipliers that could accelerate dangerous model development."
+ ],
+ "perche": [
+  "For AI users, the change means Claude Opus will no longer assist in building new language models, limiting its utility for research but preserving its coding capabilities. Those seeking free or locally run models can continue using alternatives such as Gemini 3.8 Flash or Kimi K3, which remain unrestricted."
+ ],
+ "pubblicato": "2026-12-19",
+ "titoloFonte": "Expanding our safeguards on AI research",
+ "fonti": [
+  {
+   "nome": "Anthropic",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "titolo": "Expanding our safeguards on AI research",
+   "ufficiale": true,
+   "data": "2026-12-18"
+  }
+ ],
+ "frasiTolte": 0
+}
