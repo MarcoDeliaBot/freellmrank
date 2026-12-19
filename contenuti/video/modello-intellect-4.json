@@ -1,0 +1,88 @@
+{
+ "nome": "modello-intellect-4",
+ "titolo": "INTELLECT-4: What's New, Hardware Needed, How to Run It Free",
+ "miniatura": [
+  "~175 GB memory",
+  "284.3B parameters"
+ ],
+ "descrizione": "INTELLECT-4 is a Mixture-of-Experts model with a one-million token context, designed for recursive, agentic work. We break down its architecture, unique features, benchmark results, strengths, and who can get the most out of it.\n\nSize: 284.3B parameters (13.3B active) · context 1 million · memory at 4-bit about 175 GB.\nMac Studio M3 Ultra 512 GB: about 50 tokens/s\nModel card: https://huggingface.co/PrimeIntellect/INTELLECT-4\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "INTELLECT-4",
+  "PrimeIntellect"
+ ],
+ "condividi": "INTELLECT-4 by PrimeIntellect: 284.3B parameters, about 175 GB at 4-bit; smallest home machine that holds it: Mac Studio M3 Ultra 512 GB. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "INTELLECT-4: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "INTELLECT-4: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "INTELLECT-4: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "INTELLECT-4 : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "INTELLECT-4: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "INTELLECT-4",
+    "gb": 175,
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "INTELLECT-4",
+    "vel": 50,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "miniaturaFatta": "~175 GB memory",
+ "voce": [
+  "INTELLECT-4 can keep a thread of reasoning alive for up to one million tokens. It works by writing Python in a persistent kernel and delegating subtasks to sub-agents.",
+  "According to the model card, INTELLECT-4 is built on a Mixture-of-Experts version of DeepSeek-V4-Flash. It has a total of 284 billion parameters, but only 13 billion are active for each token. The model runs in MXFP8 precision and supports a context length of one million tokens, which is far beyond typical 8-K windows. It is a text-only model released under an MIT license.",
+  "The model card says INTELLECT-4 is natively trained as a recursive language model, or RLM. It writes Python code that runs in a persistent kernel, allowing it to call tools, compact its own context, and hand off subtasks to sub-agents. This design targets long-horizon, agentic work that needs to remember and act over very large contexts.",
+  "In its native Prime Agent harness, INTELLECT-4 scores 74.5 percent on AutomationBench v1.0.6, the highest among the compared models. It also leads on PI-AutomationBench with 89.5 percent. On EnterpriseOps-Gym it reaches 45.0 percent, again the top score in that row. These numbers come directly from the model card’s evaluation table.",
+  "The biggest strength is the one-million token context and the recursive execution model, which together enable complex, multi-step tasks. Benchmarks show it excels at automation and agentic benchmarks. However, the model is text-only, so it cannot process images or other modalities, and its performance on pure coding benchmarks like ProgramBench is modest at 16.5 percent.",
+  "If you run AI at home and have a machine that can hold the model, such as a Mac Studio M3 Ultra with 512 GB of memory, you can experiment with INTELLECT-4. It is especially useful for developers building long-running agents, automation scripts, or any application that benefits from a million-token context. The free API on OpenRouter also lets you test it without any hardware.",
+  "What do you need to run it at home? At 4-bit it takes about 175 gigabytes of memory. The smallest home machine that holds it fully is the Mac Studio M3 Ultra 512 GB. On the Mac Studio M3 Ultra 512 GB it writes about 50 tokens per second.",
+  "You can try it for free through OpenRouter, without a GPU. The weights are open: you can download them from Hugging Face under the MIT license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare INTELLECT 4 with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-intellect-4",
+ "pubblicato": "2026-12-19"
+}
