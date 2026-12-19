@@ -1,0 +1,160 @@
+{
+ "nome": "modello-nemotron-labs-cascade-3-30b-a3b",
+ "titolo": "Nemotron-Labs-Cascade-3-30B-A3B: How to Run It Free",
+ "miniatura": [
+  "~22 GB memory",
+  "31.6B parameters"
+ ],
+ "descrizione": "Nemotron-Labs Cascade-3 is a 30 B Mixture-of-Experts model with 3 B active parameters, optimized for agentic coding and tool use. It’s free, open-source, and runs on a single high-end GPU for home AI enthusiasts.\n\nSize: 31.6B parameters (3B active) · context 1 million · memory at 4-bit about 22 GB.\nRTX 3060 12 GB + 32 GB RAM: about 55 tokens/s\nRTX 4090 + 64 GB RAM: about 176 tokens/s\nRTX 5090 + 64 GB RAM: about 227 tokens/s\nMac M4 Max 128 GB: about 85 tokens/s\nNVIDIA DGX Spark 128 GB: about 75 tokens/s\nRyzen AI Max+ 395 128 GB: about 71 tokens/s\nMac Studio M3 Ultra 512 GB: about 100 tokens/s\nModel card: https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "Nemotron-Labs-Cascade-3-30B-A3B",
+  "NVIDIA"
+ ],
+ "condividi": "Nemotron-Labs-Cascade-3-30B-A3B by NVIDIA: 31.6B parameters, about 22 GB at 4-bit; smallest home machine that holds it: RTX 3090. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "Nemotron-Labs-Cascade-3-30B-A3B: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "Nemotron-Labs-Cascade-3-30B-A3B: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "Nemotron-Labs-Cascade-3-30B-A3B: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "Nemotron-Labs-Cascade-3-30B-A3B : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "Nemotron-Labs-Cascade-3-30B-A3B: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "Nemotron-Labs-Cascade-3-30B-A3B",
+    "gb": 22,
+    "scheda": {
+     "id": "rtx3090",
+     "nome": "RTX 3090",
+     "gb": 24,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "Nemotron-Labs-Cascade-3-30B-A3B",
+    "vel": 55,
+    "dove": "ram"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Nemotron-Labs-Cascade-3-30B-A3B",
+    "vel": 176,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Nemotron-Labs-Cascade-3-30B-A3B",
+    "vel": 227,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Nemotron-Labs-Cascade-3-30B-A3B",
+    "vel": 85,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Nemotron-Labs-Cascade-3-30B-A3B",
+    "vel": 75,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Nemotron-Labs-Cascade-3-30B-A3B",
+    "vel": 71,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Nemotron-Labs-Cascade-3-30B-A3B",
+    "vel": 100,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "miniaturaFatta": "~22 GB memory",
+ "voce": [
+  "Nemotron-Labs Cascade-3 packs 30 B parameters but only 3 B fire per token. According to NVIDIA, it delivers best-in-class agentic coding performance.",
+  "Nemotron-Labs Cascade-3 is an open model released by NVIDIA. It contains roughly 31.6 billion parameters, but thanks to its mixture-of-experts architecture only about three billion parameters are activated for each token. The architecture mixes Mamba, MoE and attention layers across 52 total layers, with 128 routed experts and six selected per token.",
+  "The model distinguishes itself by scaling the training data dramatically. NVIDIA reports nearly one million environments and tasks covering software engineering, terminal use, front-end coding, cybersecurity and 3D creation. Training combines Cascade reinforcement learning with multi-domain on-policy distillation, a method they call MOPD. Cascade-3 inherits its base from the Nemotron-3-Nano-30B-A3B checkpoint, the same foundation used for the earlier Cascade-2 release. The weights are released under the OpenMDW License, version 1.1, allowing free use with appropriate safeguards.",
+  "According to the model card, Cascade-3 shines on agentic coding benchmarks. It scores 95.3 on the SWE Pro V2 suite, the highest among the listed competitors. In terminal tool-calling tests, it reaches 85.3 on Terminal Bench 2.1, matching the top reported figure. CyberGym, a cybersecurity simulation benchmark, records a score of 74.5. For general STEM and reasoning, the model achieves 93.8 on the AIME26 test, placing it near the top of the leaderboard. These numbers illustrate its strength in code generation, tool use, and logical problem solving.",
+  "The benchmark results point to clear strengths: high performance on software-engineering tasks and solid terminal interaction. Its ability to handle long contexts up to one million tokens is valuable for complex coding sessions. However, the model scores lower on the HLE (no tool) benchmark, indicating limited capability when tools are unavailable. The mixture-of-experts design reduces active compute but still requires significant GPU memory; a 4-bit quantized 8 K context needs about 22 GB, and full-precision inference demands a high-end GPU. Users should be aware of these memory demands when planning deployments.",
+  "If you write code regularly, especially in environments that require tool integration, Cascade-3 offers a strong free alternative. Researchers studying agentic AI or tool-calling can benefit from its dedicated benchmarks and open weights. The model runs at about 176 tokens per second on an RTX 4090 with 64 GB RAM, making it accessible to hobbyists with high-end consumer GPUs. Finally, because it is released under the OpenMDW-1.1 license, anyone willing to respect the safety guidelines can experiment without commercial constraints.",
+  "What do you need to run it at home? At 4-bit it takes about 22 gigabytes of memory. The smallest home machine that holds it fully is an RTX 30 90. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 55 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 176 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face, under the license written in its model card. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare Nemotron Labs Cascade 3 30B A3B with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-nemotron-labs-cascade-3-30b-a3b",
+ "pubblicato": "2026-12-19"
+}
