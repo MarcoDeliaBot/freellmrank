@@ -1,11 +1,26 @@
 [
  {
+  "repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "nome": "Nemotron-Labs-Cascade-3-30B-A3B",
+  "org": "nvidia",
+  "parametri": 31577937344,
+  "download": 0,
+  "like": 78,
+  "tipo": "text-generation",
+  "creato": "2026-12-18",
+  "gated": false,
+  "cat": [
+   "chat"
+  ],
+  "fonte": "hf"
+ },
+ {
   "repo": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
   "nome": "DeepSeek-V4.1-Flash-1214",
   "org": "deepseek-ai",
   "parametri": 763205315794,
   "download": 90338,
-  "like": 3718,
+  "like": 3861,
   "tipo": "image-text-to-text",
   "creato": "2026-12-12",
   "gated": false,
@@ -21,7 +36,7 @@
   "org": "allenai",
   "parametri": 2213241664,
   "download": 305,
-  "like": 16,
+  "like": 17,
   "tipo": "image-text-to-text",
   "creato": "2026-12-12",
   "gated": false,
@@ -37,7 +52,7 @@
   "org": "microsoft",
   "parametri": 9409813744,
   "download": 6859,
-  "like": 25,
+  "like": 26,
   "tipo": "image-text-to-text",
   "creato": "2026-12-04",
   "gated": false,
@@ -132,7 +147,7 @@
   "org": "RecursiveSI",
   "parametri": 39785287456,
   "download": 8385,
-  "like": 448,
+  "like": 449,
   "tipo": "text-generation",
   "creato": "2026-12-02",
   "gated": false,
@@ -148,7 +163,7 @@
   "org": "google",
   "parametri": 25805936206,
   "download": 16660,
-  "like": 1058,
+  "like": 1064,
   "tipo": "image-text-to-text",
   "creato": "2026-12-01",
   "gated": true,
@@ -273,7 +288,7 @@
   "org": "ServiceNow-AI",
   "parametri": 25805936206,
   "download": 350,
-  "like": 36,
+  "like": 38,
   "tipo": "image-text-to-text",
   "creato": "2026-11-16",
   "gated": false,
@@ -306,21 +321,6 @@
   "parametri": 4236704802,
   "download": 3253,
   "like": 4,
-  "tipo": "text-generation",
-  "creato": "2026-11-09",
-  "gated": false,
-  "cat": [
-   "chat"
-  ],
-  "fonte": "hf"
- },
- {
-  "repo": "nvidia/Nemotron-Labs-Sigma-distill-8B-nfe16",
-  "nome": "Nemotron-Labs-Sigma-distill-8B-nfe16",
-  "org": "nvidia",
-  "parametri": 9028915234,
-  "download": 2553,
-  "like": 2,
   "tipo": "text-generation",
   "creato": "2026-11-09",
   "gated": false,
@@ -404,21 +404,6 @@
   "cat": [
    "chat",
    "vision"
-  ],
-  "fonte": "hf"
- },
- {
-  "repo": "briaai/Fibo-2.0-edit-turbo",
-  "nome": "Fibo-2.0-edit-turbo",
-  "org": "briaai",
-  "parametri": 8127342213,
-  "download": 1976,
-  "like": 202,
-  "tipo": "image-to-image",
-  "creato": "2026-10-19",
-  "gated": true,
-  "cat": [
-   "edit"
   ],
   "fonte": "hf"
  },

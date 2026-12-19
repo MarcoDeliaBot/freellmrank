@@ -2693,5 +2693,16 @@
   "contestoMax": 262144,
   "moe": false,
   "attivi": 2213241664
+ },
+ "nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
+  "strati": 52,
+  "tipo": "GQA",
+  "kvPerStrato": 1024,
+  "pieni": 52,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 1048576,
+  "moe": true,
+  "attivi": 3000000000
  }
 }
