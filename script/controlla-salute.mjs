@@ -26,6 +26,22 @@ export function nuoveURLs(root, base, ora = Date.now()) {
   }
   return nuove;
 }
+// Campione del giorno (19/12/2026): il giro completo delle 12.500 pagine costava circa 37.000 richieste a Cloudflare
+// in un'ora, più di un terzo del limite gratuito di 100.000 al giorno. Nei giorni senza giro completo si controllano
+// sempre le pagine nuove (oggi e ieri) e le sitemap, più «quante» pagine a caso. Lo stesso giorno dà lo stesso campione.
+export function scegliCampione(tutte, sempre, quante, giorno) {
+  const fisse = tutte.filter(u => sempre.has(u) || u.endsWith('/sitemap.xml')), fisseSet = new Set(fisse);
+  const resto = tutte.filter(u => !fisseSet.has(u));
+  let seme = [...giorno].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619), 2166136261) >>> 0;
+  const caso = () => {
+    seme = (seme + 0x6D2B79F5) >>> 0;
+    let t = Math.imul(seme ^ (seme >>> 15), seme | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  for (let i = resto.length - 1; i > 0; i--) { const j = Math.floor(caso() * (i + 1)); [resto[i], resto[j]] = [resto[j], resto[i]]; }
+  return [...fisse, ...resto.slice(0, quante)];
+}
 // Il commit più recente che Cloudflare Pages ha pubblicato (controllo «Cloudflare Pages» riuscito su GitHub) e gli
 // indirizzi del registro a quel commit. Se gli ultimi commit aspettano da più di 3 ore, è un problema da solo.
 const ATTESA_MASSIMA_ORE = 3;
@@ -55,7 +71,7 @@ export async function commitOnline(prendi, base, ora = Date.now()) {
     : null;
   return { sha: online.sha, urls, inAttesa: inAttesa.length, ferma };
 }
-export async function controllaSalute({ root = ROOT, base = 'https://freellmarena.com', fetcher = fetch, onlyPages = false, pausa = 20000, pausaNuove = 240000, ora = Date.now() } = {}) {
+export async function controllaSalute({ root = ROOT, base = 'https://freellmarena.com', fetcher = fetch, onlyPages = false, campione = 0, pausa = 20000, pausaNuove = 240000, ora = Date.now() } = {}) {
   const problemi = [];
   const prendi = (url, opts = {}) => fetcher(url, { redirect: 'follow', signal: AbortSignal.timeout(20000), headers: { 'User-Agent': 'freellmarena-salute' }, ...opts });
   let sitemapURLs = [];
@@ -69,7 +85,8 @@ export async function controllaSalute({ root = ROOT, base = 'https://freellmaren
   try { registryURLs = registeredURLs(root, base); } catch (e) { problemi.push(`Registro non leggibile: ${e.message}`); }
   let nuove = new Set();
   try { nuove = nuoveURLs(root, base, ora); } catch { /* il registro illeggibile è già fra i problemi */ }
-  const pagine = [...new Set([...sitemapURLs, ...registryURLs])], sitemapSet = new Set(sitemapURLs);
+  const tutte = [...new Set([...sitemapURLs, ...registryURLs])], sitemapSet = new Set(sitemapURLs);
+  const pagine = campione > 0 && tutte.length > campione ? scegliCampione(tutte, nuove, campione, new Date(ora).toISOString().slice(0, 10)) : tutte;
   const misura = async u => {
     try { const r = await prendi(u, { method: 'HEAD' }); await r.body?.cancel(); return r.status === 200 ? null : { u, esito: String(r.status), riprova: r.status >= 500 }; }
     catch (e) { const causa = e.cause?.code || e.cause?.message; return { u, esito: causa ? `${e.name} (${causa})` : e.name, riprova: true }; }
@@ -131,12 +148,14 @@ export async function controllaSalute({ root = ROOT, base = 'https://freellmaren
       } catch (e) { problemi.push(`${method} ${p}: ${e.name}`); }
     }
   }
-  return { nuoveAttese: attese.length, nonAncoraOnline: pubblicazione?.nonAncora || [], commitOnline: pubblicazione?.sha || null, erroreCommitOnline: pubblicazione?.errore || null, checked: pagine.length, fromRegistry: new Set(registryURLs).size, onlyRegistry: registryURLs.filter(u => !sitemapSet.has(u)).length, riprovate, perEsito, rotte, problemi };
+  return { nuoveAttese: attese.length, nonAncoraOnline: pubblicazione?.nonAncora || [], commitOnline: pubblicazione?.sha || null, erroreCommitOnline: pubblicazione?.errore || null, checked: pagine.length, totali: tutte.length, campione: pagine.length < tutte.length, fromRegistry: new Set(registryURLs).size, onlyRegistry: registryURLs.filter(u => !sitemapSet.has(u)).length, riprovate, perEsito, rotte, problemi };
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const option = name => process.argv.find(a => a.startsWith(`--${name}=`))?.split('=').slice(1).join('=');
-  const result = await controllaSalute({ root: option('radice') || ROOT, base: option('sito') || 'https://freellmarena.com', onlyPages: process.argv.includes('--solo-pagine') });
-  console.log(`Pagine controllate: ${result.checked}; registro: ${result.fromRegistry}; fuori sitemap: ${result.onlyRegistry}; riprovate: ${result.riprovate}. Problemi: ${result.problemi.length}`);
+  // La domenica (UTC) o con --completo: tutte le pagine. Gli altri giorni il campione (500 pagine a caso, o --campione=N).
+  const completo = process.argv.includes('--completo') || new Date().getUTCDay() === 0;
+  const result = await controllaSalute({ root: option('radice') || ROOT, base: option('sito') || 'https://freellmarena.com', onlyPages: process.argv.includes('--solo-pagine'), campione: completo ? 0 : Number(option('campione') || 500) });
+  console.log(`Pagine controllate: ${result.checked}${result.campione ? ` (campione del giorno su ${result.totali})` : ''}; registro: ${result.fromRegistry}; fuori sitemap: ${result.onlyRegistry}; riprovate: ${result.riprovate}. Problemi: ${result.problemi.length}`);
   if (result.riprovate) console.log('Riprovate per esito:', JSON.stringify(result.perEsito));
   if (result.commitOnline) console.log(`Online su Cloudflare: ${result.commitOnline.slice(0, 7)}; 404 non ancora pubblicati (non contati): ${result.nonAncoraOnline.length}`);
   if (result.erroreCommitOnline) console.log(`Commit online non letto (i 404 restano tutti problemi): ${result.erroreCommitOnline}`);
@@ -146,7 +165,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     const giorno = new Date().toISOString().slice(0, 10), batches = []; let body = '';
     for (const p of result.problemi) { if (body.length + p.length > 55000) { batches.push(body); body = ''; } body += `- ${p}\n`; }
     if (body) batches.push(body);
-    for (const [i, text] of batches.entries()) await apriIssue(`Sito: ${result.problemi.length} problemi il ${giorno}${batches.length > 1 ? ` (${i + 1}/${batches.length})` : ''}`, `Controllo automatico su ${result.checked} pagine.\n\n${text}`, ['salute']);
+    for (const [i, text] of batches.entries()) await apriIssue(`Sito: ${result.problemi.length} problemi il ${giorno}${batches.length > 1 ? ` (${i + 1}/${batches.length})` : ''}`, `Controllo automatico su ${result.checked} pagine${result.campione ? ` (campione del giorno su ${result.totali})` : ''}.\n\n${text}`, ['salute']);
   }
   process.exitCode = result.problemi.length ? 1 : 0;
 }
