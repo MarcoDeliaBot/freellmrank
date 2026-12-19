@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { controllaSalute } from './controlla-salute.mjs';
+import { controllaSalute, scegliCampione } from './controlla-salute.mjs';
 
 const base = 'https://esempio.test';
 const radice = (urls) => {
@@ -127,4 +127,26 @@ test('GitHub non risponde: i 404 restano tutti problemi', async () => {
   const r = await controllaSalute({ root: radice(['/blog/a']), base, fetcher, onlyPages: true, pausa: 0, pausaNuove: 0 });
   assert.match(r.erroreCommitOnline, /HTTP 403/);
   assert.deepEqual(r.problemi, [`Pagina non 200: ${base}/blog/a → 404`]);
+});
+
+test('campione del giorno: pagine nuove e sitemap sempre, il resto a caso, stesso giorno stesso campione', () => {
+  const tutte = Array.from({ length: 1000 }, (_, i) => `${base}/p-${i}`).concat(`${base}/it/sitemap.xml`);
+  const nuove = new Set([`${base}/p-999`]);
+  const a = scegliCampione(tutte, nuove, 50, '2026-12-21'), b = scegliCampione(tutte, nuove, 50, '2026-12-21');
+  assert.equal(a.length, 52);
+  assert.ok(a.includes(`${base}/p-999`) && a.includes(`${base}/it/sitemap.xml`));
+  assert.deepEqual(a, b);
+  assert.notDeepEqual(a, scegliCampione(tutte, nuove, 50, '2026-12-22'));
+  assert.equal(new Set(a).size, a.length);
+});
+
+test('con il campione si apre solo una parte delle pagine, senza campione tutte', async () => {
+  const { fetcher, chiamate } = sito({});
+  const r = await controllaSalute({ root: radice([]), base, fetcher, onlyPages: true, campione: 10, pausa: 0 });
+  assert.equal(r.campione, true);
+  assert.ok(r.checked < r.totali);
+  assert.equal(Object.keys(chiamate).length, r.checked);
+  const tutto = await controllaSalute({ root: radice([]), base, fetcher: sito({}).fetcher, onlyPages: true, pausa: 0 });
+  assert.equal(tutto.campione, false);
+  assert.equal(tutto.checked, r.totali);
 });

@@ -1,11 +1,18 @@
 # Ogni mattina: controllo del sito online (script/controlla-salute.mjs). Se qualcosa non va apre un'issue «salute»,
 # che n8n manda a Marco per mail (n8n/avvisi-github.json), e la corsa risulta fallita.
+# Dal 19/12/2026: giro completo solo la domenica; gli altri giorni pagine nuove, sitemap e 500 pagine a caso,
+# perché il giro completo costava circa 37.000 richieste Cloudflare (limite gratuito: 100.000 al giorno).
 name: Salute del sito
 
 on:
   schedule:
     - cron: '0 7 * * *'
   workflow_dispatch:
+    inputs:
+      completo:
+        description: 'Controlla tutte le pagine anche se non è domenica'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -17,13 +24,13 @@ permissions:
 jobs:
   controllo:
     runs-on: ubuntu-latest
-    # 12.500 indirizzi dal 31/10/2026: 9 minuti e mezzo, più le riprove degli errori di rete
+    # giro completo della domenica: 12.500 indirizzi in 9 minuti e mezzo, più le riprove degli errori di rete
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version-file: .node-version
-      - run: node script/controlla-salute.mjs
+      - run: node script/controlla-salute.mjs ${{ inputs.completo && '--completo' || '' }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
