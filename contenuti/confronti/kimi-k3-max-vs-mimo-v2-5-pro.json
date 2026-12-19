@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Kimi K3 (Max)",
+    "MiMo-V2.5-Pro"
+  ],
+  "descr": "MiMo-V2.5-Pro vs Kimi K3: Kimi K3 leads in Arena votes with a higher chat score.",
+  "risposta": "Kimi K3 is ahead. In the blind vote it wins about 53% of the time. Its chat score is 22 points higher than MiMo-V2.5-Pro.",
+  "dimensioni": "Kimi K3 totals 2779.9 B, of which 104.6 B are active, and a 4-bit download is roughly 1686 GB. MiMo-V2.5-Pro is 1023.2 B total, with 42.9 B active, and needs about 621 GB for a 4-bit download. Both models provide open weights for anyone to download.",
+  "velocita": "Neither model fits on any of the listed home machines, including RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, or Ryzen AI Max+ 395 128 GB. The estimated generation speed at home therefore cannot be measured with the tested hardware. Running them locally would require larger memory or specialized setups not covered here.",
+  "gratisA": "Kimi K3 can be used for free by downloading the open weights and running the model locally under its own license. It is not available on the FreeLLMArena try & compare page, so home execution is the only free option.",
+  "gratisB": "MiMo-V2.5-Pro is free to use by downloading the open weights and running the model locally under an MIT license. Like Kimi K3, it cannot be tried directly on FreeLLMArena’s try & compare page.",
+  "sceglieA": "Pick Kimi K3 when you need the strongest chat and coding performance. It leads in both the Chat and WebDev categories. Its overall Arena rank is 24 of 431 models.",
+  "sceglieB": "Choose MiMo-V2.5-Pro if you prefer a smaller model and lower download size. It may fit better on storage-constrained systems. Its rank is 59 of 431 models.",
+  "categorie": {
+    "Chat": "In the Chat arena Kimi K3 scores 1488 while MiMo-V2.5-Pro scores 1466, giving Kimi K3 the lead.",
+    "WebDev (coding)": "For WebDev (coding) Kimi K3 reaches 1660 against MiMo-V2.5-Pro’s 1480, again ahead."
+  },
+  "scritto": "2026-12-19",
+  "aggiornato": "2026-12-19",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "Kimi K3 (Max)",
+    "gratisA": "download and run at home · Kimi K3 license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1488,
+    "puntiB": 1466,
+    "dataArena": "2026-12-18"
+  }
+}
