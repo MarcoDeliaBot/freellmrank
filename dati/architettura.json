@@ -2704,5 +2704,27 @@
   "contestoMax": 1048576,
   "moe": true,
   "attivi": 3000000000
+ },
+ "allenai/Olmo-3-7B-Think-DPO": {
+  "strati": 32,
+  "tipo": "MHA",
+  "kvPerStrato": 16384,
+  "pieni": 8,
+  "finestra": 24,
+  "larghezzaFinestra": 4096,
+  "contestoMax": 65536,
+  "moe": false,
+  "attivi": 7298011136
+ },
+ "PrimeIntellect/INTELLECT-4": {
+  "strati": 43,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 41,
+  "finestra": 2,
+  "larghezzaFinestra": 128,
+  "contestoMax": 1048576,
+  "moe": true,
+  "attivi": 13272428631
  }
 }
