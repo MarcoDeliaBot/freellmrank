@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-19-openai-adds-intelligent-ui-to-chatgpt-for-richer-visual-answers",
+ "titolo": "OpenAI adds Intelligent UI to ChatGPT for richer visual answers",
+ "descr": "ChatGPT now delivers answers as interactive interfaces, moving beyond Markdown and HTML.",
+ "tema": "Software",
+ "paragrafi": [
+  "OpenAI announced a new response system called Intelligent UI that lets ChatGPT answer with custom user interfaces.",
+  "The system introduces a more expressive response format that defines both the visual output and user interaction for each answer.",
+  "Earlier formats included Markdown, inline HTML, and pre‑built answer cards, each with trade‑offs in speed, token cost, and visual fidelity.",
+  "Intelligent UI aims to keep the speed of chat while providing richer visual communication, such as diagrams or interactive tools."
+ ],
+ "perche": [
+  "For users, the new UI means answers can include diagrams, interactive steps, and native widgets, making complex information easier to act on. For developers of free or local models, it highlights the value of building native rendering pipelines rather than relying on text‑only formats."
+ ],
+ "pubblicato": "2026-12-19",
+ "titoloFonte": "How we built Intelligent UI in ChatGPT",
+ "fonti": [
+  {
+   "nome": "OpenAI",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "titolo": "How we built Intelligent UI in ChatGPT",
+   "ufficiale": true,
+   "data": "2026-12-18"
+  }
+ ],
+ "frasiTolte": 1
+}
