@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-19-microsoft-speeds-up-quantum-safe-encryption-rollout-to-end-of-2027-ove",
+ "titolo": "Microsoft speeds up quantum‑safe encryption rollout to end of 2027 over AI‑driven risks",
+ "descr": "Microsoft now aims to switch critical services to post‑quantum and hybrid cryptography by late 2027 after AI labs showed new attack vectors.",
+ "tema": "Policy",
+ "paragrafi": [
+  "Microsoft announced it will complete the transition of its critical products and services to quantum‑safe encryption by the end of 2027, moving the target up from an earlier 2029 plan.",
+  "The shift is driven by recent findings from leading AI labs that AI can discover novel attacks on the mathematics behind classical cryptography, raising the chance of critical weaknesses.",
+  "Microsoft said it will share a detailed timeline in late January 2027 and has joined the Linux Foundation’s Post‑Quantum Cryptography Alliance to help create a standard allowing algorithm changes via configuration updates.",
+  "Microsoft’s Quantum Safe Program, started in 2014 and formalized in 2023, has contributed to standards work at NIST and ISO and delivered PQC capabilities in its SymCrypt library used across Windows, Azure, Linux, and .NET."
+ ],
+ "perche": [
+  "For AI users, the accelerated timeline means services they rely on will adopt stronger, hybrid cryptography sooner, reducing exposure to AI‑generated attacks. Developers of free or locally‑run models can expect a more secure ecosystem as industry standards evolve, though the transition may require updates to any custom encryption integrations."
+ ],
+ "pubblicato": "2026-12-19",
+ "titoloFonte": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+ "fonti": [
+  {
+   "nome": "The Decoder",
+   "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+   "titolo": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+   "ufficiale": false,
+   "data": "2026-12-18"
+  },
+  {
+   "nome": "microsoft.com",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+   "titolo": "Accelerating the transition to stronger cryptography | Microsoft Security Blog",
+   "ufficiale": true,
+   "data": "2026-12-18"
+  }
+ ],
+ "frasiTolte": 1
+}

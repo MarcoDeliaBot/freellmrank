@@ -31532,6 +31532,42 @@
     "tipo": "News"
    },
    "data": "2026-12-18"
+  },
+  "/blog/news-2026-12-19-databricks-open-sources-unity-ontology-and-launches-always-on-genie-ag.html": {
+   "post": {
+    "slug": "news-2026-12-19-databricks-open-sources-unity-ontology-and-launches-always-on-genie-ag",
+    "titolo": "Databricks open-sources Unity Ontology and launches always‑on Genie agent",
+    "descr": "Databricks releases Unity Ontology as open source and unveils second‑gen Genie, an autonomous enterprise AI assistant.",
+    "data": "2026-12-19",
+    "tema": "Business",
+    "corpo": "Databricks announced on Dec 18, 2026 that its Unity Ontology, the context layer formerly called Genie Ontology, is now open source and available on a Unity Catalog OSS branch.\n\nThe move follows the November 11, 2026 launch of Genie 2, an always‑on autonomous agent that manages long‑running work, delegates to sub‑agents, and delivers a priority inbox and email alerts.\n\nGenie relies on the newly named Genie Ontology to maintain a horizontal view of a company’s data, people, and processes, and runs under Unity Catalog and Unity Gateway for governance.\n\nDatabricks secured $4 billion in strategic funding at a $236 billion valuation, planning to use the capital to advance Genie and Unity Ontology.\n\nThe company positions Unity Ontology as an open, governed context layer that can be imported and exported in formats such as RDF, OWL, OKF and Apache Ossie, competing with offerings from Snowflake, Palantir, Microsoft and NVIDIA.\n\n## What it means for you\n\nOpen‑sourcing Unity Ontology lets enterprises customize the context layer that underpins AI agents, potentially reducing vendor lock‑in. For users of free or local models, the move highlights the growing importance of data governance and context management tools that may complement or compete with open‑source LLM ecosystems.\n\n## Sources\n\n- [The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology](https://latent.space/p/databricks-unity-ontology/), Latent Space, 18 Dec 2026\n- [Databricks Launches New Always-on Genie: Autonomous AI for Complex Enterprise Work - Databricks](https://www.databricks.com/company/newsroom/press-releases/databricks-launches-new-always-genie-autonomous-ai-complex?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv), databricks.com (official), 18 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-19-databricks-open-sources-unity-ontology-and-launches-always-on-genie-ag).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-18"
+  },
+  "/blog/news-2026-12-19-microsoft-speeds-up-quantum-safe-encryption-rollout-to-end-of-2027-ove.html": {
+   "post": {
+    "slug": "news-2026-12-19-microsoft-speeds-up-quantum-safe-encryption-rollout-to-end-of-2027-ove",
+    "titolo": "Microsoft speeds up quantum‑safe encryption rollout to end of 2027 over AI‑driven risks",
+    "descr": "Microsoft now aims to switch critical services to post‑quantum and hybrid cryptography by late 2027 after AI labs showed new attack vectors.",
+    "data": "2026-12-19",
+    "tema": "Policy",
+    "corpo": "Microsoft announced it will complete the transition of its critical products and services to quantum‑safe encryption by the end of 2027, moving the target up from an earlier 2029 plan.\n\nThe shift is driven by recent findings from leading AI labs that AI can discover novel attacks on the mathematics behind classical cryptography, raising the chance of critical weaknesses.\n\nMicrosoft said it will share a detailed timeline in late January 2027 and has joined the Linux Foundation’s Post‑Quantum Cryptography Alliance to help create a standard allowing algorithm changes via configuration updates.\n\nMicrosoft’s Quantum Safe Program, started in 2014 and formalized in 2023, has contributed to standards work at NIST and ISO and delivered PQC capabilities in its SymCrypt library used across Windows, Azure, Linux, and .NET.\n\n## What it means for you\n\nFor AI users, the accelerated timeline means services they rely on will adopt stronger, hybrid cryptography sooner, reducing exposure to AI‑generated attacks. Developers of free or locally‑run models can expect a more secure ecosystem as industry standards evolve, though the transition may require updates to any custom encryption integrations.\n\n## Sources\n\n- [Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks](https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/), The Decoder, 18 Dec 2026\n- [Accelerating the transition to stronger cryptography | Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/), microsoft.com (official), 18 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-19-microsoft-speeds-up-quantum-safe-encryption-rollout-to-end-of-2027-ove).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-18"
+  },
+  "/blog/news-2026-12-19-qodo-cuts-code-review-tokens-by-50-and-speeds-reviews-1-5x-with-gpt-5-.html": {
+   "post": {
+    "slug": "news-2026-12-19-qodo-cuts-code-review-tokens-by-50-and-speeds-reviews-1-5x-with-gpt-5-",
+    "titolo": "Qodo cuts code review tokens by 50% and speeds reviews 1.5x with GPT‑5.6",
+    "descr": "Qodo reports half the token usage and 1.5‑times faster reviews using OpenAI’s GPT‑5.6, while GPT‑6 lifts bug‑fix adoption by 20%.",
+    "data": "2026-12-19",
+    "tema": "Business",
+    "corpo": "The newer model used roughly half the tokens per review and completed reviews 1.5 times faster than GPT‑5.5, while also improving precision.\n\nWhen Qodo switched from GPT‑5.6 Sol to GPT‑6 Sol, the share of bug findings acted on by developers rose by about 20% in relative terms.\n\nEnterprise customers see large time savings: one major retailer saves 450,000 engineering hours annually, and a global financial software firm saves over 100,000 hours.\n\nQodo’s platform combines OpenAI models, including GPT‑6 Astra, Sol, and Luna, with its Context Engine and multi‑agent architecture to provide contextual, rule‑based code reviews.\n\n## What it means for you\n\nFor AI‑powered development teams, the token reduction and speed gains lower cloud costs and accelerate release cycles. Users of free or locally hosted models may see slower performance and higher token consumption, highlighting the advantage of OpenAI’s latest offerings for large‑scale enterprise workflows.\n\n## Sources\n\n- [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo), OpenAI (official), 18 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-19-qodo-cuts-code-review-tokens-by-50-and-speeds-reviews-1-5x-with-gpt-5-).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-18"
   }
  },
  "ricostruzione": {
