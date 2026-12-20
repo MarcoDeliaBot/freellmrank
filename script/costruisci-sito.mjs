@@ -587,12 +587,8 @@ const indirizzi = pagineScritte().filter((f) => f !== '404.html').map((f) => URL
 const sitemap = new Map(indirizzi.map(u => [u, skillArchive.registry.find(p => URL_SITO + p.url.replace(/\.html$/, '') === u && p.tipo === 'mese')?.primaPubblicazione || dati.aggiornato]));
 for (const p of pubblicate.registry.filter(p => p.lingua === 'en' && !p.url.endsWith('.html'))) sitemap.set(URL_SITO + p.url, p.ultimaVista);
 fs.writeFileSync(path.join(SITO, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...sitemap].map(([u, d]) => `<url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
-// _routes.json: con functions/_middleware.js ogni richiesta (anche un'icona) passava da una Function, più lenta e
-// contata nelle 100.000 gratis al giorno. Le Functions restano per le pagine (rimando da www e pages.dev) e /api/;
-// i file statici della radice e le cartelle di soli file statici le saltano (massimo 100 regole).
-const statici = fs.readdirSync(SITO, { withFileTypes: true })
-  .filter((d) => d.isFile() && !d.name.startsWith('_') && !d.name.endsWith('.html')).map((d) => '/' + d.name);
-const esclusi = ['/cat/*', '/widget/*', ...statici];
-if (esclusi.length > 99) throw new Error(`_routes.json: ${esclusi.length} regole, il massimo è 100`);
-fs.writeFileSync(path.join(SITO, '_routes.json'), JSON.stringify({ version: 1, include: ['/*'], exclude: esclusi }, null, 1));
+// _routes.json: le Functions girano solo per /api/*. Pagine e file sono statici e non contano nelle 100.000
+// richieste gratis al giorno (prima ogni pagina passava dal _middleware e il controllo «salute» costava ~37.000).
+// I rimandi da www.freellmarena.com e freellmrank.pages.dev li fanno le regole di Cloudflare (20/12/2026).
+fs.writeFileSync(path.join(SITO, '_routes.json'), JSON.stringify({ version: 1, include: ['/api/*'], exclude: [] }, null, 1));
 console.log(`pagine: ${pagineScritte().length} (modelli ${modelli.length}, articoli ${blog.length})`);
