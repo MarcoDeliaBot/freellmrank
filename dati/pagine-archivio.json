@@ -31946,6 +31946,42 @@
     "tipo": "News"
    },
    "data": "2026-12-19"
+  },
+  "/blog/news-2026-12-20-cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx.html": {
+   "post": {
+    "slug": "news-2026-12-20-cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
+    "titolo": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+    "descr": "NVIDIA’s TensorRT‑RTX workflow cuts latency and memory for FLUX diffusion models on Blackwell GPUs.",
+    "data": "2026-12-20",
+    "tema": "Research",
+    "corpo": "NVIDIA released a tutorial showing how Torch‑TensorRT‑RTX can accelerate FP8 diffusion inference on RTX GPUs.\n\nThe method exports the denoising transformer with torch.export, compiles it into a TensorRT‑RTX engine, and reinserts it into the Hugging Face Diffusers pipeline.\n\nThe demo runs with TensorRT‑RTX 1.7 or 1.8, Python 3.11+, PyTorch 2.x for CUDA 13, and requires an NVIDIA driver R620 U4 (621.47).\n\n## What it means for you\n\nDevelopers can achieve lower latency and memory footprints without rewriting pipelines or learning new runtimes. The speedup makes FP8 diffusion models more practical for local or edge deployments, complementing free and open‑source LLM options that rely on similar hardware efficiency.\n\n## Sources\n\n- [Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX](https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/), NVIDIA Developer (official), 17 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-20-cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-19"
+  },
+  "/blog/news-2026-12-20-datasette-io-runs-entirely-on-the-open-source-datasette-platform.html": {
+   "post": {
+    "slug": "news-2026-12-20-datasette-io-runs-entirely-on-the-open-source-datasette-platform",
+    "titolo": "datasette.io runs entirely on the open‑source Datasette platform",
+    "descr": "The website and Advent calendar are powered by SQLite databases baked into the deployment and served via Fly.io.",
+    "data": "2026-12-20",
+    "tema": "Software",
+    "corpo": "The datasette.io site is a regular Datasette instance that serves its own content from a SQLite database called content.db.\n\nThe content database holds tables for news, Python packages, plugins and a newly added advent table that drives the Advent calendar displayed on the homepage.\n\nPages are rendered using custom templates; a 404 triggers a lookup in the templates/pages folder, enabling dynamic routes like /advent and /blog/2026/….\n\nThe site follows the Baked Data architectural pattern, bundling data files with application code and deploying them via GitHub Actions to Fly.io.\n\nBuild scripts use sqlite-utils and yaml-to-sqlite to populate the databases, while test scripts verify page availability before deployment.\n\n## What it means for you\n\nFor developers seeking free or self‑hosted solutions, this pattern demonstrates a viable path to build data‑driven sites with minimal infrastructure.\n\n## Sources\n\n- [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/), Simon Willison, 19 Dec 2026\n- [How datasette.io (and the Datasette advent calendar) are built on top of Datasette - video transcript](https://datasette.io/videos/day-19-how-datasette-io-works), datasette.io (official), 19 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-20-datasette-io-runs-entirely-on-the-open-source-datasette-platform).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-19"
+  },
+  "/blog/news-2026-12-20-openai-models-accelerate-kernel-optimization-on-etched-hardware-reachi.html": {
+   "post": {
+    "slug": "news-2026-12-20-openai-models-accelerate-kernel-optimization-on-etched-hardware-reachi",
+    "titolo": "OpenAI models accelerate kernel optimization on Etched hardware, reaching 97% roofline in 28 hours",
+    "descr": "OpenAI AI agents generated a Kimi‑K3 Gated MLA kernel and boosted prefill and decode performance on Etched chips within days.",
+    "data": "2026-12-20",
+    "tema": "Research",
+    "corpo": "OpenAI announced a partnership with silicon maker Etched to speed up inference software development for new hardware.\n\nGiven only Etched’s programming documentation, OpenAI’s models produced a numerically accurate Kimi‑K3 Gated MLA kernel and tuned it to 97% of the hardware roofline in 28 hours, achieving over 0.999 cosine similarity to the reference.\n\nThe AI agents also improved prefill throughput for the engineer‑optimized Kimi‑K3 2.8T model by 14.2% in 30 hours.\n\nDecode performance for DeepSeek‑V3.1 671B rose by 27% at concurrency 1, 49% at concurrency 16, and 116% at concurrency 256, with KL divergences ≤ 0.015.\n\nA similar 21.25% gain was recorded for the Kimi KDA decode kernel at concurrency 8, showing the approach works across different kernel types.\n\n## What it means for you\n\nThe results show AI agents can quickly adapt software to unfamiliar chips, cutting development cycles from weeks to days. For users of free or locally run models, faster, more efficient inference on emerging hardware could lower costs and expand deployment options.\n\n## Sources\n\n- [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched), OpenAI (official), 18 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-20-openai-models-accelerate-kernel-optimization-on-etched-hardware-reachi).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-19"
   }
  },
  "ricostruzione": {

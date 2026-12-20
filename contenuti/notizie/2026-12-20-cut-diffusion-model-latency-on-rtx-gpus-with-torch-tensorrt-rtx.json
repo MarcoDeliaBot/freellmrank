@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-20-cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
+ "titolo": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+ "descr": "NVIDIA’s TensorRT‑RTX workflow cuts latency and memory for FLUX diffusion models on Blackwell GPUs.",
+ "tema": "Research",
+ "paragrafi": [
+  "NVIDIA released a tutorial showing how Torch‑TensorRT‑RTX can accelerate FP8 diffusion inference on RTX GPUs.",
+  "The method exports the denoising transformer with torch.export, compiles it into a TensorRT‑RTX engine, and reinserts it into the Hugging Face Diffusers pipeline.",
+  "The demo runs with TensorRT‑RTX 1.7 or 1.8, Python 3.11+, PyTorch 2.x for CUDA 13, and requires an NVIDIA driver R620 U4 (621.47)."
+ ],
+ "perche": [
+  "Developers can achieve lower latency and memory footprints without rewriting pipelines or learning new runtimes. The speedup makes FP8 diffusion models more practical for local or edge deployments, complementing free and open‑source LLM options that rely on similar hardware efficiency."
+ ],
+ "pubblicato": "2026-12-20",
+ "titoloFonte": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+ "fonti": [
+  {
+   "nome": "NVIDIA Developer",
+   "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+   "titolo": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+   "ufficiale": true,
+   "data": "2026-12-17"
+  }
+ ],
+ "frasiTolte": 3
+}

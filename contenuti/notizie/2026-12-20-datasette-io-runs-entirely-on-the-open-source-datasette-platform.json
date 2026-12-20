@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-20-datasette-io-runs-entirely-on-the-open-source-datasette-platform",
+ "titolo": "datasette.io runs entirely on the open‑source Datasette platform",
+ "descr": "The website and Advent calendar are powered by SQLite databases baked into the deployment and served via Fly.io.",
+ "tema": "Software",
+ "paragrafi": [
+  "The datasette.io site is a regular Datasette instance that serves its own content from a SQLite database called content.db.",
+  "The content database holds tables for news, Python packages, plugins and a newly added advent table that drives the Advent calendar displayed on the homepage.",
+  "Pages are rendered using custom templates; a 404 triggers a lookup in the templates/pages folder, enabling dynamic routes like /advent and /blog/2026/….",
+  "The site follows the Baked Data architectural pattern, bundling data files with application code and deploying them via GitHub Actions to Fly.io.",
+  "Build scripts use sqlite-utils and yaml-to-sqlite to populate the databases, while test scripts verify page availability before deployment."
+ ],
+ "perche": [
+  "For developers seeking free or self‑hosted solutions, this pattern demonstrates a viable path to build data‑driven sites with minimal infrastructure."
+ ],
+ "pubblicato": "2026-12-20",
+ "titoloFonte": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+ "fonti": [
+  {
+   "nome": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "titolo": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "ufficiale": false,
+   "data": "2026-12-19"
+  },
+  {
+   "nome": "datasette.io",
+   "url": "https://datasette.io/videos/day-19-how-datasette-io-works",
+   "titolo": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette - video transcript",
+   "ufficiale": true,
+   "data": "2026-12-19"
+  }
+ ],
+ "frasiTolte": 1
+}
