@@ -163,3 +163,19 @@ ogni piano `formato: "verticale"` è crema, salvo `tema: "classico"`; i video or
 - Gli stampi «carta» tengono gli adesivi ma prendono il fondo crema.
 - Sottotitoli: pillola bianca senza bordo con ombra, Inter 800, parola detta in verde (niente riquadro colorato).
 - Uno stampo nuovo che vuole un colore del rivale usa `TEMA.nome === 'crema' ? C.rivale : <colore classico>`.
+
+### Crema v2 «documento con le prove» (20/12/2026)
+
+Marco: lo Short YouTube azhlrhqlZfw (stesso canale) è «1000 volte meglio». Analisi in `C:\Users\Marco\prove\rev-short-azhl\`,
+ricetta completa nella skill `stile-crema-short`. Cosa cambia qui:
+
+- `CREMA`: fondo `#F6F1EA`, verde `#0A906B`, rivale arancio `#D68246`, secondo rivale `blu` `#537BB6`, binari `scuro` `#E5E3D7`,
+  rosso `#C9433A`; nuovi `verdeChiaro`, `rivaleChiaro`, `bluChiaro` (fondi delle schede) e `nomeCanale`.
+- In alto a sinistra solo il nome del canale `CANALE` (`@FreeLLMArena`, Inter 700 32 px, grigio), fermo fra una scena e l'altra
+  (sta nel fondo della scena, non si dissolve). Niente logo, etichetta e numero della scena.
+- Ogni scena entra ed esce in dissolvenza di 0,3 s (cambio sezione dell'originale): nessun taglio netto.
+- **Niente sottotitoli sullo schermo**: la voce porta il testo, lo schermo le prove. Il `.srt` si scrive lo stesso (YouTube,
+  `fissi.mjs`). `piano.sottotitoli: true` li rimette.
+- Bit resta (è il personaggio del canale).
+- Da fare: stampi nuovi della v2 (fonte vera evidenziata con le schede-dato, schede grandi con contatore, terminale) e barre
+  grandi (binario 860x70, valore dentro la punta).

@@ -14,7 +14,7 @@ test('usaTema cambia i colori e torna indietro', () => {
   const prima = { ...C };
   usaTema('crema');
   assert.equal(C.fondo, CREMA.fondo);
-  assert.equal(C.accento, '#05917E');
+  assert.equal(C.accento, '#0A906B');
   const html = scena({ id: 'x', px: 'x-', durata: 2, css: '.x-a { background: #ffffff; }', formato: 'verticale' });
   assert.match(html, /Inter_900\.woff2/);
   assert.match(html, /box-shadow/);
