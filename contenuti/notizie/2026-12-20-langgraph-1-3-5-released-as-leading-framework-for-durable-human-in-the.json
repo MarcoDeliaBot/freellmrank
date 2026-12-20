@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-20-langgraph-1-3-5-released-as-leading-framework-for-durable-human-in-the",
+ "titolo": "LangGraph 1.3.5 released as leading framework for durable, human‑in‑the‑loop AI agents",
+ "descr": "LangGraph 1.3.5 adds checkpointing, interrupt handling and Python 3.11 support, positioning it as the top choice for production‑grade stateful agents.",
+ "tema": "Software",
+ "paragrafi": [
+  "LangChain’s LangGraph library reached version 1.3.5 on PyPI on December 18, 2026, marking its most mature release for long‑running, stateful agents.",
+  "The framework supports Python 3.11 or newer and offers checkpointers that save state at each step, with InMemorySaver for testing and PostgresSaver recommended for production.",
+  "Developers can pause runs with the interrupt() call, edit state, and resume using Command(resume=…), enabling human‑in‑the‑loop workflows.",
+  "With 46,546 GitHub stars for the Python repo, the project is licensed under MIT and is used by companies such as Klarna, Replit and Elastic."
+ ],
+ "perche": [
+  "LangGraph’s durability features let teams build agents that survive crashes and incorporate human oversight, reducing downtime for critical workflows. For users of free or local models, the framework’s open MIT license and Python‑only stack enable building robust agents without proprietary cloud services."
+ ],
+ "pubblicato": "2026-12-20",
+ "titoloFonte": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+   "titolo": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+   "ufficiale": false,
+   "data": "2026-12-20"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/langchain-ai/langgraph",
+   "titolo": "GitHub - langchain-ai/langgraph: Build resilient agents. · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-20"
+  }
+ ],
+ "frasiTolte": 1
+}

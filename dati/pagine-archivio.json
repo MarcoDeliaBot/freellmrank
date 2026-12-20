@@ -32068,6 +32068,42 @@
     "tipo": "News"
    },
    "data": "2026-12-20"
+  },
+  "/blog/news-2026-12-20-langgraph-1-3-5-released-as-leading-framework-for-durable-human-in-the.html": {
+   "post": {
+    "slug": "news-2026-12-20-langgraph-1-3-5-released-as-leading-framework-for-durable-human-in-the",
+    "titolo": "LangGraph 1.3.5 released as leading framework for durable, human‑in‑the‑loop AI agents",
+    "descr": "LangGraph 1.3.5 adds checkpointing, interrupt handling and Python 3.11 support, positioning it as the top choice for production‑grade stateful agents.",
+    "data": "2026-12-20",
+    "tema": "Software",
+    "corpo": "LangChain’s LangGraph library reached version 1.3.5 on PyPI on December 18, 2026, marking its most mature release for long‑running, stateful agents.\n\nThe framework supports Python 3.11 or newer and offers checkpointers that save state at each step, with InMemorySaver for testing and PostgresSaver recommended for production.\n\nDevelopers can pause runs with the interrupt() call, edit state, and resume using Command(resume=…), enabling human‑in‑the‑loop workflows.\n\nWith 46,546 GitHub stars for the Python repo, the project is licensed under MIT and is used by companies such as Klarna, Replit and Elastic.\n\n## What it means for you\n\nLangGraph’s durability features let teams build agents that survive crashes and incorporate human oversight, reducing downtime for critical workflows. For users of free or local models, the framework’s open MIT license and Python‑only stack enable building robust agents without proprietary cloud services.\n\n## Sources\n\n- [Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra](https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/), MarkTechPost, 20 Dec 2026\n- [GitHub - langchain-ai/langgraph: Build resilient agents. · GitHub](https://github.com/langchain-ai/langgraph), github.com (official), 20 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-20-langgraph-1-3-5-released-as-leading-framework-for-durable-human-in-the).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-20"
+  },
+  "/blog/news-2026-12-20-meta-adds-muse-ai-interests-connector-to-share-chat-derived-interests-.html": {
+   "post": {
+    "slug": "news-2026-12-20-meta-adds-muse-ai-interests-connector-to-share-chat-derived-interests-",
+    "titolo": "Meta adds Muse AI Interests connector to share chat‑derived interests with Instagram and Facebook",
+    "descr": "Meta will begin using Muse‑generated interest summaries for personalized ads on its apps no earlier than March 31, after rolling out the optional Interests feature.",
+    "data": "2026-12-20",
+    "tema": "Business",
+    "corpo": "Meta announced that its Muse AI agent now includes an optional connector called Interests.\n\nWhen enabled, Interests creates a summary of a user’s interests and shopping preferences from Muse conversations and shares it with other profiles in the same Meta account.\n\nThe summary, not full chat histories, is used to personalize content and ads on Instagram and Facebook, with the first personalized ads slated for no earlier than March 31.\n\nMeta says highly personal information is excluded from the summary and that users can review, edit, or delete entries themselves.\n\n## What it means for you\n\nFor everyday users, the connector promises more relevant feeds and ads based on their Muse interactions, while still offering control over what is shared. For developers of free or locally run models, the move highlights how large platforms monetize AI insights, underscoring the importance of privacy‑focused alternatives that keep data on‑device.\n\n## Sources\n\n- [Meta turns your Muse AI chats into personalized Instagram and Facebook ads](https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/), The Decoder, 20 Dec 2026\n- [Introducing the Muse Interests Connector — Muse](https://muse.ai/blog/muse-interests-connector), muse.ai (official), 18 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-20-meta-adds-muse-ai-interests-connector-to-share-chat-derived-interests-).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-20"
+  },
+  "/blog/news-2026-12-20-openai-claims-its-internal-ai-solved-the-birch-and-swinnerton-dyer-con.html": {
+   "post": {
+    "slug": "news-2026-12-20-openai-claims-its-internal-ai-solved-the-birch-and-swinnerton-dyer-con",
+    "titolo": "OpenAI claims its internal AI solved the Birch and Swinnerton‑Dyer conjecture",
+    "descr": "OpenAI posted a 900‑page Lean formal proof for the weak form of the Birch and Swinnerton‑Dyer problem, but the solution awaits independent verification.",
+    "data": "2026-12-20",
+    "tema": "Research",
+    "corpo": "The claim includes a 900‑page manuscript written in the Lean programming language, allowing the result to be formally checked without following the underlying reasoning.\n\nBoth a formal Lean version and a natural‑language proof have been uploaded to GitHub, but the natural‑language version has not yet undergone peer review.\n\nOpenAI’s announcement follows earlier AI‑related claims, including a September claim of a Navier‑Stokes solution and Anthropic’s November claim of a Riemann hypothesis proof.\n\n## What it means for you\n\nIf the proof holds, it demonstrates that frontier AI models can tackle problems that have resisted human mathematicians for decades, highlighting the growing power of AI research tools. For users of free or locally run models, the news underscores the gap between cutting‑edge, unreleased models capable of such breakthroughs and the capabilities currently available in open‑source or consumer‑grade systems.\n\n## Sources\n\n- [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem), The Verge, 20 Dec 2026\n- [OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics](https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/), The Decoder, 20 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-20-openai-claims-its-internal-ai-solved-the-birch-and-swinnerton-dyer-con).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-20"
   }
  },
  "ricostruzione": {
