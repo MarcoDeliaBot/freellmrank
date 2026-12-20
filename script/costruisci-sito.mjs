@@ -589,6 +589,7 @@ for (const p of pubblicate.registry.filter(p => p.lingua === 'en' && !p.url.ends
 fs.writeFileSync(path.join(SITO, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...sitemap].map(([u, d]) => `<url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 // _routes.json: le Functions girano solo per /api/*. Pagine e file sono statici e non contano nelle 100.000
 // richieste gratis al giorno (prima ogni pagina passava dal _middleware e il controllo «salute» costava ~37.000).
-// I rimandi da www.freellmarena.com e freellmrank.pages.dev li fanno le regole di Cloudflare (20/12/2026).
+// Il rimando da www.freellmarena.com e freellmrank.pages.dev lo fa lo script in testa a ogni pagina (script/sito/comune.mjs);
+// il canonical di ogni pagina punta già a freellmarena.com (20/12/2026).
 fs.writeFileSync(path.join(SITO, '_routes.json'), JSON.stringify({ version: 1, include: ['/api/*'], exclude: [] }, null, 1));
 console.log(`pagine: ${pagineScritte().length} (modelli ${modelli.length}, articoli ${blog.length})`);

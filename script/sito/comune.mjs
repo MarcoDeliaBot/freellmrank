@@ -138,6 +138,9 @@ export function pagina({ file, titolo, descr, attiva, corpo, script, dati, blog 
 <head>
 <!-- Google tag (gtag.js), con Consent Mode v2: niente cookie finché il visitatore non accetta -->
 <script>
+  // da www e da freellmrank.pages.dev all'indirizzo ufficiale: prima lo faceva functions/_middleware.js,
+  // che però faceva contare ogni pagina nel limite giornaliero dei Workers (20/12/2026)
+  if (location.hostname === 'www.freellmarena.com' || location.hostname === 'freellmrank.pages.dev') location.replace('https://freellmarena.com' + location.pathname + location.search + location.hash);
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
