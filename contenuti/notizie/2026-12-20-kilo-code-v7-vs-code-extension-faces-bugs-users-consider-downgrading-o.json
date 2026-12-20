@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-20-kilo-code-v7-vs-code-extension-faces-bugs-users-consider-downgrading-o",
+ "titolo": "Kilo Code v7 VS Code extension faces bugs, users consider downgrading or switching",
+ "descr": "Kilo's new v7 extension has rate‑limit, config, and performance problems, prompting some developers to revert to v5 or explore other coding agents.",
+ "tema": "Software",
+ "paragrafi": [
+  "Kilo released a rebuilt VS Code extension for its OpenCode engine, moving from the older v5 to a new v7 version.",
+  "Early adopters reported issues such as sessions stuck on rate‑limit errors, insufficient safeguards on file‑write operations, and higher memory usage on Windows and large repositories.",
+  "The team is addressing these problems with back‑off retries, tighter Plan/Ask controls, better human‑in‑the‑loop review, and startup validation for configurations.",
+  "Developers who need immediate stability can downgrade to the latest 5.x version via the extension marketplace.",
+  "MarkTechPost notes that several users are also evaluating alternative AI coding agents as a longer‑term solution."
+ ],
+ "perche": [
+  "Users relying on AI‑assisted coding need reliable extensions; the current bugs may disrupt workflows. Those seeking stable, free or locally run models might prefer alternatives or stick with the proven v5 version until Kilo resolves the issues."
+ ],
+ "pubblicato": "2026-12-20",
+ "titoloFonte": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+   "titolo": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
+   "ufficiale": false,
+   "data": "2026-12-18"
+  },
+  {
+   "nome": "blog.kilo.ai",
+   "url": "https://blog.kilo.ai/p/new-vs-code-extension-week-one-what",
+   "titolo": "New VS Code Extension - Week One: What We’re Hearing and What We’re Shipping",
+   "ufficiale": true,
+   "data": "2026-04-07"
+  }
+ ],
+ "frasiTolte": 0
+}
