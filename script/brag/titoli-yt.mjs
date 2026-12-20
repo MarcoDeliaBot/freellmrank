@@ -9,6 +9,7 @@
 // di trasparenza va subito sotto la prima frase della descrizione, e ogni proposta del modello con una frase vietata si scarta.
 
 import { trovaVietate } from '../video-hf/fissi.mjs';
+import { chiaroPerTraduzione } from './controllo-yt.mjs';
 
 const MAX_TITOLO = 60;
 const MAX_APERTURA = 160;
@@ -56,7 +57,7 @@ export function metaYoutube({ n, yt = {}, regge: reggeFatti, punti = [], nomi = 
     `Full story: ${url}`,
     `Sources:\n${righeFonti}`,
     'AI news every day and every free AI model, compared: https://freellmarena.com',
-  ].filter(Boolean).join('\n\n');
+  ].filter(Boolean).map(chiaroPerTraduzione).join('\n\n');
   // tag: i nomi della notizia, poi quelli proposti che reggono, poi i generici; senza doppioni, entro 450 caratteri
   const proposti = (Array.isArray(yt.tag) ? yt.tag : []).map(pulito).filter((x) => x && x.length <= 40 && !/[#<>]/.test(x) && regge(x));
   const generici = guida ? ['local LLM', 'run AI locally', 'free AI', 'open source AI'] : ['AI news', 'free AI', 'open source AI', 'LLM'];

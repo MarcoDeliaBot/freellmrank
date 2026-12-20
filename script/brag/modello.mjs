@@ -13,7 +13,7 @@ import { simula, daScheda } from '../../sorgente/calc.mjs';
 import { MOTORE, STILE_ORIZZONTALE } from './motore.mjs';
 import { chiediModello } from '../bozze.mjs';
 import { numeri } from '../video-post.mjs';
-import { titoloYT } from './controllo-yt.mjs';
+import { titoloYT, chiaroPerTraduzione } from './controllo-yt.mjs';
 
 const QUI = path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1'));
 const RADICE = path.join(QUI, '..', '..');
@@ -87,7 +87,7 @@ Topic: the new open model ${m.nome} by ${lab}. Audience: people who run AI at ho
 Use ONLY facts from MODEL CARD and DATA. Never invent a benchmark, a number, a feature, a date or a comparison. If the model card makes a claim, say "according to ${lab}" or "the model card says".
 Every number you write must appear in MODEL CARD or DATA exactly. Prefer few numbers, explained simply.
 Style: spoken English, short sentences, concrete. No hype words (game-changer, revolutionary, insane, beast), no emojis, no "in this video we will". Say numbers as digits.
-Return JSON: {"hook": "2 sentences that open the video, with the single most interesting fact", "sezioni": [{"titolo": "3 to 6 words", "punti": ["3 or 4 on-screen bullets, max 9 words each"], "voce": "narration for this part, 110 to 160 words"}], "descrizione": "2 sentences for the YouTube description"}.
+In "descrizione" write sizes in full words, e.g. "30 billion parameters, 3 billion active per token"; never "30B", "30 B" or "3B active" there: YouTube translates the description automatically and reads B as bytes.\nReturn JSON: {"hook": "2 sentences that open the video, with the single most interesting fact", "sezioni": [{"titolo": "3 to 6 words", "punti": ["3 or 4 on-screen bullets, max 9 words each"], "voce": "narration for this part, 110 to 160 words"}], "descrizione": "2 sentences for the YouTube description"}.
 Write 5 or 6 sections in this order when the card supports them: what the model is; what is new or different; what the benchmarks in the model card show (skip if the card has none); strengths and limits; who should try it. Do not write about hardware or where to use it: we add those parts from our data.`;
 let copione;
 if (process.env.BRAG_COPIONE) copione = JSON.parse(fs.readFileSync(process.env.BRAG_COPIONE, 'utf8'));
@@ -155,7 +155,7 @@ const info = {
   nome: nomeVideo(m), titolo,
   // 5/12/2026: parole della copertina (script/video-hf/miniatura.mjs), diverse dal titolo
   miniatura: [`~${gb4} GB memory`, `${miliardi}B parameters`],
-  descrizione: `${descrizioneAI || `${m.nome} by ${lab} is a new open model.`}\n\nSize: ${miliardi}B parameters${moe ? ` (${attivi}B active)` : ''} · context ${ctxTesto} · memory at 4-bit about ${gb4} GB.\n${casa.map((x) => `${x.s.nome}${x.ram ? ` + ${x.ram} GB RAM` : ''}: about ${fmtVel(x.r.vel)} tokens/s`).join('\n')}\nModel card: https://huggingface.co/${m.hf.repo}\nEvery free model, compared: https://freellmarena.com`,
+  descrizione: `${chiaroPerTraduzione(descrizioneAI) || `${m.nome} by ${lab} is a new open model.`}\n\nSize: ${miliardi} billion parameters${moe ? ` (${attivi} billion active per token)` : ''} · context window of ${ctxTesto} tokens · memory at 4-bit about ${gb4} GB.\n${casa.map((x) => `${x.s.nome}${x.ram ? ` + ${x.ram} GB RAM` : ''}: about ${fmtVel(x.r.vel)} tokens/s`).join('\n')}\nModel card: https://huggingface.co/${m.hf.repo}\nEvery free model, compared: https://freellmarena.com`,
   tag: ['free AI', 'open source AI', 'local LLM', m.nome, lab],
   condividi: `${m.nome} by ${lab}: ${miliardi}B parameters, about ${gb4} GB at 4-bit${piccola ? `; smallest home machine that holds it: ${piccola.nome}` : ''}. https://freellmarena.com`,
   lingua: 'en', formato: { w: 1920, h: 1080 }, fps: 24, copertina: 0,
