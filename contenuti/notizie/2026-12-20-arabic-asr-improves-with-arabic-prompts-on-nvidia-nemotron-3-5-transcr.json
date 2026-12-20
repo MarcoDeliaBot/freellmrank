@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-20-arabic-asr-improves-with-arabic-prompts-on-nvidia-nemotron-3-5-transcr",
+ "titolo": "Arabic ASR improves with Arabic prompts on NVIDIA Nemotron 3.5 Transcribe",
+ "descr": "NVIDIA released findings on its Nemotron 3.5 Transcribe speech model, showing that the language of the prompt influences transcription quality for Arabic.",
+ "tema": "Research",
+ "paragrafi": [
+  "NVIDIA released findings on its Nemotron 3.5 Transcribe speech model, showing that the language of the prompt influences transcription quality for Arabic.",
+  "On the 6,189‑clip SADA test set, the Arabic instruction reduced word error rate (WER) from 56.55% to 45.27%, an 11.28‑point gain.",
+  "The Arabic prompt also lowered character error rate (CER) from 38.00% to 24.85% and reduced predominantly non‑Arabic outputs from 2,317 clips to 422.",
+  "A two‑by‑two experiment translating prompts showed that both instruction language and wording contributed, with language switches lowering WER by 5.90 to 10.47 points depending on content.",
+  "The study used the same audio, model weights, decoding settings, and scorer; only the textual instruction changed."
+ ],
+ "perche": [
+  "For developers building Arabic speech applications, phrasing prompts in Arabic can markedly improve accuracy. Free‑model users should note that prompt design can be as critical as model selection when working with instruction‑following ASR systems."
+ ],
+ "pubblicato": "2026-12-20",
+ "titoloFonte": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+ "fonti": [
+  {
+   "nome": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "titolo": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "ufficiale": true,
+   "data": "2026-12-18"
+  }
+ ],
+ "frasiTolte": 1
+}
