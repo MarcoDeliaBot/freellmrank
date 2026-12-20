@@ -20,6 +20,17 @@ export const MAX_APERTURA = 160;
 export const MAX_TAG = 15;
 export const MAX_CARATTERI_TAG = 500;
 export const MAX_DESCRIZIONE = 5000;
+// 20/12/2026 (Marco): YouTube traduce da solo titolo e descrizione in 20 lingue, e «30 B» / «(3B active)» / «context 1 million»
+// diventavano «30 byte», «30 miliardi di parametri attivi», «1 milione di contesti» (60 video da correggere a mano).
+// Nella descrizione le dimensioni vanno scritte per esteso: «30 billion», «3 billion active», «context window of 1 million tokens».
+// I nomi dei modelli (30B-A3B, Qwen3-8B) restano come sono: la B attaccata a un trattino o a una lettera non si tocca.
+export function chiaroPerTraduzione(t) {
+  return String(t ?? '')
+    .replace(/(\d+(?:[.,]\d+)?)\s?B-token/g, '$1 billion-token')
+    .replace(/(^|[^\w.-])(\d+(?:\.\d+)?)\s?B(?=\s*(?:parameters?\b|params?\b|active\b|total\b|MoE\b|Mixture\b|mixture\b|model\b|\/|\)|,|\s*·))/g, '$1$2 billion')
+    .replace(/\bcontext (\d+(?:\.\d+)?) million\b(?! tokens)/g, 'context window of $1 million tokens')
+    .replace(/\bcontext (\d+(?:\.\d+)?)K\b(?! tokens)/g, 'context window of $1K tokens');
+}
 export const MIN_CAPITOLO = 10;
 // 27/10/2026: 1 s di margine nel montare i capitoli (Claude 5.5: ultimo capitolo di 10,03 s, valido per 0,03 s)
 export const MARGINE_CAPITOLO = 1;
