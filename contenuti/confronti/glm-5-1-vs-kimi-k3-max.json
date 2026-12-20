@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "GLM-5.1",
+    "Kimi K3 (Max)"
+  ],
+  "descr": "Kimi K3 leads GLM-5.1 in Arena scores while both need massive hardware.",
+  "risposta": "Kimi K3 is the better model in a direct comparison. In the Arena blind vote it scores 1488 against GLM-5.1’s 1465. The 23-point difference is counted as a real lead. Choose Kimi K3 if overall ranking matters.",
+  "dimensioni": "GLM-5.1 occupies 753.9 B of total parameters with 50.8 B active, and its 4-bit version downloads to about 458 GB. Kimi K3 is larger at 2779.9 B total and 104.6 B active, requiring roughly 1686 GB for a 4-bit download. The size gap is significant for users with limited storage.",
+  "velocita": "Both models exceed the capacity of the listed home hardware. On RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB, neither GLM-5.1 nor Kimi K3 fits, so generation speed cannot be measured on typical consumer rigs.",
+  "gratisA": "GLM-5.1 can be used for free by downloading the open-weight files and running them locally under an MIT license. No cloud API is required, and the model can be operated on any system that can accommodate its size.",
+  "gratisB": "Kimi K3 is also free to use by downloading its open weights and running them locally under the Kimi K3 license. Like GLM-5.1, it does not need a paid API, but it requires enough storage for the large download.",
+  "sceglieA": "Pick GLM-5.1 if you need a smaller footprint and a lower download size. Its 458 GB download is less demanding on bandwidth and disk space. It may suit hobbyists with limited storage while still offering respectable scores.",
+  "sceglieB": "Pick Kimi K3 when higher Arena rankings are the priority. It leads in both Chat and WebDev categories, indicating stronger performance in conversational and coding tasks. The larger model may be worth the extra storage for users focused on quality.",
+  "categorie": {
+    "Chat": "In the Chat category Kimi K3 scores 1488 while GLM-5.1 scores 1465, putting Kimi K3 ahead.",
+    "WebDev (coding)": "In WebDev (coding) Kimi K3 reaches 1660 compared to GLM-5.1’s 1509, again leading."
+  },
+  "scritto": "2026-12-20",
+  "aggiornato": "2026-12-20",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "Kimi K3 (Max)",
+    "gratisA": "download and run at home · MIT license",
+    "gratisB": "download and run at home · Kimi K3 license",
+    "puntiA": 1465,
+    "puntiB": 1488,
+    "dataArena": "2026-12-18"
+  }
+}
