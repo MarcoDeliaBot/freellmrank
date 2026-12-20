@@ -21,14 +21,20 @@ export const C = {
 // #F6F6EF piatto, testo #171717, verde #05917E per il protagonista, arancio #DF7D54 per il rivale, giallo #F6CE58 per
 // bollini e numeri chiave, schede bianche con un'ombra morbida. Caratteri: Inter 800/900 al posto del serif.
 // Vale solo per il formato verticale; usaTema() lo accende per un processo (monta.mjs lo chiama prima delle scene).
+// 20/12/2026, crema v2 «documento con le prove» (Marco: lo Short azhlrhqlZfw è «1000 volte meglio»; misure in
+// C:\Users\Marco\prove\rev-short-azhl\, ricetta nella skill stile-crema-short): fondo più caldo #F6F1EA, verde #0A906B,
+// arancio #D68246, blu #537BB6 per il secondo rivale, binari #E5E3D7. Niente sottotitoli, nome del canale in alto a sinistra,
+// ogni scena entra ed esce in dissolvenza (0,3 s). Il giallo resta per i bollini.
 export const CREMA = {
-  fondo: '#F6F6EF', pannello: '#FFFFFF', scuro: '#EEEEE7',
-  accento: '#05917E', accentoScuro: '#7CC4B8',
-  crema: '#171717', crema2: '#6B6B66', inchiostro: '#171717',
-  marchio: '#05917E', aloneRgb: '5,145,126', aloneScuroRgb: '124,196,184',
+  fondo: '#F6F1EA', pannello: '#FFFFFF', scuro: '#E5E3D7',
+  accento: '#0A906B', accentoScuro: '#8CCBB3',
+  crema: '#171717', crema2: '#6B6862', inchiostro: '#171717',
+  marchio: '#0A906B', aloneRgb: '10,144,107', aloneScuroRgb: '140,203,179',
   pillola: '#FFFFFF', futura: '#171717',
-  rivale: '#DF7D54', giallo: '#F6CE58', rosso: '#D25549', blu: '#3D84F6',
+  rivale: '#D68246', giallo: '#F6CE58', rosso: '#C9433A', blu: '#537BB6',
+  verdeChiaro: '#DDF1E7', rivaleChiaro: '#FAEBDD', bluChiaro: '#E4ECF5', nomeCanale: '#8A847C',
 };
+export const CANALE = '@FreeLLMArena';
 export const OMBRA_CREMA = '0 2px 6px rgba(23,23,23,0.05), 0 18px 40px rgba(23,23,23,0.07)';
 export const TEMA = { nome: 'classico' };
 const CLASSICO = { ...C };
@@ -144,13 +150,14 @@ export function scena({ id, px, durata, etichetta = '', numero = '', css = '', c
     .${px}firma svg { width: 40px; height: 40px; display: block; }
     .${px}firma-nome { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: 32px; letter-spacing: -0.01em; color: ${C.crema}; }
     .${px}firma-arena { color: ${C.marchio}; }
+    .${px}canale { font-family: "Inter", sans-serif; font-weight: 700; font-size: 32px; letter-spacing: 0; text-transform: none; color: ${C.nomeCanale || C.crema2}; }
     ${css}
   </style>
   <div id="root" data-composition-id="${id}" data-width="${W}" data-height="${H}" data-duration="${D}">
-    <div id="${px}fondo" class="clip" data-start="0" data-duration="${D}" data-track-index="0"></div>
+    <div id="${px}fondo" class="clip" data-start="0" data-duration="${D}" data-track-index="0">${crema && !ultima ? `<div class="${px}barra" id="${px}canale"><span class="${px}canale">${esc(CANALE)}</span><span></span></div>` : ''}</div>
     <div id="${px}palco" class="clip" data-start="0" data-duration="${D}" data-track-index="1">
-      <div class="${px}barra" id="${px}barra"><span>${ultima ? esc(etichetta) : `<span class="${px}firma">${LOGO}<span class="${px}firma-nome">FreeLLM<span class="${px}firma-arena">Arena</span></span></span>`}</span><span>${(ultima ? [numero] : [etichetta, numero]).filter(Boolean).map(esc).join(' · ')}</span></div>
-      <div class="${px}riga-barra" id="${px}riga-barra"></div>
+      ${crema ? `<div id="${px}barra"></div><div id="${px}riga-barra"></div>` : `<div class="${px}barra" id="${px}barra"><span>${ultima ? esc(etichetta) : `<span class="${px}firma">${LOGO}<span class="${px}firma-nome">FreeLLM<span class="${px}firma-arena">Arena</span></span></span>`}</span><span>${(ultima ? [numero] : [etichetta, numero]).filter(Boolean).map(esc).join(' · ')}</span></div>
+      <div class="${px}riga-barra" id="${px}riga-barra"></div>`}
       ${corpo}
     </div>
     ${fuori}
@@ -166,7 +173,8 @@ export function scena({ id, px, durata, etichetta = '', numero = '', css = '', c
       tl.fromTo(q("#${px}barra"), { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 0.05);
       tl.fromTo(q("#${px}riga-barra"), { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power3.out" }, 0.1);
       ${anima}
-      ${ultima ? `tl.to(q("#${px}palco"), { opacity: 0, duration: 0.25, ease: "power1.in" }, DUR - 0.25);` : ''}
+      ${ultima || crema ? `tl.to(q("#${px}palco"), { opacity: 0, duration: ${crema ? 0.3 : 0.25}, ease: "power2.in" }, DUR - ${crema ? 0.3 : 0.25});` : ''}
+      ${crema ? `tl.fromTo(q("#${px}palco"), { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 0);` : ''}
       window.__timelines = window.__timelines || {};
       window.__timelines[ID] = tl;
     })();

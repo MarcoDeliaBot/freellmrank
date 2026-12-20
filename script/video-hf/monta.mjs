@@ -143,7 +143,10 @@ export async function monta(piano, dir) {
     musica = m.status === 0 && fs.existsSync(d('assets/musica.wav'));
     console.log(musica ? m.stdout.trim() : `Musica non creata (video senza musica): ${(m.stderr || m.error?.message || '').slice(-400)}`);
   }
-  fs.writeFileSync(d('index.html'), indice(scene, totale, F, musica));
+  // 20/12/2026, crema v2: niente sottotitoli sullo schermo (la voce porta il testo, lo schermo le prove); il .srt resta
+  // per YouTube e per i controlli. piano.sottotitoli: true li rimette.
+  const conSottotitoli = tema !== 'crema' || piano.sottotitoli === true;
+  fs.writeFileSync(d('index.html'), indice(scene, totale, F, musica, conSottotitoli));
   // etichetta, capitolo e titolo della scena: per i capitoli di YouTube nella descrizione (26/10/2026, script/brag/capitoli-yt.mjs)
   fs.writeFileSync(d('tempi.json'), JSON.stringify({ totale, scene: scene.map(({ n, stampo, inizio: a, durata, durVoce, timingFit, parole, testo, etichetta, capitolo, dati }) => ({ n, stampo, inizio: a, durata, durVoce, timingFit, voiceStart:parole[0]?.start, voiceEnd:parole.at(-1)?.end, testo, etichetta, capitolo, titolo: dati?.titolo })) }, null, 1));
 
@@ -170,7 +173,7 @@ export async function monta(piano, dir) {
   return { totale, scene: scene.length, mancate };
 }
 
-function indice(scene, totale, { W, H }, musica = false) {
+function indice(scene, totale, { W, H }, musica = false, conSottotitoli = true) {
   const pezzi = scene.map((sc) => `
       <div id="el-${sc.id}" class="scene" data-composition-id="${sc.id}" data-composition-src="${sc.file}" data-start="${sc.inizio}" data-duration="${sc.durata}" data-track-index="1"></div>
       <audio id="el-${sc.id}-voce" src="${sc.wav}" data-start="${sc.inizio}" data-duration="${sc.durVoce.toFixed(3)}" data-track-index="10" data-volume="1"></audio>`).join('')
@@ -190,8 +193,8 @@ function indice(scene, totale, { W, H }, musica = false) {
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="${totale}" data-width="${W}" data-height="${H}">${pezzi}
-      <div id="el-captions" class="scene" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="${totale}" data-track-index="2" data-track-kind="captions"></div>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="${totale}" data-width="${W}" data-height="${H}">${pezzi}${conSottotitoli ? `
+      <div id="el-captions" class="scene" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="${totale}" data-track-index="2" data-track-kind="captions"></div>` : ''}
       <div id="el-bit" class="scene" data-composition-id="bit" data-composition-src="compositions/bit.html" data-start="0" data-duration="${totale}" data-track-index="3"></div>
     </div>
     <script>
