@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-20-google-research-launches-model-specializer-to-automate-llm-fine-tuning",
+ "titolo": "Google Research launches Model Specializer to automate LLM fine‑tuning",
+ "descr": "The new autonomous agent system routes between supervised fine‑tuning and prompt optimization, improving performance on most runs.",
+ "tema": "Research",
+ "paragrafi": [
+  "Google Research announced Model Specializer, an experimental autonomous agent that helps domain experts adapt large language models on their own data.",
+  "In simulated evaluations across 13 datasets, Model Specializer completed end‑to‑end workflows in about five conversational turns and under 1.5 hours, improving held‑out performance in 76 % of runs.",
+  "Average gains were +11.7 percentage points on open‑weight models (e.g., MedGemma 1.5 4B IT, Gemma 3 4B IT) and +7.5 points on API‑based models such as Gemini 3.1 Flash Lite.",
+  "The agent also detected data hazards, such as severe class imbalance in the Civil Comments dataset, and switched to balanced metrics like macro‑F1 to avoid misleading accuracy scores."
+ ],
+ "perche": [
+  "Model Specializer lowers the barrier for researchers and developers to create domain‑specific LLMs without deep engineering support. For users of free or locally hosted models, the system’s ability to work with open‑weight models means faster, safer experimentation without relying on costly API services."
+ ],
+ "pubblicato": "2026-12-20",
+ "titoloFonte": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+   "titolo": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+   "ufficiale": false,
+   "data": "2026-12-20"
+  },
+  {
+   "nome": "research.google",
+   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+   "titolo": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+   "ufficiale": true,
+   "data": "2026-12-18"
+  }
+ ],
+ "frasiTolte": 1
+}

@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-20-bob-0-1-10-offers-fast-single-file-3d-modeling-and-path-tracing-for-ai",
+ "titolo": "Bob 0.1.10 offers fast, single‑file 3D modeling and path tracing for AI agents",
+ "descr": "Bob is a 3D modeling, lighting and rendering engine designed for AI agents.",
+ "tema": "Software",
+ "paragrafi": [
+  "Bob is a 3D modeling, lighting and rendering engine designed for AI agents. The latest release, version 0.1.10, is a single static binary of 1,109,488 bytes with no external dependencies.",
+  "The tool runs natively on 64‑bit Linux and can be used on macOS through Docker and on Windows through WSL. Apple Silicon devices run it under QEMU inside Docker due to Rosetta issues.",
+  "Bob’s benchmark suite of 31 parts reports up to 407× faster performance than Blender (192× on average) and up to 4.3× faster than Sculta (1.9× on average). The CPU path tracer supports HDRI skies, physical materials and lens effects.",
+  "Agents interact with Bob by writing short scripts; the language fits in about 1,000 tokens. Bob returns compact checks such as closed‑solid status, volume and part proximity, allowing agents to correct mistakes automatically.",
+  "Outputs include PNG images, GIF or video animations, and 3D models in GLB, STL or OBJ formats. Users can edit the results in Blender via a Bob add‑on."
+ ],
+ "perche": [
+  "Bob lets AI agents generate and refine 3D assets without needing large graphics suites, lowering the barrier for developers who rely on free or locally hosted models. Its tiny footprint and fast execution make it suitable for cloud‑based agents and CI pipelines, expanding the range of creative tasks that can be automated with open‑source tools."
+ ],
+ "pubblicato": "2026-12-20",
+ "titoloFonte": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/Bndrwe/bob",
+   "titolo": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+   "ufficiale": false,
+   "data": "2026-12-18"
+  }
+ ],
+ "frasiTolte": 1
+}

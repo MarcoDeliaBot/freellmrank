@@ -31996,6 +31996,42 @@
     "copertina": "/video/settimana-2026-12-20.jpg"
    },
    "data": "2026-12-20"
+  },
+  "/blog/news-2026-12-20-bob-0-1-10-offers-fast-single-file-3d-modeling-and-path-tracing-for-ai.html": {
+   "post": {
+    "slug": "news-2026-12-20-bob-0-1-10-offers-fast-single-file-3d-modeling-and-path-tracing-for-ai",
+    "titolo": "Bob 0.1.10 offers fast, single‑file 3D modeling and path tracing for AI agents",
+    "descr": "Bob is a 3D modeling, lighting and rendering engine designed for AI agents.",
+    "data": "2026-12-20",
+    "tema": "Software",
+    "corpo": "Bob is a 3D modeling, lighting and rendering engine designed for AI agents. The latest release, version 0.1.10, is a single static binary of 1,109,488 bytes with no external dependencies.\n\nThe tool runs natively on 64‑bit Linux and can be used on macOS through Docker and on Windows through WSL. Apple Silicon devices run it under QEMU inside Docker due to Rosetta issues.\n\nBob’s benchmark suite of 31 parts reports up to 407× faster performance than Blender (192× on average) and up to 4.3× faster than Sculta (1.9× on average). The CPU path tracer supports HDRI skies, physical materials and lens effects.\n\nAgents interact with Bob by writing short scripts; the language fits in about 1,000 tokens. Bob returns compact checks such as closed‑solid status, volume and part proximity, allowing agents to correct mistakes automatically.\n\nOutputs include PNG images, GIF or video animations, and 3D models in GLB, STL or OBJ formats. Users can edit the results in Blender via a Bob add‑on.\n\n## What it means for you\n\nBob lets AI agents generate and refine 3D assets without needing large graphics suites, lowering the barrier for developers who rely on free or locally hosted models. Its tiny footprint and fast execution make it suitable for cloud‑based agents and CI pipelines, expanding the range of creative tasks that can be automated with open‑source tools.\n\n## Sources\n\n- [Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.](https://github.com/Bndrwe/bob), GitHub trending, 18 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-20-bob-0-1-10-offers-fast-single-file-3d-modeling-and-path-tracing-for-ai).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-20"
+  },
+  "/blog/news-2026-12-20-google-research-launches-model-specializer-to-automate-llm-fine-tuning.html": {
+   "post": {
+    "slug": "news-2026-12-20-google-research-launches-model-specializer-to-automate-llm-fine-tuning",
+    "titolo": "Google Research launches Model Specializer to automate LLM fine‑tuning",
+    "descr": "The new autonomous agent system routes between supervised fine‑tuning and prompt optimization, improving performance on most runs.",
+    "data": "2026-12-20",
+    "tema": "Research",
+    "corpo": "Google Research announced Model Specializer, an experimental autonomous agent that helps domain experts adapt large language models on their own data.\n\nIn simulated evaluations across 13 datasets, Model Specializer completed end‑to‑end workflows in about five conversational turns and under 1.5 hours, improving held‑out performance in 76 % of runs.\n\nAverage gains were +11.7 percentage points on open‑weight models (e.g., MedGemma 1.5 4B IT, Gemma 3 4B IT) and +7.5 points on API‑based models such as Gemini 3.1 Flash Lite.\n\nThe agent also detected data hazards, such as severe class imbalance in the Civil Comments dataset, and switched to balanced metrics like macro‑F1 to avoid misleading accuracy scores.\n\n## What it means for you\n\nModel Specializer lowers the barrier for researchers and developers to create domain‑specific LLMs without deep engineering support. For users of free or locally hosted models, the system’s ability to work with open‑weight models means faster, safer experimentation without relying on costly API services.\n\n## Sources\n\n- [Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning](https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/), MarkTechPost, 20 Dec 2026\n- [Beyond the bottleneck: Rapid AI prototyping with Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/), research.google (official), 18 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-20-google-research-launches-model-specializer-to-automate-llm-fine-tuning).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-20"
+  },
+  "/blog/news-2026-12-20-loyalai-launches-loyal-6gb-model-on-hugging-face.html": {
+   "post": {
+    "slug": "news-2026-12-20-loyalai-launches-loyal-6gb-model-on-hugging-face",
+    "titolo": "LoyalAI launches loyal-6gb model on Hugging Face",
+    "descr": "The model was uploaded to the Hugging Face platform, making it publicly accessible to developers and researchers.",
+    "data": "2026-12-20",
+    "tema": "LLMs",
+    "corpo": "The model was uploaded to the Hugging Face platform, making it publicly accessible to developers and researchers.\n\nThe announcement appears in the official Hugging Face trending feed, confirming the model's presence on the site.\n\nNo additional specifications about the model’s architecture, parameters, or intended use cases were provided in the release notice.\n\n## What it means for you\n\nThe addition of loyal-6gb expands the pool of freely available models on Hugging Face, offering users another option for experimentation. For those seeking free or locally runnable models, the new release adds diversity to the ecosystem, though details about its size or performance remain unclear.\n\n## Sources\n\n- [LoyalAI releases loyal-6gb on Hugging Face](https://huggingface.co/LoyalAI/loyal-6gb), Hugging Face trending (official), 16 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-20-loyalai-launches-loyal-6gb-model-on-hugging-face).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-20"
   }
  },
  "ricostruzione": {
