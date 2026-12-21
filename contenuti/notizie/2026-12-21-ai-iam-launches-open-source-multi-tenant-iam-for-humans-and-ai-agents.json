@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-21-ai-iam-launches-open-source-multi-tenant-iam-for-humans-and-ai-agents",
+ "titolo": "AI-IAM launches open-source multi-tenant IAM for humans and AI agents",
+ "descr": "A community project called AI‑IAM provides a self‑hosted, multi‑tenant identity platform designed for both human users and autonomous AI agents.",
+ "tema": "Software",
+ "paragrafi": [
+  "A community project called AI‑IAM provides a self‑hosted, multi‑tenant identity platform designed for both human users and autonomous AI agents.",
+  "The stack includes Java 17, Spring Boot 3.5, PostgreSQL with Flyway, Vue 3 for the admin UI, Apache APISIX as an edge forward‑auth layer, and an auditable MCP gateway.",
+  "It implements OAuth 2.0 authorization code flow with PKCE, rejects portal tokens at AI and MCP edges, and requires a token‑exchange step that narrows scopes according to live RBAC policies.",
+  "Machine credentials are issued as single‑audience sk_live keys that are SHA‑256 hashed at rest, and the platform supports explicit audience isolation for \"ai\" and \"mcp\" services.",
+  "\"One auth center, every agent.\" The system also offers enterprise SSO sync with DingTalk and Fxiaoke, a built‑in MCP gateway that logs tool calls, and zero‑trust forwarding via APISIX."
+ ],
+ "perche": [
+  "For teams that integrate LLMs, workflow orchestrators or MCP tool servers, AI‑IAM fills the gap left by traditional IAM systems that only protect human logins. Because the software can be deployed on‑premise, developers of free or locally hosted models gain full control over authentication, permissions and audit trails without relying on external providers."
+ ],
+ "pubblicato": "2026-12-21",
+ "titoloFonte": "huizhi-ai/AI-IAM: Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/huizhi-ai/AI-IAM",
+   "titolo": "huizhi-ai/AI-IAM: Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+   "ufficiale": false,
+   "data": "2026-12-16"
+  }
+ ],
+ "frasiTolte": 1
+}
