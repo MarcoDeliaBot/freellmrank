@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-21-anthropic-releases-opus-5-6-and-sonnet-5-6-with-new-security-and-3d-fe",
+ "titolo": "Anthropic releases Opus 5.6 and Sonnet 5.6 with new security and 3D features",
+ "descr": "The models add cryptography safeguards, cost $4 and $2 per million tokens, and introduce a 3D Build artifact for generating editable 3D objects.",
+ "tema": "LLMs",
+ "paragrafi": [
+  "On December 21, 2026 Anthropic launched Opus 5.6 and Sonnet 5.6. Both versions are available in Claude Duet and are described as likely the last model releases of the year.",
+  "Pricing stays the same as the 5.5 versions: Opus 5.6 costs $4 per million input tokens and Sonnet 5.6 costs $2 per million. The company says the new models beat their predecessors on coding, legal and healthcare tasks.",
+  "The models now flag most cybersecurity work, advanced biology research, cryptography research and LLM pre‑training, and may downgrade such queries to an earlier model.",
+  "TechCrunch reports a new 3D Build artifact that lets Claude generate a 3D model that can be edited, shared or exported to CAD software.",
+  "Anthropic also announced doubled usage limits for Pro, Max, Ultra, Team and Enterprise plans until January 3, 2027, with a free banked reset available through December 24."
+ ],
+ "perche": [
+  "The added safeguards protect users from inadvertently accessing disallowed content, but they also restrict legitimate cybersecurity and cryptography queries. The unchanged pricing and the 3D Build artifact give developers new creative tools while keeping costs predictable, which may influence users who prefer free or locally hosted models to weigh the trade‑off between capability and control."
+ ],
+ "pubblicato": "2026-12-21",
+ "titoloFonte": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+ "fonti": [
+  {
+   "nome": "ZDNet",
+   "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+   "titolo": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+   "ufficiale": false,
+   "data": "2026-12-21"
+  },
+  {
+   "nome": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "titolo": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "ufficiale": false,
+   "data": "2026-12-21"
+  }
+ ],
+ "frasiTolte": 2
+}

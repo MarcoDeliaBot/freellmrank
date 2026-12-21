@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-21-openai-releases-gpt-ada-an-experimental-model-to-accelerate-3d-game-de",
+ "titolo": "OpenAI releases GPT‑Ada, an experimental model to accelerate 3D game development",
+ "descr": "OpenAI's GPT‑Ada generates editable 3D worlds, built two Unreal Engine games in two weeks and reduced object creation time to four hours.",
+ "tema": "Research",
+ "paragrafi": [
+  "OpenAI unveiled GPT‑Ada, an experimental coding model aimed at software and game development. The model is the first release in the Voyager early‑access program for selected companies and research institutions.",
+  "To showcase the model, OpenAI built two games in Unreal Engine 5.9 over a two‑week period: the film‑based \"CRITTERZ\" and the original title \"Bite Size Town\". Both are offered as research previews for Mac and Windows, with a file size of about 1.8 GB.",
+  "GPT‑Ada turned film clips and 2D concept art into a fully editable 3D character and generated the island environment for \"CRITTERZ\". It also produced roughly 600 destructible objects, each with its own fracture pattern, cutting creation time from several days to four hours per object. \"It took four hours to create a single object,\" OpenAI noted.",
+  "The team used Codex to build supporting tools, including a \"Character Studio\" for detailed facial control and a map‑plotting tool that turned mission outlines into playable routes within an hour.",
+  "Longer reasoning runs in the model’s Persistent mode, introduced with GPT‑6.3, yielded higher‑quality results, with runs lasting up to 12 hours for tasks such as converting a 2D drawing into a 3D model."
+ ],
+ "perche": [
+  "For developers, GPT‑Ada promises faster prototyping and lower costs for building complex 3D worlds, potentially expanding creative possibilities. The model is not publicly free; users who rely on free or locally hosted models will continue to use existing options like Gemini or Kimi while awaiting broader access to such advanced capabilities."
+ ],
+ "pubblicato": "2026-12-21",
+ "titoloFonte": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+ "fonti": [
+  {
+   "nome": "The Decoder",
+   "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+   "titolo": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+   "ufficiale": false,
+   "data": "2026-12-21"
+  },
+  {
+   "nome": "OpenAI",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "titolo": "The next generation of game development",
+   "ufficiale": true,
+   "data": "2026-12-21"
+  }
+ ],
+ "frasiTolte": 0
+}

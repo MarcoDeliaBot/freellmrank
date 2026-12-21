@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-21-nvidia-isaac-sim-adds-microduck-api-support-runs-agents-on-jetson-orin",
+ "titolo": "NVIDIA Isaac Sim adds Microduck API support, runs agents on Jetson Orin Nano",
+ "descr": "Isaac Sim 6.2 now works with Microduck’s native APIs, letting developers test robot agents on a Jetson Orin Nano using local Nemotron and Cosmos models.",
+ "tema": "Hardware",
+ "paragrafi": [
+  "On December 21, 2026 NVIDIA announced that Isaac Sim version 6.2 supports Microduck’s native APIs, enabling the same code to control a simulated or physical robot.",
+  "The tutorial runs the agent on an NVIDIA Jetson Orin Nano Super Developer Kit, using Nemotron 3.5 Bolt E2B 2GB for language understanding and Cosmos 3 Edge as the vision‑language model, both executed locally on the device.",
+  "Developers set up a Linux GPU workstation with Docker to host Isaac Sim, then clone the Microduck repository on both the workstation and the Jetson, running setup scripts that prepare Python environments, pull the simulator image, and install Pollen services.",
+  "The hardware‑in‑the‑loop workflow connects the Jetson to the workstation via SSH, WebRTC for camera streaming, and TCP for robot commands, allowing repeatable testing of navigation and scene‑Q&A tasks in a simulated office café scene.",
+  "In the same week FreeLLMArena’s rankings listed Gemini 3.8 Flash as the top free chat model and GPT‑6.3 Astra as the leading paid model, highlighting ongoing interest in powerful, locally runnable AI."
+ ],
+ "perche": [
+  "This integration gives robot developers a low‑cost path to prototype and validate agents on edge hardware without relying on cloud resources. It also shows that running sophisticated language and vision models locally, as on the Jetson, aligns with the community’s push for free or self‑hosted AI solutions."
+ ],
+ "pubblicato": "2026-12-21",
+ "titoloFonte": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+ "fonti": [
+  {
+   "nome": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "titolo": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "ufficiale": true,
+   "data": "2026-12-21"
+  }
+ ],
+ "frasiTolte": 0
+}
