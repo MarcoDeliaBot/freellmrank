@@ -39,7 +39,7 @@ jobs:
         with:
           node-version-file: .node-version
       - name: ffmpeg
-        run: command -v ffmpeg >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q ffmpeg; }
+        run: sudo rm -f /etc/apt/sources.list.d/microsoft*; command -v ffmpeg >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q ffmpeg; }
       - name: Prove
         run: node --test --test-timeout=120000 script/video-hf/controlla-release.test.mjs
       - name: Controlla e sistema

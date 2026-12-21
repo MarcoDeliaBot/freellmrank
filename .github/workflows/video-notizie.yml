@@ -70,6 +70,7 @@ jobs:
           python-version: '3.12'
       - name: Strumenti (ffmpeg, caratteri, voce Kokoro, Short con Piper)
         run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft* # Regola aggiunta da Claude 2 il 21/12: il repo apt Microsoft del runner risponde 403 e blocca apt/playwright
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-urw-base35 fonts-noto-core
           pip install kokoro-onnx soundfile playwright numpy imageio-ffmpeg piper-tts==1.3.0
           python -m playwright install --with-deps chromium

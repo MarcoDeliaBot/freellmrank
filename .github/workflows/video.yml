@@ -77,6 +77,7 @@ jobs:
         run: |
           # 24/10/2026 sera: i video si fanno con gli stampi (script/video-hf/registra.sh): servono ffmpeg e la voce Kokoro;
           # Piper e registra.py restano per la riserva
+          sudo rm -f /etc/apt/sources.list.d/microsoft* # Regola aggiunta da Claude 2 il 21/12: il repo apt Microsoft del runner risponde 403 e blocca apt/playwright
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
           pip install kokoro-onnx soundfile
           echo "HYPERFRAMES_PYTHON=$(which python)" >> "$GITHUB_ENV"

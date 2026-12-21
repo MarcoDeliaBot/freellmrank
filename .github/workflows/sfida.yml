@@ -24,7 +24,7 @@ jobs:
         with:
           node-version: 22
       - name: Browser
-        run: npm i --no-save playwright@1.57.0 && npx playwright install --with-deps chromium
+        run: sudo rm -f /etc/apt/sources.list.d/microsoft*; npm i --no-save playwright@1.57.0 && npx playwright install --with-deps chromium
       - name: Sfida
         env:
           GROQ_KEY: ${{ secrets.GROQ_KEY }}

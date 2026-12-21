@@ -51,6 +51,7 @@ jobs:
       - name: Strumenti (ffmpeg, fontTools, HyperFrames)
         if: steps.dati.outputs.fatto != '1'
         run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft* # Regola aggiunta da Claude 2 il 21/12: il repo apt Microsoft del runner risponde 403 e blocca apt/playwright
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
           pip install fonttools playwright
           python -m playwright install --with-deps chromium
