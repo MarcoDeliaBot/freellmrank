@@ -1,0 +1,160 @@
+{
+ "nome": "modello-kandinsky-imagesr-2.0-flash",
+ "titolo": "Kandinsky-ImageSR-2.0-Flash: How to Run It Free",
+ "miniatura": [
+  "~4 GB memory",
+  "2B parameters"
+ ],
+ "descrizione": "Kandinsky-ImageSR-2.0-Flash is a free, open-source 2 B parameter model that upscales images up to four times faster than the original 4 B version. It runs on a single GPU, supports prompt-free upscaling, and offers optional TAEF1 acceleration for massive speed gains.\n\nSize: 2B parameters · context 0K · memory at 4-bit about 4 GB.\nRTX 3060 12 GB + 32 GB RAM: about 180 tokens/s\nRTX 4090 + 64 GB RAM: about 381 tokens/s\nRTX 5090 + 64 GB RAM: about 522 tokens/s\nMac M4 Max 128 GB: about 154 tokens/s\nNVIDIA DGX Spark 128 GB: about 143 tokens/s\nRyzen AI Max+ 395 128 GB: about 135 tokens/s\nMac Studio M3 Ultra 512 GB: about 182 tokens/s\nModel card: https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0-Flash\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "Kandinsky-ImageSR-2.0-Flash",
+  "Kandinskylab"
+ ],
+ "condividi": "Kandinsky-ImageSR-2.0-Flash by Kandinskylab: 2B parameters, about 4 GB at 4-bit; smallest home machine that holds it: GTX 1650. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "Kandinsky-ImageSR-2.0-Flash: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "Kandinsky-ImageSR-2.0-Flash: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "Kandinsky-ImageSR-2.0-Flash: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "Kandinsky-ImageSR-2.0-Flash : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "Kandinsky-ImageSR-2.0-Flash: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "Kandinsky-ImageSR-2.0-Flash",
+    "gb": 4,
+    "scheda": {
+     "id": "gtx1650",
+     "nome": "GTX 1650",
+     "gb": 4,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "Kandinsky-ImageSR-2.0-Flash",
+    "vel": 180,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Kandinsky-ImageSR-2.0-Flash",
+    "vel": 381,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Kandinsky-ImageSR-2.0-Flash",
+    "vel": 522,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Kandinsky-ImageSR-2.0-Flash",
+    "vel": 154,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Kandinsky-ImageSR-2.0-Flash",
+    "vel": 143,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Kandinsky-ImageSR-2.0-Flash",
+    "vel": 135,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Kandinsky-ImageSR-2.0-Flash",
+    "vel": 182,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "miniaturaFatta": "~4 GB memory",
+ "voce": [
+  "Kandinsky-ImageSR-2.0-Flash can upscale images up to four times faster than the original 4 B model. With the optional TAEF1 encoder it reaches a 9.02× speedup on 4096² inputs.",
+  "According to Kandinskylab, Kandinsky-ImageSR-2.0-Flash is a 2 billion-parameter model designed for image super-resolution. It works without any textual prompt, taking an input image and producing a higher-resolution output in a single step. The model offers three scaling options: native-resolution enhancement (×1), double size (×2) and quadruple size (×4). Users can also adjust a creativity setting from zero to eight, with four as the recommended default. All three scales share the same weight set, so you only need one model file regardless of the upscaling factor. The model runs on a CUDA-enabled PyTorch build and supports BF16 arithmetic for speed.",
+  "The flash version introduces a compressed transformer architecture that the model card says contains 47 visual blocks, each with different attention and feed-forward widths. It processes images using sliding 31 by 31 token neighborhoods at dilation one, which keeps the local context tight while still covering the whole picture. A shared latent grid means the transformer does not have to run repeatedly over overlapping RGB tiles, saving both time and memory. The VAE blends the overlapping patches using boundary-aware Hann weights, and a wavelet correction step pushes low-frequency details back toward the original input. These design choices let the model handle fine textures and lettering while staying fast.",
+  "The model card provides a set of speed measurements on a single NVIDIA H100 80 GB. With the FLUX VAE, Flash 2 B takes 4.58 seconds to upscale a 1024-by-1024 image to 4096-by-4096, while the optional TAEF1 encoder reduces that time to 0.88 seconds, a 9.02× speedup. For larger square inputs, the baseline Flash 2 B needs 11.02 seconds to go from 1536² to 6144², but with TAEF1 it drops to 2.05 seconds, giving a 9.99× improvement. Similar gains appear for 2048² to 8192² upscales, where Flash 2 B runs in 20.91 seconds and Flash + TAEF1 finishes in 4.11 seconds. These numbers are medians of three warm runs, excluding loading and PNG export.",
+  "According to the card, Flash delivers very fast upscaling, especially when the TAEF1 encoder is enabled, while still fitting into about 4 GB of memory at 4-bit precision. It can generate fine textures and even synthesize lettering, making it useful for detailed artwork. The model does require a CUDA-enabled PyTorch build with BF16 support, and for the fastest neighborhood attention you need to install a matching NATTEN wheel. Memory consumption grows with image size: the peak allocation is 8.38 GiB at 4096², 13.81 GiB at 6144², and 21.41 GiB at 8192². Users should be aware that these figures exclude loading time and that the optional TAEF1 changes the encoder and decoder, which can affect texture and color.",
+  "The data shows that the model can run on a GTX 1650, making it accessible to most home AI setups. If you need fast, high-quality upscales without writing prompts, Flash is a good fit. Because the model is released under the MIT license and the FLUX.1-schnell VAE under Apache 2.0, developers can integrate it into their own pipelines without legal hurdles. The only extra steps are installing the NATTEN wheel for faster attention and optionally downloading TAEF1 if you want the maximum speed boost. If you are comfortable with a CUDA-enabled PyTorch environment, Flash gives you a powerful, open-source super-resolution tool.",
+  "What do you need to run it at home? At 4-bit it takes about 4 gigabytes of memory. The smallest home machine that holds it fully is an GTX 16 50. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 180 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 381 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the MIT license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare Kandinsky ImageSR 2.0 Flash with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-kandinsky-imagesr-2.0-flash",
+ "pubblicato": "2026-12-21"
+}
