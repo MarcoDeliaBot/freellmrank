@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3.8 Flash (High)",
+    "GLM-5"
+  ],
+  "descr": "Gemini 3.8 Flash leads GLM-5 in Arena votes with a higher chat score and better coding performance.",
+  "risposta": "Gemini 3.8 Flash is ahead of GLM-5 in the blind Human Arena vote. The chat score difference is 39 points, which translates to about 56 % preference for Gemini 3.8 Flash. The lead is clear in both chat and coding categories.",
+  "dimensioni": "Gemini 3.8 Flash does not publish its model size. GLM-5 is 753.9 B total, with 50.8 B active parameters, and requires roughly 458 GB to download in 4-bit format.",
+  "velocita": "Neither model fits on any listed home GPU or workstation configuration. All hardware entries show \"online only\" for Gemini 3.8 Flash and \"does not fit\" for GLM-5, meaning they cannot be run locally on the tested machines.",
+  "gratisA": "Gemini 3.8 Flash can be accessed for free through Google’s Gemini API free tier. The model is proprietary and does not have open weights, so running it at home is not an option.",
+  "gratisB": "GLM-5 is released under an MIT license with open weights. You can download the model and run it on your own hardware for free, provided you have enough resources to accommodate its size.",
+  "sceglieA": "Pick Gemini 3.8 Flash when you need a model that scores higher in both chat and coding tests and you prefer a managed API service. It is suitable if you do not want to manage model files or hardware requirements.",
+  "sceglieB": "Choose GLM-5 if you want full control over the model, open-source licensing, and the ability to run it locally once you have sufficient storage. It is a good fit for developers who need an editable weight file.",
+  "categorie": {
+    "Chat": "In the Arena chat category Gemini 3.8 Flash scores 1496 while GLM-5 scores 1457, giving Gemini the edge.",
+    "WebDev (coding)": "For coding tasks Gemini 3.8 Flash reaches 1584 points compared with GLM-5’s 1435, again leading the competition."
+  },
+  "scritto": "2026-12-21",
+  "aggiornato": "2026-12-21",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "Gemini 3.8 Flash (High)",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1496,
+    "puntiB": 1457,
+    "dataArena": "2026-12-18"
+  }
+}
