@@ -6,7 +6,7 @@
   "licenza": "Apache-2.0",
   "righe": 1427
  },
- "controllato": "2026-12-21T21:14:07.986Z",
+ "controllato": "2026-12-22T21:12:01.689Z",
  "sogliaW": 8,
  "modelli": [
   {
@@ -24,7 +24,7 @@
    "base": false,
    "ragiona": false,
    "gguf": null,
-   "ggufControllato": "2026-12-21",
+   "ggufControllato": "2026-12-22",
    "primaVista": "2026-12-10"
   },
   {
@@ -590,7 +590,7 @@
    "base": false,
    "ragiona": false,
    "gguf": null,
-   "ggufControllato": "2026-12-21",
+   "ggufControllato": "2026-12-22",
    "primaVista": "2026-12-10"
   },
   {
@@ -869,7 +869,7 @@
    "base": false,
    "ragiona": false,
    "gguf": null,
-   "ggufControllato": "2026-12-21",
+   "ggufControllato": "2026-12-22",
    "primaVista": "2026-12-10"
   },
   {
@@ -1720,7 +1720,7 @@
    "base": false,
    "ragiona": false,
    "gguf": null,
-   "ggufControllato": "2026-12-21",
+   "ggufControllato": "2026-12-22",
    "primaVista": "2026-12-10"
   },
   {
@@ -1764,7 +1764,7 @@
    "base": false,
    "ragiona": false,
    "gguf": null,
-   "ggufControllato": "2026-12-21",
+   "ggufControllato": "2026-12-22",
    "primaVista": "2026-12-10"
   },
   {
@@ -5127,7 +5127,7 @@
   {
    "repo": "harvardok/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
    "creato": "2026-12-18",
-   "scaricamenti": 139779,
+   "scaricamenti": 143779,
    "like": 0,
    "base": "Qwen/Qwen3.8-27B",
    "licenza": "apache-2.0",
@@ -5143,45 +5143,9 @@
    }
   },
   {
-   "repo": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF",
-   "creato": "2026-12-19",
-   "scaricamenti": 129742,
-   "like": 115,
-   "base": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-   "licenza": "apache-2.0",
-   "gguf": {
-    "repo": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF",
-    "file": "Muse-Glimmer-1.5-30B-CHiPS-Abliterated-UD-IQ4_XS.gguf",
-    "quant": "IQ4_XS",
-    "gb": 15.7,
-    "pezzi": 1,
-    "totale": 27854794240,
-    "scaricamenti": 13559,
-    "licenza": "apache-2.0"
-   }
-  },
-  {
-   "repo": "OSMIA/OSM-IA-Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-   "creato": "2026-12-18",
-   "scaricamenti": 119586,
-   "like": 1,
-   "base": "Qwen/Qwen3.8-27B",
-   "licenza": "apache-2.0",
-   "gguf": {
-    "repo": "OSMIA/OSM-IA-Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-    "file": "Qwen3.8-27B-Heretic-Q4_K_M.gguf",
-    "quant": "Q4_K_M",
-    "gb": 16.5,
-    "pezzi": 1,
-    "totale": 26895998464,
-    "scaricamenti": 21782,
-    "licenza": "apache-2.0"
-   }
-  },
-  {
    "repo": "synthetic0x/NemoChonk-Nano-95B-A7B-Heretic-GGUF",
    "creato": "2026-12-18",
-   "scaricamenti": 87290,
+   "scaricamenti": 131949,
    "like": 16,
    "base": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "licenza": "other",
@@ -5197,10 +5161,28 @@
    }
   },
   {
+   "repo": "OSMIA/OSM-IA-Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+   "creato": "2026-12-18",
+   "scaricamenti": 122634,
+   "like": 1,
+   "base": "Qwen/Qwen3.8-27B",
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "OSMIA/OSM-IA-Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+    "file": "Qwen3.8-27B-Heretic-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.5,
+    "pezzi": 1,
+    "totale": 26895998464,
+    "scaricamenti": 21782,
+    "licenza": "apache-2.0"
+   }
+  },
+  {
    "repo": "synthetic0x/Muse-Glimmer-1.5-30B-Heretic-GGUF",
    "creato": "2026-12-19",
-   "scaricamenti": 83494,
-   "like": 9,
+   "scaricamenti": 120069,
+   "like": 10,
    "base": "meta-models/Muse-Glimmer-1.5-30B",
    "licenza": "apache-2.0",
    "gguf": {
@@ -5215,73 +5197,10 @@
    }
   },
   {
-   "repo": "Abiray/Muse-Glimmer-1.5-30B-Uncensored-abliterated-i1-GGUF",
-   "creato": "2026-12-19",
-   "scaricamenti": 37293,
-   "like": 14,
-   "base": "meta-models/Muse-Glimmer-1.5-30B",
-   "licenza": "apache-2.0",
-   "gguf": {
-    "repo": "Abiray/Muse-Glimmer-1.5-30B-Uncensored-abliterated-i1-GGUF",
-    "file": "Muse-Glimmer-1.5-30B-Uncensored-Q4_K_M.gguf",
-    "quant": "Q4_K_M",
-    "gb": 18,
-    "pezzi": 1,
-    "totale": 27854794240,
-    "scaricamenti": 16303,
-    "licenza": "apache-2.0"
-   }
-  },
-  {
-   "repo": "grokked-it/Mistral-5-Nano-95B-A7B-Preview-abliterated-GGUF",
-   "creato": "2026-12-19",
-   "scaricamenti": 29699,
-   "like": 0,
-   "base": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "licenza": "other",
-   "gguf": null
-  },
-  {
-   "repo": "satellitedown/Muse-Glimmer-1.5-30B-Abliterated-GGUF",
-   "creato": "2026-12-19",
-   "scaricamenti": 22826,
-   "like": 2,
-   "base": "meta-models/Muse-Glimmer-1.5-30B",
-   "licenza": "apache-2.0",
-   "gguf": {
-    "repo": "satellitedown/Muse-Glimmer-1.5-30B-Abliterated-GGUF",
-    "file": "Muse-Glimmer-1.5-30B-Abliterated-Q4_K_M.gguf",
-    "quant": "Q4_K_M",
-    "gb": 20.1,
-    "pezzi": 1,
-    "totale": 27854794240,
-    "scaricamenti": 16563,
-    "licenza": "apache-2.0"
-   }
-  },
-  {
-   "repo": "kazzy1337/Inkling-2-Mini-26B-The-DECKARD-Heretic-GGUF",
-   "creato": "2026-12-19",
-   "scaricamenti": 12681,
-   "like": 0,
-   "base": "thinkingmachines/Inkling-2-Mini",
-   "licenza": null,
-   "gguf": null
-  },
-  {
-   "repo": "onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-UD-Abliterated-GGUF",
-   "creato": "2026-12-19",
-   "scaricamenti": 11027,
-   "like": 0,
-   "base": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "licenza": "other",
-   "gguf": null
-  },
-  {
    "repo": "synthetic0x/Nemotron-Labs-Cascade-3-30B-A3B-Heretic-GGUF",
    "creato": "2026-12-19",
-   "scaricamenti": 10203,
-   "like": 4,
+   "scaricamenti": 18892,
+   "like": 5,
    "base": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
    "licenza": "other",
    "gguf": {
@@ -5296,45 +5215,54 @@
    }
   },
   {
-   "repo": "mradermacher/Qwen4-35B-A3B-ABLITERATED-UNCENSORED-PHILADELPHIA-CLASS-i1-GGUF",
-   "creato": "2026-12-19",
-   "scaricamenti": 9174,
-   "like": 0,
-   "base": "PhillyLabs/Qwen4-35B-A3B-ABLITERATED-UNCENSORED-PHILADELPHIA-CLASS",
+   "repo": "uep1up/Muse-Glimmer-1.5-30B-JA-EN-Abliterated-GGUF",
+   "creato": "2026-12-20",
+   "scaricamenti": 15271,
+   "like": 5,
+   "base": "meta-models/Muse-Glimmer-1.5-30B",
    "licenza": "apache-2.0",
    "gguf": {
-    "repo": "mradermacher/Qwen4-35B-A3B-ABLITERATED-UNCENSORED-PHILADELPHIA-CLASS-i1-GGUF",
-    "file": "Qwen4-35B-A3B-ABLITERATED-UNCENSORED-PHILADELPHIA-CLASS.i1-Q4_K_M.gguf",
+    "repo": "uep1up/Muse-Glimmer-1.5-30B-JA-EN-Abliterated-GGUF",
+    "file": "Muse-Glimmer-1.5-30B-JA-EN-Abliterated-Q4_K_M.gguf",
     "quant": "Q4_K_M",
-    "gb": 36.6,
+    "gb": 16.9,
     "pezzi": 1,
-    "totale": 56376690560,
-    "scaricamenti": 7382,
+    "totale": 3887104,
+    "scaricamenti": 15271,
     "licenza": "apache-2.0"
    }
   },
   {
-   "repo": "peasantsmith/Muse-Glimmer-1.5-30B-Abliterated-GGUF",
+   "repo": "kazzy1337/Inkling-2-Mini-26B-The-DECKARD-Heretic-GGUF",
    "creato": "2026-12-19",
-   "scaricamenti": 8652,
-   "like": 3,
-   "base": "meta-models/Muse-Glimmer-1.5-30B",
+   "scaricamenti": 12914,
+   "like": 0,
+   "base": "thinkingmachines/Inkling-2-Mini",
+   "licenza": null,
+   "gguf": null
+  },
+  {
+   "repo": "SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF",
+   "creato": "2026-12-21",
+   "scaricamenti": 10438,
+   "like": 9,
+   "base": "openbmb/MiniCPM5-15B-A2.5B",
    "licenza": "apache-2.0",
    "gguf": {
-    "repo": "peasantsmith/Muse-Glimmer-1.5-30B-Abliterated-GGUF",
-    "file": "dflash-Muse-Glimmer-1.5-30B-Q4_0.gguf",
-    "quant": "Q4_0",
-    "gb": 1.6,
+    "repo": "SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF",
+    "file": "MiniCPM5-15B-A2.5B-abliterated-FIT-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 9.1,
     "pezzi": 1,
-    "totale": 27854794240,
-    "scaricamenti": 8652,
+    "totale": 15002556640,
+    "scaricamenti": 5985,
     "licenza": "apache-2.0"
    }
   },
   {
    "repo": "mradermacher/Muse-Glimmer-1.5-30B-heretic-v2-i1-GGUF",
    "creato": "2026-12-20",
-   "scaricamenti": 7546,
+   "scaricamenti": 9660,
    "like": 0,
    "base": "meepen/Muse-Glimmer-1.5-30B-heretic-v2",
    "licenza": "apache-2.0",
@@ -5352,7 +5280,7 @@
   {
    "repo": "smoothovalrock/Qwen4-35B-A3B-Plato-v5-Heretic-Uncensored-GGUF",
    "creato": "2026-12-17",
-   "scaricamenti": 7432,
+   "scaricamenti": 8527,
    "like": 0,
    "base": "Qwen/Qwen4-35B-A3B",
    "licenza": "other",
@@ -5368,27 +5296,9 @@
    }
   },
   {
-   "repo": "mradermacher/Muse-Glimmer-1.5-30B-Uncensored-i1-GGUF",
-   "creato": "2026-12-20",
-   "scaricamenti": 7355,
-   "like": 4,
-   "base": "OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored",
-   "licenza": "apache-2.0",
-   "gguf": {
-    "repo": "mradermacher/Muse-Glimmer-1.5-30B-Uncensored-i1-GGUF",
-    "file": "Muse-Glimmer-1.5-30B-Uncensored.i1-Q4_K_M.gguf",
-    "quant": "Q4_K_M",
-    "gb": 16.9,
-    "pezzi": 1,
-    "totale": 27854794240,
-    "scaricamenti": 7355,
-    "licenza": "apache-2.0"
-   }
-  },
-  {
    "repo": "mradermacher/Muse-Glimmer-1.5-30B-Heretic-GGUF",
    "creato": "2026-12-19",
-   "scaricamenti": 6263,
+   "scaricamenti": 8433,
    "like": 2,
    "base": "synthetic0x/Muse-Glimmer-1.5-30B-Heretic",
    "licenza": "apache-2.0",
@@ -5404,90 +5314,27 @@
    }
   },
   {
-   "repo": "IsValorum/Muse-Glimmer-1.5-30B-VAL-APEX-NanoPlus-V3-Abliterated-GGUF",
-   "creato": "2026-12-19",
-   "scaricamenti": 6158,
-   "like": 2,
-   "base": "meta-models/Muse-Glimmer-1.5-30B",
-   "licenza": "apache-2.0",
-   "gguf": {
-    "repo": "IsValorum/Muse-Glimmer-1.5-30B-VAL-APEX-NanoPlus-V3-Abliterated-GGUF",
-    "file": "dflash-Muse-Glimmer-1.5-30B-Q4_0.gguf",
-    "quant": "Q4_0",
-    "gb": 1.6,
-    "pezzi": 1,
-    "totale": 27854794240,
-    "scaricamenti": 6158,
-    "licenza": "apache-2.0"
-   }
-  },
-  {
-   "repo": "mradermacher/Muse-Glimmer-1.5-30B-Heretic-i1-GGUF",
+   "repo": "CreeJee/Concise-NemoChonk-Nano-95B-A7B-Heretic-Uncensored-GSQ-RCO-GGUF",
    "creato": "2026-12-20",
-   "scaricamenti": 6071,
+   "scaricamenti": 8138,
    "like": 0,
-   "base": "synthetic0x/Muse-Glimmer-1.5-30B-Heretic",
-   "licenza": "apache-2.0",
-   "gguf": {
-    "repo": "mradermacher/Muse-Glimmer-1.5-30B-Heretic-i1-GGUF",
-    "file": "Muse-Glimmer-1.5-30B-Heretic.i1-Q4_K_M.gguf",
-    "quant": "Q4_K_M",
-    "gb": 16.9,
-    "pezzi": 1,
-    "totale": 27854794240,
-    "scaricamenti": 6071,
-    "licenza": "apache-2.0"
-   }
-  },
-  {
-   "repo": "SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF",
-   "creato": "2026-12-21",
-   "scaricamenti": 5985,
-   "like": 4,
-   "base": "openbmb/MiniCPM5-15B-A2.5B",
-   "licenza": "apache-2.0",
-   "gguf": {
-    "repo": "SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF",
-    "file": "MiniCPM5-15B-A2.5B-abliterated-FIT-Q4_K_M.gguf",
-    "quant": "Q4_K_M",
-    "gb": 9.1,
-    "pezzi": 1,
-    "totale": 15002556640,
-    "scaricamenti": 5985,
-    "licenza": "apache-2.0"
-   }
-  },
-  {
-   "repo": "OliviaRossi/Arete-27B-Unlocked-Uncensored-Heretic-ISTA-GSQ-RCO-GGUF",
-   "creato": "2026-12-19",
-   "scaricamenti": 5828,
-   "like": 1,
-   "base": "ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF",
-   "licenza": null,
+   "base": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "licenza": "other",
    "gguf": null
   },
   {
-   "repo": "stobinet/Huihui-Qwen3.8-27B-abliterated-GGUF",
+   "repo": "orcarouter/Muse-Glimmer-1.5-30B-abliterated-GGUF",
    "creato": "2026-12-20",
-   "scaricamenti": 5624,
-   "like": 0,
-   "base": "Qwen/Qwen3.8-27B",
+   "scaricamenti": 7932,
+   "like": 45,
+   "base": "meta-models/Muse-Glimmer-1.5-30B",
    "licenza": "apache-2.0",
-   "gguf": {
-    "repo": "stobinet/Huihui-Qwen3.8-27B-abliterated-GGUF",
-    "file": "Huihui-Qwen3.8-27B-abliterated-UD-DW-Q4_K_M.gguf",
-    "quant": "Q4_K_M",
-    "gb": 16.6,
-    "pezzi": 1,
-    "totale": 27320697856,
-    "scaricamenti": 5624,
-    "licenza": "apache-2.0"
-   }
+   "gguf": null
   },
   {
    "repo": "mradermacher/Muse-Glimmer-1.5-30B-heretic-v2-GGUF",
    "creato": "2026-12-19",
-   "scaricamenti": 5404,
+   "scaricamenti": 7467,
    "like": 0,
    "base": "meepen/Muse-Glimmer-1.5-30B-heretic-v2",
    "licenza": "apache-2.0",
@@ -5503,9 +5350,81 @@
    }
   },
   {
+   "repo": "CreeJee/Concise-NemoChonk-Nano-95B-A7B-Heretic-Uncensored-Unsloth-UD-GGUF",
+   "creato": "2026-12-20",
+   "scaricamenti": 7327,
+   "like": 0,
+   "base": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "licenza": "other",
+   "gguf": null
+  },
+  {
+   "repo": "smoothovalrock/Muse-Glimmer-1.5-30B-Plato-v2-Heretic-Uncensored-GGUF",
+   "creato": "2026-12-20",
+   "scaricamenti": 7215,
+   "like": 0,
+   "base": "meta-models/Muse-Glimmer-1.5-30B",
+   "licenza": "other",
+   "gguf": null
+  },
+  {
+   "repo": "mradermacher/Muse-Glimmer-1.5-30B-Heretic-i1-GGUF",
+   "creato": "2026-12-20",
+   "scaricamenti": 7179,
+   "like": 0,
+   "base": "synthetic0x/Muse-Glimmer-1.5-30B-Heretic",
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "mradermacher/Muse-Glimmer-1.5-30B-Heretic-i1-GGUF",
+    "file": "Muse-Glimmer-1.5-30B-Heretic.i1-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.9,
+    "pezzi": 1,
+    "totale": 27854794240,
+    "scaricamenti": 6071,
+    "licenza": "apache-2.0"
+   }
+  },
+  {
+   "repo": "mradermacher/Muse-Glimmer-1.5-30B-UNCENSORED-BF16-GGUF",
+   "creato": "2026-12-21",
+   "scaricamenti": 6964,
+   "like": 0,
+   "base": "dealignai/Muse-Glimmer-1.5-30B-UNCENSORED-BF16",
+   "licenza": "other",
+   "gguf": {
+    "repo": "mradermacher/Muse-Glimmer-1.5-30B-UNCENSORED-BF16-GGUF",
+    "file": "Muse-Glimmer-1.5-30B-UNCENSORED-BF16.Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.9,
+    "pezzi": 1,
+    "totale": 27854794240,
+    "scaricamenti": 6964,
+    "licenza": "other"
+   }
+  },
+  {
+   "repo": "mradermacher/Muse-Glimmer-1.5-30B-abliterated-i1-GGUF",
+   "creato": "2026-12-21",
+   "scaricamenti": 6635,
+   "like": 0,
+   "base": "mrfakename/Muse-Glimmer-1.5-30B-abliterated",
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "mradermacher/Muse-Glimmer-1.5-30B-abliterated-i1-GGUF",
+    "file": "Muse-Glimmer-1.5-30B-abliterated.i1-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.9,
+    "pezzi": 1,
+    "totale": 27854794240,
+    "scaricamenti": 6635,
+    "licenza": "apache-2.0"
+   }
+  },
+  {
    "repo": "Losew/Muse-Glimmer-1.5-30B-Heretic-GGUF",
    "creato": "2026-12-20",
-   "scaricamenti": 5369,
+   "scaricamenti": 6365,
    "like": 1,
    "base": "meta-models/Muse-Glimmer-1.5-30B",
    "licenza": "apache-2.0",
@@ -5521,81 +5440,9 @@
    }
   },
   {
-   "repo": "smoothovalrock/Muse-Glimmer-1.5-30B-Plato-v2-Heretic-Uncensored-GGUF",
-   "creato": "2026-12-20",
-   "scaricamenti": 5357,
-   "like": 0,
-   "base": "meta-models/Muse-Glimmer-1.5-30B",
-   "licenza": "other",
-   "gguf": null
-  },
-  {
-   "repo": "webmp3/Sakura-Muse-Glimmer-1.5-30B-Uncensored-v2-GGUF",
-   "creato": "2026-12-20",
-   "scaricamenti": 5085,
-   "like": 1,
-   "base": "meta-models/Muse-Glimmer-1.5-30B",
-   "licenza": "apache-2.0",
-   "gguf": {
-    "repo": "webmp3/Sakura-Muse-Glimmer-1.5-30B-Uncensored-v2-GGUF",
-    "file": "Muse-Glimmer-1.5-30B-Uncensored-v2-Q4_K_M.gguf",
-    "quant": "Q4_K_M",
-    "gb": 16.9,
-    "pezzi": 1,
-    "totale": 27854794240,
-    "scaricamenti": 5085,
-    "licenza": "apache-2.0"
-   }
-  },
-  {
-   "repo": "BoldingBuilds/Nemotron-Labs-Cascade-3-30B-A3B-Abliterated-GGUF",
-   "creato": "2026-12-19",
-   "scaricamenti": 4971,
-   "like": 3,
-   "base": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "licenza": "other",
-   "gguf": {
-    "repo": "BoldingBuilds/Nemotron-Labs-Cascade-3-30B-A3B-Abliterated-GGUF",
-    "file": "Cascade3-30B-A3B-Abliterated-Q4_K_M.gguf",
-    "quant": "Q4_K_M",
-    "gb": 24.5,
-    "pezzi": 1,
-    "totale": 31577940288,
-    "scaricamenti": 4971,
-    "licenza": "other"
-   }
-  },
-  {
-   "repo": "kicer/NemoChonk-Nano-95B-A7B-Uncensored-GGUF",
-   "creato": "2026-12-20",
-   "scaricamenti": 4726,
-   "like": 3,
-   "base": "OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored",
-   "licenza": "other",
-   "gguf": null
-  },
-  {
-   "repo": "mradermacher/Weird-Small-1.6-3.2-24B-Abliterated-v1-bf16-i1-GGUF",
-   "creato": "2026-12-20",
-   "scaricamenti": 4722,
-   "like": 0,
-   "base": "Yrkelia/Weird-Small-1.6-3.2-24B-Abliterated-v1-bf16",
-   "licenza": null,
-   "gguf": {
-    "repo": "mradermacher/Weird-Small-1.6-3.2-24B-Abliterated-v1-bf16-i1-GGUF",
-    "file": "Weird-Small-1.6-3.2-24B-Abliterated-v1-bf16.i1-Q4_K_M.gguf",
-    "quant": "Q4_K_M",
-    "gb": 14.3,
-    "pezzi": 1,
-    "totale": 23572403200,
-    "scaricamenti": 4722,
-    "licenza": null
-   }
-  },
-  {
    "repo": "mradermacher/Mako-Glimmer-1.5-30B-Fusion-Abliterated-BF16-i1-GGUF",
    "creato": "2026-12-20",
-   "scaricamenti": 4605,
+   "scaricamenti": 6155,
    "like": 0,
    "base": "SharkQuant/Mako-Glimmer-1.5-30B-Fusion-Abliterated-BF16",
    "licenza": "apache-2.0",
@@ -5609,6 +5456,150 @@
     "scaricamenti": 4605,
     "licenza": "apache-2.0"
    }
+  },
+  {
+   "repo": "mradermacher/SuperMuse-Glimmer-1.5-Uncensored-i1-GGUF",
+   "creato": "2026-12-21",
+   "scaricamenti": 6017,
+   "like": 0,
+   "base": "Jiunsong/SuperMuse-Glimmer-1.5-Uncensored",
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "mradermacher/SuperMuse-Glimmer-1.5-Uncensored-i1-GGUF",
+    "file": "SuperMuse-Glimmer-1.5-Uncensored.i1-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.9,
+    "pezzi": 1,
+    "totale": 27854794240,
+    "scaricamenti": 6017,
+    "licenza": "apache-2.0"
+   }
+  },
+  {
+   "repo": "OliviaRossi/Arete-27B-Unlocked-Uncensored-Heretic-ISTA-GSQ-RCO-GGUF",
+   "creato": "2026-12-19",
+   "scaricamenti": 6009,
+   "like": 1,
+   "base": "ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF",
+   "licenza": null,
+   "gguf": null
+  },
+  {
+   "repo": "mradermacher/Muse-Glimmer-1.5-30B-UNCENSORED-BF16-i1-GGUF",
+   "creato": "2026-12-21",
+   "scaricamenti": 5981,
+   "like": 0,
+   "base": "dealignai/Muse-Glimmer-1.5-30B-UNCENSORED-BF16",
+   "licenza": "other",
+   "gguf": {
+    "repo": "mradermacher/Muse-Glimmer-1.5-30B-UNCENSORED-BF16-i1-GGUF",
+    "file": "Muse-Glimmer-1.5-30B-UNCENSORED-BF16.i1-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.9,
+    "pezzi": 1,
+    "totale": 27854794240,
+    "scaricamenti": 5981,
+    "licenza": "other"
+   }
+  },
+  {
+   "repo": "EthicalSecurity-Agency-ceo/Qwen3.5-9B-Claude-4.6-Opus-Deckard-V4.2-Uncensored-Heretic-Thinking-i1-GGUF",
+   "creato": "2026-12-19",
+   "scaricamenti": 5867,
+   "like": 0,
+   "base": "DavidAU/Qwen3.5-9B-Claude-4.6-Opus-Deckard-V4.2-Uncensored-Heretic-Thinking",
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "EthicalSecurity-Agency-ceo/Qwen3.5-9B-Claude-4.6-Opus-Deckard-V4.2-Uncensored-Heretic-Thinking-i1-GGUF",
+    "file": "Qwen3.5-9B-Claude-4.6-Opus-Deckard-V4.2-Uncensored-Heretic-Thinking.i1-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 5.6,
+    "pezzi": 1,
+    "totale": 8953803264,
+    "scaricamenti": 5867,
+    "licenza": "apache-2.0"
+   }
+  },
+  {
+   "repo": "stobinet/Huihui-Qwen3.8-27B-abliterated-GGUF",
+   "creato": "2026-12-20",
+   "scaricamenti": 5770,
+   "like": 0,
+   "base": "Qwen/Qwen3.8-27B",
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "stobinet/Huihui-Qwen3.8-27B-abliterated-GGUF",
+    "file": "Huihui-Qwen3.8-27B-abliterated-UD-DW-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.6,
+    "pezzi": 1,
+    "totale": 27320697856,
+    "scaricamenti": 5624,
+    "licenza": "apache-2.0"
+   }
+  },
+  {
+   "repo": "DuaneKiser/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
+   "creato": "2026-12-19",
+   "scaricamenti": 5732,
+   "like": 0,
+   "base": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP",
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "DuaneKiser/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
+    "file": "Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 7,
+    "pezzi": 1,
+    "totale": 8953803264,
+    "scaricamenti": 5732,
+    "licenza": "apache-2.0"
+   }
+  },
+  {
+   "repo": "jmil90/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+   "creato": "2026-12-18",
+   "scaricamenti": 5451,
+   "like": 0,
+   "base": "Qwen/Qwen3.8-27B",
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "jmil90/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+    "file": "Qwen3.8-27B-Heretic-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.5,
+    "pezzi": 1,
+    "totale": 26895998464,
+    "scaricamenti": 5451,
+    "licenza": "apache-2.0"
+   }
+  },
+  {
+   "repo": "Abel715/Huihui-Qwen3.8-27B-abliterated-GGUF",
+   "creato": "2026-12-21",
+   "scaricamenti": 5387,
+   "like": 0,
+   "base": "Qwen/Qwen3.8-27B",
+   "licenza": "apache-2.0",
+   "gguf": {
+    "repo": "Abel715/Huihui-Qwen3.8-27B-abliterated-GGUF",
+    "file": "Huihui-Qwen3.8-27B-abliterated-UD-DW-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "gb": 16.6,
+    "pezzi": 1,
+    "totale": 27320697856,
+    "scaricamenti": 5387,
+    "licenza": "apache-2.0"
+   }
+  },
+  {
+   "repo": "djinnn/Apriel-Agent-26B-A4B-Uncensored-GGUF",
+   "creato": "2026-12-21",
+   "scaricamenti": 5370,
+   "like": 0,
+   "base": "ServiceNow-AI/Apriel-Agent-26B-A4B-Preview",
+   "licenza": "mit",
+   "gguf": null
   }
  ],
  "cambi": [
