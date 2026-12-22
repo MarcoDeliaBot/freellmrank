@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-22-google-deepmind-adds-security-oversight-agent-for-autonomous-ai-agents",
+ "titolo": "Google DeepMind adds security oversight agent for autonomous AI agents",
+ "descr": "Hybrid layer cuts successful attacks on autonomous agents while allowing 99% of actions to run uninterrupted.",
+ "tema": "Research",
+ "paragrafi": [
+  "Google DeepMind released a security oversight agent that watches autonomous AI agents at execution time. The agent joins existing model‑level and system‑level safeguards.",
+  "The design mixes fixed security rules with selective AI reasoning. Most decisions are made in code, while AI is called only for ambiguous cases. The system also queries Google tools such as Open Source Insights to block known malicious code.",
+  "Tests show the agent reduces successful attacks. Against a purely AI‑based monitor it blocked attacks four times more often. In third‑party Gray Swan AI tests using Gemini 3.8 Flash it cut attacks by almost three times. Red‑team simulations saw the success rate drop by half. At the same time, nearly 99% of actions in live internal workflows continued without interruption.",
+  "The rollout began with Google Antigravity’s Auto mode and with code execution in the Gemini app. The agent already protects tens of millions of internal developer actions at Google.",
+  "Gemini 3.8 Flash, which ranks as the top free chat model on FreeLLMArena, was part of the evaluation. The security layer therefore safeguards a model that many users rely on for free access."
+ ],
+ "perche": [
+  "The oversight agent makes autonomous agents safer for enterprises that run internal workflows. For users of free models like Gemini 3.8 Flash it means the same model can be used with stronger protection against hidden malicious instructions. Developers of open‑source or local agents can look to this hybrid approach as a template for adding low‑impact security checks."
+ ],
+ "pubblicato": "2026-12-22",
+ "titoloFonte": "Bringing real-time security oversight to AI agents",
+ "fonti": [
+  {
+   "nome": "Google DeepMind",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "titolo": "Bringing real-time security oversight to AI agents",
+   "ufficiale": true,
+   "data": "2026-12-22"
+  }
+ ],
+ "frasiTolte": 0
+}

@@ -32565,6 +32565,42 @@
     "tipo": "News"
    },
    "data": "2026-12-22"
+  },
+  "/blog/news-2026-12-22-google-deepmind-adds-security-oversight-agent-for-autonomous-ai-agents.html": {
+   "post": {
+    "slug": "news-2026-12-22-google-deepmind-adds-security-oversight-agent-for-autonomous-ai-agents",
+    "titolo": "Google DeepMind adds security oversight agent for autonomous AI agents",
+    "descr": "Hybrid layer cuts successful attacks on autonomous agents while allowing 99% of actions to run uninterrupted.",
+    "data": "2026-12-22",
+    "tema": "Research",
+    "corpo": "Google DeepMind released a security oversight agent that watches autonomous AI agents at execution time. The agent joins existing model‑level and system‑level safeguards.\n\nThe design mixes fixed security rules with selective AI reasoning. Most decisions are made in code, while AI is called only for ambiguous cases. The system also queries Google tools such as Open Source Insights to block known malicious code.\n\nTests show the agent reduces successful attacks. Against a purely AI‑based monitor it blocked attacks four times more often. In third‑party Gray Swan AI tests using Gemini 3.8 Flash it cut attacks by almost three times. Red‑team simulations saw the success rate drop by half. At the same time, nearly 99% of actions in live internal workflows continued without interruption.\n\nThe rollout began with Google Antigravity’s Auto mode and with code execution in the Gemini app. The agent already protects tens of millions of internal developer actions at Google.\n\nGemini 3.8 Flash, which ranks as the top free chat model on FreeLLMArena, was part of the evaluation. The security layer therefore safeguards a model that many users rely on for free access.\n\n## What it means for you\n\nThe oversight agent makes autonomous agents safer for enterprises that run internal workflows. For users of free models like Gemini 3.8 Flash it means the same model can be used with stronger protection against hidden malicious instructions. Developers of open‑source or local agents can look to this hybrid approach as a template for adding low‑impact security checks.\n\n## On FreeLLMArena\n\nFrom our rankings on 22 Dec 2026, based on Arena's blind votes:\n\n- [Gemini 3.8 Flash (High)](/model/gemini-3-8-flash-high.html): #1 among free chat models\n\n## Sources\n\n- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/), Google DeepMind (official), 22 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-22-google-deepmind-adds-security-oversight-agent-for-autonomous-ai-agents).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-22"
+  },
+  "/blog/news-2026-12-22-mistral-launches-discovery-team-to-advance-open-scientific-ai.html": {
+   "post": {
+    "slug": "news-2026-12-22-mistral-launches-discovery-team-to-advance-open-scientific-ai",
+    "titolo": "Mistral launches Discovery team to advance open scientific AI",
+    "descr": "Mistral AI announced a new Discovery research team that will develop open, frontier models for scientific work, usable on a laptop.",
+    "data": "2026-12-22",
+    "tema": "Research",
+    "corpo": "Mistral AI introduced Mistral Discovery, a research group focused on scientific discovery with open AI models.\n\nThe group combines domain scientists, AI researchers and engineers and works with partners CNRS, INRIA and CERN. It currently includes a dozen scientists and will grow.\n\nThe team builds tools that run on academic hardware, even a single laptop.\n\nThe models are seven times smaller than the open‑weight competitor Kimi K3.1, letting Nano provide research‑grade mathematical reasoning on a laptop. Mistral releases the underlying methods, datasets and thinking traces.\n\nThe goal is to create new simulation instruments for quantum matter, materials and proteins, expanding computational access for clean energy, chemical engineering and drug discovery. The team plans to hire more scientists.\n\n## What it means for you\n\nResearchers gain open, reproducible tools that can run on modest hardware, lowering costs. Users seeking free or locally hosted AI can view Mistral’s small open‑weight models as a practical alternative to larger commercial systems.\n\n## On FreeLLMArena\n\nFrom our rankings on 22 Dec 2026, based on Arena's blind votes:\n\n- [Kimi K3 (Max)](/model/kimi-k3-max.html): #2 among free chat models\n\n## Sources\n\n- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/), Mistral (official), 22 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-22-mistral-launches-discovery-team-to-advance-open-scientific-ai).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-22"
+  },
+  "/blog/news-2026-12-22-openai-launches-toronto-office-boosting-ai-jobs-and-partnerships-in-ca.html": {
+   "post": {
+    "slug": "news-2026-12-22-openai-launches-toronto-office-boosting-ai-jobs-and-partnerships-in-ca",
+    "titolo": "OpenAI launches Toronto office, boosting AI jobs and partnerships in Canada",
+    "descr": "OpenAI opened a Toronto office on Dec 22, 2026, creating jobs, expanding API use and deepening ties with Canadian firms.",
+    "data": "2026-12-22",
+    "tema": "Business",
+    "corpo": "OpenAI announced a new office in Toronto on Dec 22, 2026. The move adds Toronto to its list of international locations.\n\nThe announcement cites Toronto’s talent pool and vibrant tech community. OpenAI expects to grow its team substantially and create new jobs.\n\nCanada now ranks among OpenAI’s top ten markets for API developers. Partnerships include Loblaw’s Robin assistant, KPMG Canada’s rollout of ChatGPT Enterprise to more than 3,000 staff, and collaborations with Creative Destruction Lab and Village Media.\n\nGovernment officials praised the investment. “Canada is one of the go-to places today.” said George Osborne, Head of OpenAI for Countries.\n\nOpenAI is hiring for the Toronto location and invites candidates to apply via its careers page.\n\n## What it means for you\n\nFor AI developers in Canada the office offers closer access to OpenAI credits and technical support, easing the use of advanced models. The presence may spur local projects to improve free and open models to stay competitive.\n\n## Sources\n\n- [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada), OpenAI (official), 22 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-22-openai-launches-toronto-office-boosting-ai-jobs-and-partnerships-in-ca).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-22"
   }
  },
  "ricostruzione": {
