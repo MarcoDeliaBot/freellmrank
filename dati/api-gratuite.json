@@ -5,9 +5,9 @@
   "url": "https://github.com/nejib1/Free-LLM",
   "sito": "https://free-llm.com",
   "licenza": "MIT",
-  "aggiornata": "2026-12-20T20:10:37+01:00"
+  "aggiornata": "2026-12-22T01:48:16+01:00"
  },
- "controllato": "2026-12-21T05:43:07.034Z",
+ "controllato": "2026-12-22T05:43:29.111Z",
  "api": [
   {
    "id": "aethercomputee",
@@ -21,8 +21,8 @@
    "baseUrl": "https://api.aethercomputee.com/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "30 RPM, 20-30 concurrent requests",
-    "giorno": "5M tokens per day (claimed manually in the console); claude-fable-5.2 limited to 20 requests/day",
+    "minuto": "5 RPM, 5 concurrent requests",
+    "giorno": "5M tokens per day (claimed manually in the console); claude-fable-5.2 and glm-5.4 share 1M tokens and 1,000 requests per day",
     "crediti": null,
     "durata": null
    },
@@ -51,15 +51,15 @@
      "vista": false
     },
     {
-     "id": "gpt-6-luna",
-     "nome": "GPT-6 Luna",
+     "id": "claude-fable-5.2",
+     "nome": "Claude Fable 5.2",
      "tipo": "chat",
      "contesto": 200000,
      "vista": false
     },
     {
-     "id": "claude-fable-5.2",
-     "nome": "Claude Fable 5.2",
+     "id": "glm-5.4",
+     "nome": "GLM 5.4",
      "tipo": "chat",
      "contesto": 200000,
      "vista": false
@@ -67,6 +67,12 @@
    ],
    "primaVista": "2026-12-07",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 264
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -144,12 +150,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 225
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 309
     }
    ],
    "senzaChiave": null,
@@ -202,6 +202,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 232
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -279,12 +285,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 527
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 1326
     }
    ],
    "senzaChiave": null,
@@ -314,13 +314,6 @@
    "ue": null,
    "modelli": [
     {
-     "id": "koboldcpp/Qwen3-4B",
-     "nome": "Qwen3 4B",
-     "tipo": "chat",
-     "contesto": 8000,
-     "vista": false
-    },
-    {
      "id": "koboldcpp/Llama-3.2-1B-Instruct",
      "nome": "Llama 3.2 1B Instruct",
      "tipo": "chat",
@@ -333,17 +326,16 @@
      "tipo": "chat",
      "contesto": 8000,
      "vista": false
-    },
-    {
-     "id": "koboldcpp/Rocinante-XL-16B-v1",
-     "nome": "Rocinante XL 16B",
-     "tipo": "chat",
-     "contesto": 16000,
-     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "ok",
+     "codice": 200,
+     "ms": 13496
+    },
     {
      "data": "2026-12-21",
      "esito": "ok",
@@ -421,21 +413,15 @@
      "esito": "su",
      "codice": 503,
      "ms": 746
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "ok",
-     "codice": 200,
-     "ms": 4647
     }
    ],
    "senzaChiave": {
-    "data": "2026-12-21",
+    "data": "2026-12-22",
     "modello": "koboldcpp/L3-8B-Stheno-v3.2"
    },
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 18,
+   "modelliPubblici": 22,
    "limiteMisurato": null
   },
   {
@@ -473,13 +459,6 @@
      "vista": false
     },
     {
-     "id": "coding-kimi-k3-free",
-     "nome": "Coding Kimi K3 (free)",
-     "tipo": "chat",
-     "contesto": 1000000,
-     "vista": false
-    },
-    {
      "id": "coding-minimax-m3-free",
      "nome": "Coding MiniMax M3 (free)",
      "tipo": "chat",
@@ -505,7 +484,7 @@
      "nome": "Gemma 4 31B IT (free)",
      "tipo": "chat",
      "contesto": 262000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "glm-4.7-flash-free",
@@ -513,10 +492,30 @@
      "tipo": "chat",
      "contesto": 200000,
      "vista": false
+    },
+    {
+     "id": "coding-glm-5.4-free",
+     "nome": "Coding GLM 5.4 (free)",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": true
+    },
+    {
+     "id": "intellect-4-free",
+     "nome": "Intellect 4 (free)",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 142
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -594,18 +593,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 408
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 159
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 631,
+   "modelliPubblici": 633,
    "limiteMisurato": null
   },
   {
@@ -652,6 +645,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 102
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -729,12 +728,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 112
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 119
     }
    ],
    "senzaChiave": null,
@@ -768,14 +761,14 @@
      "nome": "GLM-5.3-Flash",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "MiMo-V2.6-Flash",
      "nome": "MiMo-V2.6-Flash",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "Qwen3.8-Flash-Next",
@@ -789,32 +782,38 @@
      "nome": "DeepSeek-V4.1-Flash",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "MiniCPM-V-4.7-35B-A3B",
      "nome": "MiniCPM-V-4.7-35B-A3B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "Gemma-4-31B-IT",
      "nome": "Gemma-4-31B-IT",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "Qwen3.8-27B",
      "nome": "Qwen3.8-27B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 438
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -892,12 +891,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 299
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 276
     }
    ],
    "senzaChiave": null,
@@ -931,14 +924,14 @@
      "nome": "Gemma-4-31B-IT",
      "tipo": "chat",
      "contesto": 262000,
-     "vista": false
+     "vista": true
     },
     {
      "id": null,
      "nome": "DeepSeek-V4.1-Flash",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": null,
@@ -952,14 +945,14 @@
      "nome": "Qwen3.8-27B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": null,
      "nome": "MiniCPM-V-4.7-35B-A3B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": null,
@@ -971,6 +964,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 330
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -1048,12 +1047,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 246
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 340
     }
    ],
    "senzaChiave": null,
@@ -1094,32 +1087,38 @@
      "nome": "DeepSeek V4.1 Flash",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "qwen3.8-27b",
      "nome": "Qwen 3.8 27B",
      "tipo": "chat",
      "contesto": 262000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "glm-5.3-flash",
      "nome": "GLM 5.3 Flash",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "aplomb-1",
      "nome": "Aplomb 1",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-12",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 215
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -1184,7 +1183,7 @@
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 751,
+   "modelliPubblici": 765,
    "limiteMisurato": null
   },
   {
@@ -1212,32 +1211,80 @@
      "nome": "Qwen3.8 27B",
      "tipo": "chat",
      "contesto": 262000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "qwen3.8-flash-next",
      "nome": "Qwen3.8 Flash Next",
      "tipo": "chat",
      "contesto": 500000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "glm-5.3-flash",
      "nome": "GLM-5.3-Flash",
      "tipo": "chat",
      "contesto": 500000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "mimo-v2.6-flash",
      "nome": "MiMo-V2.6-Flash",
      "tipo": "chat",
      "contesto": 262000,
+     "vista": true
+    },
+    {
+     "id": "deepseek-v4.1-flash",
+     "nome": "DeepSeek-V4.1-Flash",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": true
+    },
+    {
+     "id": "qwen4-35b-a3b",
+     "nome": "Qwen4 35B",
+     "tipo": "chat",
+     "contesto": 262000,
+     "vista": true
+    },
+    {
+     "id": "inkling-2-mini",
+     "nome": "Inkling 2 Mini",
+     "tipo": "video",
+     "contesto": 262000,
+     "vista": true
+    },
+    {
+     "id": "gemma-4-26b-a4b",
+     "nome": "Gemma 4 26B",
+     "tipo": "chat",
+     "contesto": 131000,
+     "vista": true
+    },
+    {
+     "id": "nemotron-3.5-lightning",
+     "nome": "Nemotron 3.5 Lightning",
+     "tipo": "chat",
+     "contesto": 262000,
+     "vista": false
+    },
+    {
+     "id": "phi-4",
+     "nome": "Phi-4",
+     "tipo": "chat",
+     "contesto": 16000,
      "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 978
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -1315,12 +1362,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 676
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 821
     }
    ],
    "senzaChiave": null,
@@ -1394,6 +1435,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 833
+    },
     {
      "data": "2026-12-21",
      "esito": "ko",
@@ -1471,16 +1518,10 @@
      "esito": "su",
      "codice": 401,
      "ms": 1041
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "ko",
-     "codice": 0,
-     "ms": 256
     }
    ],
    "senzaChiave": null,
-   "giorniKo": 2,
+   "giorniKo": 0,
    "nascosto": null,
    "modelliPubblici": null,
    "limiteMisurato": null
@@ -1510,21 +1551,21 @@
      "nome": "GLM 5.3",
      "tipo": "chat",
      "contesto": 1048000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "zai-org/GLM-5.3-Flash",
      "nome": "GLM 5.3 Flash",
      "tipo": "chat",
      "contesto": 1048000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash",
      "nome": "DeepSeek V4.1 Flash",
      "tipo": "chat",
      "contesto": 1048000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
@@ -1538,7 +1579,7 @@
      "nome": "Kimi K3",
      "tipo": "chat",
      "contesto": 1048000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
@@ -1557,6 +1598,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 166
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -1634,12 +1681,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 205
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 192
     }
    ],
    "senzaChiave": null,
@@ -1673,18 +1714,11 @@
      "nome": "Qwen3.7 Flash",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "nvidia/nemotron-3.5-lightning-free:free",
      "nome": "Nemotron 3.5 Lightning (free)",
-     "tipo": "chat",
-     "contesto": null,
-     "vista": false
-    },
-    {
-     "id": "deepseek/deepseek-v4-flash-0731free:free",
-     "nome": "DeepSeek V4 Flash 0731 (free)",
      "tipo": "chat",
      "contesto": null,
      "vista": false
@@ -1695,10 +1729,30 @@
      "tipo": "chat",
      "contesto": null,
      "vista": false
+    },
+    {
+     "id": "deepseek/deepseek-flash-free:free",
+     "nome": "DeepSeek Flash (free)",
+     "tipo": "chat",
+     "contesto": 1050000,
+     "vista": false
+    },
+    {
+     "id": "reflection/beam-contributor:free",
+     "nome": "Reflection Beam Contributor (free)",
+     "tipo": "chat",
+     "contesto": 1050000,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 117
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -1776,12 +1830,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 776
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 636
     }
    ],
    "senzaChiave": null,
@@ -1825,13 +1873,6 @@
      "vista": false
     },
     {
-     "id": "bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw",
-     "nome": "DeepSeek V4.1 Flash 1017 EXL3 2.5bpw",
-     "tipo": "chat",
-     "contesto": 1000000,
-     "vista": false
-    },
-    {
      "id": "zai-org/glm-5.3-flash-uncensored",
      "nome": "GLM-5.3 Flash Vision (Uncensored)",
      "tipo": "chat",
@@ -1862,6 +1903,12 @@
    ],
    "primaVista": "2026-12-09",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 29
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -1970,6 +2017,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 132
+    },
+    {
      "data": "2026-12-21",
      "esito": "su",
      "codice": 401,
@@ -2046,12 +2099,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 183
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 143
     }
    ],
    "senzaChiave": null,
@@ -2092,11 +2139,17 @@
      "nome": "Qwen 3.8 27B",
      "tipo": "chat",
      "contesto": 128000,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 131
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -2174,12 +2227,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 50
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 63
     }
    ],
    "senzaChiave": null,
@@ -2210,6 +2257,12 @@
    "modelli": [],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 404,
+     "ms": 562
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -2287,12 +2340,6 @@
      "esito": "su",
      "codice": 404,
      "ms": 184
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 404,
-     "ms": 287
     }
    ],
    "senzaChiave": null,
@@ -2326,11 +2373,17 @@
      "nome": "DeepSeek V4.1 Flash 1017",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 149
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -2408,12 +2461,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 105
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 126
     }
    ],
    "senzaChiave": null,
@@ -2512,7 +2559,7 @@
      "nome": "Qwen3.8 27B",
      "tipo": "chat",
      "contesto": 262000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "@cf/zai-org/glm-4.7-flash",
@@ -2526,14 +2573,14 @@
      "nome": "Mistral Small 3.1 24B",
      "tipo": "chat",
      "contesto": 128000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "@cf/google/gemma-4-26b-a4b-it",
      "nome": "Gemma 4 26B A4B",
      "tipo": "chat",
      "contesto": 256000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
@@ -2559,6 +2606,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "np",
+     "codice": null,
+     "ms": null
+    },
     {
      "data": "2026-12-21",
      "esito": "np",
@@ -2633,12 +2686,6 @@
     },
     {
      "data": "2026-12-09",
-     "esito": "np",
-     "codice": null,
-     "ms": null
-    },
-    {
-     "data": "2026-12-08",
      "esito": "np",
      "codice": null,
      "ms": null
@@ -2731,7 +2778,7 @@
      "nome": "Command A+",
      "tipo": "chat",
      "contesto": 128000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "c4ai-aya-expanse-32b",
@@ -2743,6 +2790,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 54
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -2820,12 +2873,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 45
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 62
     }
    ],
    "senzaChiave": null,
@@ -2859,7 +2906,7 @@
      "nome": "GLM-5.3 Flash",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "MiniMaxAI/MiniMax-M2.7",
@@ -2878,6 +2925,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 196
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -2955,12 +3008,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 119
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 147
     }
    ],
    "senzaChiave": null,
@@ -3001,7 +3048,7 @@
      "nome": "MiniMax M3",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "accounts/fireworks/models/gpt-oss-120b",
@@ -3015,7 +3062,7 @@
      "nome": "GLM 5.3 Flash",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "accounts/fireworks/models/glm-5p3",
@@ -3029,18 +3076,24 @@
      "nome": "DeepSeek V4.1 Flash",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "accounts/fireworks/models/kimi-k3",
      "nome": "Kimi K3",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 79
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -3118,12 +3171,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 37
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 146
     }
    ],
    "senzaChiave": null,
@@ -3164,7 +3211,7 @@
      "nome": "Qwen3.6 35B A3B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "bge-m3",
@@ -3176,6 +3223,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 109
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -3253,12 +3306,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 66
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 66
     }
    ],
    "senzaChiave": null,
@@ -3299,18 +3346,24 @@
      "nome": "Gemma 4 31B",
      "tipo": "chat",
      "contesto": 262000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "zai-org/GLM-5.3-Flash",
      "nome": "GLM 5.3 Flash",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 404,
+     "ms": 194
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -3388,12 +3441,6 @@
      "esito": "su",
      "codice": 404,
      "ms": 113
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 404,
-     "ms": 166
     }
    ],
    "senzaChiave": null,
@@ -3427,7 +3474,7 @@
      "nome": "GLM-5.3 Flash",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -3446,6 +3493,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 273
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -3523,12 +3576,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 148
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 193
     }
    ],
    "senzaChiave": null,
@@ -3569,14 +3616,14 @@
      "nome": "Gemma 4 26B A4B IT",
      "tipo": "chat",
      "contesto": 256000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "gemma-4-31b-it",
      "nome": "Gemma 4 31B IT",
      "tipo": "chat",
      "contesto": 256000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "gemini-3-flash-preview",
@@ -3623,6 +3670,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 400,
+     "ms": 16
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -3700,12 +3753,6 @@
      "esito": "su",
      "codice": 400,
      "ms": 11
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 400,
-     "ms": 31
     }
    ],
    "senzaChiave": null,
@@ -3772,6 +3819,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 404,
+     "ms": 431
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -3849,12 +3902,6 @@
      "esito": "su",
      "codice": 404,
      "ms": 114
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 404,
-     "ms": 301
     }
    ],
    "senzaChiave": null,
@@ -3983,7 +4030,10 @@
     "modello": "auto:free"
    },
    "giorniKo": 0,
-   "nascosto": null,
+   "nascosto": {
+    "dal": "2026-12-22",
+    "motivo": "fonte"
+   },
    "modelliPubblici": 304,
    "limiteMisurato": null
   },
@@ -4019,7 +4069,7 @@
      "nome": "Qwen3.8 27B",
      "tipo": "chat",
      "contesto": 131000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "whisper-large-v3",
@@ -4052,6 +4102,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 41
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -4129,12 +4185,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 137
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 75
     }
    ],
    "senzaChiave": null,
@@ -4215,6 +4265,12 @@
    ],
    "primaVista": "2026-12-21",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 95
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -4373,7 +4429,10 @@
    ],
    "senzaChiave": null,
    "giorniKo": 0,
-   "nascosto": null,
+   "nascosto": {
+    "dal": "2026-12-22",
+    "motivo": "fonte"
+   },
    "modelliPubblici": 575,
    "limiteMisurato": null
   },
@@ -4467,11 +4526,17 @@
      "nome": "Kimi K2.7 Code",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 773
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -4549,12 +4614,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 991
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 939
     }
    ],
    "senzaChiave": null,
@@ -4768,11 +4827,17 @@
      "nome": "Mistral Small 3.1 24B",
      "tipo": "chat",
      "contesto": 128000,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 405,
+     "ms": 128
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -4850,12 +4915,6 @@
      "esito": "su",
      "codice": 405,
      "ms": 180
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 405,
-     "ms": 221
     }
    ],
    "senzaChiave": null,
@@ -4894,6 +4953,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 678
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -4971,12 +5036,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 935
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 924
     }
    ],
    "senzaChiave": null,
@@ -5124,6 +5183,49 @@
    "limiteMisurato": null
   },
   {
+   "id": "inferaft",
+   "nome": "Inferaft",
+   "sito": "https://inferaft.com/",
+   "pagina": "https://free-llm.com/provider/inferaft",
+   "tipo": "api",
+   "gratis": "rinnovabile",
+   "accessoFonte": "account",
+   "openai": true,
+   "baseUrl": "https://inferaft.com/v1",
+   "serveAccount": null,
+   "limiti": {
+    "minuto": "2 requests at a time on the free daily tokens (up to 64 on a plan or credits)",
+    "giorno": "5,000,000 tokens per day on DeepSeek V4.1 Flash, resets at 00:00 UTC",
+    "crediti": null,
+    "durata": null
+   },
+   "verificatoFonte": true,
+   "ue": null,
+   "modelli": [
+    {
+     "id": "deepseek-v4.1-flash",
+     "nome": "DeepSeek V4.1 Flash",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
+    }
+   ],
+   "primaVista": "2026-12-22",
+   "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 241
+    }
+   ],
+   "senzaChiave": null,
+   "giorniKo": 0,
+   "nascosto": null,
+   "modelliPubblici": null,
+   "limiteMisurato": null
+  },
+  {
    "id": "inferbase",
    "nome": "Inferbase",
    "sito": "https://inferbase.ai",
@@ -5162,18 +5264,24 @@
      "nome": "Qwen3.6 27B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "google-gemma-4-31b-it",
      "nome": "Gemma 4 31B IT",
      "tipo": "chat",
      "contesto": 256000,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 159
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -5251,12 +5359,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 125
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 224
     }
    ],
    "senzaChiave": null,
@@ -5295,6 +5397,12 @@
    ],
    "primaVista": "2026-12-12",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 404,
+     "ms": 548
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -5387,14 +5495,14 @@
      "nome": "Qwen3.5 2B",
      "tipo": "chat",
      "contesto": 262000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "qwen3.5:0.8b",
      "nome": "Qwen3.5 0.8B",
      "tipo": "chat",
      "contesto": 262000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "granite3.3:2b",
@@ -5427,6 +5535,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 167
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -5504,12 +5618,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 119
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 127
     }
    ],
    "senzaChiave": null,
@@ -5576,6 +5684,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 91
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -5653,12 +5767,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 52
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 55
     }
    ],
    "senzaChiave": null,
@@ -5693,17 +5801,16 @@
      "tipo": "chat",
      "contesto": null,
      "vista": false
-    },
-    {
-     "id": "kado-overflow",
-     "nome": "Kado Overflow (DeepSeek-V4-Flash)",
-     "tipo": "chat",
-     "contesto": null,
-     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 37
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -5781,12 +5888,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 221
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 283
     }
    ],
    "senzaChiave": null,
@@ -5830,13 +5931,6 @@
      "vista": true
     },
     {
-     "id": "reflection/beam-free",
-     "nome": "Reflection Beam 1.0",
-     "tipo": "chat",
-     "contesto": 1000000,
-     "vista": false
-    },
-    {
      "id": "nvidia/nemotron-3.5-super-vl:free",
      "nome": "Nemotron 3.5 Super VL",
      "tipo": "chat",
@@ -5865,13 +5959,6 @@
      "vista": false
     },
     {
-     "id": "baidu/ernie-5.5-flash-preview:free",
-     "nome": "ERNIE 5.5 Flash Preview",
-     "tipo": "chat",
-     "contesto": 1020000,
-     "vista": false
-    },
-    {
      "id": "liquid/lfm-3-1.7b:free",
      "nome": "LFM3 1.7B",
      "tipo": "chat",
@@ -5879,22 +5966,56 @@
      "vista": false
     },
     {
-     "id": "particle-ai/particle-1:free",
-     "nome": "Particle-1",
+     "id": "prime-intellect/intellect-4:free",
+     "nome": "INTELLECT-4",
      "tipo": "chat",
      "contesto": 1050000,
      "vista": false
     },
     {
-     "id": "recursive/flint-v1.0:free",
-     "nome": "Recursive Flint v1.0",
+     "id": "recursive/flint-v1.1:free",
+     "nome": "Recursive Flint v1.1",
      "tipo": "chat",
      "contesto": 262000,
+     "vista": false
+    },
+    {
+     "id": "reflection/beam-contributor",
+     "nome": "Reflection Beam 1.0 Contributor",
+     "tipo": "chat",
+     "contesto": 1050000,
+     "vista": false
+    },
+    {
+     "id": "scaledown/toolcall:free",
+     "nome": "ScaleDown Toolcall",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
+    },
+    {
+     "id": "scaledown/toolcall-fast:free",
+     "nome": "ScaleDown Toolcall Fast",
+     "tipo": "chat",
+     "contesto": 100000,
+     "vista": false
+    },
+    {
+     "id": "upstage/solar-mini-4-5-free",
+     "nome": "Upstage Solar Mini 4.5",
+     "tipo": "chat",
+     "contesto": 524000,
      "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "ok",
+     "codice": 200,
+     "ms": 982
+    },
     {
      "data": "2026-12-21",
      "esito": "ok",
@@ -5972,21 +6093,15 @@
      "esito": "ok",
      "codice": 200,
      "ms": 696
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "ok",
-     "codice": 200,
-     "ms": 771
     }
    ],
    "senzaChiave": {
-    "data": "2026-12-21",
+    "data": "2026-12-22",
     "modello": "nvidia/nemotron-3.5-lightning:free"
    },
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 475,
+   "modelliPubblici": 478,
    "limiteMisurato": null
   },
   {
@@ -6033,6 +6148,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 37
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -6110,12 +6231,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 44
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 36
     }
    ],
    "senzaChiave": null,
@@ -6156,7 +6271,7 @@
      "nome": "MiniMax M3",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "nemotron-3-ultra",
@@ -6182,6 +6297,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 403,
+     "ms": 162
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -6259,12 +6380,6 @@
      "esito": "su",
      "codice": 403,
      "ms": 99
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 403,
-     "ms": 130
     }
    ],
    "senzaChiave": null,
@@ -6312,7 +6427,7 @@
      "nome": "Qwen3.8 27B (free)",
      "tipo": "chat",
      "contesto": 131000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "openai/gpt-oss-safeguard-20b",
@@ -6326,7 +6441,7 @@
      "nome": "DeepSeek V4.1 Flash",
      "tipo": "chat",
      "contesto": 1050000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "evren/glm-5.3-fp8",
@@ -6340,7 +6455,7 @@
      "nome": "Gemma 4 31B",
      "tipo": "chat",
      "contesto": 256000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "evren/qwen3.8-flash-next",
@@ -6350,15 +6465,28 @@
      "vista": false
     },
     {
-     "id": "lgai/k-exaone-2.5",
-     "nome": "K-EXAONE 2.5",
+     "id": "sybil/north-alpha-1",
+     "nome": "North Alpha 1",
      "tipo": "chat",
-     "contesto": 524000,
-     "vista": false
+     "contesto": 262000,
+     "vista": true
+    },
+    {
+     "id": "thinkingmachines/inkling-2-mini-free",
+     "nome": "Inkling 2 Mini (free)",
+     "tipo": "video",
+     "contesto": 66000,
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 187
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -6436,12 +6564,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 137
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 129
     }
    ],
    "senzaChiave": null,
@@ -6496,7 +6618,7 @@
      "nome": "Mistral Small 3.2 24B",
      "tipo": "chat",
      "contesto": 8000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "Steelskull/L3.3-MS-Nevoria-70b",
@@ -6539,10 +6661,30 @@
      "tipo": "chat",
      "contesto": 66000,
      "vista": false
+    },
+    {
+     "id": "TheDrummer/Artemis-31B-v1.2",
+     "nome": "Artemis 31B v1.2",
+     "tipo": "chat",
+     "contesto": 66000,
+     "vista": false
+    },
+    {
+     "id": "TheDrummer/Skyfall-31B-v4.2",
+     "nome": "Skyfall 31B v4.2",
+     "tipo": "chat",
+     "contesto": 66000,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 232
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -6620,18 +6762,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 135
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 2037
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 165,
+   "modelliPubblici": 167,
    "limiteMisurato": null
   },
   {
@@ -6664,6 +6800,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 129
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -6741,12 +6883,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 105
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 1766
     }
    ],
    "senzaChiave": null,
@@ -6787,18 +6923,24 @@
      "nome": "GLM 5.3 Flash",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "qwen3.8-27b",
      "nome": "Qwen3.8 27B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 322
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -6876,12 +7018,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 377
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 345
     }
    ],
    "senzaChiave": null,
@@ -6922,21 +7058,21 @@
      "nome": "Qwen3.6 27B",
      "tipo": "chat",
      "contesto": 256000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "google/gemma-4-26B-A4B-it",
      "nome": "Gemma 4 26B A4B IT",
      "tipo": "chat",
      "contesto": 256000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "Qwen/Qwen3.5-9B",
      "nome": "Qwen3.5 9B",
      "tipo": "chat",
      "contesto": 256000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "Qwen/Qwen3.5-4B",
@@ -6948,6 +7084,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "np",
+     "codice": null,
+     "ms": null
+    },
     {
      "data": "2026-12-21",
      "esito": "np",
@@ -7025,12 +7167,6 @@
      "esito": "np",
      "codice": null,
      "ms": null
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "np",
-     "codice": null,
-     "ms": null
     }
    ],
    "senzaChiave": null,
@@ -7064,7 +7200,7 @@
      "nome": "Qwen3.8 27B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "nex-agi/Nex-N2.5-Pro",
@@ -7120,21 +7256,21 @@
      "nome": "Qwen3.5 122B A10B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "Qwen/Qwen3.5-35B-A3B",
      "nome": "Qwen3.5 35B A3B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "Qwen/Qwen3.5-27B",
      "nome": "Qwen3.5 27B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "Qwen/Qwen3.8-Flash-Next",
@@ -7162,28 +7298,28 @@
      "nome": "Step 5 Preview",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
      "nome": "DeepSeek V4.1 Flash (1017)",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "stepfun-ai/Step-3.7-Flash",
      "nome": "Step 3.7 Flash",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "MiniMax/MiniMax-M3",
      "nome": "MiniMax M3",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "ZhipuAI/GLM-5.2",
@@ -7197,18 +7333,24 @@
      "nome": "DeepSeek V4.1 Flash",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "Qwen/Qwen3.5-397B-A17B",
      "nome": "Qwen3.5 397B A17B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 837
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -7286,12 +7428,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 768
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 1094
     }
    ],
    "senzaChiave": null,
@@ -7344,6 +7480,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 404,
+     "ms": 168
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -7421,12 +7563,6 @@
      "esito": "su",
      "codice": 404,
      "ms": 310
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 404,
-     "ms": 129
     }
    ],
    "senzaChiave": null,
@@ -7456,36 +7592,21 @@
    "ue": null,
    "modelli": [
     {
-     "id": "stepfun/step-3.7-flash:free",
-     "nome": "StepFun Step 3.7 Flash",
-     "tipo": "chat",
-     "contesto": 262000,
-     "vista": false
-    },
-    {
-     "id": "upstage/solar-mini4:free",
-     "nome": "Upstage Solar Mini 4",
+     "id": "upstage/solar-mini-4-5:free",
+     "nome": "Upstage Solar Mini 4.5",
      "tipo": "chat",
      "contesto": 524000,
-     "vista": false
-    },
-    {
-     "id": "qwen/qwen4-max:free",
-     "nome": "Qwen4 Max",
-     "tipo": "chat",
-     "contesto": 1000000,
-     "vista": false
-    },
-    {
-     "id": "tencent/hy4-flash:free",
-     "nome": "Hunyuan Hy4 Flash",
-     "tipo": "chat",
-     "contesto": 1050000,
      "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 402,
+     "ms": 559
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -7563,18 +7684,12 @@
      "esito": "su",
      "codice": 404,
      "ms": 93
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 404,
-     "ms": 89
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 422,
+   "modelliPubblici": 429,
    "limiteMisurato": null
   },
   {
@@ -7609,18 +7724,17 @@
      "nome": "Qwen3.8 27B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
-    },
-    {
-     "id": "meta-llama/llama-3.3-70b-instruct",
-     "nome": "Llama 3.3 70B Instruct",
-     "tipo": "chat",
-     "contesto": 131000,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 403,
+     "ms": 91
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -7698,12 +7812,6 @@
      "esito": "su",
      "codice": 403,
      "ms": 347
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 403,
-     "ms": 223
     }
    ],
    "senzaChiave": null,
@@ -7737,7 +7845,7 @@
      "nome": "GLM-5.3 Flash",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "nvidia/riva-translate-4b-instruct-v2",
@@ -7749,13 +7857,6 @@
     {
      "id": "nvidia/cosmos-reason2-8b",
      "nome": "Cosmos Reason 2 8B",
-     "tipo": "chat",
-     "contesto": null,
-     "vista": false
-    },
-    {
-     "id": "meta/muse-glimmer-30b",
-     "nome": "Muse Glimmer 30B",
      "tipo": "chat",
      "contesto": null,
      "vista": false
@@ -7782,32 +7883,18 @@
      "vista": true
     },
     {
-     "id": "google/gemma-4-31b-it",
-     "nome": "Gemma 4 31B IT",
-     "tipo": "chat",
-     "contesto": 262000,
-     "vista": false
-    },
-    {
      "id": "minimaxai/minimax-m3.1-flash",
      "nome": "MiniMax M3.1 Flash",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
-    },
-    {
-     "id": "mistralai/mistral-large-4-1t-a52b",
-     "nome": "Mistral Large 4",
-     "tipo": "chat",
-     "contesto": 1000000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "stepfun-ai/step-5-preview",
      "nome": "Step 5 Preview",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
@@ -7835,7 +7922,7 @@
      "nome": "Kimi K3.1 Pro",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "poolside/laguna-xs-2.1",
@@ -7843,10 +7930,37 @@
      "tipo": "chat",
      "contesto": null,
      "vista": false
+    },
+    {
+     "id": "qwen/qwen4-35b-a3b",
+     "nome": "Qwen4 35B A3B",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": true
+    },
+    {
+     "id": "thinkingmachines/inkling-2-mini",
+     "nome": "Inkling 2 Mini",
+     "tipo": "video",
+     "contesto": null,
+     "vista": true
+    },
+    {
+     "id": "thinkingmachines/inkling-2-small",
+     "nome": "Inkling 2 Small",
+     "tipo": "video",
+     "contesto": null,
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 85
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -7924,12 +8038,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 165
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 155
     }
    ],
    "senzaChiave": null,
@@ -7963,20 +8071,13 @@
      "nome": "Gemma 4 31B IT",
      "tipo": "chat",
      "contesto": 262000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
      "nome": "NVIDIA Nemotron 3 Ultra",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
-    },
-    {
-     "id": "recursive/flint-v1.0:free",
-     "nome": "Recursive Flint v1.0 (free)",
-     "tipo": "chat",
-     "contesto": 262000,
      "vista": false
     },
     {
@@ -7998,41 +8099,13 @@
      "nome": "Gemma 4 26B A4B IT",
      "tipo": "chat",
      "contesto": 262000,
-     "vista": false
-    },
-    {
-     "id": "cohere/north-mini-code:free",
-     "nome": "Cohere North Mini Code",
-     "tipo": "chat",
-     "contesto": 256000,
-     "vista": false
-    },
-    {
-     "id": "dots-studio/dots-3-note-preview:free",
-     "nome": "Dots3-Note Preview",
-     "tipo": "chat",
-     "contesto": 512000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "nvidia/nemotron-3.5-lightning:free",
      "nome": "NVIDIA Nemotron 3.5 Lightning",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
-    },
-    {
-     "id": "baidu/ernie-5.5-flash-preview:free",
-     "nome": "ERNIE 5.5 Flash Preview",
-     "tipo": "chat",
-     "contesto": 1020000,
-     "vista": false
-    },
-    {
-     "id": "inclusionai/ling-3.2-flash:free",
-     "nome": "Ling 3.2 Flash",
-     "tipo": "chat",
-     "contesto": 1050000,
      "vista": false
     },
     {
@@ -8043,22 +8116,49 @@
      "vista": false
     },
     {
-     "id": "particle-ai/particle-1:free",
-     "nome": "Particle-1",
+     "id": "prime-intellect/intellect-4:free",
+     "nome": "INTELLECT-4",
      "tipo": "chat",
      "contesto": 1050000,
      "vista": false
     },
     {
-     "id": "thinkingmachines/inkling-2-small:free",
-     "nome": "Inkling 2 Small",
-     "tipo": "video",
+     "id": "recursive/flint-v1.1:free",
+     "nome": "Recursive Flint v1.1 (free)",
+     "tipo": "chat",
+     "contesto": 262000,
+     "vista": false
+    },
+    {
+     "id": "scaledown/toolcall:free",
+     "nome": "ScaleDown Toolcall",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
+    },
+    {
+     "id": "scaledown/toolcall-fast:free",
+     "nome": "ScaleDown Toolcall Fast",
+     "tipo": "chat",
+     "contesto": 100000,
+     "vista": false
+    },
+    {
+     "id": "z-ai/glm-5.3:free",
+     "nome": "GLM 5.3",
+     "tipo": "chat",
      "contesto": 1050000,
      "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 17
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -8136,18 +8236,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 18
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 17
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 480,
+   "modelliPubblici": 488,
    "limiteMisurato": null
   },
   {
@@ -8187,6 +8281,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 300
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -8264,12 +8364,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 278
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 469
     }
    ],
    "senzaChiave": null,
@@ -8290,8 +8384,8 @@
    "baseUrl": "https://api.orcarouter.ai/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "10 RPM without top-up (Hy4 preview: 50 RPM)",
-    "giorno": "50 requests/day without top-up (Hy4 preview: 250/day), reset at 00:00 UTC",
+    "minuto": "10 RPM without top-up",
+    "giorno": "50 requests/day without top-up, reset at 00:00 UTC",
     "crediti": null,
     "durata": null
    },
@@ -8299,43 +8393,28 @@
    "ue": null,
    "modelli": [
     {
-     "id": "deepseek/deepseek-v4.1-flash-free",
-     "nome": "DeepSeek V4.1 Flash (Free)",
-     "tipo": "chat",
-     "contesto": 1000000,
-     "vista": false
-    },
-    {
-     "id": "deepseek/deepseek-v4-flash-free",
-     "nome": "DeepSeek V4 Flash (Free)",
-     "tipo": "chat",
-     "contesto": 1000000,
-     "vista": false
-    },
-    {
      "id": "z-ai/glm-5.3-flash-free",
      "nome": "GLM 5.3 Flash (Free)",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     },
     {
-     "id": "tencent/hy4-preview-free",
-     "nome": "Tencent Hy4 preview (Free)",
+     "id": "deepseek/deepseek-v4.1-flash-1214-free",
+     "nome": "DeepSeek V4.1 Flash 1214 (Free)",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
-    },
-    {
-     "id": "tencent/hy3-free",
-     "nome": "Tencent Hy3 (Free)",
-     "tipo": "chat",
-     "contesto": 256000,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 109
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -8413,12 +8492,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 201
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 103
     }
    ],
    "senzaChiave": null,
@@ -8480,7 +8553,7 @@
      "nome": "Mistral Small 3.2 24B",
      "tipo": "chat",
      "contesto": 128000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "Meta-Llama-3_3-70B-Instruct",
@@ -8501,28 +8574,28 @@
      "nome": "Qwen3.5 9B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "Qwen3.5-397B-A17B",
      "nome": "Qwen3.5 397B A17B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "Qwen3.6-27B",
      "nome": "Qwen3.6 27B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "Qwen3.8-27B",
      "nome": "Qwen3.8 27B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "Qwen3Guard-Gen-0.6B",
@@ -8543,7 +8616,7 @@
      "nome": "stable-diffusion-xl-base-v10",
      "tipo": "image",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "nvr-tts-es-es",
@@ -8578,21 +8651,21 @@
      "nome": "DeepSeek V4.1 Flash 1017",
      "tipo": "chat",
      "contesto": 1050000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "qwen3.6-35b-a3b",
      "nome": "Qwen3.6 35B A3B",
      "tipo": "chat",
      "contesto": 262000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "gemma-4-26b-a4b",
      "nome": "Gemma 4 26B A4B",
      "tipo": "chat",
      "contesto": 262000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "qwen3-vl-30b-a3b",
@@ -8628,10 +8701,37 @@
      "tipo": "chat",
      "contesto": null,
      "vista": false
+    },
+    {
+     "id": "Olala-v1.0-mini-7A1B",
+     "nome": "Olala v1.0 Mini 7A1B",
+     "tipo": "chat",
+     "contesto": 33000,
+     "vista": false
+    },
+    {
+     "id": "Olala-v1.0-summarise",
+     "nome": "Olala v1.0 Summarise",
+     "tipo": "chat",
+     "contesto": 33000,
+     "vista": false
+    },
+    {
+     "id": "Olala-v1.0-translate",
+     "nome": "Olala v1.0 Translate",
+     "tipo": "chat",
+     "contesto": 8000,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "ok",
+     "codice": 200,
+     "ms": 905
+    },
     {
      "data": "2026-12-21",
      "esito": "ok",
@@ -8709,23 +8809,17 @@
      "esito": "ok",
      "codice": 200,
      "ms": 848
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "ok",
-     "codice": 200,
-     "ms": 947
     }
    ],
    "senzaChiave": {
-    "data": "2026-12-21",
+    "data": "2026-12-22",
     "modello": "gpt-oss-120b"
    },
    "giorniKo": 0,
    "nascosto": null,
    "modelliPubblici": 33,
    "limiteMisurato": {
-    "data": "2026-12-21",
+    "data": "2026-12-22",
     "anno": 1
    }
   },
@@ -8761,11 +8855,17 @@
      "nome": "plugsky-lite",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 177
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -8843,18 +8943,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 126
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 132
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 46,
+   "modelliPubblici": 47,
    "limiteMisurato": null
   },
   {
@@ -8930,6 +9024,12 @@
    "primaVista": "2026-12-20",
    "controlli": [
     {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 400,
+     "ms": 199
+    },
+    {
      "data": "2026-12-21",
      "esito": "su",
      "codice": 400,
@@ -8987,25 +9087,31 @@
      "nome": "Kimi K2.6",
      "tipo": "chat",
      "contesto": 262000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "z-ai/glm-5.3-flash",
      "nome": "GLM 5.3 Flash",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     },
     {
-     "id": "deepseek/deepseek-v4-flash",
-     "nome": "DeepSeek V4 Flash",
+     "id": "deepseek/deepseek-v4.1-flash-1017",
+     "nome": "DeepSeek V4.1 Flash 1017",
      "tipo": "chat",
-     "contesto": 1000000,
-     "vista": false
+     "contesto": 1050000,
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 214
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -9083,18 +9189,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 140
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 305
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 526,
+   "modelliPubblici": 531,
    "limiteMisurato": null
   },
   {
@@ -9122,21 +9222,21 @@
      "nome": "Qwen3.8 Flash",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "qwen3.7-plus",
      "nome": "Qwen3.7 Plus",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "qwen3.8-max",
      "nome": "Qwen3.8 Max",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "qwen3.7-max",
@@ -9148,6 +9248,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 215
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -9225,12 +9331,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 281
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 255
     }
    ],
    "senzaChiave": null,
@@ -9271,21 +9371,14 @@
      "nome": "Qwen3.8 27B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "gemma4-31b",
      "nome": "Gemma 4 31B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
-    },
-    {
-     "id": "glm5.2",
-     "nome": "GLM-5.2",
-     "tipo": "chat",
-     "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "mistral-small-4-119b",
@@ -9300,10 +9393,23 @@
      "tipo": "chat",
      "contesto": null,
      "vista": false
+    },
+    {
+     "id": "glm5.3",
+     "nome": "GLM-5.3",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 814
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -9381,18 +9487,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 491
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 600
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 18,
+   "modelliPubblici": 17,
    "limiteMisurato": null
   },
   {
@@ -9417,6 +9517,12 @@
    "modelli": [],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 188
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -9494,12 +9600,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 158
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 196
     }
    ],
    "senzaChiave": null,
@@ -9533,7 +9633,7 @@
      "nome": "Gemma 4 31B IT",
      "tipo": "chat",
      "contesto": 262000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
@@ -9541,34 +9641,6 @@
      "tipo": "chat",
      "contesto": 131000,
      "vista": true
-    },
-    {
-     "id": "nvidia/nemotron-3-nano-30b-a3b",
-     "nome": "Nemotron 3 Nano 30B A3B",
-     "tipo": "chat",
-     "contesto": 262000,
-     "vista": false
-    },
-    {
-     "id": "mistral/leanstral-1-5",
-     "nome": "Mistral Leanstral 1.5",
-     "tipo": "chat",
-     "contesto": 262000,
-     "vista": false
-    },
-    {
-     "id": "nvidia/muse-glimmer-30b",
-     "nome": "Meta Muse Glimmer 30B",
-     "tipo": "chat",
-     "contesto": 131000,
-     "vista": false
-    },
-    {
-     "id": "novita/ling-3.1-flash",
-     "nome": "inclusionAI Ling 3.1 Flash",
-     "tipo": "chat",
-     "contesto": 262000,
-     "vista": false
     },
     {
      "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -9587,6 +9659,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 599
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -9664,18 +9742,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 204
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 219
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 831,
+   "modelliPubblici": 840,
    "limiteMisurato": null
   },
   {
@@ -9699,15 +9771,56 @@
    "ue": null,
    "modelli": [
     {
-     "id": "minimax-m3.1-flash:free",
-     "nome": "MiniMax M3.1 Flash (free)",
+     "id": "gemma-4-26b-a4b-it-chimerax:free",
+     "nome": "Gemma 4 26B A4B IT ChimeraX (free)",
      "tipo": "chat",
-     "contesto": 42000,
-     "vista": false
+     "contesto": 62000,
+     "vista": true
+    },
+    {
+     "id": "gemma-4-26b-a4b-it-darksoul:free",
+     "nome": "Gemma 4 26B A4B IT Darksoul (free)",
+     "tipo": "chat",
+     "contesto": 62000,
+     "vista": true
+    },
+    {
+     "id": "gemma-4-26b-a4b-it-luminous:free",
+     "nome": "Gemma 4 26B A4B IT Luminous (free)",
+     "tipo": "chat",
+     "contesto": 62000,
+     "vista": true
+    },
+    {
+     "id": "gemma-4-26b-a4b-it-moonlight:free",
+     "nome": "Gemma 4 26B A4B IT Moonlight (free)",
+     "tipo": "chat",
+     "contesto": 62000,
+     "vista": true
+    },
+    {
+     "id": "gemma-4-26b-a4b-it-musica:free",
+     "nome": "Gemma 4 26B A4B IT Musica (free)",
+     "tipo": "chat",
+     "contesto": 62000,
+     "vista": true
+    },
+    {
+     "id": "gemma-4-26b-a4b-it-meromero:free",
+     "nome": "Gemma 4 26B A4B IT MeroMero (free)",
+     "tipo": "chat",
+     "contesto": 62000,
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 403,
+     "ms": 25
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -9785,18 +9898,12 @@
      "esito": "su",
      "codice": 403,
      "ms": 30
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 403,
-     "ms": 12
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 194,
+   "modelliPubblici": 193,
    "limiteMisurato": null
   },
   {
@@ -9831,11 +9938,17 @@
      "nome": "Qwen3.8 Flash",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 34
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -9913,12 +10026,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 38
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 29
     }
    ],
    "senzaChiave": null,
@@ -9952,7 +10059,7 @@
      "nome": "Kimi K3",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "zai-org/GLM-5.3",
@@ -9966,14 +10073,14 @@
      "nome": "GLM 5.3 Flash",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
      "nome": "DeepSeek V4.1 Flash 1017",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
@@ -9987,11 +10094,17 @@
      "nome": "Gemma 4 31B IT",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 246
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -10069,12 +10182,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 372
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 191
     }
    ],
    "senzaChiave": null,
@@ -10120,6 +10227,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 403,
+     "ms": 911
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -10197,12 +10310,6 @@
      "esito": "su",
      "codice": 403,
      "ms": 1214
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 403,
-     "ms": 783
     }
    ],
    "senzaChiave": null,
@@ -10292,7 +10399,7 @@
      "nome": "DeepSeek V4.1 Flash (1017)",
      "tipo": "chat",
      "contesto": 256000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "qwen3-235b-a22b-instruct-2507",
@@ -10313,14 +10420,14 @@
      "nome": "Gemma 4 26B A4B IT",
      "tipo": "chat",
      "contesto": 256000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "qwen3.6-35b-a3b",
      "nome": "Qwen3.6 35B A3B",
      "tipo": "chat",
      "contesto": 256000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "deepseek-v4-flash-0731",
@@ -10341,7 +10448,7 @@
      "nome": "Mistral Small 3.2 24B",
      "tipo": "chat",
      "contesto": 128000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "llama-3.3-70b-instruct",
@@ -10355,18 +10462,24 @@
      "nome": "Qwen3.5 397B A17B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "qwen3.8-27b",
      "nome": "Qwen3.8 27B",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 818
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -10444,12 +10557,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 908
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 685
     }
    ],
    "senzaChiave": null,
@@ -10509,6 +10616,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 503
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -10586,12 +10699,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 98
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 527
     }
    ],
    "senzaChiave": null,
@@ -10630,6 +10737,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 775
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -10707,12 +10820,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 2167
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 779
     }
    ],
    "senzaChiave": null,
@@ -10794,6 +10901,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 564
+    },
+    {
      "data": "2026-12-21",
      "esito": "su",
      "codice": 401,
@@ -10870,12 +10983,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 675
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 568
     }
    ],
    "senzaChiave": null,
@@ -10921,6 +11028,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 973
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -10998,12 +11111,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 487
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 650
     }
    ],
    "senzaChiave": null,
@@ -11034,6 +11141,12 @@
    "modelli": [],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 709
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -11111,12 +11224,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 1289
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 919
     }
    ],
    "senzaChiave": null,
@@ -11150,14 +11257,14 @@
      "nome": "DeepSeek V4.1 Flash",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "mimo-v2.6-flash:free",
      "nome": "MiMo V2.6 Flash",
      "tipo": "chat",
      "contesto": null,
-     "vista": false
+     "vista": true
     },
     {
      "id": "th-rudder",
@@ -11169,6 +11276,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 329
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -11246,12 +11359,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 244
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 211
     }
    ],
    "senzaChiave": null,
@@ -11281,46 +11388,25 @@
    "ue": null,
    "modelli": [
     {
-     "id": "deepseek-v4.1-flash-fast",
-     "nome": "DeepSeek V4.1 Flash 1017",
-     "tipo": "chat",
-     "contesto": 1000000,
-     "vista": false
-    },
-    {
-     "id": "deepseek-v4.1-flash-1017-abliterated",
-     "nome": "DeepSeek V4.1 Flash 1017 Abliterated",
-     "tipo": "chat",
-     "contesto": 1000000,
-     "vista": false
-    },
-    {
-     "id": "deepseek-v4.1-flash-abliterated-fast",
-     "nome": "DeepSeek V4.1 Flash 1017 Fast Abliterated",
-     "tipo": "chat",
-     "contesto": 1000000,
-     "vista": false
-    },
-    {
      "id": "minimax-m3.1-flash",
      "nome": "MiniMax M3.1 Flash",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "kimi-k3.1-pro",
      "nome": "Kimi K3.1 Pro",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "kimi-k3.1-pro-abliterated",
      "nome": "Kimi K3.1 Pro Abliterated",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "glm-5.3-abliterated",
@@ -11334,11 +11420,45 @@
      "nome": "GLM-5.3 Flash Abliterated",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
+    },
+    {
+     "id": "deepseek-v4.1-flash-1214",
+     "nome": "DeepSeek V4.1 Flash 1214",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": true
+    },
+    {
+     "id": "deepseek-v4.1-flash-1214-abliterated",
+     "nome": "DeepSeek V4.1 Flash 1214 Abliterated",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": true
+    },
+    {
+     "id": "mistral-5-nano-abliterated",
+     "nome": "Mistral 5 Nano Abliterated",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": true
+    },
+    {
+     "id": "qwen4-35b-a3b-abliterated",
+     "nome": "Qwen4 35B A3B Abliterated",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 37
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -11416,18 +11536,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 37
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 47
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 8,
+   "modelliPubblici": 9,
    "limiteMisurato": null
   },
   {
@@ -11452,6 +11566,12 @@
    "modelli": [],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 527
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -11529,12 +11649,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 701
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 603
     }
    ],
    "senzaChiave": null,
@@ -11578,18 +11692,11 @@
      "vista": false
     },
     {
-     "id": "deepseek/deepseek-v4-flash:free",
-     "nome": "DeepSeek V4 Flash",
-     "tipo": "chat",
-     "contesto": 1000000,
-     "vista": false
-    },
-    {
      "id": "google/gemma-4-26b-a4b-it:free",
      "nome": "Gemma 4 26B",
      "tipo": "chat",
      "contesto": 262000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "openai/gpt-oss-20b:free",
@@ -11597,10 +11704,23 @@
      "tipo": "chat",
      "contesto": 131000,
      "vista": false
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash:free",
+     "nome": "DeepSeek V4.1 Flash",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": true
     }
    ],
    "primaVista": "2026-12-11",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 143
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -11713,7 +11833,7 @@
      "nome": "MiniMax M3.1 Flash",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "zai/glm-4.7-flash",
@@ -11737,24 +11857,10 @@
      "vista": false
     },
     {
-     "id": "reflection/beam-free",
-     "nome": "Beam 1.0 (free)",
-     "tipo": "chat",
-     "contesto": 1000000,
-     "vista": false
-    },
-    {
      "id": "humansand/ampersand-v0.1",
      "nome": "Ampersand v0.1",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
-    },
-    {
-     "id": "recursive/flint-v1.0",
-     "nome": "Recursive Flint v1.0",
-     "tipo": "chat",
-     "contesto": 262000,
      "vista": false
     },
     {
@@ -11763,10 +11869,37 @@
      "tipo": "chat",
      "contesto": 256000,
      "vista": false
+    },
+    {
+     "id": "recursive/flint-v1.1",
+     "nome": "Recursive Flint v1.1",
+     "tipo": "chat",
+     "contesto": 262000,
+     "vista": false
+    },
+    {
+     "id": "reflection/beam-contributor",
+     "nome": "Beam 1.0 Contributor",
+     "tipo": "chat",
+     "contesto": 1050000,
+     "vista": false
+    },
+    {
+     "id": "scaledown/toolcall",
+     "nome": "ScaleDown Toolcall",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 81
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -11844,18 +11977,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 37
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 39
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 549,
+   "modelliPubblici": 566,
    "limiteMisurato": null
   },
   {
@@ -11883,14 +12010,14 @@
      "nome": "Qwen3.8 27B",
      "tipo": "chat",
      "contesto": 168000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "google/gemma4-26b-a4b-it",
      "nome": "Gemma 4 26B A4B IT",
      "tipo": "chat",
      "contesto": 82000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "qwen/qwen3.5-0.8b",
@@ -11905,17 +12032,16 @@
      "tipo": "chat",
      "contesto": 82000,
      "vista": false
-    },
-    {
-     "id": "zai-org/glm-ocr",
-     "nome": "GLM OCR",
-     "tipo": "ocr",
-     "contesto": 8000,
-     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 70
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -11993,12 +12119,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 61
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 72
     }
    ],
    "senzaChiave": null,
@@ -12032,25 +12152,31 @@
      "nome": "Doubao Seed 2.1 Pro",
      "tipo": "chat",
      "contesto": 1024000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "doubao-seed-2-1-turbo-260628",
      "nome": "Doubao Seed 2.1 Turbo",
      "tipo": "chat",
      "contesto": 256000,
-     "vista": false
+     "vista": true
     },
     {
      "id": "doubao-seed-evolving",
      "nome": "Doubao Seed Evolving",
      "tipo": "chat",
      "contesto": 1024000,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 625
+    },
     {
      "data": "2026-12-21",
      "esito": "ko",
@@ -12128,20 +12254,11 @@
      "esito": "ko",
      "codice": 0,
      "ms": 308
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 1140
     }
    ],
    "senzaChiave": null,
-   "giorniKo": 3,
-   "nascosto": {
-    "dal": "2026-12-21",
-    "motivo": "ko"
-   },
+   "giorniKo": 0,
+   "nascosto": null,
    "modelliPubblici": null,
    "limiteMisurato": null
   },
@@ -12210,6 +12327,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 404,
+     "ms": 171
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -12287,12 +12410,6 @@
      "esito": "su",
      "codice": 404,
      "ms": 366
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 404,
-     "ms": 222
     }
    ],
    "senzaChiave": null,
@@ -12345,6 +12462,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 237
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -12422,12 +12545,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 486
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 289
     }
    ],
    "senzaChiave": null,
@@ -12501,6 +12618,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 237
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -12578,12 +12701,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 251
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 298
     }
    ],
    "senzaChiave": null,
@@ -12617,11 +12734,17 @@
      "nome": "DeepSeek V4.1 Flash",
      "tipo": "chat",
      "contesto": 1000000,
-     "vista": false
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-22",
+     "esito": "su",
+     "codice": 401,
+     "ms": 478
+    },
     {
      "data": "2026-12-21",
      "esito": "su",
@@ -12699,12 +12822,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 134
-    },
-    {
-     "data": "2026-12-08",
-     "esito": "su",
-     "codice": 401,
-     "ms": 446
     }
    ],
    "senzaChiave": null,
@@ -12715,6 +12832,32 @@
   }
  ],
  "cambi": [
+  {
+   "data": "2026-12-22",
+   "id": "hanzo",
+   "nome": "Hanzo AI",
+   "cosa": "nascosta",
+   "nota": "no longer listed as free by our source"
+  },
+  {
+   "data": "2026-12-22",
+   "id": "grexlabs",
+   "nome": "GrexLabs",
+   "cosa": "nascosta",
+   "nota": "no longer listed as free by our source"
+  },
+  {
+   "data": "2026-12-22",
+   "id": "volcengine-ark",
+   "nome": "Volcengine Ark (ByteDance Doubao)",
+   "cosa": "tornata"
+  },
+  {
+   "data": "2026-12-22",
+   "id": "inferaft",
+   "nome": "Inferaft",
+   "cosa": "nuova"
+  },
   {
    "data": "2026-12-21",
    "id": "inception-labs",
