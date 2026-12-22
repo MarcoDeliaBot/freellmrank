@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-22-openai-expands-safety-case-requirement-to-all-inference-research-slows",
+ "titolo": "OpenAI expands safety case requirement to all inference research, slows some experiments",
+ "descr": "OpenAI now mandates safety cases for every inference workload, adding review steps that can take weeks and pausing large‑agent runs.",
+ "tema": "Policy",
+ "paragrafi": [
+  "OpenAI announced that every research job involving inference must have an approved safety case before it can run.",
+  "Review involves safety, research and security leads and bodies such as the Safety Advisory Group and the Safety and Security Committee.",
+  "The new rule has slowed research. Early experiments sometimes waited for multiple safety cases.",
+  "Large‑agent experiments were paused from September 10 to October 20.",
+  "The site’s latest blind vote ranks GPT‑6.3 Astra as the top paid chat model with a score of 1552, ahead of the leading free models."
+ ],
+ "perche": [
+  "The safety case system aims to reduce risky behavior from powerful models, but it can delay new capabilities for users. Developers of free or local models see the emphasis on safety as a signal that robust evaluation will become a standard expectation, even as models like Gemini 3.8 Flash and Kimi K3 rank highly among free alternatives."
+ ],
+ "pubblicato": "2026-12-22",
+ "titoloFonte": "An update on OpenAI’s approach to safety cases",
+ "fonti": [
+  {
+   "nome": "OpenAI",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "titolo": "An update on OpenAI’s approach to safety cases",
+   "ufficiale": true,
+   "data": "2026-12-22"
+  }
+ ],
+ "frasiTolte": 3
+}
