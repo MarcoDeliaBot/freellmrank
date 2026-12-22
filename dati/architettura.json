@@ -2737,5 +2737,16 @@
   "contestoMax": 262144,
   "moe": false,
   "attivi": 852985920
+ },
+ "tencent/Qwen4-35B-A3B-DSpine2-b8": {
+  "strati": 5,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 5,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 1048576,
+  "moe": false,
+  "attivi": 3000000000
  }
 }
