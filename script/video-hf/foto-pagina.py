@@ -20,7 +20,25 @@ ERRORE = re.compile(r"internal server error|page not found|\b404\b|access denied
                     r"are you a robot|enable javascript and cookies|captcha|sign in to continue|log in to continue", re.I)
 
 
-def foto(browser, url, out, larghezza, altezza, scala):
+# le righe del titolo della pagina, in frazioni della foto (23/12/2026): l'evidenziatore dello Short ci passa sopra
+RIGHE = """([w, h]) => {
+  const t = [...document.querySelectorAll('h1')].find((e) => { const r = e.getBoundingClientRect();
+    return e.innerText.trim().length >= 8 && r.width > 120 && r.top >= 0 && r.top < h * 0.8; });
+  if (!t) return [];
+  const g = document.createRange(); g.selectNodeContents(t);
+  const righe = [];
+  for (const r of g.getClientRects()) {
+    if (r.width < 4 || r.height < 10) continue;
+    const u = righe.find((x) => Math.abs(x.top - r.top) < r.height * 0.5);
+    if (u) { u.left = Math.min(u.left, r.left); u.right = Math.max(u.right, r.right); }
+    else righe.push({ left: r.left, right: r.right, top: r.top, bottom: r.bottom });
+  }
+  return righe.filter((r) => r.left >= 0 && r.right <= w && r.bottom <= h).slice(0, 5)
+    .map((r) => ({ x: +(r.left / w).toFixed(4), y: +(r.top / h).toFixed(4), w: +((r.right - r.left) / w).toFixed(4), h: +((r.bottom - r.top) / h).toFixed(4) }));
+}"""
+
+
+def foto(browser, url, out, larghezza, altezza, scala, righe=None):
     pagina = browser.new_page(viewport={"width": larghezza, "height": altezza}, device_scale_factor=scala,
                               user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36")
     try:
@@ -39,7 +57,14 @@ def foto(browser, url, out, larghezza, altezza, scala):
             return None
         pagina.add_style_tag(content=NASCONDI)
         pagina.wait_for_timeout(800)
+        # nella foto dello Short il titolo della pagina deve vedersi: se sta più in basso si scende fino a lui (non su GitHub)
+        if righe is not None and "github.com" not in url:
+            pagina.evaluate("""(h) => { const t = [...document.querySelectorAll('h1')].find((e) => e.innerText.trim().length >= 8 && e.getBoundingClientRect().width > 120);
+              if (t) { const r = t.getBoundingClientRect(); if (r.top > h * 0.35) window.scrollBy({ top: r.top - 110, behavior: 'instant' }); } }""", altezza)
+            pagina.wait_for_timeout(400)
         pagina.screenshot(path=out)
+        if righe is not None:
+            righe.extend(pagina.evaluate(RIGHE, [larghezza, altezza]))
         og = pagina.evaluate("""() => { const m = document.querySelector('meta[property="og:image"], meta[name="twitter:image"]');
           return m ? new URL(m.content, location.href).href : ''; }""")
         return og
@@ -49,14 +74,15 @@ def foto(browser, url, out, larghezza, altezza, scala):
 
 def main():
     url, larga, stretta = sys.argv[1:4]
+    righe = []
     with sync_playwright() as p:
         browser = p.chromium.launch()
         try:
             og = foto(browser, url, larga, 960, 600, 2)
-            ok = og is not None and foto(browser, url, stretta, 560, 640, 2) is not None
+            ok = og is not None and foto(browser, url, stretta, 560, 640, 2, righe) is not None
         finally:
             browser.close()
-    print(json.dumps({"ok": ok, "og": og or ""}))
+    print(json.dumps({"ok": ok, "og": og or "", "evidenze": righe}))
 
 
 if __name__ == "__main__":

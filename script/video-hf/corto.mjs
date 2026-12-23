@@ -9,8 +9,11 @@
 import chiusura from './stampi/chiusura.mjs';
 
 export const MAX_PAROLE_SHORT = 44;
+// 23/12/2026 (Marco: «SI»): gli Short delle notizie e delle guide vanno a 35-45 s, così ci stanno 3-4 prove invece di una.
+// 76 parole: con 82 la prova vera del 23/12 durava 46,9 s. Gli altri Short (modello, scheda video, settimana) restano a 44.
+export const MAX_PAROLE_NOTIZIA = 76;
 // le scene con i dati prima di tutto: un grafico o un numero ferma lo scorrimento più di un titolo
-export const FORZA = ['barre', 'numeri', 'numero', 'confronto', 'mappa', 'immagine', 'griglia', 'nome', 'punti', 'lista', 'titolo'];
+export const FORZA = ['barre', 'duello', 'punteggio', 'numeri', 'prezzi', 'numero', 'confronto', 'schema', 'mappa', 'immagine', 'griglia', 'nome', 'punti', 'lista', 'titolo'];
 
 export const parole = (t) => String(t || '').split(/\s+/).filter(Boolean).length;
 const voceDi = (s) => (s.stampo === 'chiusura' ? chiusura.voceFissa(s.dati || {}, 'verticale') : s.voce || '');
@@ -27,8 +30,9 @@ function taglia(scena, budget) {
   return { ...scena, voce };
 }
 
-export function accorcia(scene, max = MAX_PAROLE_SHORT, { intatte = false } = {}) {
-  const r = scelte(scene, max);
+// tieni: scene che restano comunque (la pagina della fonte, che è la prova)
+export function accorcia(scene, max = MAX_PAROLE_SHORT, { intatte = false, tieni = () => false } = {}) {
+  const r = scelte(scene, max, tieni);
   if (intatte) return r;
   const tot = (xs) => xs.reduce((n, s) => n + parole(voceDi(s)), 0);
   const corpo = r.filter((s) => s.stampo !== 'chiusura');
@@ -44,7 +48,7 @@ export function accorcia(scene, max = MAX_PAROLE_SHORT, { intatte = false } = {}
   return out;
 }
 
-function scelte(scene, max) {
+function scelte(scene, max, tieni) {
   const fine = scene.filter((s) => s.stampo === 'chiusura');
   const corpo = scene.filter((s) => s.stampo !== 'chiusura');
   if (corpo.length <= 1) return scene;
@@ -54,7 +58,9 @@ function scelte(scene, max) {
   // a parità di stampo vince quella che viene prima nel piano
   const candidate = altre.map((s, i) => ({ s, i })).sort((a, b) => forza(a.s) - forza(b.s) || a.i - b.i);
   const tenute = new Set();
-  for (const [k, { s, i }] of candidate.entries()) {
+  for (const { s, i } of candidate) if (tieni(s)) { tenute.add(i); usate += parole(voceDi(s)); }
+  const libere = candidate.filter(({ i }) => !tenute.has(i));
+  for (const [k, { s, i }] of libere.entries()) {
     const n = parole(voceDi(s));
     if (k === 0 || usate + n <= max) { tenute.add(i); usate += n; }
   }

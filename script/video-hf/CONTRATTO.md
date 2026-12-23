@@ -177,5 +177,31 @@ ricetta completa nella skill `stile-crema-short`. Cosa cambia qui:
 - **Niente sottotitoli sullo schermo**: la voce porta il testo, lo schermo le prove. Il `.srt` si scrive lo stesso (YouTube,
   `fissi.mjs`). `piano.sottotitoli: true` li rimette.
 - Bit resta (è il personaggio del canale).
-- Da fare: stampi nuovi della v2 (fonte vera evidenziata con le schede-dato, schede grandi con contatore, terminale) e barre
-  grandi (binario 860x70, valore dentro la punta).
+- Barre grandi e fonte evidenziata: fatte con la v3 (sotto). Ancora da fare: schede grandi con contatore, terminale.
+
+### Crema v3 (23/12/2026)
+
+Marco: «SI» all'analisi dello Short YouTube -Tfa4dU_3qM (stesso autore). Vale per gli Short, salvo dove detto.
+
+- **Mai schermo vuoto.** Il titolo o il primo pezzo è sullo schermo dall'inizio della scena. `monta.mjs` porta a 0,25 s il primo pezzo
+  se la sua parola arriva dopo 0,6 s; uno stampo che ha già un titolo o una scheda dall'inizio dichiara `subito: true`.
+  `vuoto.mjs` guarda i fotogrammi del video finito e scrive `::warning::Schermo vuoto nello Short` oltre 1 s (avviso, non blocco).
+  Perché: il 23/12 lo Short di Isaac Sim ha tenuto circa 3 secondi di fondo con il solo Bit.
+- **Durata:** Short di notizie 35-45 s (`MAX_PAROLE_NOTIZIA` = 76 parole, `corto.mjs`). Gli altri restano a 44 parole. `breve.mjs` passa
+  tutte le scene; `accorcia()` tiene apertura, pagina della fonte (`tieni`) e le prove più forti nell'ordine `FORZA`. Le guide con testi
+  fissi restano come prima.
+- **Chiusura:** al massimo 8 parole; «Link in bio» è scritto, non detto. Il pulsante SUBSCRIBE sta nella scena: la fascia scura di
+  `iscrizione.mjs` resta solo per gli Short che non finiscono con `chiusura` (copriva Bit).
+- **Fonte come prova:** `foto-pagina.py` trova le righe del titolo della pagina; `immagine` mette la pillola «SOURCE · NOME» e passa
+  l'evidenziatore. In `dati`: `pillola` (max 34), `evidenze` [{ x, y, w, h, colore: "verde|blu" }] in frazioni 0-1 della foto.
+- **Spazio:** senza sottotitoli il contenuto dei nuovi stampi arriva a y 1390 (Bit comincia a 1440).
+- **Barre grandi:** `barre` nello Short con al massimo 4 voci, senza riferimento, scala o segni. Con le percentuali la barra piena è 100%.
+
+Stampi nuovi (nei due formati; la colonna comune da 860 px è in `tavola.mjs`):
+
+| nome | quando | dati |
+|---|---|---|
+| `punteggio` | X su Y (benchmark vinti, compiti riusciti) | `{ "titolo": "max 26", "fatti": "40", "totale": "50", "conclusione": "max 34", "fonte": "max 34, facoltativa" }`; fatti e totale sono TESTI, così il controllo dei fatti li vede |
+| `schema` | come funziona, 2-4 pezzi in ordine | `{ "titolo": "max 26", "nodi": [{ "nome": "max 22", "nota": "max 38, facoltativa" }] }` |
+| `prezzi` | 1-4 prezzi | `{ "titolo": "max 26", "righe": [{ "nome": "max 18", "prezzo": "max 9, cifra o Free", "unita": "max 14", "spento": false }], "nota": "max 60: cosa non è compreso" }` |
+| `duello` | un prodotto risponde a un rivale | `{ "prima": { "nome": "max 20", "sopra": "max 30" }, "dopo": { ... }, "distanza": "48 hours later, max 22" }` |

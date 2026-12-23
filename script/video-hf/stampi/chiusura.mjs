@@ -4,15 +4,16 @@
 // Dai colori chiari (4/11/2026) il logo del sito entra col marchio (accanto nel lungo, sopra negli Short) e «Arena» è nel
 // verde del logo, come nello Short Top 10.
 import fs from 'node:fs';
-import { C, LOGO, scena, s3 } from '../base.mjs';
+import { C, LOGO, TEMA, scena, s3 } from '../base.mjs';
 
 // Bit, la mascotte scelta da Marco il 4/11/2026 («Sì, mettilo» anche nelle notizie): saluta accanto al marchio, entra con lui e poi sta fermo
 const BIT = fs.readFileSync(new URL('../../../sorgente/mascotte/bit-saluta.svg', import.meta.url), 'utf8').trim();
 
 // 12/11/2026 (Marco: «Dobbiamo diventare virali e seguiti»): la chiusura chiede di seguire il canale, con un motivo (domani c'è altro)
 const VOCE_ORIZZONTALE = "AI news every day. Compare every free AI model. Follow FreeLLMArena so you don't miss tomorrow's news. The link is in the description.";
-const VOCE_BIO = 'Follow FreeLLMArena for free AI news every day. Link in bio.';
-const VOCE_CANALE = 'Full story on our channel. Follow FreeLLMArena for free AI news every day. Link in bio.';
+// 23/12/2026: negli Short la chiusura prendeva un quarto del video (16 parole). «Link in bio» resta scritto, non detto
+const VOCE_BIO = 'Follow FreeLLMArena for free AI news every day.';
+const VOCE_CANALE = 'Full story on our channel. Follow FreeLLMArena.';
 
 export default {
   nome: 'chiusura',
@@ -21,7 +22,7 @@ export default {
   valida: (dati = {}) => (dati.invito && !['canale', 'bio'].includes(dati.invito) ? ['invito: «canale» o «bio»'] : []),
   parole: (dati = {}, formato = 'orizzontale') => (formato !== 'verticale'
     ? [{ chiave: 'riga1', parola: 'news' }, { chiave: 'riga2', parola: 'compare' }, { chiave: 'marchio', parola: 'Follow' }, { chiave: 'link', parola: 'link' }]
-    : [...(dati.invito === 'canale' ? [{ chiave: 'canale', parola: 'channel' }] : []), { chiave: 'marchio', parola: 'FreeLLMArena' }, { chiave: 'bio', parola: 'bio' }]),
+    : [...(dati.invito === 'canale' ? [{ chiave: 'canale', parola: 'channel' }] : []), { chiave: 'marchio', parola: 'FreeLLMArena' }]),
   html(arg) {
     if (arg.formato === 'verticale') return verticale(arg);
     const { id, px, durata, t, etichetta, numero } = arg;
@@ -78,8 +79,10 @@ export default {
 function verticale({ id, px, durata, t, etichetta, numero, dati = {}, bitParla = false }) {
   const canale = dati.invito === 'canale';
   const bitFermo = !bitParla;
-  const m = t('marchio', canale ? durata * 0.45 : 0.2);
-  const b = Math.min(t('bio', durata * 0.7), durata - 1.6);
+  // il marchio entra presto, così resta il tempo di leggere indirizzo e pulsante
+  const m = Math.min(t('marchio', canale ? durata * 0.45 : 0.2), 1.1);
+  const b = Math.min(m + 1.0, durata - 1.6);
+  const crema = TEMA.nome === 'crema';
   const c = t('canale', 0.3);
   const y = canale ? 80 : 0;
   // Bit grande sotto i sottotitoli (1220-1420), come negli Short dei concorrenti (Marco, 4/11: «può essere più grande»)
@@ -101,7 +104,9 @@ function verticale({ id, px, durata, t, etichetta, numero, dati = {}, bitParla =
     #${px}indirizzo-box { position: absolute; left: 0; right: 0; top: ${790 + y}px; display: flex; justify-content: center; }
     #${px}indirizzo { border: 2px solid ${C.accento}; border-radius: 8px; padding: 14px 40px 17px; font-weight: 500; font-size: 64px; line-height: 1; color: ${C.crema}; }
     #${px}bio { position: absolute; left: 0; right: 0; top: ${950 + y}px; display: flex; justify-content: center; align-items: center; gap: 18px;
-      font-family: "JetBrains Mono", monospace; font-weight: 500; font-size: 44px; letter-spacing: 0.14em; text-transform: uppercase; color: ${C.crema2}; }`;
+      font-family: "JetBrains Mono", monospace; font-weight: 500; font-size: 44px; letter-spacing: 0.14em; text-transform: uppercase; color: ${C.crema2}; }
+    #${px}sub { position: absolute; left: 0; right: 0; top: ${1040 + y}px; display: flex; justify-content: center; opacity: 0; }
+    #${px}sub span { font-family: "Inter", sans-serif; font-weight: 800; font-size: 50px; line-height: 1; letter-spacing: 0.01em; color: #ffffff; background: #E5431F; padding: 24px 54px 25px; border-radius: 50px; }`;
   const corpo = `
       <div id="${px}alone"></div>
       ${bitFermo ? `<div id="${px}bit">${BIT}</div>` : ''}
@@ -110,9 +115,10 @@ function verticale({ id, px, durata, t, etichetta, numero, dati = {}, bitParla =
       <div id="${px}marchio"><span id="${px}m1">FreeLLM</span><span id="${px}m2">Arena</span></div>
       <div id="${px}riga"></div>
       <div id="${px}indirizzo-box"><div id="${px}indirizzo">freellmarena.com</div></div>
-      <div id="${px}bio"><span>Link in bio</span><svg width="30" height="40" viewBox="0 0 26 34" fill="none"><path d="M13 32 V4" stroke="${C.accento}" stroke-width="2.5" stroke-linecap="round"/><path d="M3 13 L13 3 L23 13" stroke="${C.accento}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`;
+      <div id="${px}bio"><span>Link in bio</span><svg width="30" height="40" viewBox="0 0 26 34" fill="none"><path d="M13 32 V4" stroke="${C.accento}" stroke-width="2.5" stroke-linecap="round"/><path d="M3 13 L13 3 L23 13" stroke="${C.accento}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      ${crema ? `<div id="${px}sub"><span>SUBSCRIBE</span></div>` : ''}`;
   const anima = `
-      ${canale ? `tl.fromTo(q("#${px}c1"), { opacity: 0, y: 46 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, ${s3(Math.min(c, 0.4))});
+      ${canale ? `tl.fromTo(q("#${px}c1"), { opacity: 0, y: 46 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, ${s3(crema ? 0.05 : Math.min(c, 0.4))});
       tl.fromTo(q("#${px}c2"), { opacity: 0, y: 46 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, ${s3(Math.max(c, 0.6))});` : ''}
       tl.fromTo(q("#${px}m1"), { x: -420, opacity: 0, filter: "blur(10px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: 1.0, ease: "power3.out" }, ${s3(m)});
       tl.fromTo(q("#${px}m2"), { x: 420, opacity: 0, filter: "blur(10px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: 1.0, ease: "power3.out" }, ${s3(m)});
@@ -121,6 +127,7 @@ function verticale({ id, px, durata, t, etichetta, numero, dati = {}, bitParla =
       ${bitFermo ? `tl.fromTo(q("#${px}bit"), { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.6, ease: "expo.out" }, ${s3(Math.min(c, m))});` : ''}
       tl.fromTo(q("#${px}riga"), { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, ${s3(m + 0.6)});
       tl.fromTo(q("#${px}indirizzo"), { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, ${s3(m + 0.7)});
-      tl.fromTo(q("#${px}bio"), { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, ${s3(b)});`;
+      tl.fromTo(q("#${px}bio"), { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, ${s3(b)});
+      ${crema ? `tl.fromTo(q("#${px}sub"), { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.4, ease: "power3.out" }, ${s3(b + 0.2)});` : ''}`;
   return scena({ id, px, durata, etichetta, numero, css, corpo, anima, ultima: true, formato: 'verticale' });
 }
