@@ -9,7 +9,7 @@ import { pianoBreve } from './breve.mjs';
 import { controllaPiano } from './piano.mjs';
 import { parole, MAX_PAROLE_NOTIZIA } from './corto.mjs';
 import { pieno, tratti } from './vuoto.mjs';
-import { aggancia } from './aggancia.mjs';
+import { aggancia, primaProva } from './aggancia.mjs';
 import { leggiJson } from '../ripara-json.mjs';
 import { ripara } from './monta.mjs';
 import { ordineScrittori, chiediModello } from '../bozze.mjs';
@@ -147,4 +147,12 @@ test('scrittori: riserve gratuite solo nei video, a turno; il parametro sconosci
     globalThis.fetch = prima.f;
     for (const [k, v] of [['SCRITTORI', prima.s], ['GROQ_KEY', prima.g], ['BOZZE_KEY', prima.b]]) if (v == null) delete process.env[k]; else process.env[k] = v;
   }
+});
+
+test('la prima prova arriva entro 1,2 s, le altre restano sulla voce (Short delle 19 del 23/12)', () => {
+  assert.deepEqual(primaProva({ titolo: 0.15, v1: 4.2, v2: 9 }, ['titolo', 'v1', 'v2']), { titolo: 0.15, v1: 0.9, v2: 9 });
+  assert.deepEqual(primaProva({ sx0: 4, sx1: 5, sx: 3.5 }, ['sx0', 'sx1', 'sx']).sx, 0.9);
+  const gia = { titolo: 0.15, v1: 0.8 };
+  assert.equal(primaProva(gia, ['titolo', 'v1']), gia);
+  assert.deepEqual(primaProva({ titolo: 0.15 }, ['titolo']), { titolo: 0.15 });
 });

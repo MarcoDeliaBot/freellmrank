@@ -14,7 +14,7 @@ import { C, formatoDi, usaTema, temaDi } from './base.mjs';
 import { fitWindow } from './tempo.mjs';
 import { conIscrizione, filtroShort } from './iscrizione.mjs';
 import { vuoti } from './vuoto.mjs';
-import { aggancia } from './aggancia.mjs';
+import { aggancia, primaProva } from './aggancia.mjs';
 
 const QUI = path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1'));
 const CODA = 0.45; // secondi di respiro dopo la voce di ogni scena
@@ -122,6 +122,8 @@ export async function monta(piano, dir) {
       const primo = ordine.reduce((a, b) => (istanti[b] < istanti[a] ? b : a));
       if (istanti[primo] > 0.6) istanti[primo] = 0.25;
     }
+    // «barre» no: nomi e binari ci sono già, e una barra non si riempie prima che la voce dica il numero
+    if (tema === 'crema' && sc.stampo !== 'barre') Object.assign(istanti, primaProva(istanti, ordine));
     const t = (chiave, riserva) => Math.min(sc.durata - 0.6, istanti[chiave] ?? riserva);
     const id = `s${i + 1}-${sc.stampo}`;
     // bitParla: Bit è in scena per tutto il video (bit.mjs), quindi la chiusura non mette il suo
