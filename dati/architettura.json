@@ -2748,5 +2748,16 @@
   "contestoMax": 1048576,
   "moe": false,
   "attivi": 3000000000
+ },
+ "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16": {
+  "strati": 52,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 6,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 4116202816
  }
 }

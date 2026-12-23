@@ -1,11 +1,26 @@
 [
  {
+  "repo": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+  "nome": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+  "org": "nvidia",
+  "parametri": 4116202816,
+  "download": 2,
+  "like": 33,
+  "tipo": "text-generation",
+  "creato": "2026-12-20",
+  "gated": false,
+  "cat": [
+   "chat"
+  ],
+  "fonte": "hf"
+ },
+ {
   "repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
   "nome": "Nemotron-Labs-Cascade-3-30B-A3B",
   "org": "nvidia",
   "parametri": 31577937344,
   "download": 11344,
-  "like": 793,
+  "like": 860,
   "tipo": "text-generation",
   "creato": "2026-12-18",
   "gated": false,
@@ -20,7 +35,7 @@
   "org": "kandinskylab",
   "parametri": 2030654528,
   "download": 559,
-  "like": 25,
+  "like": 28,
   "tipo": "image-to-image",
   "creato": "2026-12-18",
   "gated": false,
@@ -35,7 +50,7 @@
   "org": "PrimeIntellect",
   "parametri": 284334567511,
   "download": 1636,
-  "like": 173,
+  "like": 210,
   "tipo": "text-generation",
   "creato": "2026-12-18",
   "gated": false,
@@ -51,7 +66,7 @@
   "org": "deepseek-ai",
   "parametri": 763205315794,
   "download": 152991,
-  "like": 4635,
+  "like": 4742,
   "tipo": "image-text-to-text",
   "creato": "2026-12-12",
   "gated": false,
@@ -67,7 +82,7 @@
   "org": "allenai",
   "parametri": 2213241664,
   "download": 908,
-  "like": 21,
+  "like": 22,
   "tipo": "image-text-to-text",
   "creato": "2026-12-12",
   "gated": false,
@@ -83,7 +98,7 @@
   "org": "microsoft",
   "parametri": 9409813744,
   "download": 7250,
-  "like": 27,
+  "like": 28,
   "tipo": "image-text-to-text",
   "creato": "2026-12-04",
   "gated": false,
@@ -99,7 +114,7 @@
   "org": "microsoft",
   "parametri": 4539265536,
   "download": 4072,
-  "like": 93,
+  "like": 94,
   "tipo": "image-text-to-text",
   "creato": "2026-12-04",
   "gated": false,
@@ -147,7 +162,7 @@
   "org": "black-forest-labs",
   "parametri": 9032087168,
   "download": 9178,
-  "like": 629,
+  "like": 630,
   "tipo": "text-generation",
   "creato": "2026-12-04",
   "gated": false,
@@ -210,7 +225,7 @@
   "org": "google",
   "parametri": 25805936206,
   "download": 18866,
-  "like": 1039,
+  "like": 1041,
   "tipo": "image-text-to-text",
   "creato": "2026-12-01",
   "gated": true,
@@ -258,7 +273,7 @@
   "org": "allenai",
   "parametri": 9409813744,
   "download": 2530,
-  "like": 12,
+  "like": 13,
   "tipo": "image-text-to-text",
   "creato": "2026-11-30",
   "gated": false,
@@ -274,7 +289,7 @@
   "org": "kandinskylab",
   "parametri": 3958950976,
   "download": 17641,
-  "like": 1487,
+  "like": 1488,
   "tipo": "image-to-image",
   "creato": "2026-11-24",
   "gated": false,
@@ -305,7 +320,7 @@
   "org": "inclusionAI",
   "parametri": 572120680768,
   "download": 6510,
-  "like": 231,
+  "like": 232,
   "tipo": "text-generation",
   "creato": "2026-11-19",
   "gated": false,
@@ -358,21 +373,6 @@
   "cat": [
    "chat",
    "vision"
-  ],
-  "fonte": "hf"
- },
- {
-  "repo": "nvidia/Nemotron-Labs-Sigma-distill-spec-3B",
-  "nome": "Nemotron-Labs-Sigma-distill-spec-3B",
-  "org": "nvidia",
-  "parametri": 4236704802,
-  "download": 3138,
-  "like": 4,
-  "tipo": "text-generation",
-  "creato": "2026-11-09",
-  "gated": false,
-  "cat": [
-   "chat"
   ],
   "fonte": "hf"
  },
@@ -437,17 +437,6 @@
    "vision"
   ],
   "fonte": "hf"
- },
- {
-  "repo": null,
-  "nome": "ScaleDown: Toolcall Fast",
-  "org": "scaledown",
-  "or": "scaledown/toolcall-fast:free",
-  "contesto": 100000,
-  "cat": [
-   "chat"
-  ],
-  "fonte": "openrouter"
  },
  {
   "repo": null,
