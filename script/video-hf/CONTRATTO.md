@@ -215,3 +215,6 @@ Marco: «deve fare da solo». Dentro la corsa, senza chiavi nuove e senza approv
 - **schermo vuoto** (Short): `monta.mjs` rifà il video coi pezzi della scena subito (`subitoTutto`); se resta vuota toglie la scena. Massimo due volte;
 - **piano debole o JSON rotto**: `bozze.mjs` passa a Qwen 3.8 27B e gpt-oss-20b (gratuiti, stessa GROQ_KEY, quota per modello), solo con scopo
   `video`; a ogni tentativo comincia dallo scrittore successivo.
+
+Negli Short crema la prima prova di ogni scena compare entro 1,2 s (`primaProva` in `aggancia.mjs`), tranne in `barre`: titolo o scheda da soli
+per 3-4 secondi sembrano un errore, e `vuoto.mjs` non li vede.
