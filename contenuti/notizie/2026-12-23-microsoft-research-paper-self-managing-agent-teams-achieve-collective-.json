@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-23-microsoft-research-paper-self-managing-agent-teams-achieve-collective-",
+ "titolo": "Microsoft Research paper: Self-Managing Agent Teams Achieve Collective Intelligence",
+ "descr": "A self‑managing team of 150 AI agents organized themselves, wrote a large codebase and outperformed human teams on SMT‑COMP 2026.",
+ "tema": "Research",
+ "paragrafi": [
+  "Microsoft Research Asia introduced Self‑Managing Agent Teams (SMAT), a system where every AI agent has equal authority to organize the team.",
+  "Starting with a single agent and an empty repository, 150 SMAT agents divided the work, managed team size and structure, and produced an SMT solver of nearly 125,000 lines of code within three hours.",
+  "In a local evaluation, the SMAT‑generated solver beat the winning solvers of human teams on all five tracks of SMT‑COMP 2026.",
+  "The agents also demonstrated the ability to reshape the work, creating parallelism where none existed and passing knowledge across generations of team members.",
+  "The project page provides further details at https://delicatenorman.github.io/SMAT/."
+ ],
+ "perche": [
+  "SMAT shows that AI collectives can self‑organize and scale both work execution and coordination, reducing reliance on a single orchestrator. For developers and researchers, the approach suggests new ways to build large‑scale software with distributed AI agents, potentially lowering costs for free or locally hosted model pipelines."
+ ],
+ "pubblicato": "2026-12-23",
+ "titoloFonte": "Microsoft Research paper: Self-Managing Agent Teams Achieve Collective Intelligence",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.34628",
+   "titolo": "Microsoft Research paper: Self-Managing Agent Teams Achieve Collective Intelligence",
+   "ufficiale": true,
+   "data": "2026-12-20"
+  }
+ ],
+ "frasiTolte": 1
+}

@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-23-rustyard-launches-open-source-rust-app-store-with-ai-agent-support",
+ "titolo": "Rustyard launches open‑source Rust app store with AI agent support",
+ "descr": "Rustyard offers a free package manager for Rust applications, featuring a REST API, MCP server for AI agents, and cross‑platform installers.",
+ "tema": "Software",
+ "paragrafi": [
+  "The platform lists Rust alternatives for popular programs, such as Zed for VS Code, RustDesk for TeamViewer, and eza for ls, and shows how closely each matches the original.",
+  "Installers are available for Windows 10/11 (x64, Arm64), macOS 11+ (Apple silicon, Intel), and Linux (x86‑64, ARM64) via PowerShell, Scoop, Homebrew, apt, dnf, Nix, and direct tar.gz downloads.",
+  "Rustyard includes a local and remote MCP server, a REST API, and a public JSON registry, enabling AI agents to query and install apps with user approval.",
+  "The GUI runs on the GPU without Electron, while a command‑line edition works on any Linux distribution, including Alpine, as a static build."
+ ],
+ "perche": [
+  "Developers can discover Rust replacements for existing tools and install them without telemetry or admin rights, simplifying migration to safer, compiled binaries. AI agents can leverage the MCP server and API to suggest and install Rust alternatives automatically, supporting workflows that prefer free, open‑source software."
+ ],
+ "pubblicato": "2026-12-23",
+ "titoloFonte": "rustyardorg/rustyard: Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/rustyardorg/rustyard",
+   "titolo": "rustyardorg/rustyard: Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+   "ufficiale": false,
+   "data": "2026-12-14"
+  }
+ ],
+ "frasiTolte": 1
+}
