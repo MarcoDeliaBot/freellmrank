@@ -1,0 +1,160 @@
+{
+ "nome": "modello-nvidia-nemotron-labs-dory2.0-4b-bf16",
+ "titolo": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16: How to Run It Free",
+ "miniatura": [
+  "~5 GB memory",
+  "4.1B parameters"
+ ],
+ "descrizione": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 is a looped 4 B model that lets you adjust inference compute per request. See how elastic loops boost accuracy while keeping the footprint low.\n\nSize: 4.1B parameters · context 256K · memory at 4-bit about 5 GB.\nRTX 3060 12 GB + 32 GB RAM: about 95 tokens/s\nRTX 4090 + 64 GB RAM: about 226 tokens/s\nRTX 5090 + 64 GB RAM: about 342 tokens/s\nMac M4 Max 128 GB: about 102 tokens/s\nNVIDIA DGX Spark 128 GB: about 73 tokens/s\nRyzen AI Max+ 395 128 GB: about 69 tokens/s\nMac Studio M3 Ultra 512 GB: about 130 tokens/s\nModel card: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+  "NVIDIA"
+ ],
+ "condividi": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 by NVIDIA: 4.1B parameters, about 5 GB at 4-bit; smallest home machine that holds it: GTX 1660 Super. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "gb": 5,
+    "scheda": {
+     "id": "gtx1660s",
+     "nome": "GTX 1660 Super",
+     "gb": 6,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "vel": 95,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "vel": 226,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "vel": 342,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "vel": 102,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "vel": 73,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "vel": 69,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "vel": 130,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "miniaturaFatta": "~5 GB memory",
+ "voce": [
+  "Dory2.0 lets you change the amount of thinking per request without swapping models. A single 4 B checkpoint can run from one to four inference loops.",
+  "According to the model card, NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 is a 4 billion-parameter language model released on December 22, 2026. It uses a looped hybrid gated delta product and attention architecture, trained with Elastic Latent Recurrence. The model runs at BF16 precision and supports contexts up to 256 K tokens, all in English. It is licensed under the OpenMDW-1.1 agreement, which allows both commercial and non-commercial use. The design targets general-purpose reasoning while keeping the memory footprint small enough for consumer-grade GPUs.",
+  "The standout feature is elastic inference compute. The model can repeat a shared recurrent block from one up to four times, letting you trade compute for accuracy on a per-request basis, according to NVIDIA. This means a single checkpoint serves multiple performance budgets without retraining. The same checkpoint also drafts tokens at a lower loop count and verifies them at the requested higher count, a technique called self-speculative decoding, which speeds up decoding without a separate draft model. Memory-efficient looping is achieved with last-loop key-value caching, keeping the attention cache at the size of a single loop regardless of how many loops you run.",
+  "The model card provides a benchmark table that shows accuracy improves as the loop count rises. For the Math AIME25 benchmark, the score climbs from 74.8 with one loop to 94.6 with four loops. On SWE-bench Verified, the score moves from 47.1 with one loop to 65.5 with four loops. In many tasks Dory2.0 at four loops outperforms models with substantially more parameters. The card also notes that additional loops reduce the number of generated tokens: two, three, and four loops cut output length by 34%, 42% and 44% on average, with about a 50% reduction on math and agentic tasks.",
+  "According to the highlights, Dory2.0 delivers strong reasoning accuracy while keeping the model size at 4 B parameters, making it suitable for home machines. The combination of higher accuracy and fewer generated tokens lowers the cost per solved task, especially at two loops where cost drops on ten of thirteen benchmarks. Last-loop KV caching keeps attention memory at the one-loop size, freeing resources for longer contexts. The model is limited to English inputs and relies on BF16 arithmetic, so it runs best on hardware that supports that precision. Looping adds compute per token, so latency will increase when you choose three or four loops.",
+  "If you run AI models on a personal GPU, Dory2.0 fits a modest memory budget, the data shows it runs on a GTX 1660 Super and delivers reasonable token rates on consumer GPUs. Developers who need flexible accuracy can pick a loop count that matches their latency budget, making it useful for chatbots, RAG pipelines, or tool-using agents. Researchers interested in elastic compute or recurrent language model designs will find the single-checkpoint looping architecture a valuable testbed. Finally, anyone looking for a free, open-weight model that offers strong reasoning without the cost of multi-billion-parameter systems should give Dory2.0 a try.",
+  "What do you need to run it at home? At 4-bit it takes about 5 gigabytes of memory. The smallest home machine that holds it fully is an GTX 16 60 Super. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 95 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 226 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face, under the license written in its model card. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare NVIDIA Nemotron Labs Dory2.0 4B BF16 with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-nvidia-nemotron-labs-dory2.0-4b-bf16",
+ "pubblicato": "2026-12-23"
+}
