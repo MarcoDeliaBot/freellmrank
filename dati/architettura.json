@@ -2759,5 +2759,16 @@
   "contestoMax": 262144,
   "moe": false,
   "attivi": 4116202816
+ },
+ "inclusionAI/Agent-Venus-35BA3B": {
+  "strati": 40,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 10,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 1048576,
+  "moe": true,
+  "attivi": 25109080723
  }
 }
