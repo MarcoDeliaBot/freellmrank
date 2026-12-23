@@ -1,0 +1,31 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3 Flash",
+    "MiMo-V2.6-Pro"
+  ],
+  "descr": "Gemini 3 Flash vs MiMo-V2.6-Pro: a close Arena match with distinct strengths.",
+  "risposta": "The Arena scores differ by only eight points, so the models are about even. Neither model clearly outperforms the other in a blind vote. Both earn high marks in their own specialties. Choose based on the tasks you need.",
+  "dimensioni": "MiMo-V2.6-Pro weighs 1024.2 B with an active footprint of 43.9 B and requires about 622 GB to download in 4-bit form. Gemini 3 Flash does not publish its size, so no download estimate is available.",
+  "velocita": "Both models exceed the memory limits of typical home GPUs. They do not fit on RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, or Ryzen AI Max+ 395 128 GB. Access is therefore online-only.",
+  "gratisA": "Gemini 3 Flash can be used for free through Google’s Gemini API free tier. The service runs under a proprietary license and does not require local installation.",
+  "gratisB": "MiMo-V2.6-Pro is released under an MIT license. You can download the weights and run the model at home without any cost.",
+  "sceglieA": "Pick Gemini 3 Flash if you need a model that excels in vision tasks and you prefer a hosted solution. Its proprietary API makes integration straightforward for web services. It is suited for users who do not want to manage local hardware.",
+  "sceglieB": "Pick MiMo-V2.6-Pro when coding assistance is a priority, as it leads in the WebDev category. The open-weight release lets you run it locally and modify it. It is ideal for hobbyists who want full control over the model.",
+  "categorie": {
+    "Chat": "Both models score similarly in chat, with Gemini at 1473 and MiMo at 1481, making them virtually tied for conversational quality.",
+    "WebDev (coding)": "MiMo-V2.6-Pro outperforms Gemini 3 Flash in coding, scoring 1624 versus 1440, so it is the stronger choice for development assistance.",
+    "Vision": "Gemini 3 Flash leads in vision with a score of 1272 against MiMo's 1248, giving it a slight edge for image-related tasks."
+  },
+  "scritto": "2026-12-23",
+  "aggiornato": "2026-12-23",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1473,
+    "puntiB": 1481,
+    "dataArena": "2026-12-20"
+  }
+}
