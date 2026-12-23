@@ -208,3 +208,10 @@ Stampi nuovi (nei due formati; la colonna comune da 860 px è in `tavola.mjs`):
 
 Il pezzo con chiave `titolo` compare sempre entro 0,6 s (`aggancia.mjs`), nei due formati: uno stampo non deve far aspettare il titolo alla
 voce. Il 23/12 la corsa di prova 51326443999 aveva 9 s vuoti per questo, segnalati da `vuoto.mjs`.
+
+### Il video si ripara da solo (23/12/2026)
+
+Marco: «deve fare da solo». Dentro la corsa, senza chiavi nuove e senza approvazioni:
+- **schermo vuoto** (Short): `monta.mjs` rifà il video coi pezzi della scena subito (`subitoTutto`); se resta vuota toglie la scena. Massimo due volte;
+- **piano debole o JSON rotto**: `bozze.mjs` passa a Qwen 3.8 27B e gpt-oss-20b (gratuiti, stessa GROQ_KEY, quota per modello), solo con scopo
+  `video`; a ogni tentativo comincia dallo scrittore successivo.
