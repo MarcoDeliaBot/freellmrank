@@ -1,0 +1,160 @@
+{
+ "nome": "modello-agent-venus-35ba3b",
+ "titolo": "Agent-Venus-35BA3B: Hardware Needed and How to Run It Free",
+ "miniatura": [
+  "~37 GB memory",
+  "56.8B parameters"
+ ],
+ "descrizione": "Agent-Venus-35BA3B is an open-source multimodal MoE agent with a 1 million token context and top safety scores. It offers strong tool and browser capabilities for home users and researchers alike.\n\nSize: 56.8B parameters (25.1B active) · context 1 million · memory at 4-bit about 37 GB.\nRTX 3060 12 GB + 32 GB RAM: about 6.4 tokens/s\nRTX 4090 + 64 GB RAM: about 12 tokens/s\nRTX 5090 + 64 GB RAM: about 32 tokens/s\nMac M4 Max 128 GB: about 23 tokens/s\nNVIDIA DGX Spark 128 GB: about 13 tokens/s\nRyzen AI Max+ 395 128 GB: about 13 tokens/s\nMac Studio M3 Ultra 512 GB: about 33 tokens/s\nModel card: https://huggingface.co/inclusionAI/Agent-Venus-35BA3B\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "Agent-Venus-35BA3B",
+  "InclusionAI"
+ ],
+ "condividi": "Agent-Venus-35BA3B by InclusionAI: 56.8B parameters, about 37 GB at 4-bit; smallest home machine that holds it: RTX A6000. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "Agent-Venus-35BA3B: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "Agent-Venus-35BA3B: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "Agent-Venus-35BA3B: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "Agent-Venus-35BA3B : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "Agent-Venus-35BA3B: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "Agent-Venus-35BA3B",
+    "gb": 37,
+    "scheda": {
+     "id": "rtxa6000",
+     "nome": "RTX A6000",
+     "gb": 48,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "Agent-Venus-35BA3B",
+    "vel": 6.4,
+    "dove": "ram"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Agent-Venus-35BA3B",
+    "vel": 12,
+    "dove": "ram"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Agent-Venus-35BA3B",
+    "vel": 32,
+    "dove": "ram"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Agent-Venus-35BA3B",
+    "vel": 23,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Agent-Venus-35BA3B",
+    "vel": 13,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Agent-Venus-35BA3B",
+    "vel": 13,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Agent-Venus-35BA3B",
+    "vel": 33,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "miniaturaFatta": "~37 GB memory",
+ "voce": [
+  "Agent-Venus-35BA3B ties the top score on the Skill-Use benchmark at 76.3 %. It also beats the safety baseline, scoring 81.6 % across ten behavioral safety tests.",
+  "Agent-Venus-35BA3B is part of the Agent-Venus family, a set of multimodal mixture-of-experts agents. According to the model card, it works with tools, files, browsers and desktop applications, aiming to finish tasks efficiently while respecting the user’s request scope. Its backbone is Qwen4-35B-A3B, giving it a total parameter count of 35 billion, with only 3 billion active per token thanks to the MoE architecture. This design lets the model route computation to a subset of experts, saving compute while keeping performance high. The model is released under Apache 2.0, and the weights are available on Hugging Face for anyone to download and run locally.",
+  "What sets Agent-Venus-35BA3B apart is its mixture-of-experts scaling. While the model card lists 35 billion total parameters, the data sheet reports a larger footprint of 56.8 billion parameters, with 25.1 billion active per token, reflecting the MoE expert routing. Another standout feature is the huge context window: the model can handle up to one million tokens in a single prompt, far beyond typical 8-to-16 K limits. This makes it suitable for long-form reasoning, document analysis, or multi-step planning. The combination of a massive context and selective expert activation aims to boost both capability and efficiency without requiring the full parameter set for every inference step.",
+  "The model card provides a detailed benchmark table. On the Skill-Use benchmark, Agent-Venus-35BA3B reaches 76.3 percent, tying for first place with the larger 125 B version. Across all twenty capability tests, its average score is 68.2 percent, second only to the 125 B model. Safety is a strong point: across ten behavioral safety benchmarks the model scores 81.6 percent, surpassing the baseline of 80.5 percent. These numbers indicate a well-balanced model that delivers solid tool use, browsing, and computer interaction capabilities without sacrificing safety.",
+  "Agent-Venus-35BA3B shines in several areas. Its benchmark results show strong performance on tool use, file handling, and browser tasks, and its safety scores are among the highest in the suite. The huge one-million token context also enables long-range reasoning. On the downside, inference speed depends heavily on hardware. On an RTX 3060 with 12 GB VRAM the model runs at about 6.4 tokens per second, while a high-end RTX 5090 reaches 32 tokens per second. Even on a Mac M4 Max with 128 GB memory, throughput is around 23 tokens per second. The model does not yet have a free API on OpenRouter, so users must download the weights and run them locally, which may be a barrier for some.",
+  "If you run AI models at home or look for free, open-source options, Agent-Venus-35BA3B is worth a look. Hobbyists who enjoy experimenting with agents that can control browsers, files, or desktop apps will appreciate its tool-use strengths and long context. Researchers exploring agentic safety or efficiency can use the detailed benchmark data as a baseline. Developers building custom assistants can benefit from the open weights and Apache 2.0 license, allowing full modification. Finally, anyone who prefers not to rely on commercial APIs and is comfortable setting up a local inference server will find this model a solid, freely available choice.",
+  "What do you need to run it at home? At 4-bit it takes about 37 gigabytes of memory. The smallest home machine that holds it fully is an RTX A6000. On an RTX 40 90 with 64 gigabytes of RAM it writes about 12 tokens per second. On an RTX 50 90 with 64 gigabytes of RAM it writes about 32 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the Apache 2.0 license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare Agent Venus 35BA3B with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-agent-venus-35ba3b",
+ "pubblicato": "2026-12-23"
+}
