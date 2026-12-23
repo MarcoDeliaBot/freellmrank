@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-23-skyfall-launches-as-a-local-first-macos-agent-using-gemma-4-e2b",
+ "titolo": "Skyfall launches as a local‑first macOS agent using Gemma 4 E2B",
+ "descr": "The Skyfall project released an alpha version for macOS 27 or later, targeting Apple silicon devices.",
+ "tema": "Software",
+ "paragrafi": [
+  "The Skyfall project released an alpha version for macOS 27 or later, targeting Apple silicon devices.",
+  "It combines Gemma 4 E2B and Apple Core AI on the Apple Neural Engine to understand screen content and plan actions locally.",
+  "The app downloads a 3.2 GB Gemma model and an optional 500 MB Parakeet voice model during first‑run setup, then runs all inference on the device.",
+  "Users interact via voice or text; Skyfall proposes a single action at a time and requires explicit confirmation before acting in any app.",
+  "The software runs on nightly builds of LiteRT‑LM and does not use any hosted inference endpoints, keeping screen frames, prompts and logs on the Mac."
+ ],
+ "perche": [
+  "Skyfall shows that powerful language‑model‑driven assistants can operate entirely on‑device, appealing to users who prioritize privacy. It also demonstrates a viable path for free, local AI tools that avoid cloud costs and data exposure."
+ ],
+ "pubblicato": "2026-12-23",
+ "titoloFonte": "PycKamil/skyfall: A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/PycKamil/skyfall",
+   "titolo": "PycKamil/skyfall: A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+   "ufficiale": false,
+   "data": "2026-12-19"
+  }
+ ],
+ "frasiTolte": 1
+}
