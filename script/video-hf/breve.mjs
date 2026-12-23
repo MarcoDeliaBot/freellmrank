@@ -36,6 +36,7 @@ export function pianoBreve(lungo) {
   return {
     formato: 'verticale',
     copertina: 0,
+    ...(f ? { senzaTagli: true } : {}),
     notizia: lungo.notizia,
     // 23/12/2026: 35-45 secondi (corto.mjs): gancio, pagina della fonte, le prove più forti, chiusura (dal 4/12 erano 20)
     // 5/12/2026: se si sfora, le voci si tagliano a frasi intere; non nelle guide con testi fissi

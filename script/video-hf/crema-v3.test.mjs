@@ -11,6 +11,8 @@ import { parole, MAX_PAROLE_NOTIZIA } from './corto.mjs';
 import { pieno, tratti } from './vuoto.mjs';
 import { aggancia } from './aggancia.mjs';
 import { leggiJson } from '../ripara-json.mjs';
+import { ripara } from './monta.mjs';
+import { ordineScrittori, chiediModello } from '../bozze.mjs';
 
 const DATI = {
   punteggio: { titolo: 'Benchmark tasks', fatti: '40', totale: '50', conclusione: 'tasks completed', fonte: 'NVIDIA reports' },
@@ -105,4 +107,44 @@ test('JSON rotto dei modelli: parentesi di troppo, dimenticate e virgole; le str
   assert.deepEqual(leggiJson('{"scene":[{"stampo":"titolo","dati":{"testo":"a } b ] c"}},{"stampo":"punti","dati":{"punti":["x","y"}}]}'), giusto, 'chiusura dimenticata');
   assert.deepEqual(leggiJson('{"scene":[{"stampo":"titolo","dati":{"testo":"a } b ] c"}} {"stampo":"punti","dati":{"punti":["x","y",]}}]}'), giusto, 'virgole');
   assert.throws(() => leggiJson('{"scene":[{"stampo":"tit'), SyntaxError);
+});
+
+test('schermo vuoto: prima i pezzi subito, poi la scena si toglie, mai apertura e chiusura, al massimo due volte', () => {
+  const st = ['titolo', 'punti', 'barre', 'chiusura'];
+  const piano = { scene: st.map((stampo) => ({ stampo })) };
+  const scene = st.map((stampo, i) => ({ stampo, inizio: i * 10, durata: 10 }));
+  const a = ripara(piano, scene, [{ da: 12, a: 18 }]);
+  assert.deepEqual(a.piano.scene.map((s) => !!s.subitoTutto), [false, true, false, false]);
+  const b = ripara(a.piano, scene, [{ da: 12, a: 18 }]);
+  assert.deepEqual(b.piano.scene.map((s) => s.stampo), ['titolo', 'barre', 'chiusura']);
+  assert.equal(ripara(b.piano, scene, [{ da: 12, a: 18 }]), null);
+  assert.equal(ripara({ scene: piano.scene.map((s) => ({ ...s, subitoTutto: true })) }, scene, [{ da: 1, a: 5 }]), null, 'l\'apertura non si toglie');
+  assert.equal(ripara({ ...piano, tempiFissi: true }, scene, [{ da: 12, a: 18 }]), null, 'tutorial');
+  assert.equal(ripara({ ...a.piano, senzaTagli: true }, scene, [{ da: 12, a: 18 }]), null, 'guida con testi fissi');
+});
+
+test('scrittori: riserve gratuite solo nei video, a turno; il parametro sconosciuto si toglie da solo', async () => {
+  const prima = { s: process.env.SCRITTORI, g: process.env.GROQ_KEY, b: process.env.BOZZE_KEY, f: globalThis.fetch };
+  try {
+    delete process.env.SCRITTORI; delete process.env.BOZZE_KEY;
+    assert.deepEqual(ordineScrittori('bozze'), ['workers', 'groq', 'locale']);
+    assert.deepEqual(ordineScrittori('video', 2).slice(0, 3), ['qwen', 'oss20', 'locale']);
+    process.env.GROQ_KEY = 'finta';
+    const chiesti = [];
+    const r = (stato, corpo) => ({ ok: stato === 200, status: stato, headers: new Headers(), json: async () => corpo });
+    globalThis.fetch = async (_u, o) => {
+      const c = JSON.parse(o.body); chiesti.push([c.model, 'reasoning_effort' in c]);
+      if (c.model === 'openai/gpt-oss-120b') return r(200, { choices: [{ message: { content: 'niente' } }] });
+      if (c.model === 'openai/gpt-oss-20b' && c.reasoning_effort) return r(400, { error: { message: 'reasoning_effort not supported' } });
+      return r(200, { choices: [{ message: { content: '<think>x</think>{"scene":[]}' } }] });
+    };
+    assert.deepEqual(await chiediModello([], { json: true, scopo: 'video' }), { scene: [] });
+    assert.deepEqual(chiesti, [['openai/gpt-oss-120b', true], ['qwen/qwen3.8-27b', false]]);
+    chiesti.length = 0;
+    await chiediModello([], { json: true, scopo: 'video', giro: 3 });
+    assert.deepEqual(chiesti, [['openai/gpt-oss-20b', true], ['openai/gpt-oss-20b', false]]);
+  } finally {
+    globalThis.fetch = prima.f;
+    for (const [k, v] of [['SCRITTORI', prima.s], ['GROQ_KEY', prima.g], ['BOZZE_KEY', prima.b]]) if (v == null) delete process.env[k]; else process.env[k] = v;
+  }
 });

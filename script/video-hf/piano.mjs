@@ -188,7 +188,7 @@ Return JSON: {"scene": [{"stampo": "...", "etichetta": "...", "voce": "...", "da
   // (con il solo tetto di Workers AI i tentativi erano pochi e i piani finivano scartati)
   for (let tentativo = 1; tentativo <= 5 && !migliore?.completo; tentativo++) {
     try {
-      const grezzo = await chiedi(domanda, { json: true, max: 1800, scopo: 'video' });
+      const grezzo = await chiedi(domanda, { json: true, max: 1800, scopo: 'video', giro: tentativo - 1 });
       grezzi.push(grezzo);
       const c = controllaPiano(grezzo, n, fissi);
       problemi.push(...c.problemi.map((p) => `tentativo ${tentativo}: ${p}`));
@@ -196,7 +196,8 @@ Return JSON: {"scene": [{"stampo": "...", "etichetta": "...", "voce": "...", "da
       const voto = (x) => [x.completo ? 1 : 0, x.ok ? 1 : 0, -x.tolte, x.totale];
       const meglio = (a, b) => { const va = voto(a), vb = voto(b); for (let i = 0; i < va.length; i++) if (va[i] !== vb[i]) return va[i] > vb[i]; return false; };
       if (!migliore || meglio(c, migliore)) migliore = c;
-      if (!c.completo) domanda.push({ role: 'assistant', content: JSON.stringify(grezzo) }, { role: 'user', content: `Problems found by the checker:\n- ${c.problemi.join('\n- ')}\nFix them and return the whole JSON again. Remember: 4 to 6 scenes, 110 to 190 words in total, respect every max length and item count, only facts from ARTICLE.` });
+      // resta solo l'ultimo giro di correzioni: con tutti i precedenti la domanda superava gli 8.000 token al minuto di Groq
+      if (!c.completo) domanda.splice(2, domanda.length - 2, { role: 'assistant', content: JSON.stringify(grezzo) }, { role: 'user', content: `Problems found by the checker:\n- ${c.problemi.join('\n- ')}\nFix them and return the whole JSON again. Remember: 4 to 6 scenes, 110 to 190 words in total, respect every max length and item count, only facts from ARTICLE.` });
     } catch (e) {
       problemi.push(`tentativo ${tentativo}: nessun modello ha risposto (${e.message})`);
       // quota finita o chiave sbagliata: inutile riprovare; JSON rotto: si riprova. 12/11/2026: col 429 di Workers e il JSON

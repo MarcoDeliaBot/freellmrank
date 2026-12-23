@@ -20,6 +20,25 @@ const QUI = path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '
 const CODA = 0.45; // secondi di respiro dopo la voce di ogni scena
 const ANTICIPO = 0.12; // un elemento compare un attimo prima che la voce lo nomini
 
+// il piano riparato dopo un tratto vuoto, o null se non c'è più niente da provare
+export function ripara(piano, scene, tratti) {
+  const giro = piano.riparazioni || 0;
+  // i tutorial hanno tempi fissi e un loro controllo: solo l'avviso
+  if (giro >= 2 || piano.tempiFissi) return null;
+  const colpite = scene.map((s, i) => [i, tratti.reduce((n, x) => n + Math.max(0, Math.min(x.a, s.inizio + s.durata) - Math.max(x.da, s.inizio)), 0)])
+    .filter(([, n]) => n > 0.5).map(([i]) => i);
+  if (!colpite.length) return null;
+  const nuove = colpite.filter((i) => !piano.scene[i].subitoTutto);
+  if (nuove.length) return { fatto: `pezzi subito nella scena ${nuove.map((i) => i + 1).join(', ')}`, piano: { ...piano, riparazioni: giro + 1, scene: piano.scene.map((s, i) => (nuove.includes(i) ? { ...s, subitoTutto: true } : s)) } };
+  // nelle guide coi testi fissi una scena tolta porterebbe via una frase obbligatoria
+  if (piano.senzaTagli) return null;
+  // ancora vuota: si toglie, mai l'apertura né la chiusura, e solo se restano almeno 2 scene di contenuto
+  const via = colpite.filter((i) => i > 0 && piano.scene[i].stampo !== 'chiusura');
+  const resto = piano.scene.filter((_, i) => !via.includes(i));
+  if (!via.length || resto.filter((s) => s.stampo !== 'chiusura').length < 2) return null;
+  return { fatto: `tolta la scena ${via.map((i) => i + 1).join(', ')}`, piano: { ...piano, riparazioni: giro + 1, copertina: 0, scene: resto } };
+}
+
 export async function monta(piano, dir) {
   // 24/11/2026: nei video lunghi la scena che chiede l'iscrizione, dopo il risultato della prova (iscrizione.mjs)
   piano = conIscrizione(piano);
@@ -83,6 +102,8 @@ export async function monta(piano, dir) {
     const st = STAMPI[sc.stampo];
     // ogni pezzo alla sua parola, il titolo sempre subito (aggancia.mjs)
     const { istanti, ordine, mancate: senza } = aggancia(st.parole(sc.dati || {}, formato), (p, dopo) => quando(sc.parole, p, dopo), ANTICIPO);
+    // scena da riparare (sotto): la voce non comanda più, i pezzi compaiono tutti nella prima parte della scena
+    if (sc.subitoTutto) ordine.forEach((k, i) => { istanti[k] = 0.15 + (i * Math.min(sc.durVoce * 0.4, 0.8 * ordine.length)) / Math.max(1, ordine.length); });
     mancate.push(...senza.map((p) => `${sc.n} ${sc.stampo}: «${p}»`));
     // i pezzi senza aggancio si distribuiscono fra quelli agganciati (prima prova vera, 24/10: col tempo di riserva dello
     // stampo alcune scene restavano mezze vuote per secondi), dall'inizio della voce fino a poco prima della sua fine
@@ -164,10 +185,16 @@ export async function monta(piano, dir) {
     fs.rmSync(d('iscrizione.ttf'), { force: true });
   }
 
-  // 23/12/2026: i tratti vuoti si vedono nel registro della corsa (avviso, non blocco: il video esce comunque)
+  // 23/12/2026: i tratti vuoti si riparano da soli (Marco: «deve fare da solo»), al massimo due volte: prima i pezzi della scena
+  // compaiono subito, poi la scena si toglie se ne restano abbastanza. Se resta un vuoto c'è l'avviso e il video esce comunque
   if (tema === 'crema') {
     try {
       const v = vuoti(d('video.mp4'));
+      const nuovo = v.length ? ripara(piano, scene, v) : null;
+      if (nuovo) {
+        console.log(`Schermo vuoto (${v.map((x) => `${x.da}-${x.a} s`).join(', ')}): ${nuovo.fatto}, video rifatto`);
+        return monta(nuovo.piano, dir);
+      }
       console.log(v.length ? `::warning::Schermo vuoto nello Short: ${v.map((x) => `${x.da}-${x.a} s`).join(', ')}` : 'Schermo: nessun tratto vuoto');
     } catch (e) { console.log(`Controllo dello schermo vuoto saltato: ${e.message}`); }
   }
