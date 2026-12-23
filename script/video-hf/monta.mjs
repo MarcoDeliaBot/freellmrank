@@ -14,6 +14,7 @@ import { C, formatoDi, usaTema, temaDi } from './base.mjs';
 import { fitWindow } from './tempo.mjs';
 import { conIscrizione, filtroShort } from './iscrizione.mjs';
 import { vuoti } from './vuoto.mjs';
+import { aggancia } from './aggancia.mjs';
 
 const QUI = path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1'));
 const CODA = 0.45; // secondi di respiro dopo la voce di ogni scena
@@ -80,19 +81,9 @@ export async function monta(piano, dir) {
   const mancate = [];
   for (const [i, sc] of scene.entries()) {
     const st = STAMPI[sc.stampo];
-    const istanti = {};
-    let dopo = 0;
-    const ordine = [];
-    for (const { chiave, parola, altre = [] } of st.parole(sc.dati || {}, formato)) {
-      ordine.push(chiave);
-      // prima dopo il pezzo precedente; se la voce la dice prima (ordine diverso dallo schermo), ovunque nella scena;
-      // poi le altre parole del pezzo, ma solo dopo il pezzo precedente (una parola comune detta prima sarebbe un falso aggancio)
-      let t = quando(sc.parole, parola, dopo) ?? quando(sc.parole, parola, 0);
-      for (const p of altre.filter((x) => x !== parola)) { if (t != null) break; t = quando(sc.parole, p, dopo); }
-      if (t == null) { mancate.push(`${sc.n} ${sc.stampo}: «${parola}»`); continue; }
-      istanti[chiave] = Math.max(0, t - ANTICIPO);
-      dopo = t;
-    }
+    // ogni pezzo alla sua parola, il titolo sempre subito (aggancia.mjs)
+    const { istanti, ordine, mancate: senza } = aggancia(st.parole(sc.dati || {}, formato), (p, dopo) => quando(sc.parole, p, dopo), ANTICIPO);
+    mancate.push(...senza.map((p) => `${sc.n} ${sc.stampo}: «${p}»`));
     // i pezzi senza aggancio si distribuiscono fra quelli agganciati (prima prova vera, 24/10: col tempo di riserva dello
     // stampo alcune scene restavano mezze vuote per secondi), dall'inizio della voce fino a poco prima della sua fine
     for (let k = 0; k < ordine.length;) {
