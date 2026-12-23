@@ -4,6 +4,7 @@
 // Nessuna bozza si pubblica da sola.
 import fs from 'node:fs';
 import path from 'node:path';
+import { leggiJson } from './ripara-json.mjs';
 import { fileURLToPath } from 'node:url';
 
 export const RADICE = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -104,7 +105,7 @@ export async function chiediModello(messaggi, { json = false, max = 2500, scopo 
       if (!json) return testo;
       const m = testo.match(/\{[\s\S]*\}/);
       if (!m) throw new Error(`risposta senza JSON: ${testo.slice(0, 120)}`);
-      return JSON.parse(m[0]);
+      return leggiJson(m[0]);
     } catch (e) {
       errori.push(`${nome}: ${e.message}`);
     }

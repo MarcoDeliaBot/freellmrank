@@ -9,6 +9,8 @@ import { pianoBreve } from './breve.mjs';
 import { controllaPiano } from './piano.mjs';
 import { parole, MAX_PAROLE_NOTIZIA } from './corto.mjs';
 import { pieno, tratti } from './vuoto.mjs';
+import { aggancia } from './aggancia.mjs';
+import { leggiJson } from '../ripara-json.mjs';
 
 const DATI = {
   punteggio: { titolo: 'Benchmark tasks', fatti: '40', totale: '50', conclusione: 'tasks completed', fonte: 'NVIDIA reports' },
@@ -81,4 +83,26 @@ test('schermo vuoto: si riconosce il fondo piatto e si contano i tratti lunghi',
   // 5 fotogrammi al secondo: 8 vuoti = 1,6 s, 3 vuoti = 0,6 s (un cambio di scena)
   const s = [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1].map(Boolean);
   assert.deepEqual(tratti(s), [{ da: 0.4, a: 2 }]);
+});
+
+test('il titolo non aspetta la voce e non ferma i punti sotto (9 s vuoti nella corsa 51326443999)', () => {
+  const detta = { matters: 9.4, 'Self-organizing': 0.3, coordination: 5 };
+  const trova = (p, dopo) => (detta[p] != null && detta[p] >= dopo ? detta[p] : null);
+  const { istanti, ordine } = aggancia([{ chiave: 'titolo', parola: 'matters' }, { chiave: 'p1', parola: 'Self-organizing' }, { chiave: 'p2', parola: 'coordination' }], trova);
+  assert.deepEqual(ordine, ['titolo', 'p1', 'p2']);
+  assert.equal(istanti.titolo, 0.15);
+  assert.ok(istanti.p1 < 0.6 && istanti.p2 < 5);
+  // parola mai detta: subito lo stesso, e resta nell'elenco delle mancate
+  const r = aggancia([{ chiave: 'titolo', parola: 'why' }], () => null);
+  assert.equal(r.istanti.titolo, 0.15);
+  assert.deepEqual(r.mancate, ['why']);
+});
+
+test('JSON rotto dei modelli: parentesi di troppo, dimenticate e virgole; le stringhe non si toccano', () => {
+  const giusto = { scene: [{ stampo: 'titolo', dati: { testo: 'a } b ] c' } }, { stampo: 'punti', dati: { punti: ['x', 'y'] } }] };
+  assert.deepEqual(leggiJson(JSON.stringify(giusto)), giusto);
+  assert.deepEqual(leggiJson('{"scene":[{"stampo":"titolo","dati":{"testo":"a } b ] c"}}},{"stampo":"punti","dati":{"punti":["x","y"]}}]}'), giusto, 'chiusura di troppo');
+  assert.deepEqual(leggiJson('{"scene":[{"stampo":"titolo","dati":{"testo":"a } b ] c"}},{"stampo":"punti","dati":{"punti":["x","y"}}]}'), giusto, 'chiusura dimenticata');
+  assert.deepEqual(leggiJson('{"scene":[{"stampo":"titolo","dati":{"testo":"a } b ] c"}} {"stampo":"punti","dati":{"punti":["x","y",]}}]}'), giusto, 'virgole');
+  assert.throws(() => leggiJson('{"scene":[{"stampo":"tit'), SyntaxError);
 });

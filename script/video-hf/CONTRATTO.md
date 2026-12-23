@@ -205,3 +205,6 @@ Stampi nuovi (nei due formati; la colonna comune da 860 px è in `tavola.mjs`):
 | `schema` | come funziona, 2-4 pezzi in ordine | `{ "titolo": "max 26", "nodi": [{ "nome": "max 22", "nota": "max 38, facoltativa" }] }` |
 | `prezzi` | 1-4 prezzi | `{ "titolo": "max 26", "righe": [{ "nome": "max 18", "prezzo": "max 9, cifra o Free", "unita": "max 14", "spento": false }], "nota": "max 60: cosa non è compreso" }` |
 | `duello` | un prodotto risponde a un rivale | `{ "prima": { "nome": "max 20", "sopra": "max 30" }, "dopo": { ... }, "distanza": "48 hours later, max 22" }` |
+
+Il pezzo con chiave `titolo` compare sempre entro 0,6 s (`aggancia.mjs`), nei due formati: uno stampo non deve far aspettare il titolo alla
+voce. Il 23/12 la corsa di prova 51326443999 aveva 9 s vuoti per questo, segnalati da `vuoto.mjs`.
