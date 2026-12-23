@@ -56,10 +56,10 @@ test('solo la pagina, o solo un\'immagine: una scena sola, mai dopo la chiusura'
 test('lo Short prende la pagina nella foto stretta e le immagini', () => {
   const p = conMedia(piano, { pagina, gh: true, credito: 'o/r · README', immagini: ['i1', 'i2', 'i3', 'i4'].map((x) => ({ media: x + '.png', alt: '' })) });
   const b = pianoBreve(p);
-  assert.deepEqual(b.scene.map((s) => s.stampo), ['titolo', 'immagine', 'numero', 'griglia', 'chiusura']);
+  assert.deepEqual(b.scene.map((s) => s.stampo), ['titolo', 'immagine', 'punti', 'griglia', 'numero', 'chiusura']);
   assert.equal(b.scene[1].dati.media, 'p-stretta.png');
   assert.equal(b.scene[1].dati.rapporto, 0.875);
   assert.equal(b.scene[3].dati.immagini.length, 2);
-  // senza immagini lo Short resta come prima
-  assert.deepEqual(pianoBreve(piano).scene.map((s) => s.stampo), ['titolo', 'numero', 'chiusura']);
+  // senza immagini restano le prove del piano (dal 23/12/2026 tutte quelle che stanno in 35-45 s)
+  assert.deepEqual(pianoBreve(piano).scene.map((s) => s.stampo), ['titolo', 'punti', 'numero', 'chiusura']);
 });

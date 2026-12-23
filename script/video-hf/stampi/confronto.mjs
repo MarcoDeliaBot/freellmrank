@@ -2,7 +2,7 @@
 // e una striscia di conclusione in basso con le parole in evidenza. Dal quadro 5 della prova DeepInfer (24/10/2026).
 // Con destra.chiuso la scheda destra è scura, col lucchetto che si disegna e le voci spente e barrate;
 // senza, le due schede sono pari (A contro B) con un «vs» fra le due.
-import { C, scena, s3, esc, misura, attacchi, attacco, formatoDi } from '../base.mjs';
+import { C, TEMA, scena, s3, esc, misura, attacchi, attacco, formatoDi } from '../base.mjs';
 
 const MAX_TITOLO = 16, MAX_VOCE = 28, MAX_CONCLUSIONE = 70;
 
@@ -60,6 +60,7 @@ function verticaleCss({ px, conc, vs, vd, sx, dx }) {
 
 export default {
   nome: 'confronto',
+  subito: true, // 23/12/2026: nello Short crema la prima scheda è sullo schermo dall'inizio (monta.mjs)
   descrizione: 'two side-by-side cards: open vs closed, before vs after, A vs B; optional one-line conclusion below',
   schema: '{ "sinistra": { "titolo": "Open, max 16", "voci": ["max 28 chars each, 1-4"] }, "destra": { "titolo": "Closed, max 16", "voci": ["max 28 chars each, 1-4"], "chiuso": true }, "conclusione": "optional, max 70", "evidenza": "optional, words copied exactly from conclusione to color" }',
   valida(dati) {
@@ -139,7 +140,7 @@ export default {
     // titolo non trovato dopo le voci = probabilmente detto prima di esse («After the update, it boots...»):
     // la scheda entra un secondo prima della prima voce; trovato dopo = la scheda entra appena prima della prima voce
     const anticipo = (tit) => (tit == null ? 1.0 : 0.4);
-    const cardSx = Math.max(0.1, minimo(fTitSx, fSx[0] != null ? fSx[0] - anticipo(fTitSx) : null) ?? 0.15);
+    const cardSx = TEMA.nome === 'crema' ? 0.1 : Math.max(0.1, minimo(fTitSx, fSx[0] != null ? fSx[0] - anticipo(fTitSx) : null) ?? 0.15);
     const primoDx = minimo(fTitDx, fDx[0] != null ? Math.max(fDx[0] - anticipo(fTitDx), Math.max(cardSx, ...fSx.filter((x) => x != null)) + 0.3) : null);
     const ultimoSxNoto = Math.max(cardSx, ...fSx.filter((x) => x != null));
     const cardDx = Math.min(fine - 1, Math.max(cardSx + 0.35, primoDx ?? Math.max(ultimoSxNoto + 0.4 * (vs.length + 1), durata * 0.3)));
@@ -171,7 +172,7 @@ export default {
     #${px}card-dx { transform-origin: left center; }
     .${px}chiusa { background: ${C.scuro}; border-color: ${C.crema2}; }
     .${px}testa { height: ${TESTA}px; box-sizing: border-box; padding: 0 44px; display: flex; align-items: center; justify-content: space-between;
-      background: ${C.accento}; color: ${C.inchiostro}; }
+      background: ${C.accento}; color: ${TEMA.nome === 'crema' ? '#FFFFFF' : C.inchiostro}; }
     .${px}chiusa .${px}testa { background: ${C.crema2}; }
     .${px}titolo { font-size: ${fTitolo}px; font-weight: 500; line-height: 1; letter-spacing: -0.01em; white-space: nowrap; }
     .${px}lucchetto { width: 56px; height: 66px; overflow: visible; flex: none; }

@@ -13,6 +13,7 @@ import { aperture } from './bocca.mjs';
 import { C, formatoDi, usaTema, temaDi } from './base.mjs';
 import { fitWindow } from './tempo.mjs';
 import { conIscrizione, filtroShort } from './iscrizione.mjs';
+import { vuoti } from './vuoto.mjs';
 
 const QUI = path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1'));
 const CODA = 0.45; // secondi di respiro dopo la voce di ogni scena
@@ -103,6 +104,12 @@ export async function monta(piano, dir) {
       for (let j = k; j < m; j++) istanti[ordine[j]] = k === 0 && j === 0 ? a : a + ((b - a) * (j - k + 1)) / (m - k + 1);
       k = m;
     }
+    // 23/12/2026: negli Short crema una scena non comincia vuota. Se la prima parola da mostrare arriva tardi nella voce, il
+    // primo pezzo compare subito; gli stampi con «subito» hanno già il titolo o la scheda sullo schermo dall'inizio
+    if (tema === 'crema' && !st.subito && ordine.length) {
+      const primo = ordine.reduce((a, b) => (istanti[b] < istanti[a] ? b : a));
+      if (istanti[primo] > 0.6) istanti[primo] = 0.25;
+    }
     const t = (chiave, riserva) => Math.min(sc.durata - 0.6, istanti[chiave] ?? riserva);
     const id = `s${i + 1}-${sc.stampo}`;
     // bitParla: Bit è in scena per tutto il video (bit.mjs), quindi la chiusura non mette il suo
@@ -156,12 +163,22 @@ export async function monta(piano, dir) {
   hf(['render', '-o', 'video.mp4', '--fps', '30', '--quality', 'delivery', '--quiet'], { cwd: dir, timeout: 1800000 });
   if (!fs.existsSync(d('video.mp4'))) throw new Error('Montaggio non riuscito: video.mp4 mancante');
   // 24/11/2026: negli Short la scritta «Full test on the channel. Subscribe» negli ultimi 2 secondi (iscrizione.mjs)
-  if (formato === 'verticale' && !piano.senzaIscrizione) {
+  // 23/12/2026: con la chiusura crema l'invito è disegnato nella scena (pulsante SUBSCRIBE): la fascia scura copriva Bit
+  const invitoInScena = tema === 'crema' && scene.at(-1)?.stampo === 'chiusura';
+  if (formato === 'verticale' && !piano.senzaIscrizione && !invitoInScena) {
     fs.copyFileSync(path.join(QUI, 'fonti', 'JetBrains_Mono.ttf'), d('iscrizione.ttf'));
     const r = spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', 'video.mp4', '-vf', filtroShort(totale), '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', 'video-iscrizione.mp4'], { cwd: dir });
     if (r.status !== 0) throw new Error(`Scritta dell'iscrizione non aggiunta: ${r.stderr}`);
     fs.renameSync(d('video-iscrizione.mp4'), d('video.mp4'));
     fs.rmSync(d('iscrizione.ttf'), { force: true });
+  }
+
+  // 23/12/2026: i tratti vuoti si vedono nel registro della corsa (avviso, non blocco: il video esce comunque)
+  if (tema === 'crema') {
+    try {
+      const v = vuoti(d('video.mp4'));
+      console.log(v.length ? `::warning::Schermo vuoto nello Short: ${v.map((x) => `${x.da}-${x.a} s`).join(', ')}` : 'Schermo: nessun tratto vuoto');
+    } catch (e) { console.log(`Controllo dello schermo vuoto saltato: ${e.message}`); }
   }
 
   // 5. copertina: la scena scelta dal piano, quando è completa

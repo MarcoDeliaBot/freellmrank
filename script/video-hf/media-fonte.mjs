@@ -84,6 +84,9 @@ const etichetta = (alt, i) => {
   return a.length >= 3 && a.length <= 22 && !/^(image|img|screenshot|picture|banner|logo)\s*\d*$/i.test(a) ? a : `Preview ${i + 1}`;
 };
 
+// «SOURCE · NVIDIA»: il nome della fonte, solo se è corto
+const testoPillola = (f) => { const n = String(f.nome || '').trim().toUpperCase(); return n && n.length <= 24 ? `SOURCE · ${n}` : ''; };
+
 export async function mediaFonte(notizia, cartella) {
   const fonte = scegliFonte(notizia);
   if (!fonte) return { motivo: 'nessuna fonte ufficiale o GitHub' };
@@ -98,6 +101,8 @@ export async function mediaFonte(notizia, cartella) {
   const out = { fonte: fonte.url, pagina: null, immagini: [] };
   if (foto.ok && fs.existsSync(larga) && fs.existsSync(stretta)) {
     out.pagina = { media: larga, mediaVerticale: stretta, rapporto: 1.6, rapportoVerticale: 0.875,
+      // 23/12/2026, crema v3: nello Short la pagina è una prova: pillola con la fonte e titolo evidenziato
+      ...(testoPillola(fonte) ? { pillola: testoPillola(fonte) } : {}), ...(foto.evidenze?.length ? { evidenze: foto.evidenze } : {}),
       didascalia: corto(indirizzo.length <= 48 ? indirizzo : u.host.replace(/^www\./, ''), 48), credito: 'Screenshot of the source page' };
   }
   const gh = repoDi(fonte.url);

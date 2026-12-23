@@ -7,6 +7,7 @@
 // in righe compatte). Tutte le misure si decidono qui con impagina(), che valida() prova in entrambi i formati: se una cosa
 // non entra in uno dei due, valida() la rifiuta.
 import { C, scena, s3, esc, misura, attacchi, formatoDi, TEMA } from '../base.mjs';
+import { tavola, tinte, nero, grassetto, COLONNA } from '../tavola.mjs';
 
 const MONO = 0.6; // JetBrains Mono: ogni carattere 0.6 em
 const SERIF = 0.55; // Source Serif 4, media prudente per testi misti
@@ -162,8 +163,48 @@ function testoCampo(p, nome, v, max, obbligatorio) {
 const SPUNTA = (f, colore) => `<svg width="${f}" height="${f}" viewBox="0 0 24 24" fill="none"><path d="M4 12.5 L9.5 18 L20 6.5" stroke="${colore}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const CROCE = (f, colore) => `<svg width="${f}" height="${f}" viewBox="0 0 24 24" fill="none"><path d="M6 6 L18 18 M18 6 L6 18" stroke="${colore}" stroke-width="3" stroke-linecap="round"/></svg>`;
 
+// Barre grandi della crema (23/12/2026): negli Short, fino a 4 voci senza riferimento, scala o segni. Nomi e binari sono sullo
+// schermo da subito; ogni barra si riempie quando la voce nomina la riga, col valore bianco dentro la punta.
+export const grandi = (dati, formato) => TEMA.nome === 'crema' && formato === 'verticale' && dati.voci.length <= 4
+  && !rifDi(dati) && daDi(dati) === 0 && !dati.voci.some(segnoDi);
+function barreGrandi({ id, px, dati, durata, t, etichetta, numero }) {
+  const K = tinte(), V = dati.voci, n = V.length, sotto = pulito(dati.sotto);
+  const conNota = V.some((v) => pulito(v.nota));
+  const testa = sotto ? 66 : 0, riga = 64 + (conNota ? 42 : 0) + 78 + 44;
+  const alto = testa + n * riga - 44;
+  // percentuali: la barra piena è il 100%, se no un 95% sembrerebbe tutto
+  const percento = V.every((v) => /%$/.test(testoDi(v)) && numeroDi(v.valore) <= 100);
+  const max = percento ? 100 : Math.max(...V.map((v) => numeroDi(v.valore)));
+  const ev = Number.isInteger(dati.evidenza) ? dati.evidenza : -1;
+  const altri = [K.rivale, K.terzo];
+  let giro = 0;
+  const tinta = V.map((_, i) => (ev < 0 || i === ev ? K.noi : altri[giro++ % 2]));
+  let prima = 0.2;
+  const tempi = V.map((_, i) => { prima = Math.min(durata - 1.1, Math.max(prima + 0.3, t(`v${i + 1}`, durata * (0.14 + (0.62 * i) / Math.max(1, n - 1))))); return prima; });
+  const css = `
+    #${px}sotto { position: absolute; left: 0; right: 0; top: -14px; text-align: center; ${grassetto()} font-size: ${misura(sotto || 'x', { larghezza: COLONNA, max: 34, min: 26, fattore: 0.6 })}px; line-height: 44px; color: ${C.crema2}; white-space: nowrap; }
+    .${px}rigab { position: absolute; left: 0; width: ${COLONNA}px; height: ${riga - 44}px; }
+    .${px}nomeb { position: absolute; left: 0; top: 0; ${grassetto()} line-height: 56px; white-space: nowrap; }
+    .${px}notab { position: absolute; left: 0; top: 56px; font-family: "Inter", sans-serif; font-weight: 700; font-size: 32px; line-height: 40px; color: ${C.crema2}; white-space: nowrap; }
+    .${px}binario { position: absolute; left: 0; bottom: 0; width: ${COLONNA}px; height: 78px; border-radius: 39px; background: ${C.scuro}; overflow: hidden; }
+    .${px}piena { position: absolute; left: 0; top: 0; height: 78px; border-radius: 39px; display: flex; align-items: center; justify-content: flex-end; }
+    .${px}val { ${nero()} font-size: 46px; line-height: 78px; color: #ffffff; padding: 0 30px; white-space: nowrap; }
+    .${px}fuori { position: absolute; top: 0; ${nero()} font-size: 46px; line-height: 78px; white-space: nowrap; opacity: 0; }`;
+  const pezzi = V.map((v, i) => {
+    const nome = pulito(v.nome), nota = pulito(v.nota), testo = testoDi(v);
+    const lung = Math.max(78, Math.round((numeroDi(v.valore) / max) * COLONNA));
+    const dentro = testo.length * 46 * 0.64 + 60 <= lung;
+    return { lung, dentro, corpo: `<div class="${px}rigab" style="top:${testa + i * riga}px">
+        <div class="${px}nomeb" style="color:${tinta[i].testo};font-size:${misura(nome, { larghezza: COLONNA, max: 48, min: 34, fattore: 0.6 })}px">${esc(nome)}</div>${nota ? `<div class="${px}notab">${esc(nota)}</div>` : ''}
+        <div class="${px}binario"><div class="${px}piena" id="${px}b${i}" style="width:${lung}px;background:${tinta[i].pieno}">${dentro ? `<span class="${px}val">${esc(testo)}</span>` : ''}</div>${dentro ? '' : `<span class="${px}fuori" id="${px}f${i}" style="left:${lung + 22}px;color:${tinta[i].testo}">${esc(testo)}</span>`}</div></div>` };
+  });
+  const anima = pezzi.map((p, i) => `tl.fromTo(q("#${px}b${i}"), { x: ${-p.lung - 4} }, { x: 0, duration: 0.9, ease: "power3.out" }, ${s3(tempi[i])});${p.dentro ? '' : ` tl.fromTo(q("#${px}f${i}"), { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, ${s3(tempi[i] + 0.5)});`}`).join('\n      ');
+  return tavola({ id, px, durata, etichetta, numero, formato: 'verticale', titolo: pulito(dati.titolo), alto, css, corpo: (sotto ? `<div id="${px}sotto">${esc(sotto)}</div>` : '') + pezzi.map((p) => p.corpo).join(''), anima });
+}
+
 export default {
   nome: 'barre',
+  subito: true, // titolo sullo schermo entro 0,6 s
   descrizione: 'horizontal bar chart of 2-10 items with one number each: weekly ranking of free models by Arena points (scala.da 1400, riferimento = best paid model as a dashed line), memory a model needs vs graphics cards (GB, segno si/no = fits or not), speed on one card (tok/s); the voice names the title, then the items in order',
   schema: '{ "titolo": "max 40", "sotto": "optional small line, max 50", "voci": [{ "nome": "max 28", "valore": 1491, "testo": "shown at the bar end, e.g. 1491 or 6 GB or 49 tok/s, max 12", "nota": "optional, max 34", "segno": "si|no|" }] (2-10 voci; valore is a number), "riferimento": { "nome": "max 28", "valore": 1532, "testo": "max 12" } (optional: dashed line, e.g. the best paid model), "scala": { "da": 1400 } (optional: where the axis starts, below every valore; without it, 0), "evidenza": 0 (optional: index of the highlighted voce) }',
 
@@ -228,6 +269,7 @@ export default {
   },
 
   html({ id, px, dati, durata, t, etichetta, numero, formato = 'orizzontale' }) {
+    if (grandi(dati, formato)) return barreGrandi({ id, px, dati, durata, t, etichetta, numero });
     const G = impagina(dati, formato === 'verticale' ? 'verticale' : 'orizzontale');
     const { vert, W, M, n } = G;
     const ev = Number.isInteger(dati.evidenza) ? dati.evidenza : -1;

@@ -9,10 +9,10 @@ const fine = { stampo: 'chiusura', dati: { invito: 'canale' } };
 const totale = (scene) => scene.reduce((n, s) => n + parole(s.stampo === 'chiusura' ? chiusura.voceFissa(s.dati, 'verticale') : s.voce), 0);
 
 test('lo Short del modello nuovo: gancio, grafico, chiusura (come nuovo-molmo3-8b)', () => {
-  // parole vere di nuovo-molmo3-8b: 9, 7, 18, 9 + chiusura 15 = 58 (27,8 s)
+  // parole vere di nuovo-molmo3-8b: 9, 7, 18, 9 + chiusura (7 dal 23/12/2026, prima 15: ora ci sta anche il contesto)
   const piano = [sc('numero', 9), sc('nome', 7), sc('barre', 18), sc('numero', 9), fine];
   const r = accorcia(piano);
-  assert.deepEqual(r.map((s) => s.stampo), ['numero', 'barre', 'chiusura']);
+  assert.deepEqual(r.map((s) => s.stampo), ['numero', 'barre', 'numero', 'chiusura']);
   assert.ok(totale(r) <= MAX_PAROLE_SHORT);
 });
 
