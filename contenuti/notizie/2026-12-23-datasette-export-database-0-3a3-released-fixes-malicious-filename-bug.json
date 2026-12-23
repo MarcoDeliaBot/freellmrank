@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-23-datasette-export-database-0-3a3-released-fixes-malicious-filename-bug",
+ "titolo": "datasette-export-database 0.3a3 released, fixes malicious filename bug",
+ "descr": "Version 0.3a3 of the datasette-export-database plugin was released on 22 December 2026, addressing a code‑execution flaw triggered by crafted filenames.",
+ "tema": "Software",
+ "paragrafi": [
+  "The datasette-export-database plugin reached version 0.3a3 on 22 December 2026. It lets users export a mutable SQLite database on demand.",
+  "The update patches a bug that let a malicious filename trigger code execution during export.",
+  "The vulnerability was logged as issue #8 and was spotted by Claude Opus 5.6 while the plugin was being integrated into another project.",
+  "The GitHub commit for 0.3a3 carries a verified GPG signature (key ID B5690EEEBB952194).",
+  "The release is marked as a pre‑release and is available from the datasette-export-database repository on GitHub."
+ ],
+ "perche": [
+  "The fix removes a security risk for developers who rely on datasette to move SQLite data, making their pipelines safer. Users of free or locally hosted AI tools benefit from a more secure export path, supporting trustworthy data handling in open‑source AI projects."
+ ],
+ "pubblicato": "2026-12-23",
+ "titoloFonte": "datasette-export-database 0.3a3",
+ "fonti": [
+  {
+   "nome": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "titolo": "datasette-export-database 0.3a3",
+   "ufficiale": false,
+   "data": "2026-12-22"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/datasette/datasette-export-database/releases/tag/0.3a3",
+   "titolo": "Release 0.3a3 · datasette/datasette-export-database · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-22"
+  }
+ ],
+ "frasiTolte": 0
+}

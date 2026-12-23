@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-23-sambanova-boosts-inference-throughput-using-existing-nvidia-hardware",
+ "titolo": "SambaNova boosts inference throughput using existing Nvidia hardware",
+ "descr": "SambaNova adds air cooled racks beside Nvidia GPUs, claiming a threefold throughput gain and greener, lower‑cost AI inference.",
+ "tema": "Hardware",
+ "paragrafi": [
+  "SambaNova announced a strategy to improve AI inference by using customers' existing data‑center equipment.",
+  "The company pairs Nvidia GPUs for the compute‑heavy prefill stage with its own RDUs for the memory‑bandwidth‑intensive decode stage, a design called disaggregated inference.",
+  "CEO Rodrigo Liang said a SambaNova rack placed next to Nvidia hardware can increase total throughput by three times.",
+  "The solution uses air cooled modules that can be installed in brownfield data centers without new liquid cooling or construction, extending the life of older infrastructure.",
+  "The approach seeks to lower the time and cost needed to achieve a financial return on AI inference investments."
+ ],
+ "perche": [
+  "Enterprises can gain higher token throughput and lower operating expense while avoiding fresh capital outlay. Developers of free or locally hosted models can tap the same efficiency gains on compatible Nvidia GPUs paired with SambaNova decode units, reducing hardware budget for high‑volume workloads."
+ ],
+ "pubblicato": "2026-12-23",
+ "titoloFonte": "AI inference meets infrastructure reality as SambaNova puts existing data centers to work",
+ "fonti": [
+  {
+   "nome": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/22/sambanova-sustainable-inference-aifactoriesdatacenters/",
+   "titolo": "AI inference meets infrastructure reality as SambaNova puts existing data centers to work",
+   "ufficiale": false,
+   "data": "2026-12-23"
+  },
+  {
+   "nome": "sambanova.ai",
+   "url": "https://sambanova.ai/blog/understanding-disaggregated-inference",
+   "titolo": "Disaggregated Inference Explained for Enterprise AI",
+   "ufficiale": true,
+   "data": "2026-07-03"
+  }
+ ],
+ "frasiTolte": 0
+}
