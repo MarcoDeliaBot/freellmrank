@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-23-skyphone-v0-3-1-lets-android-phones-stream-screen-to-chatgpt-skydive-v",
+ "titolo": "Skyphone v0.3.1 lets Android phones stream screen to ChatGPT Skydive via Rust CLI",
+ "descr": "The open‑source Rust tool streams Android screens to ChatGPT’s Skydive engine over WebRTC and accepts voice or text commands.",
+ "tema": "Software",
+ "paragrafi": [
+  "Skyphone is a single‑binary Rust command‑line interface that streams an Android phone’s screen to ChatGPT’s Skydive realtime computer‑use engine using WebRTC.",
+  "Version 0.3.1 runs on Android 13+ as a signed APK that works without a computer, USB, or ADB, allowing voice control directly on the device.",
+  "For computer‑based sessions, users connect the phone via USB or wireless ADB, preview the screen locally, and then sign in with a paid ChatGPT subscription (Plus, Pro, or ProMax) to enable Skydive control.",
+  "Direct device tools such as screenshot, tap, swipe, and launch_app work without Skydive, while Skydive commands require the paid subscription.",
+  "The app includes optional screen‑annotation overlay, microphone access for voice, and can recover from network interruptions for up to three minutes."
+ ],
+ "perche": [
+  "Skyphone expands how users can interact with Android devices by linking them to ChatGPT’s real‑time AI agent, offering a hands‑free interface for tasks like opening settings or checking battery level. For those preferring free or locally hosted models, the tool still provides basic device control without the Skydive service, but full AI‑driven interaction depends on a paid ChatGPT plan."
+ ],
+ "pubblicato": "2026-12-23",
+ "titoloFonte": "qybaihe/skyphone: Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands ",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/qybaihe/skyphone",
+   "titolo": "qybaihe/skyphone: Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands ",
+   "ufficiale": false,
+   "data": "2026-12-20"
+  }
+ ],
+ "frasiTolte": 0
+}
