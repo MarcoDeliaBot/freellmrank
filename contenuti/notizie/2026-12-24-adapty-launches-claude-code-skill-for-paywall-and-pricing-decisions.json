@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-24-adapty-launches-claude-code-skill-for-paywall-and-pricing-decisions",
+ "titolo": "Adapty launches Claude Code skill for paywall and pricing decisions",
+ "descr": "The new GitHub project helps subscription apps test pricing, offering audit, test, and revenue analysis commands.",
+ "tema": "Software",
+ "paragrafi": [
+  "The repository adaptyteam/paywall-expert provides a Claude Code skill that advises on paywall and pricing choices for subscription apps.",
+  "It offers commands such as /paywall-expert audit, test, price, compare, next, apple, build and log, each returning specific analyses or recommendations.",
+  "The skill evaluates net revenue per user rather than conversion alone, using scripted math from its Python scripts and data from Adapty's State of Paywalls 2026 report.",
+  "Installation options include adding the plugin via Claude Code, cloning the repo, or using npx for Codex and Cursor agents.",
+  "The project is MIT‑licensed, has 1.0k stars, and is not officially endorsed by Adapty."
+ ],
+ "perche": [
+  "Developers of subscription services can automate pricing experiments without building custom analytics, speeding up decision cycles. For users seeking free or locally run AI tools, the skill runs on any system with Python 3.8+, fitting the growing demand for open‑source, cost‑effective AI utilities."
+ ],
+ "pubblicato": "2026-12-24",
+ "titoloFonte": "adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/adaptyteam/paywall-expert",
+   "titolo": "adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+   "ufficiale": false,
+   "data": "2026-12-24"
+  }
+ ],
+ "frasiTolte": 0
+}
