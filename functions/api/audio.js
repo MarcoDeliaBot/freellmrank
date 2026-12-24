@@ -5,6 +5,7 @@
 // Tetto giornaliero a parte (TETTO_AUDIO) e poche prove al giorno per visitatore. Non conserviamo né audio né testo.
 // Legami (impostati nel progetto Pages): AI = Workers AI, PROVA = KV per i contatori, SALE = segreto.
 import { AUDIO_STT, AUDIO_TTS, TETTO_AUDIO, AUDIO_PER_VISITATORE } from '../../script/cf-modelli.mjs';
+import { tipoErroreAI, QUOTA_FINITA, MODELLO_SPENTO } from '../../script/errore-ai.mjs';
 
 const ORIGINI = ['https://freellmarena.com', 'http://127.0.0.1:8788', 'http://localhost:8788'];
 const json = (dati, stato = 200) => new Response(JSON.stringify(dati), { status: stato, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
@@ -71,8 +72,11 @@ export async function onRequestPost({ request, env }) {
     r = tipo === 'stt'
       ? await env.AI.run(AUDIO_STT.id, { audio: wav, task: 'transcribe' })
       : await env.AI.run(AUDIO_TTS.id, { prompt: testo, lang: lingua });
-  } catch {
-    return json({ errore: 'The model did not answer. Try again in a minute.' }, 502);
+  } catch (e) {
+    const tipoErrore = tipoErroreAI(e);
+    if (tipoErrore === 'altro') return json({ errore: 'The model did not answer. Try again in a minute.' }, 502);
+    await env.PROVA.put(chiaveIp, String(usate), { expirationTtl: 60 * 60 * 26 }); // la prova non si conta
+    return tipoErrore === 'spento' ? json({ errore: MODELLO_SPENTO }, 410) : json({ errore: QUOTA_FINITA, quota: true }, 429);
   }
   const rimaste = AUDIO_PER_VISITATORE - usate - 1;
 

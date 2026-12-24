@@ -7,7 +7,7 @@ import { skillTutorial, conflictsRecent } from './tutorial.mjs';
 import { onRequestPost } from '../../functions/api/scrivi.js';
 import { explain } from './spiega.mjs';
 import { groundedExplanation } from './verifica.mjs';
-import { TETTI_SCRIVI, TETTO_NEURONS, TETTO_ARENA, TETTO_AUDIO } from '../cf-modelli.mjs';
+import { TETTI_SCRIVI, TETTO_NEURONS, TETTO_ARENA, TETTO_AUDIO, QUOTA_ALTRI_PROGETTI } from '../cf-modelli.mjs';
 import { STAMPI, STAMPI_NOTIZIE } from '../video-hf/stampi/index.mjs';
 import { duplicateIssues, textIssues } from './copione.mjs';
 
@@ -44,7 +44,7 @@ test('skill/tutorial budgets are separate, bounded and preserve the free total a
     store.set(key,200);assert.equal((await onRequestPost({request:request(),env})).status,429);
   }
   assert.equal(TETTI_SCRIVI.notizie,1500);
-  assert.equal(Object.values(TETTI_SCRIVI).reduce((a,b)=>a+b,0)+TETTO_NEURONS+TETTO_ARENA+TETTO_AUDIO,10000);
+  assert.equal(Object.values(TETTI_SCRIVI).reduce((a,b)=>a+b,0)+TETTO_NEURONS+TETTO_ARENA+TETTO_AUDIO+QUOTA_ALTRI_PROGETTI,10000);
   assert.equal([...store.keys()].some(k=>k.startsWith('scrivi-spesa-notizie')),false);
 });
 test('budget exhaustion falls back without another writer or another scope',async()=>{

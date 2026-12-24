@@ -3,21 +3,24 @@
 // max: token massimi della risposta · extra: opzioni per spegnere il "ragionamento", che consuma token
 // Lo usano sia la build (quali pagine hanno il riquadro) sia functions/api/try.js (il tetto giornaliero).
 export const CF_MODELLI = [
-  { arena: ['glm-5.3-flash'], id: '@cf/zai-org/glm-5.3-flash', pin: 0.15, pout: 0.5, max: 700, extra: { thinking: { type: 'disabled' } } },
   { arena: ['glm-4.7-flash'], id: '@cf/zai-org/glm-4.7-flash', pin: 0.0605, pout: 0.4, max: 700, extra: { thinking: { type: 'disabled' } } },
-  { arena: ['kimi-k2.6'], id: '@cf/moonshotai/kimi-k2.6', pin: 0.95, pout: 4, max: 450, extra: { chat_template_kwargs: { thinking: false } } },
-  { arena: ['deepseek-v4-flash'], id: '@cf/deepseek-ai/deepseek-v4-flash-0731', pin: 0.44, pout: 1.32, max: 600, extra: { chat_template_kwargs: { thinking: false } } },
-  { arena: ['deepseek-v4-pro'], id: '@cf/deepseek-ai/deepseek-v4-pro-0813', pin: 1.32, pout: 3.96, max: 450, extra: { chat_template_kwargs: { thinking: false } } },
   { arena: ['gpt-oss-120b'], id: '@cf/openai/gpt-oss-120b', pin: 0.35, pout: 0.75, max: 700, extra: { reasoning_effort: 'low' } },
   { arena: ['gpt-oss-20b'], id: '@cf/openai/gpt-oss-20b', pin: 0.2, pout: 0.3, max: 700, extra: { reasoning_effort: 'low' } },
   { arena: ['gemma-4-26b-a4b'], id: '@cf/google/gemma-4-26b-a4b-it', pin: 0.1, pout: 0.3, max: 600, extra: { chat_template_kwargs: { enable_thinking: false } } },
   { arena: ['qwen3.8-27b'], id: '@cf/qwen/qwen3.8-27b', pin: 0.45, pout: 3.2, max: 450, extra: { chat_template_kwargs: { enable_thinking: false } } },
-  // qwen3-30b: col ragionamento spento la risposta finisce nel campo sbagliato; acceso costa poco
-  { arena: ['qwen3-30b-a3b'], id: '@cf/qwen/qwen3-30b-a3b-fp8', pin: 0.0509, pout: 0.335, max: 1400 },
   { arena: ['llama-4-scout-17b-16e-instruct'], id: '@cf/meta/llama-4-scout-17b-16e-instruct', pin: 0.27, pout: 0.85, max: 600 },
   { arena: ['mistral-small-3.1-24b-instruct-2503'], id: '@cf/mistralai/mistral-small-3.1-24b-instruct', pin: 0.351, pout: 0.555, max: 600 },
   { arena: ['llama-3.3-70b-instruct'], id: '@cf/meta/llama-3.3-70b-instruct-fp8-fast', pin: 0.293, pout: 2.253, max: 500 },
-  { arena: ['llama-3.1-8b-instruct'], id: '@cf/meta/llama-3.1-8b-instruct-fp8', pin: 0.152, pout: 0.287, max: 600 },
+];
+// Spenti da Cloudflare il 20/11/2026 (errore 5028, developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations):
+// niente riquadro «Try it now» e niente duelli. Restano qui i nomi, perché i voti già dati restano in classifica.
+export const CF_SPENTI = [
+  { arena: ['glm-5.3-flash'], id: '@cf/zai-org/glm-5.3-flash' },
+  { arena: ['kimi-k2.6'], id: '@cf/moonshotai/kimi-k2.6' },
+  { arena: ['deepseek-v4-flash'], id: '@cf/deepseek-ai/deepseek-v4-flash-0731' },
+  { arena: ['deepseek-v4-pro'], id: '@cf/deepseek-ai/deepseek-v4-pro-0813' },
+  { arena: ['qwen3-30b-a3b'], id: '@cf/qwen/qwen3-30b-a3b-fp8' },
+  { arena: ['llama-3.1-8b-instruct'], id: '@cf/meta/llama-3.1-8b-instruct-fp8' },
 ];
 
 // Quota gratis Cloudflare: 10.000 neurons al giorno (UTC). Ci fermiamo prima, con margine,
@@ -34,7 +37,7 @@ export const SECONDI_MINIMI = 4; // un voto dato prima di leggere le due rispost
 // Free Arena: solo modelli veloci (rispondono in pochi secondi), così il visitatore non aspetta
 export const ARENA_MODELLI = [
   '@cf/openai/gpt-oss-20b', '@cf/openai/gpt-oss-120b', '@cf/google/gemma-4-26b-a4b-it', '@cf/mistralai/mistral-small-3.1-24b-instruct',
-  '@cf/meta/llama-3.1-8b-instruct-fp8', '@cf/meta/llama-4-scout-17b-16e-instruct', '@cf/qwen/qwen3-30b-a3b-fp8', '@cf/deepseek-ai/deepseek-v4-flash-0731',
+  '@cf/meta/llama-4-scout-17b-16e-instruct', '@cf/zai-org/glm-4.7-flash',
 ];
 export const ARENA_CATEGORIE = ['chat', 'code', 'writing', 'other'];
 export const DOMANDE_PER_VISITATORE = 5;
@@ -95,7 +98,7 @@ export const perNomeProva = (nome) => perNomeArena(nome) || (QWEN_ATTIVO ? cerca
 // Il browser converte la registrazione in WAV 16 kHz mono, così il server conosce la durata esatta.
 export const AUDIO_STT = { id: '@cf/openai/whisper-large-v3-turbo', neuronsMinuto: 46.63, secondiMax: 30 };
 export const AUDIO_TTS = { id: '@cf/myshell-ai/melotts', neuronsMinuto: 18.63, caratteriMax: 300, lingue: ['en', 'es', 'fr', 'zh', 'ja', 'ko'] };
-export const TETTO_AUDIO = 1000;
+export const TETTO_AUDIO = 300;
 export const AUDIO_PER_VISITATORE = 6;
 // Scrittura automatica (functions/api/scrivi.js): un tetto per uso, ognuno col suo contatore.
 // bozze: articolo del blog e post social (20/10/2026); traduzioni: frasi nuove del sito (21/10); video: copioni dei video lunghi (22/10).
@@ -104,5 +107,9 @@ export const AUDIO_PER_VISITATORE = 6;
 // e il 23 sera DeepInfer è rimasto fuori per il tetto); con le fonti tagliate a 6.000 caratteri un articolo costa ~120-170
 // 31/10: 400 neurons dai piani video alle spiegazioni skill/tutorial. Totale
 // invariato a 10.000, notizie sempre 1.500; contatori dedicati e fallback a quota finita.
-export const TETTI_SCRIVI = { bozze: 1000, traduzioni: 2500, video: 2600, notizie: 1500, skill: 200, tutorial: 200 };
+// 24/12/2026: la quota è di tutto l'account Cloudflare, non solo del sito. Dal 20/12 il Worker «segreti-foto» ne usa circa 3.600
+// al giorno (21 foto da 173 neurons il 23/12) e i visitatori restavano a zero. I nostri tetti ora sommano 6.400: visitatori 1.000
+// (Try it now + Arena), audio 300, scrittura 5.100. Le notizie restano a 1.500; oltre il tetto scrive Groq (script/bozze.mjs).
+export const QUOTA_ALTRI_PROGETTI = 3600;
+export const TETTI_SCRIVI = { bozze: 600, traduzioni: 1300, video: 1500, notizie: 1500, skill: 100, tutorial: 100 };
 export const TETTO_SCRIVI = TETTI_SCRIVI.bozze;

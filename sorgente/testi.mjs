@@ -3,7 +3,7 @@
 // l'HTML. Il simulatore "Run at home" ha i suoi in run-at-home-testi.mjs.
 // {nome} nel testo = valore passato a t(). Le chiavi che finiscono con 1 / N sono singolare / plurale (tn()).
 // Nella build (Node, niente document) la lingua è sempre l'inglese: gpu-table.mjs scrive l'HTML inglese da tradurre.
-const TESTI = {
+export const TESTI = {
   en: {
     erroreGenerico: 'Something went wrong. Try again in a minute.', nessunaConnessione: 'No connection. Try again.',
     diModelli: '{n} of {tot} models', entranoIn: ' fit in {gb} GB',
@@ -57,6 +57,7 @@ const TESTI = {
     sRegIlleggibile: 'The recording could not be read. Try again.', sRegVuota: 'The recording is empty. Speak for at least a second.',
     sSecondi: 'Keep it under {n} seconds.', sScriviTesto: 'Write some text first.', sTestoLungo: 'Keep the text under {n} characters.',
     sAudioFiniti: 'You used your {n} free audio tries for today. Come back tomorrow.', sAudioTutti: 'Today’s free audio tries are finished for everyone. They come back at midnight UTC.',
+    sQuotaFinita: 'The free AI quota of this site is used up for everyone right now. Try again later today or tomorrow.', sModelloSpento: 'This model is no longer available to try here.',
     sNonRisponde: 'The model did not answer. Try again in a minute.', sNoAudio: 'The model returned no audio. Try a shorter text.',
     sNessunaParola: '(No words heard. Speak closer to the microphone.)', sTroppiVoti: 'That is a lot of votes for today. Thank you! Come back tomorrow.',
     sScriviPagina: 'Write which page has the mistake.', sScriviCosa: 'Write what is wrong, in a few words.', sCaratteri: 'Keep it under {n} characters.',
@@ -109,6 +110,7 @@ const TESTI = {
     sRegIlleggibile: 'Non è stato possibile leggere la registrazione. Riprova.', sRegVuota: 'La registrazione è vuota. Parla per almeno un secondo.',
     sSecondi: 'Deve durare meno di {n} secondi.', sScriviTesto: 'Scrivi prima un testo.', sTestoLungo: 'Il testo deve stare sotto i {n} caratteri.',
     sAudioFiniti: 'Hai usato le tue {n} prove audio gratis di oggi. Torna domani.', sAudioTutti: 'Le prove audio gratis di oggi sono finite per tutti. Tornano a mezzanotte UTC.',
+    sQuotaFinita: 'La quota gratis di AI di questo sito è finita per tutti, per ora. Riprova più tardi o domani.', sModelloSpento: 'Questo modello non si può più provare qui.',
     sNonRisponde: 'Il modello non ha risposto. Riprova fra un minuto.', sNoAudio: 'Il modello non ha restituito audio. Prova un testo più corto.',
     sNessunaParola: '(Nessuna parola sentita. Parla più vicino al microfono.)', sTroppiVoti: 'Sono tanti voti per oggi. Grazie! Torna domani.',
     sScriviPagina: 'Scrivi quale pagina ha l\'errore.', sScriviCosa: 'Scrivi cosa non va, in poche parole.', sCaratteri: 'Deve stare sotto i {n} caratteri.',
@@ -161,6 +163,7 @@ const TESTI = {
     sRegIlleggibile: 'No se pudo leer la grabación. Inténtalo de nuevo.', sRegVuota: 'La grabación está vacía. Habla al menos un segundo.',
     sSecondi: 'Debe durar menos de {n} segundos.', sScriviTesto: 'Escribe primero un texto.', sTestoLungo: 'El texto debe tener menos de {n} caracteres.',
     sAudioFiniti: 'Usaste tus {n} pruebas de audio gratis de hoy. Vuelve mañana.', sAudioTutti: 'Las pruebas de audio gratis de hoy se acabaron para todos. Vuelven a medianoche UTC.',
+    sQuotaFinita: 'La cuota gratis de IA de este sitio se acabó para todos por ahora. Inténtalo más tarde o mañana.', sModelloSpento: 'Este modelo ya no se puede probar aquí.',
     sNonRisponde: 'El modelo no respondió. Inténtalo en un minuto.', sNoAudio: 'El modelo no devolvió audio. Prueba un texto más corto.',
     sNessunaParola: '(No se oyeron palabras. Habla más cerca del micrófono.)', sTroppiVoti: 'Son muchos votos por hoy. ¡Gracias! Vuelve mañana.',
     sScriviPagina: 'Escribe qué página tiene el error.', sScriviCosa: 'Escribe qué está mal, en pocas palabras.', sCaratteri: 'Debe tener menos de {n} caracteres.',
@@ -213,6 +216,7 @@ const TESTI = {
     sRegIlleggibile: 'Die Aufnahme konnte nicht gelesen werden. Versuche es erneut.', sRegVuota: 'Die Aufnahme ist leer. Sprich mindestens eine Sekunde.',
     sSecondi: 'Bitte unter {n} Sekunden bleiben.', sScriviTesto: 'Schreib zuerst einen Text.', sTestoLungo: 'Der Text muss unter {n} Zeichen bleiben.',
     sAudioFiniti: 'Du hast deine {n} kostenlosen Audiotests für heute verbraucht. Komm morgen wieder.', sAudioTutti: 'Die kostenlosen Audiotests von heute sind für alle aufgebraucht. Um Mitternacht UTC gibt es neue.',
+    sQuotaFinita: 'Das kostenlose KI-Kontingent dieser Seite ist im Moment für alle aufgebraucht. Versuche es später oder morgen erneut.', sModelloSpento: 'Dieses Modell kann hier nicht mehr ausprobiert werden.',
     sNonRisponde: 'Das Modell hat nicht geantwortet. Versuche es in einer Minute erneut.', sNoAudio: 'Das Modell hat kein Audio geliefert. Versuche einen kürzeren Text.',
     sNessunaParola: '(Keine Wörter erkannt. Sprich näher am Mikrofon.)', sTroppiVoti: 'Das sind viele Stimmen für heute. Danke! Komm morgen wieder.',
     sScriviPagina: 'Schreib, welche Seite den Fehler hat.', sScriviCosa: 'Schreib in wenigen Worten, was falsch ist.', sCaratteri: 'Bitte unter {n} Zeichen bleiben.',
@@ -265,6 +269,7 @@ const TESTI = {
     sRegIlleggibile: 'Impossible de lire l’enregistrement. Réessayez.', sRegVuota: 'L’enregistrement est vide. Parlez au moins une seconde.',
     sSecondi: 'Restez sous {n} secondes.', sScriviTesto: 'Écrivez d’abord un texte.', sTestoLungo: 'Le texte doit faire moins de {n} caractères.',
     sAudioFiniti: 'Vous avez utilisé vos {n} essais audio gratuits d’aujourd’hui. Revenez demain.', sAudioTutti: 'Les essais audio gratuits d’aujourd’hui sont épuisés pour tout le monde. Ils reviennent à minuit UTC.',
+    sQuotaFinita: 'Le quota gratuit d’IA de ce site est épuisé pour tout le monde pour le moment. Réessayez plus tard ou demain.', sModelloSpento: 'Ce modèle ne peut plus être essayé ici.',
     sNonRisponde: 'Le modèle n’a pas répondu. Réessayez dans une minute.', sNoAudio: 'Le modèle n’a renvoyé aucun audio. Essayez un texte plus court.',
     sNessunaParola: '(Aucun mot entendu. Parlez plus près du micro.)', sTroppiVoti: 'Cela fait beaucoup de votes pour aujourd’hui. Merci ! Revenez demain.',
     sScriviPagina: 'Indiquez quelle page contient l’erreur.', sScriviCosa: 'Dites ce qui ne va pas, en quelques mots.', sCaratteri: 'Restez sous {n} caractères.',
@@ -317,6 +322,7 @@ const TESTI = {
     sRegIlleggibile: 'Não foi possível ler a gravação. Tente de novo.', sRegVuota: 'A gravação está vazia. Fale por pelo menos um segundo.',
     sSecondi: 'Deve ter menos de {n} segundos.', sScriviTesto: 'Escreva um texto primeiro.', sTestoLungo: 'O texto deve ter menos de {n} caracteres.',
     sAudioFiniti: 'Você usou seus {n} testes de áudio grátis de hoje. Volte amanhã.', sAudioTutti: 'Os testes de áudio grátis de hoje acabaram para todos. Voltam à meia-noite UTC.',
+    sQuotaFinita: 'A cota grátis de IA deste site acabou para todos por enquanto. Tente mais tarde ou amanhã.', sModelloSpento: 'Este modelo não pode mais ser testado aqui.',
     sNonRisponde: 'O modelo não respondeu. Tente em um minuto.', sNoAudio: 'O modelo não devolveu áudio. Tente um texto mais curto.',
     sNessunaParola: '(Nenhuma palavra ouvida. Fale mais perto do microfone.)', sTroppiVoti: 'São muitos votos por hoje. Obrigado! Volte amanhã.',
     sScriviPagina: 'Escreva qual página tem o erro.', sScriviCosa: 'Escreva o que está errado, em poucas palavras.', sCaratteri: 'Deve ter menos de {n} caracteres.',
@@ -369,6 +375,7 @@ const TESTI = {
     sRegIlleggibile: '録音を読み込めませんでした。もう一度お試しください。', sRegVuota: '録音が空です。1 秒以上話してください。',
     sSecondi: '{n} 秒未満にしてください。', sScriviTesto: 'まずテキストを入力してください。', sTestoLungo: 'テキストは {n} 文字未満にしてください。',
     sAudioFiniti: '今日の無料音声テスト {n} 回を使い切りました。また明日どうぞ。', sAudioTutti: '今日の無料音声テストは全員分が終了しました。UTC の午前 0 時に再開します。',
+    sQuotaFinita: 'このサイトの無料 AI 枠は、現在全員分を使い切りました。後ほど、または明日お試しください。', sModelloSpento: 'このモデルはここでは試せなくなりました。',
     sNonRisponde: 'モデルが回答しませんでした。1 分後にお試しください。', sNoAudio: 'モデルが音声を返しませんでした。短いテキストをお試しください。',
     sNessunaParola: '（言葉が聞き取れませんでした。マイクに近づいて話してください。）', sTroppiVoti: '今日はたくさん投票いただきました。ありがとうございます！また明日どうぞ。',
     sScriviPagina: '誤りのあるページを書いてください。', sScriviCosa: '何が間違っているか、短く書いてください。', sCaratteri: '{n} 文字未満にしてください。',

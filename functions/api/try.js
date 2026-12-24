@@ -5,6 +5,7 @@
 // Dal 24/10/2026 anche i modelli Gemini (GEMINI_MODELLI) con la quota gratis della Gemini API: segreto GEMINI_KEY,
 // un tetto nostro di richieste al giorno (TETTO_GEMINI) e lo stesso limite di domande per visitatore.
 import { CF_MODELLI, GEMINI_MODELLI, TETTO_GEMINI, QWEN_MODELLI, TETTO_QWEN_TOKEN, TETTO_NEURONS, DOMANDE_PER_VISITATORE, LUNGHEZZA_DOMANDA, peggioreNeurons } from '../../script/cf-modelli.mjs';
+import { tipoErroreAI, QUOTA_FINITA, MODELLO_SPENTO } from '../../script/errore-ai.mjs';
 
 const ORIGINI = ['https://freellmarena.com', 'http://127.0.0.1:8788', 'http://localhost:8788'];
 const json = (dati, stato = 200) => new Response(JSON.stringify(dati), { status: stato, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
@@ -36,11 +37,14 @@ export async function onRequestPost({ request, env }) {
   const giorno = new Date().toISOString().slice(0, 10); // la quota Cloudflare riparte a mezzanotte UTC
   const chiaveSpesa = `spesa:${giorno}`;
   const chiaveIp = `ip:${await impronta(request.headers.get('CF-Connecting-IP') || 'x', giorno, env.SALE || '')}`;
-  const [spesaTesto, usateTesto] = await Promise.all([env.PROVA.get(chiaveSpesa), env.PROVA.get(chiaveIp)]);
+  const [spesaTesto, usateTesto, finita] = await Promise.all([env.PROVA.get(chiaveSpesa), env.PROVA.get(chiaveIp), env.PROVA.get('quota-finita')]);
   const spesa = Number(spesaTesto) || 0, usate = Number(usateTesto) || 0;
 
   if (usate >= DOMANDE_PER_VISITATORE) return json({ errore: `You used your ${DOMANDE_PER_VISITATORE} free questions for today. Come back tomorrow, or try the model on the other free sites listed on this page.`, rimaste: 0 }, 429);
   if (spesa + peggioreNeurons(m, domanda.length) > TETTO_NEURONS) return json({ errore: 'Today\'s free questions are finished for everyone. They come back at midnight UTC.', rimaste: 0 }, 429);
+
+  // quota dell'account finita da poco: si risponde subito, senza contare la domanda (il segno dura 10 minuti)
+  if (finita) return json({ errore: QUOTA_FINITA, quota: true }, 429);
 
   // prima si conta la domanda del visitatore, poi si chiama il modello
   await env.PROVA.put(chiaveIp, String(usate + 1), { expirationTtl: 60 * 60 * 26 });
@@ -48,7 +52,13 @@ export async function onRequestPost({ request, env }) {
   try {
     r = await env.AI.run(m.id, { messages: [{ role: 'user', content: domanda }], max_tokens: m.max, ...(m.extra || {}) });
   } catch (e) {
-    return json({ errore: 'The model did not answer. Try again in a minute.' }, 502);
+    const tipo = tipoErroreAI(e);
+    if (tipo === 'altro') return json({ errore: 'The model did not answer. Try again in a minute.' }, 502);
+    // non è colpa del visitatore: la domanda non si conta
+    await env.PROVA.put(chiaveIp, String(usate), { expirationTtl: 60 * 60 * 26 });
+    if (tipo === 'spento') return json({ errore: MODELLO_SPENTO }, 410);
+    await env.PROVA.put('quota-finita', '1', { expirationTtl: 600 });
+    return json({ errore: QUOTA_FINITA, quota: true }, 429);
   }
   const usage = r?.usage || {};
   const scelta = r?.choices?.[0]?.message || {};

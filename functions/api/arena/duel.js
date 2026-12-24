@@ -1,9 +1,10 @@
 // POST /api/arena/duel  {domanda, categoria}  →  {a, b, biglietto, rimasti}
 // Due modelli gratis a caso rispondono alla stessa domanda; i nomi restano nel biglietto firmato.
-// Tetti: 5.000 neurons al giorno per tutta l'arena, 10 duelli al giorno per visitatore.
+// Tetti: TETTO_ARENA neurons al giorno per tutta l'arena, 10 duelli al giorno per visitatore.
 // Legami del progetto Pages: AI (Workers AI), ARENA (D1), SALE (segreto), TURNSTILE_SECRET (facoltativo).
 import { CF_MODELLI, ARENA_MODELLI, ARENA_CATEGORIE, TETTO_ARENA, DUELLI_PER_VISITATORE, LUNGHEZZA_DOMANDA, peggioreNeurons } from '../../../script/cf-modelli.mjs';
 import { json, ORIGINI, oggi, firma, impronta, leggiContatore, aggiungi, pulisci, chiedi } from '../../../script/arena-comune.mjs';
+import { tipoErroreAI, QUOTA_FINITA } from '../../../script/errore-ai.mjs';
 
 const MODELLI = ARENA_MODELLI.map((id) => CF_MODELLI.find((m) => m.id === id)).filter(Boolean);
 
@@ -48,7 +49,11 @@ export async function onRequestPost({ request, env }) {
   let ra, rb;
   try {
     [ra, rb] = await Promise.all([chiedi(env.AI, ma, domanda), chiedi(env.AI, mb, domanda)]);
-  } catch {
+  } catch (e) {
+    if (tipoErroreAI(e) === 'quota') {
+      await aggiungi(db, chiaveIp, -1, giorno); // quota dell'account finita: il duello non si conta e non è costato nulla
+      return json({ errore: QUOTA_FINITA, quota: true }, 429);
+    }
     await aggiungi(db, chiaveSpesa, peggiore, giorno);
     return json({ errore: 'One of the models did not answer. Try again in a minute.' }, 502);
   }

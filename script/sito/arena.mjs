@@ -2,7 +2,7 @@
 // La logica sta in sorgente/arena.js e in functions/api/arena/; qui la pagina e i nomi dei modelli.
 // Grafica dal disegno Stitch di Marco (20/10/2026), ma solo con dati veri: niente nodi, token o duelli inventati.
 import { esc, pagina, NOME_PIENO, URL_SITO } from './comune.mjs';
-import { CF_MODELLI, ARENA_MODELLI, DUELLI_PER_VISITATORE, LUNGHEZZA_DOMANDA, perNomeArena } from '../cf-modelli.mjs';
+import { CF_MODELLI, CF_SPENTI, ARENA_MODELLI, DUELLI_PER_VISITATORE, LUNGHEZZA_DOMANDA } from '../cf-modelli.mjs';
 import { SOGLIA } from '../../functions/api/arena/ranking.js';
 
 // chiave pubblica di Cloudflare Turnstile (widget "Free Arena" creato da Marco il 19/10/2026);
@@ -124,9 +124,10 @@ ${TURNSTILE_SITEKEY ? '<script src="https://challenges.cloudflare.com/turnstile/
 // per ogni modello dell'arena: nome da mostrare e pagina del modello sul sito
 function nomiArena(modelli) {
   const nomi = {};
-  for (const id of ARENA_MODELLI) {
-    const cf = CF_MODELLI.find((m) => m.id === id);
-    const m = modelli.find((x) => [x.nome, ...Object.values(x.nomi || {})].some((n) => perNomeArena(n) === cf));
+  // anche i modelli spenti da Cloudflare: i loro voti restano in classifica e servono nome e pagina
+  for (const id of [...ARENA_MODELLI, ...CF_SPENTI.map((x) => x.id)]) {
+    const cf = [...CF_MODELLI, ...CF_SPENTI].find((m) => m.id === id);
+    const m = modelli.find((x) => [x.nome, ...Object.values(x.nomi || {})].some((n) => cf.arena.includes(String(n).toLowerCase())));
     nomi[id] = { nome: m ? m.nome : cf.arena[0], href: m ? m.href : null };
   }
   return nomi;
@@ -153,6 +154,7 @@ function paginaClassificaArena(dati, blog, nomi) {
 <p class="small"><button type="button" class="link-btn" id="arena-mia-cancella" hidden>Delete my votes from this browser</button></p></div>
 <div class="panel"><h2>How the score works</h2>
 <p class="small">Each vote is a match: the winner gets a point, a tie or “both bad” gives half a point to each. The <a href="https://github.com/lmarena/arena-rank" rel="noopener">Bradley-Terry model</a>, the same one Arena uses, turns all matches into one score per model; 1000 is the average. The ± is the 95% interval: two models whose intervals overlap may be in either order. We store only the votes, never the questions (<a href="/privacy.html#arena">privacy</a>).</p></div>
-<script type="application/json" id="arena-nomi">${JSON.stringify(nomi).replace(/</g, '\\u003c')}</script>`,
+<script type="application/json" id="arena-nomi">${JSON.stringify(nomi).replace(/</g, '\\u003c')}</script>
+<script type="application/json" id="arena-spenti">${JSON.stringify(CF_SPENTI.map((x) => x.id))}</script>`,
   });
 }
