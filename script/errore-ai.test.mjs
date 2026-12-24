@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { onRequestPost as prova } from '../functions/api/try.js';
 import { onRequestPost as audio } from '../functions/api/audio.js';
+import { onRequestPost as duello } from '../functions/api/arena/duel.js';
 import { tipoErroreAI, QUOTA_FINITA, MODELLO_SPENTO } from './errore-ai.mjs';
 import { CF_MODELLI, CF_SPENTI, ARENA_MODELLI } from './cf-modelli.mjs';
 import { TESTI } from '../sorgente/testi.mjs';
@@ -50,4 +51,21 @@ test('nessun modello spento fra quelli da provare o nei duelli; messaggi tradott
   assert.equal(TESTI.en.sQuotaFinita, QUOTA_FINITA);
   assert.equal(TESTI.en.sModelloSpento, MODELLO_SPENTO);
   for (const l of Object.keys(TESTI)) assert.ok(TESTI[l].sQuotaFinita && TESTI[l].sModelloSpento, l);
+});
+// D1 finto: solo le due istruzioni dei contatori
+const d1 = () => { const m = new Map(); return { m, prepare: (sql) => ({ bind: (k, v) => ({ first: async () => (m.has(k) ? { valore: m.get(k) } : null), run: async () => { if (sql.startsWith('INSERT')) m.set(k, (m.get(k) || 0) + v); } }) }) }; };
+const spesaArena = (db) => [...db.m].filter(([k]) => k.startsWith('arena-spesa:')).reduce((s, [, v]) => s + v, 0);
+const duelli = (db) => [...db.m].filter(([k]) => k.startsWith('arena-ip:')).map(([, v]) => v);
+test('arena: un duello fallito non consuma il tetto; a quota finita non si conta nemmeno il duello', async () => {
+  let ARENA = d1();
+  let r = await chiedi(duello, { ARENA, SALE: 'prova', AI: { run: async () => { throw new Error(QUOTA); } } }, { domanda: 'alfa beta gamma' });
+  assert.equal(r.status, 429); assert.equal((await r.json()).errore, QUOTA_FINITA);
+  assert.equal(spesaArena(ARENA), 0); assert.deepEqual(duelli(ARENA), [0]);
+  ARENA = d1();
+  let n = 0;
+  r = await chiedi(duello, { ARENA, SALE: 'prova', AI: { run: async () => { if (n++) throw new Error('5026: errore'); return { response: 'ok', usage: { neurons: 7 } }; } } }, { domanda: 'alfa beta gamma' });
+  assert.equal(r.status, 502); assert.equal(spesaArena(ARENA), 7); assert.deepEqual(duelli(ARENA), [1]);
+  ARENA = d1();
+  r = await chiedi(duello, { ARENA, SALE: 'prova', AI: { run: async () => ({ response: 'ok', usage: { neurons: 7 } }) } }, { domanda: 'alfa beta gamma' });
+  assert.equal(r.status, 200); assert.equal(spesaArena(ARENA), 14);
 });

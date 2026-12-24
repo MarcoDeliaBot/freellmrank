@@ -46,18 +46,20 @@ export async function onRequestPost({ request, env }) {
 
   // prima si conta il duello, poi si chiamano i modelli
   await aggiungi(db, chiaveIp, 1, giorno);
-  let ra, rb;
-  try {
-    [ra, rb] = await Promise.all([chiedi(env.AI, ma, domanda), chiedi(env.AI, mb, domanda)]);
-  } catch (e) {
-    if (tipoErroreAI(e) === 'quota') {
-      await aggiungi(db, chiaveIp, -1, giorno); // quota dell'account finita: il duello non si conta e non è costato nulla
+  const esiti = await Promise.allSettled([chiedi(env.AI, ma, domanda), chiedi(env.AI, mb, domanda)]);
+  // si conta solo chi ha risposto: un errore di Workers AI costa 0 neurons (misurato il 24/12/2026). Prima un duello fallito
+  // addebitava il costo massimo dei due modelli, e pochi errori chiudevano l'arena a tutti fino a mezzanotte
+  const costo = esiti.reduce((t, e, k) => t + (e.status === 'fulfilled' ? e.value.neurons ?? peggioreNeurons([ma, mb][k], domanda.length) : 0), 0);
+  if (costo) await aggiungi(db, chiaveSpesa, costo, giorno);
+  const errore = esiti.find((e) => e.status === 'rejected');
+  if (errore) {
+    if (esiti.some((e) => e.status === 'rejected' && tipoErroreAI(e.reason) === 'quota')) {
+      await aggiungi(db, chiaveIp, -1, giorno); // quota dell'account finita: il duello non si conta
       return json({ errore: QUOTA_FINITA, quota: true }, 429);
     }
-    await aggiungi(db, chiaveSpesa, peggiore, giorno);
     return json({ errore: 'One of the models did not answer. Try again in a minute.' }, 502);
   }
-  await aggiungi(db, chiaveSpesa, (ra.neurons ?? peggioreNeurons(ma, domanda.length)) + (rb.neurons ?? peggioreNeurons(mb, domanda.length)), giorno);
+  const [ra, rb] = esiti.map((e) => e.value);
   if (Math.random() < 0.05) await pulisci(db, giorno); // ogni tanto via i contatori dei giorni passati
 
   if (!ra.testo || !rb.testo) return json({ errore: 'One of the models returned an empty answer. Try a clearer question.', rimasti: DUELLI_PER_VISITATORE - usati - 1 }, 502);
