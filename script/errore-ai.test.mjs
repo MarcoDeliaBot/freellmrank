@@ -41,8 +41,12 @@ test('Try it now: modello spento 410, errore generico 502, risposta buona contat
   assert.equal(r.status, 200); assert.deepEqual(contate(PROVA), ['1']);
 });
 test('audio: stessa regola', async () => {
-  const r = await chiedi(audio, { PROVA: kv(), AI: { run: async () => { throw new Error(QUOTA); } } }, { tipo: 'tts', testo: 'alfa', lingua: 'en' });
+  const wav = Buffer.alloc(32044); // un secondo di silenzio, WAV 16 kHz mono 16 bit
+  wav.write('RIFF', 0); wav.write('WAVEfmt ', 8); wav.writeUInt16LE(1, 20); wav.writeUInt16LE(1, 22); wav.writeUInt32LE(16000, 24); wav.writeUInt16LE(16, 34);
+  const PROVA = kv();
+  const r = await chiedi(audio, { PROVA, AI: { run: async () => { throw new Error(QUOTA); } } }, { tipo: 'stt', audio: wav.toString('base64') });
   assert.equal(r.status, 429); assert.equal((await r.json()).errore, QUOTA_FINITA);
+  assert.deepEqual([...PROVA.m.values()], ['0']); // la prova non si conta
 });
 test('nessun modello spento fra quelli da provare o nei duelli; messaggi tradotti in ogni lingua', () => {
   const vivi = CF_MODELLI.map((m) => m.id);

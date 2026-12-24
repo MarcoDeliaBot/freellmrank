@@ -93,11 +93,12 @@ export function apiGratisPer(nome) {
 }
 export const perNomeProva = (nome) => perNomeArena(nome) || (QWEN_ATTIVO ? cerca(QWEN_MODELLI, nome) : undefined) || (GEMINI_ATTIVO ? cerca(GEMINI_MODELLI, nome) : undefined);
 
-// Prova audio sulla pagina /audio (decisione del 20/10/2026): voce → testo e testo → voce, modelli aperti.
-// Listino Cloudflare 20/10/2026: whisper-large-v3-turbo 46,63 neurons al minuto di audio, melotts 18,63.
+// Prova audio sulla pagina /audio (decisione del 20/10/2026): voce → testo, modello aperto.
+// Listino Cloudflare 24/12/2026: whisper-large-v3-turbo 46,63 neurons al minuto di audio.
+// Testo → voce tolto il 24/12/2026: Cloudflare ha spento melotts il 20/11/2026 (errore 5028) e le voci rimaste, Deepgram Aura,
+// costano 1.364 (aura-1) o 2.727 (aura-2) neurons ogni 1.000 caratteri: con TETTO_AUDIO sono circa 220 o 110 caratteri al giorno per tutto il sito.
 // Il browser converte la registrazione in WAV 16 kHz mono, così il server conosce la durata esatta.
 export const AUDIO_STT = { id: '@cf/openai/whisper-large-v3-turbo', neuronsMinuto: 46.63, secondiMax: 30 };
-export const AUDIO_TTS = { id: '@cf/myshell-ai/melotts', neuronsMinuto: 18.63, caratteriMax: 300, lingue: ['en', 'es', 'fr', 'zh', 'ja', 'ko'] };
 export const TETTO_AUDIO = 300;
 export const AUDIO_PER_VISITATORE = 6;
 // Scrittura automatica (functions/api/scrivi.js): un tetto per uso, ognuno col suo contatore.
