@@ -1,0 +1,89 @@
+{
+ "nome": "modello-agent-venus-125ba6b",
+ "titolo": "Agent-Venus-125BA6B: Hardware Needed and How to Run It Free",
+ "miniatura": [
+  "~112 GB memory",
+  "180B parameters"
+ ],
+ "descrizione": "Agent-Venus-125BA6B uses a mixture-of-experts design with 125 billion total parameters and 6 billion active ones. It ranks first on most agentic benchmarks while maintaining top-tier safety scores.\n\nSize: 180B parameters (60.9B active) · context 256K · memory at 4-bit about 112 GB.\nMac Studio M3 Ultra 512 GB: about 15 tokens/s\nModel card: https://huggingface.co/inclusionAI/Agent-Venus-125BA6B\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "Agent-Venus-125BA6B",
+  "InclusionAI"
+ ],
+ "condividi": "Agent-Venus-125BA6B by InclusionAI: 180B parameters, about 112 GB at 4-bit; smallest home machine that holds it: Mac Studio M3 Ultra 512 GB. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "Agent-Venus-125BA6B: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "Agent-Venus-125BA6B: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "Agent-Venus-125BA6B: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "Agent-Venus-125BA6B : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "Agent-Venus-125BA6B: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "Agent-Venus-125BA6B",
+    "gb": 112,
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Agent-Venus-125BA6B",
+    "vel": 15,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "miniaturaFatta": "~112 GB memory",
+ "voce": [
+  "Agent-Venus-125BA6B uses 125 billion total parameters but activates only 6 billion per token. It ranks first on 17 out of 20 agentic capability benchmarks according to the model card.",
+  "Agent-Venus is a family of multimodal mixture-of-experts agents. The 125 billion variant is built on the Qwen3.8-Flash-Next base model. It is designed to work with tools, files, browsers, and desktop applications. The key feature is efficiency. While the model has 125 billion total parameters, it activates only 6 billion parameters for each token. This approach allows the model to maintain high capability while reducing the computational load during inference. It trains the models to complete tasks efficiently while respecting the scope of user requests.",
+  "InclusionAI released two versions of Agent-Venus. The flagship model is Agent-Venus-125BA6B with 125 billion total parameters and 6 billion active parameters. There is also a smaller version called Agent-Venus-35BA3B. It has 35 billion total parameters and 3 billion active parameters. The smaller model is built on the Qwen4-35B-A3B base. This gives users a choice depending on their hardware capabilities. Both models are available on Hugging Face for download.",
+  "According to the model card, the 125B model ranks first outright on 17 of 20 capability benchmarks. It shares first place on Skill-Use with the 35B model. The mean capability score is 68.2 percent. This is higher than the 64.7 percent mean for DeepSeek and 64.3 for the 35B Venus model. However, DeepSeek leads on Terminal-Bench 4.1 and ALE-CLI. The 125B model shows strong performance in tool use and computer use tasks. It particularly excels in OSWorld and WebArena evaluations.",
+  "Safety is a major focus for this model. Across 10 behavioral safety benchmarks, the 125B model scored 85.6. The 35B model scored 81.6. Both exceeded the highest baseline score of 80.5 received by other models. The AA Safety Index v1 overall score is 77.9 for the larger model. This indicates a strong balance between capability and safety. The model performs well on refusal rates and harmful skill benchmarks.",
+  "The model card highlights significant efficiency gains. Across 16 benchmarks, the 125B model improved all scores compared to its base. It also generated fewer tokens on 12 of those benchmarks. For example, on VisBrowse, the model reduced generated tokens by 61.7 percent. It gained 5.4 percentage points in capability at the same time. This means the model does the same work with less output. This improves speed and lowers costs during operation.",
+  "This model is suitable for users with powerful hardware. High memory requirements limit it to specialized workstations or servers. It is ideal for developers building complex agentic systems. If you need high safety scores alongside strong capability, this is a strong option. It works well with vLLM frameworks. Check your specific hardware requirements before deployment. The model is not yet rated in public arenas.",
+  "What do you need to run it at home? At 4-bit it takes about 112 gigabytes of memory. The smallest home machine that holds it fully is the Mac Studio M3 Ultra 512 GB. On the Mac Studio M3 Ultra 512 GB it writes about 15 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face, under the license written in its model card. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare Agent Venus 125BA6B with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-agent-venus-125ba6b",
+ "pubblicato": "2026-12-24"
+}

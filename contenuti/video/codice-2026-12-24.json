@@ -1,0 +1,87 @@
+{
+ "nome": "codice-2026-12-24",
+ "titolo": "Best FREE AI for Coding This Week (24 December 2026): Top 10",
+ "descrizione": "The free AI coding report for the week of 24 December 2026, from Arena: blind votes on the WebDev leaderboard (apps and websites built from one prompt) and the Agent coding index (real coding sessions of agents).\n\nTop 10 free coding models:\n1. DeepSeek-V4.1-Flash-20261214 (Max) (DeepSeek): 1701\n2. GLM-5.4 (Max) (GLM (Z.ai)): 1692\n3. Kimi K3.1 Pro (Max) (Kimi (Moonshot)): 1682\n4. Qwen3.8-Max (Qwen (Alibaba)): 1671\n5. Qwen3.8-Max (0902) (Qwen (Alibaba)): 1667\n6. Kimi K3 (Max) (Kimi (Moonshot)): 1659\n7. Mistral 5 Flash (max) (Mistral): 1657\n8. Inkling 2 Small (Thinky): 1639\n9. MiMo-V2.6-Flash (Xiaomi): 1636\n10. Hy4 preview (Tencent): 1631\nBest paid coding model: GPT-6.3 Astra (Max) (1938).\n\nBest free coding agents (Arena Agent coding): DeepSeek-V4.1-Flash-20261214 (Max) (#28 of 81), Kimi K3.1 Pro (Max) (#29 of 81), Mistral 5 Flash (max) (#30 of 81), GLM-5.4 (Max) (#35 of 81), Ergo (#37 of 81).\n\nBest coding model at home: RTX 3060 12 GB + 32 GB RAM: Qwen4-35B-A3B (#68 of 177 in WebDev), about 54 tokens per second; RTX 4090 + 64 GB RAM: Qwen3.8-27B (#57 of 177 in WebDev), about 43 tokens per second; Mac M4 Max 128 GB: Qwen3.8-27B (#57 of 177 in WebDev), about 23 tokens per second.\n\nThree kinds of free: open weights run on your own computer, free forever. Free APIs work online with daily limits and can end at any time. Free trials give new accounts credit for a few months, then you pay.\n\nEvery free model, with sizes, speeds and where to use it free: https://freellmarena.com",
+ "tag": [
+  "free AI for coding",
+  "best free coding model",
+  "AI coding",
+  "local LLM for coding",
+  "open source AI",
+  "coding agent"
+ ],
+ "condividi": "Free AI for coding this week: DeepSeek-V4.1-Flash-20261214 (Max) leads the free models at 1701, 237 points behind GPT-6.3 Astra (Max). Full report: https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "hardware": {
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "Qwen4-35B-A3B",
+    "vel": 54,
+    "dove": "ram"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Qwen3.8-27B",
+    "vel": 43,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Qwen3.8-27B",
+    "vel": 23,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "titoli": [
+  "Free AI for coding is",
+  "Top 10 free coding models",
+  "Places 4 to 10",
+  "What free means",
+  "Of the top 30 coding models",
+  "Who moved this week",
+  "2 new on the coding board",
+  "Best free coding agents",
+  "Best coding model at home",
+  "Every free AI model, updated every night"
+ ],
+ "miniaturaFatta": "32 GB RAM",
+ "voce": [
+  "This is the free AI coding report for the week of 24 December 2026. The best free model for coding is 237 points behind the best paid one. Let's see which free models write the best code, and which one you can run at home.",
+  "Here are the ten best free models for coding, ranked by blind votes of developers on Arena's WebDev leaderboard: two anonymous models build the same app, and people pick the better one. In first place, DeepSeek V4.1 Flash Max from DeepSeek, with 1701 points. Then GLM 5.4 Max, and Kimi K3.1 Pro Max. The dashed line is the best paid model.",
+  "From fourth to tenth: Qwen3.8 Max, 1671; Qwen3.8 Max 0902, 1667; Kimi K3 Max, 1659; Mistral 5 Flash max, 1657; Inkling 2 Small, 1639; MiMo V2.6 Flash, 1636; Hy4 preview, 1631.",
+  "A quick note on what free means here. Open weights models you download and run on your own computer, free forever. A free API works online with daily limits, and the provider can change or end it at any time. A free trial gives new accounts credit for a few months, then you pay.",
+  "Of the top 30 coding models on Arena, paid ones included, 5 can be used for free, and 3 have open weights you can download.",
+  "The biggest move in coding this week: DeepSeek V4.1 Flash Max went down 9 points.",
+  "2 free models entered the coding leaderboard this week. The highest is Mistral 5 Flash max, at number 33 overall.",
+  "So far, the WebDev leaderboard: apps built from a single prompt. For coding agents, the ones that plan, edit files and run commands on their own, Arena has a separate coding index. The best free agents there are DeepSeek V4.1 Flash Max, number 28; Kimi K3.1 Pro Max, number 29; Mistral 5 Flash max, number 30; GLM 5.4 Max, number 35.",
+  "Which coding model can you run at home? On an RTX 30 60 with 32 gigabytes of RAM, the best free coding model is Qwen4 35B A3B, at about 54 tokens per second. It is number 68 of 177 on the WebDev leaderboard. On an RTX 40 90 with 64 gigabytes of RAM, the best free coding model is Qwen3.8 27B, at about 43 tokens per second. It is number 57 of 177 on the WebDev leaderboard. On a Mac M4 Max, the best free coding model is Qwen3.8 27B, at about 23 tokens per second.",
+  "Every free model, with its coding score, size and speed, is on FreeLLMArena, updated every night. The link is in the description. See you next week."
+ ],
+ "release": "video-codice-2026-12-24",
+ "pubblicato": "2026-12-24"
+}
