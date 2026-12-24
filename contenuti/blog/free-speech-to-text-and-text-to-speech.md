@@ -44,10 +44,10 @@ FreeLLMArena measures text-to-speech quality with blind human votes. Higher scor
 
 ## How to try the models on FreeLLMArena
 
-Visitors can test two models on the **audio** page without an account:
+Visitors can try both on the **audio** page without an account:
 
 * Transcribe up to 30 seconds of audio with **Whisper Large v3 Turbo**. This model appears in the speech-to-text table with a 4.54 % WER.  
-* Generate speech from text with **MeloTTS**.
+* Generate speech from text with the open **Piper** voices, in Italian, German and Portuguese.
 
 ## Running the models locally
 

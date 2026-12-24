@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { esc, pagina, NOME_PIENO, RADICE, fmtNum, fmtData, spiega, barraSezioni, nuovo, VER } from './comune.mjs';
 import { barre } from './grafici.mjs';
-import { AUDIO_STT, AUDIO_TTS, AUDIO_PER_VISITATORE } from '../cf-modelli.mjs';
+import { AUDIO_STT, AUDIO_PER_VISITATORE } from '../cf-modelli.mjs';
 
 // voci Piper per il browser: id, nome mostrato, lingua dell'esempio, MB da scaricare (elenco della libreria, 20/10/2026)
 const VOCI_PIPER = [
@@ -38,21 +38,14 @@ export function paginaAudio(dati, blog) {
   const righeTts = (lista) => lista.map((m, i) => `<tr><td class="n">${i + 1}</td><td><a href="${space(m.space)}" rel="noopener">${esc(nomeBreve(m.space))}</a><br><span class="small muted">${esc(m.space)}</span></td>
 <td class="n"><b>${m.punteggio}</b></td><td class="n">±${m.ic ?? '—'}</td><td class="n">${fmtNum(m.voti)}</td><td class="n">${m.ultimo ? fmtData(m.ultimo) : '—'}</td></tr>`).join('');
 
-  // riquadro «Try it now»: due modelli aperti su Cloudflare Workers AI, con la loro posizione nelle nostre classifiche
+  // riquadro «Try it now»: Whisper su Cloudflare Workers AI, con la sua posizione nella nostra classifica, e le voci Piper
   const posAsr = asr.findIndex((m) => m.repo === 'openai/whisper-large-v3-turbo') + 1;
-  const posTts = a.tts.findIndex((m) => /melotts/i.test(m.space)) + 1;
-  const NOMI_LINGUE = { en: 'English', es: 'Spanish', fr: 'French', zh: 'Chinese', ja: 'Japanese', ko: 'Korean' };
   const prova = `<div class="panel prova" id="try-audio" data-secondi="${AUDIO_STT.secondiMax}"><h2>Try it now${nuovo('2026-10-20')}</h2>
 <p class="small muted">No account, no payment. ${AUDIO_PER_VISITATORE} tries a day per visitor. It runs on <a href="https://developers.cloudflare.com/workers-ai/" rel="noopener">Cloudflare Workers AI</a>. We do not store your voice or your text. Do not record personal data.</p>
 <div class="prova-audio">
 <div data-parte="stt"><h3>Speech to text</h3><p class="small">Whisper Large v3 Turbo by OpenAI${posAsr ? `, #${posAsr} in the ranking below` : ''}. Speak up to ${AUDIO_STT.secondiMax} seconds, in any language.</p>
 <div class="row"><button type="button" class="btn primary reg">Record</button><label class="btn">Upload a file<input type="file" accept="audio/*" hidden></label></div>
 <p class="small muted prova-stato" aria-live="polite"></p><div class="prova-risposta" hidden></div></div>
-<div data-parte="tts"><h3>Text to speech</h3><p class="small">MeloTTS by MyShell${posTts ? `, #${posTts} in the ranking below` : ''}. Up to ${AUDIO_TTS.caratteriMax} characters.</p>
-<form class="prova-form"><label for="tts-text" class="small">Your text</label>
-<textarea id="tts-text" rows="3" maxlength="${AUDIO_TTS.caratteriMax}" required placeholder="Example: Free models can now read text aloud on your own computer."></textarea>
-<div class="row"><select aria-label="Language">${AUDIO_TTS.lingue.map((l) => `<option value="${l}">${NOMI_LINGUE[l]}</option>`).join('')}</select><button type="submit" class="btn primary">Speak</button></div></form>
-<p class="small muted prova-stato" aria-live="polite"></p><audio controls hidden></audio></div>
 </div>
 <div class="panel piper" id="piper"><h3>Text to speech in Italian, German and Portuguese${nuovo('2026-10-20')}</h3>
 <p class="small">Piper voices (open source, MIT license), on our free voice server at Hugging Face: nothing to download, no account. Your text is not stored. If the server is busy, you can run the same voice in your browser instead.</p>
@@ -64,7 +57,7 @@ export function paginaAudio(dati, blog) {
 <p class="small muted prova-stato" aria-live="polite"></p><audio controls hidden></audio>
 <p class="small muted">Up to 600 characters. The free server wakes up after a quiet period, so the first try can take about 30 seconds. Running in your browser downloads the voice once (28 to 64 MB, plus about 10 MB for the engine) and works best on a computer.</p></div>
 <script type="module" src="/audio-piper.js?v=${VER}"></script>
-<p class="small muted">These two are the open audio models Cloudflare runs for free; the top of the rankings below is better, but has to run on your own computer or on Hugging Face.</p></div>`;
+<p class="small muted">The top models in the rankings below are better, but have to run on your own computer or on Hugging Face.</p></div>`;
 
   pagina({
     file: 'audio.html', attiva: '/audio.html', dati, blog, script: 'audio-try.js',

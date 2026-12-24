@@ -1,4 +1,4 @@
-// Riquadro "Try it now" della pagina /audio: voce → testo (registra o carica un file) e testo → voce.
+// Riquadro "Try it now" della pagina /audio: voce → testo (registra o carica un file).
 // La voce si converte qui, nel browser, in WAV 16 kHz mono: il server ne conosce la durata esatta (e il costo).
 import { t, tn, tServer } from './testi.mjs';
 const box = document.getElementById('try-audio');
@@ -96,35 +96,4 @@ if (box) {
     }, 250);
   });
   file.addEventListener('change', () => { if (file.files[0]) trascrivi(file.files[0]); file.value = ''; });
-
-  // ---- testo → voce
-  const tts = box.querySelector('[data-parte="tts"]');
-  const form = tts.querySelector('form');
-  const campo = tts.querySelector('textarea');
-  const lingua = tts.querySelector('select');
-  const tastoT = tts.querySelector('button');
-  const statoT = tts.querySelector('.prova-stato');
-  const lettore = tts.querySelector('audio');
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const testo = campo.value.trim();
-    if (!testo) return;
-    tastoT.disabled = true;
-    statoT.textContent = t('parlo');
-    lettore.hidden = true;
-    try {
-      const d = await chiedi({ tipo: 'tts', testo, lingua: lingua.value });
-      const byte = Uint8Array.from(atob(d.audio), (c) => c.charCodeAt(0));
-      if (lettore.src) URL.revokeObjectURL(lettore.src);
-      lettore.src = URL.createObjectURL(new Blob([byte], { type: d.tipoAudio }));
-      lettore.hidden = false;
-      lettore.play().catch(() => {});
-      statoT.textContent = `${t('secondiVoce', { s: d.secondi })} ${rimasteTesto(d.rimaste)}`;
-      tastoT.disabled = d.rimaste <= 0;
-      if (window.gtag) window.gtag('event', 'prova_audio', { tipo: 'tts' });
-    } catch (err) {
-      statoT.textContent = err.message;
-      tastoT.disabled = err.rimaste === 0;
-    }
-  });
 }
