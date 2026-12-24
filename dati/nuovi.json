@@ -5,7 +5,23 @@
   "org": "inclusionAI",
   "parametri": 56823261843,
   "download": 0,
-  "like": 15,
+  "like": 34,
+  "tipo": "image-text-to-text",
+  "creato": "2026-12-22",
+  "gated": false,
+  "cat": [
+   "chat",
+   "vision"
+  ],
+  "fonte": "hf"
+ },
+ {
+  "repo": "inclusionAI/Agent-Venus-125BA6B",
+  "nome": "Agent-Venus-125BA6B",
+  "org": "inclusionAI",
+  "parametri": 179999981459,
+  "download": 0,
+  "like": 22,
   "tipo": "image-text-to-text",
   "creato": "2026-12-22",
   "gated": false,
@@ -21,7 +37,7 @@
   "org": "nvidia",
   "parametri": 4116202816,
   "download": 645,
-  "like": 57,
+  "like": 136,
   "tipo": "text-generation",
   "creato": "2026-12-20",
   "gated": false,
@@ -36,7 +52,7 @@
   "org": "nvidia",
   "parametri": 31577937344,
   "download": 14012,
-  "like": 884,
+  "like": 954,
   "tipo": "text-generation",
   "creato": "2026-12-18",
   "gated": false,
@@ -51,7 +67,7 @@
   "org": "kandinskylab",
   "parametri": 2030654528,
   "download": 802,
-  "like": 31,
+  "like": 32,
   "tipo": "image-to-image",
   "creato": "2026-12-18",
   "gated": false,
@@ -66,7 +82,7 @@
   "org": "PrimeIntellect",
   "parametri": 284334567511,
   "download": 2282,
-  "like": 218,
+  "like": 240,
   "tipo": "text-generation",
   "creato": "2026-12-18",
   "gated": false,
@@ -82,7 +98,7 @@
   "org": "deepseek-ai",
   "parametri": 763205315794,
   "download": 175509,
-  "like": 4794,
+  "like": 4884,
   "tipo": "image-text-to-text",
   "creato": "2026-12-12",
   "gated": false,
@@ -162,7 +178,7 @@
   "org": "microsoft",
   "parametri": 852985920,
   "download": 2272,
-  "like": 15,
+  "like": 16,
   "tipo": "image-text-to-text",
   "creato": "2026-12-04",
   "gated": false,
@@ -241,7 +257,7 @@
   "org": "google",
   "parametri": 25805936206,
   "download": 19723,
-  "like": 1041,
+  "like": 1044,
   "tipo": "image-text-to-text",
   "creato": "2026-12-01",
   "gated": true,
@@ -305,7 +321,7 @@
   "org": "kandinskylab",
   "parametri": 3958950976,
   "download": 18131,
-  "like": 1488,
+  "like": 1489,
   "tipo": "image-to-image",
   "creato": "2026-11-24",
   "gated": false,
@@ -327,21 +343,6 @@
   "cat": [
    "chat",
    "vision"
-  ],
-  "fonte": "hf"
- },
- {
-  "repo": "inclusionAI/LingSante-3.1-flash",
-  "nome": "LingSante-3.1-flash",
-  "org": "inclusionAI",
-  "parametri": 572120680768,
-  "download": 5894,
-  "like": 234,
-  "tipo": "text-generation",
-  "creato": "2026-11-19",
-  "gated": false,
-  "cat": [
-   "chat"
   ],
   "fonte": "hf"
  },
@@ -419,22 +420,6 @@
   "gated": false,
   "cat": [
    "video"
-  ],
-  "fonte": "hf"
- },
- {
-  "repo": "LiquidAI/d1-2B",
-  "nome": "d1-2B",
-  "org": "LiquidAI",
-  "parametri": 1918181888,
-  "download": 16959,
-  "like": 367,
-  "tipo": "image-text-to-text",
-  "creato": "2026-10-24",
-  "gated": false,
-  "cat": [
-   "chat",
-   "vision"
   ],
   "fonte": "hf"
  },
