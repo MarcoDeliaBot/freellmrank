@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-24-boris-cherny-moves-95-of-development-to-claude-code-s-cloud-projects",
+ "titolo": "Boris Cherny moves 95% of development to Claude Code’s cloud projects",
+ "descr": "Claude Code creator now runs most code tasks in the cloud, using auto mode and Slack Tag for the rest.",
+ "tema": "Software",
+ "paragrafi": [
+  "Boris Cherny, who built Claude Code in 2024, now completes about 95% of his work in the tool’s cloud Projects feature and the remaining 5% through Tag on Slack.",
+  "He stopped juggling many terminal windows on his laptop and rarely uses the command line, preferring to give Claude larger assignments that run unattended for hours, days, or weeks.",
+  "Auto mode, included in the Pro, Max, Ultra and Team plans, lets Claude execute commands without security prompts, and Cherny can override decisions with a simple permission command.",
+  "Weekly routines automate tasks such as removing unused code, fuzz testing, fixing flaky tests, shrinking packages and updating documentation, all scheduled through Claude or Tag.",
+  "Cherny also uses the iOS simulator, a Chrome extension, or Docker containers to let Claude verify its work, adding custom verification skills in the .claude/skills/ directory."
+ ],
+ "perche": [
+  "For developers, moving to Claude Code’s cloud reduces local resource strain and enables long‑running, automated code maintenance. Users of free or locally‑run models miss these cloud‑only conveniences, highlighting a trade‑off between control and the productivity gains offered by Claude’s cloud infrastructure."
+ ],
+ "pubblicato": "2026-12-24",
+ "titoloFonte": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+ "fonti": [
+  {
+   "nome": "The Decoder",
+   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+   "titolo": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+   "ufficiale": false,
+   "data": "2026-12-24"
+  },
+  {
+   "nome": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "titolo": "Quoting Boris Cherny",
+   "ufficiale": false,
+   "data": "2026-12-23"
+  }
+ ],
+ "frasiTolte": 0
+}

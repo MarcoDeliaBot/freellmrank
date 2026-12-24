@@ -33183,6 +33183,42 @@
     "tipo": "News"
    },
    "data": "2026-12-24"
+  },
+  "/blog/news-2026-12-24-boris-cherny-moves-95-of-development-to-claude-code-s-cloud-projects.html": {
+   "post": {
+    "slug": "news-2026-12-24-boris-cherny-moves-95-of-development-to-claude-code-s-cloud-projects",
+    "titolo": "Boris Cherny moves 95% of development to Claude Code’s cloud projects",
+    "descr": "Claude Code creator now runs most code tasks in the cloud, using auto mode and Slack Tag for the rest.",
+    "data": "2026-12-24",
+    "tema": "Software",
+    "corpo": "Boris Cherny, who built Claude Code in 2024, now completes about 95% of his work in the tool’s cloud Projects feature and the remaining 5% through Tag on Slack.\n\nHe stopped juggling many terminal windows on his laptop and rarely uses the command line, preferring to give Claude larger assignments that run unattended for hours, days, or weeks.\n\nAuto mode, included in the Pro, Max, Ultra and Team plans, lets Claude execute commands without security prompts, and Cherny can override decisions with a simple permission command.\n\nWeekly routines automate tasks such as removing unused code, fuzz testing, fixing flaky tests, shrinking packages and updating documentation, all scheduled through Claude or Tag.\n\nCherny also uses the iOS simulator, a Chrome extension, or Docker containers to let Claude verify its work, adding custom verification skills in the .claude/skills/ directory.\n\n## What it means for you\n\nFor developers, moving to Claude Code’s cloud reduces local resource strain and enables long‑running, automated code maintenance. Users of free or locally‑run models miss these cloud‑only conveniences, highlighting a trade‑off between control and the productivity gains offered by Claude’s cloud infrastructure.\n\n## Sources\n\n- [How Claude Code's creator Boris Cherny changed the way he works with his own tool](https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/), The Decoder, 24 Dec 2026\n- [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/), Simon Willison, 23 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-24-boris-cherny-moves-95-of-development-to-claude-code-s-cloud-projects).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-24"
+  },
+  "/blog/news-2026-12-24-github-repo-cvhris144-offers-uncensored-ai-image-and-video-generator-f.html": {
+   "post": {
+    "slug": "news-2026-12-24-github-repo-cvhris144-offers-uncensored-ai-image-and-video-generator-f",
+    "titolo": "GitHub repo cvhris144 offers uncensored AI image and video generator for adults",
+    "descr": "The repository provides a free, uncensored AI tool that creates adult images and videos with natural voice and text, linking to a selection page.",
+    "data": "2026-12-24",
+    "tema": "Software",
+    "corpo": "A new GitHub repository named cvhris144/uncensored-ai-photo-video-generators was highlighted on GitHub trending on 2026-12-24.\n\nThe project describes itself as a completely uncensored AI image and video generator for adults (18+) that supports natural voice and text input.\n\nThe repository includes a README and a link to https://aicompaniondesk.com where users can choose the best generator.\n\nThe repo has attracted 1.7k stars, indicating notable community interest despite its niche focus.\n\n## What it means for you\n\nThose preferring free or locally run models can compare it with other free chat models such as Gemini 3.8 Flash or Kimi K3, which dominate the FreeLLMArena rankings.\n\n## On FreeLLMArena\n\nFrom our rankings on 24 Dec 2026, based on Arena's blind votes:\n\n- [Gemini 3.8 Flash (High)](/model/gemini-3-8-flash-high.html): #1 among free chat models\n- [Kimi K3 (Max)](/model/kimi-k3-max.html): #2 among free chat models\n\n## Sources\n\n- [cvhris144/uncensored-ai-photo-video-generators: Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.c](https://github.com/cvhris144/uncensored-ai-photo-video-generators), GitHub trending, 24 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-24-github-repo-cvhris144-offers-uncensored-ai-image-and-video-generator-f).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-24"
+  },
+  "/blog/news-2026-12-24-microsoft-releases-agensh-1-5-an-open-source-multi-agent-coding-harnes.html": {
+   "post": {
+    "slug": "news-2026-12-24-microsoft-releases-agensh-1-5-an-open-source-multi-agent-coding-harnes",
+    "titolo": "Microsoft releases Agensh 1.5, an open‑source multi‑agent coding harness",
+    "descr": "Sixteen Claude agents achieve 75.7% on hard ProgramBench tasks using the same 96 agent‑hours at lower cost than a single agent.",
+    "data": "2026-12-24",
+    "tema": "Research",
+    "corpo": "Microsoft Research announced Agensh 1.5, an open‑source multi‑agent framework that operates without a designated lead agent.\n\nIn benchmark tests, a team of 16 Claude agents reached 75.7% accuracy on five hard ProgramBench tasks, outperforming a single‑agent run while using the same 96 agent‑hours.\n\nThe experiments also showed reduced monetary cost compared with the single‑agent baseline.\n\nThe Agensh repository includes a REPRODUCE.md file that provides step‑by‑step instructions to replicate both ProgramBench and DeepSWE‑Hard experiments on a Linux host with Docker and required tools.\n\nThe framework supports agents such as Copilot, Pi, Codex, and Claude, and uses shared services like a context board, Gitea, and Mattermost for coordination.\n\n## What it means for you\n\nFor developers, Agensh 1.5 offers a reproducible way to explore multi‑agent coding strategies without proprietary licenses. The open‑source nature means it can be run on local hardware, aligning with the growing interest in free and self‑hosted AI solutions.\n\n## Sources\n\n- [Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost](https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/), MarkTechPost, 24 Dec 2026\n- [Agensh/REPRODUCE.md at main · microsoft/Agensh · GitHub](https://github.com/microsoft/Agensh/blob/main/REPRODUCE.md), github.com (official), 24 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-24-microsoft-releases-agensh-1-5-an-open-source-multi-agent-coding-harnes).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-24"
   }
  },
  "ricostruzione": {

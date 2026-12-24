@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-24-microsoft-releases-agensh-1-5-an-open-source-multi-agent-coding-harnes",
+ "titolo": "Microsoft releases Agensh 1.5, an open‑source multi‑agent coding harness",
+ "descr": "Sixteen Claude agents achieve 75.7% on hard ProgramBench tasks using the same 96 agent‑hours at lower cost than a single agent.",
+ "tema": "Research",
+ "paragrafi": [
+  "Microsoft Research announced Agensh 1.5, an open‑source multi‑agent framework that operates without a designated lead agent.",
+  "In benchmark tests, a team of 16 Claude agents reached 75.7% accuracy on five hard ProgramBench tasks, outperforming a single‑agent run while using the same 96 agent‑hours.",
+  "The experiments also showed reduced monetary cost compared with the single‑agent baseline.",
+  "The Agensh repository includes a REPRODUCE.md file that provides step‑by‑step instructions to replicate both ProgramBench and DeepSWE‑Hard experiments on a Linux host with Docker and required tools.",
+  "The framework supports agents such as Copilot, Pi, Codex, and Claude, and uses shared services like a context board, Gitea, and Mattermost for coordination."
+ ],
+ "perche": [
+  "For developers, Agensh 1.5 offers a reproducible way to explore multi‑agent coding strategies without proprietary licenses. The open‑source nature means it can be run on local hardware, aligning with the growing interest in free and self‑hosted AI solutions."
+ ],
+ "pubblicato": "2026-12-24",
+ "titoloFonte": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+   "titolo": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+   "ufficiale": false,
+   "data": "2026-12-24"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/microsoft/Agensh/blob/main/REPRODUCE.md",
+   "titolo": "Agensh/REPRODUCE.md at main · microsoft/Agensh · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-24"
+  }
+ ],
+ "frasiTolte": 0
+}
