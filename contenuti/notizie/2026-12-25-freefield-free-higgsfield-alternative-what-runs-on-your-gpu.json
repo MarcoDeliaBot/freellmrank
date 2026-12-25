@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-25-freefield-free-higgsfield-alternative-what-runs-on-your-gpu",
+ "titolo": "Freefield: a free Higgsfield alternative, and what runs on your GPU",
+ "descr": "Freefield is an open studio with 120 AI apps for images, video and audio. The code is free. Your graphics card, and the license of each model, decide what you can use.",
+ "tema": "Software",
+ "video": false,
+ "paragrafi": [
+  "Freefield rebuilds the creative tools of Higgsfield, a paid AI video service, on top of ComfyUI and models you can download. One app turns a daytime clip into night, another makes a video from a photo, others make images, music and sound effects. The code is on GitHub under the MIT license. Version 1.1 came out on 21 December 2026 and can be installed on Windows or Linux with one command.",
+  "The project lists what fits on each card. Of the 118 apps that load a model, 5 run as they are with 8 GB of video memory, 62 with 12 GB, 63 with 16 GB, 72 with 24 GB and all 118 with 32 GB. Smaller \"lite\" copies of the models add 57 apps on 8 GB and 38 on 24 GB. Most of the rest can borrow normal RAM, but more slowly. These are the project's own estimates, based on file sizes.",
+  "The one-command install needs an NVIDIA card and Docker. The project recommends 24 GB for most apps. We found no instructions for AMD cards. If your card is too small, Freefield can also run on a rented one: that costs money by the hour or by the second.",
+  "Free code does not mean free rules. Every model keeps its own license. FLUX 3 Image Klein, used by 67 apps, allows commercial use of its images only if you earn less than 5 million dollars a year. MiniMax H3, used by 4 apps, excludes the European Union, the United Kingdom, South Korea and the United States from its license.",
+  "For comparison, Higgsfield has a limited free plan, and its cheapest paid plan costs 19 dollars a month for 270 credits (US price before tax, read on 25 December 2026). With Freefield on your own card there are no credits, only the hardware and the electricity."
+ ],
+ "perche": [
+  "Freefield makes sense if you already own a recent NVIDIA card with at least 12 GB, better 24 GB, and you are fine with a download of about 23 GB for the default apps. We have not installed it, so we cannot say how good the results are. The example clips and the timings come from the project.",
+  "Not sure what your card can do? Check it in our [Run at home simulator](/home.html) or compare [graphics cards](/gpus.html). For the license problem, read our [MiniMax H3 guide](/blog/minimax-h3-open-video-model-guide.html)."
+ ],
+ "pubblicato": "2026-12-25",
+ "titoloFonte": "neuregex/freefield: Open-source Higgsfield on ComfyUI",
+ "fonti": [
+  { "nome": "Freefield on GitHub", "url": "https://github.com/neuregex/freefield", "titolo": "neuregex/freefield: Open-source Higgsfield on ComfyUI", "ufficiale": true, "data": "2026-12-21" },
+  { "nome": "Freefield VRAM map", "url": "https://github.com/neuregex/freefield/blob/main/docs/vram-map.md", "titolo": "VRAM map: which apps run on which card", "ufficiale": true, "data": "2026-12-21" },
+  { "nome": "MiniMax on Hugging Face", "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE", "titolo": "MiniMax H3 Community License", "ufficiale": true, "data": "2026-12-25" },
+  { "nome": "Higgsfield", "url": "https://higgsfield.ai/pricing", "titolo": "Higgsfield plans and pricing", "ufficiale": true, "data": "2026-12-25" }
+ ],
+ "frasiTolte": 0
+}
