@@ -1,0 +1,36 @@
+{
+ "nome": "2026-12-25-nvidia-releases-open-source-nano-code2video-agent-that-builds-3d-scene",
+ "titolo": "Nvidia releases open‑source nano‑code2video agent that builds 3D scenes from code",
+ "descr": "Nvidia's nano‑code2video, paired with GPT‑6.3 Astra, generated a rally‑car Blender scene using 515 agents in 33 h, cutting token costs by 69%.",
+ "tema": "Software",
+ "paragrafi": [
+  "Nvidia has open‑sourced a tool called nano‑code2video that turns program code into editable 3D scenes.",
+  "The team demonstrated the system with a rally‑racing scenario where an AI agent built a car in Blender, complete with chassis, tire physics and muddy water on the windshield.",
+  "The demo used the public GPT‑6.3 Astra model.",
+  "A new always‑on nano‑skill reduces token usage. Chen says the skill cuts token costs by 69 %, spending by 53 % and code length by 51 % without lowering video quality.",
+  "All code and the nano‑skill are available on GitHub under the NVlabs/nanolize repository, alongside the nano‑code2video harness and related plugins.",
+  "The work extends Nvidia's earlier Nanolize framework, which rewrites bloated codebases to save tokens before execution."
+ ],
+ "perche": [
+  "The open‑source release lets developers experiment with code‑driven 3D generation without buying proprietary tools, but the pipeline still relies on a paid large model and a GPU cluster. For users who prefer free or locally run models, the project shows how token‑efficiency tricks can lower costs, yet the performance gap remains between free chat models like Gemini 3.8 Flash and Nvidia's GPT‑6.3 Astra‑based system."
+ ],
+ "pubblicato": "2026-12-25",
+ "titoloFonte": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+ "fonti": [
+  {
+   "nome": "The Decoder",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "titolo": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "ufficiale": false,
+   "data": "2026-12-25"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/NVlabs/nanolize",
+   "titolo": "GitHub - NVlabs/nanolize: Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-25"
+  }
+ ],
+ "frasiTolte": 1
+}
