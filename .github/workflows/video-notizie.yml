@@ -56,7 +56,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          # una prova («prova») gira sul ramo da cui parte; i video veri sempre da main
+          ref: ${{ inputs.prova && github.ref || 'main' }}
       - uses: actions/setup-node@v4
         with:
           node-version-file: .node-version
@@ -64,7 +65,7 @@ jobs:
       # installazioni (testi fissi delle guide, gancio dei video, domanda per i commenti, immagini della fonte). Se uno non regge
       # la corsa si ferma in pochi secondi e nessun video va in release
       - name: Test della pipeline video (senza rete né chiavi)
-        run: node --test script/guide-testi-fissi.test.mjs script/piano-gancio.test.mjs script/titoli-domanda.test.mjs script/skill/media-fonte.test.mjs script/brag/notizia-filtro.test.mjs script/n8n-video-youtube.test.mjs script/video-hf/iscrizione.test.mjs script/video-hf/miniatura.test.mjs script/video-hf/corto.test.mjs script/video-hf/tema.test.mjs script/video-hf/crema-v3.test.mjs
+        run: node --test script/guide-testi-fissi.test.mjs script/piano-gancio.test.mjs script/titoli-domanda.test.mjs script/skill/media-fonte.test.mjs script/brag/notizia-filtro.test.mjs script/n8n-video-youtube.test.mjs script/video-hf/iscrizione.test.mjs script/video-hf/miniatura.test.mjs script/video-hf/corto.test.mjs script/video-hf/promessa.test.mjs script/video-hf/tema.test.mjs script/video-hf/crema-v3.test.mjs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

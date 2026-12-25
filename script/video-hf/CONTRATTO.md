@@ -190,6 +190,10 @@ Marco: «SI» all'analisi dello Short YouTube -Tfa4dU_3qM (stesso autore). Vale 
 - **Durata:** Short di notizie 35-45 s (`MAX_PAROLE_NOTIZIA` = 76 parole, `corto.mjs`). Gli altri restano a 44 parole. `breve.mjs` passa
   tutte le scene; `accorcia()` tiene apertura, pagina della fonte (`tieni`) e le prove più forti nell'ordine `FORZA`. Le guide con testi
   fissi restano come prima.
+- **Promessa mantenuta (25/12/2026, Marco: «Sì, applicale»):** il piano porta `promessa` { frase, risposta }, copiate parola per parola
+  dalle voci e controllate da `promessa.mjs`. Nello Short la frase si dice sopra la pagina della fonte (al posto di «Here is the
+  official page.») e la scena con la risposta va per ultima, prima della chiusura: non si toglie e non si taglia prima della risposta.
+  Senza promessa la pagina annuncia la scena dopo («Now look at the numbers.»). Una sola attesa per Short. Il video lungo non cambia.
 - **Chiusura:** al massimo 8 parole; «Link in bio» è scritto, non detto. Il pulsante SUBSCRIBE sta nella scena: la fascia scura di
   `iscrizione.mjs` resta solo per gli Short che non finiscono con `chiusura` (copriva Bit).
 - **Fonte come prova:** `foto-pagina.py` trova le righe del titolo della pagina; `immagine` mette la pillola «SOURCE · NOME» e passa

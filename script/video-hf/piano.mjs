@@ -12,6 +12,7 @@ import { numeri } from '../video-post.mjs';
 import { nomiDi } from '../notizie.mjs';
 import { titoloCorto } from '../brag/titoli-yt.mjs';
 import { leggiFissi, conFissi, trovaVietate } from './fissi.mjs';
+import { trovaPromessa } from './promessa.mjs';
 
 export const semplice = (t) => String(t || '').replace(/[‐‑‒]/g, '-').replace(/\s*[–—]\s*/g, ', ').replace(/[   ]/g, ' ').replace(/\s+/g, ' ').trim();
 const giorno = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -136,7 +137,11 @@ export function controllaPiano(grezzo, n, fissi = n.tipo === 'guida' ? leggiFiss
   // Un'apertura debole non toglie la scena (i fatti reggono), ma il piano non è completo e il modello riprova.
   const debole = scene.length && !aggiunto && !fissi?.apertura ? gancio(scene[0].voce, scene[1]?.voce) : [];
   if (debole.length) problemi.push(`apertura debole: ${debole.join('; ')}`);
-  return { ok, completo: ok && tolte === 0 && !debole.length, tolte, scene, problemi, totale };
+  // 25/12/2026: la promessa dell'apertura deve avere la sua risposta in una scena dopo (promessa.mjs). Due Short su dieci
+  // promettevano e non mantenevano. I testi fissi delle guide non si toccano
+  const pr = scene.length && !fissi ? trovaPromessa(scene, grezzo) : { promessa: null, problemi: [] };
+  problemi.push(...pr.problemi);
+  return { ok, completo: ok && tolte === 0 && !debole.length && !pr.problemi.length, promessa: pr.promessa, tolte, scene, problemi, totale };
 }
 
 // riserva: titolo con il riassunto, poi una scena per paragrafo con la voce che legge il paragrafo; a schermo i punti
@@ -173,7 +178,7 @@ ${elenco}
 Rules:
 - 4 to 6 scenes. The first scene is "titolo" (its "sopra" is ${n.tipo === 'guida' ? '"Guide · ' : '"AI news · '}${giorno(n.pubblicato)}" exactly) or, when ARTICLE has one striking number or one short striking word, "cartello". Do NOT add a closing scene (it is added automatically).
 - THE HOOK. Viewers decide in 2 seconds whether to keep watching. The first sentence of scene 1 is the hook: at most 12 words, the most surprising concrete fact of ARTICLE first (a number, a name, "free", a comparison), stated plainly. Never start with "Today", "In this video", "Welcome", "Hi", "So", "Let's", "Here's", "We" or the channel name. Good: "Google just made 1,000 answers cost one cent." Bad: "Today we look at a new API from Google."
-- THE OPEN LOOP. Scene 1 ends with one short sentence (at most 10 words) that promises something a LATER scene really delivers, using only ARTICLE facts, e.g. "But the price is the real story." Then deliver it later. Never promise what ARTICLE does not contain.
+- THE OPEN LOOP. Scene 1 ends with one short sentence (at most 10 words) that promises something a LATER scene really delivers, using only ARTICLE facts, e.g. "But the price is the real story." Say what is coming (the price, the limit, the license, the score), not a vague tease. Then deliver it later, with the concrete fact. Never promise what ARTICLE does not contain. Copy that sentence, word for word, into "promessa"; copy into "risposta" the exact words of a LATER scene's "voce" (at least 3 words, inside one sentence) that give the answer. One promise only.
 - Keep every scene moving: no scene repeats what an earlier scene already said.
 - PROOF FIRST. Prefer scenes that show evidence: "barre" (2 to 4 values with the same unit), "punteggio" (X of Y), "prezzi" (prices), "duello" (a product answering a named rival), "schema" (how it works, step by step). When ARTICLE states a limit, a catch or what is not included, give it its own scene ("punti" titled "Limits", or the "nota" of "prezzi"): never hide it, never invent one.
 - Use "numero", "numeri", "lista", "confronto", "punteggio", "prezzi", "duello", "schema" or "mappa" only when ARTICLE really has that kind of content ("mappa": ARTICLE names the cities or countries); otherwise "punti".
@@ -181,7 +186,7 @@ Rules:
 - Everything shown on screen ("dati") must also be said in that scene's "voce", in the same order. Show about one on-screen item for every 12 to 15 spoken words: a long voice needs more items, or split it into two scenes.
 - "quando" (optional, inside dati): for each piece, the exact word of "voce" at which it should appear, e.g. {"etichetta": "day"}.
 - "etichetta": a 1-3 word label for the scene, shown small at the top (e.g. "The number", "What's inside").
-Return JSON: {"scene": [{"stampo": "...", "etichetta": "...", "voce": "...", "dati": {...}}]}${bloccoFissi(fissi)}` },
+Return JSON: {"promessa": "...", "risposta": "...", "scene": [{"stampo": "...", "etichetta": "...", "voce": "...", "dati": {...}}]}${bloccoFissi(fissi)}` },
       { role: 'user', content: `ARTICLE:\nTitle: ${semplice(n.titolo)}\nDate: ${giorno(n.pubblicato)}\nSummary: ${semplice(n.descr)}\n${(n.paragrafi || []).map((p, i) => `Paragraph ${i + 1}: ${semplice(p)}`).join('\n')}\nWhy it matters: ${(n.perche || []).map(semplice).join(' ')}\nSources: ${(n.fonti || []).map((f) => f.nome).join(', ')}` },
   ];
   // ogni tentativo riceve i problemi del precedente. 26/10/2026: 5 tentativi invece di 3, ora che c'è Groq come riserva
@@ -193,7 +198,7 @@ Return JSON: {"scene": [{"stampo": "...", "etichetta": "...", "voce": "...", "da
       const c = controllaPiano(grezzo, n, fissi);
       problemi.push(...c.problemi.map((p) => `tentativo ${tentativo}: ${p}`));
       // il migliore: completo, poi accettabile, poi con meno scene perse, poi più parole
-      const voto = (x) => [x.completo ? 1 : 0, x.ok ? 1 : 0, -x.tolte, x.totale];
+      const voto = (x) => [x.completo ? 1 : 0, x.ok ? 1 : 0, -x.tolte, x.promessa ? 1 : 0, x.totale];
       const meglio = (a, b) => { const va = voto(a), vb = voto(b); for (let i = 0; i < va.length; i++) if (va[i] !== vb[i]) return va[i] > vb[i]; return false; };
       if (!migliore || meglio(c, migliore)) migliore = c;
       // resta solo l'ultimo giro di correzioni: con tutti i precedenti la domanda superava gli 8.000 token al minuto di Groq
@@ -217,7 +222,7 @@ Return JSON: {"scene": [{"stampo": "...", "etichetta": "...", "voce": "...", "da
     if (fissi.apertura || r.inserite.length) problemi.push(`testi fissi: ${fissi.apertura ? 'apertura della guida messa in testa' : 'apertura del modello'}${r.inserite.length ? `; frasi aggiunte dal codice perché il piano non le aveva: ${r.inserite.map((x) => `«${x}»`).join(' ')}` : ''}`);
   }
   const copertina = Math.max(0, scene.findIndex((s) => s.stampo === 'numero' || s.stampo === 'numeri'));
-  return { notizia: n.nome, riserva: !ok, problemi, copertina, ...(fissi ? { fissi } : {}), scene: [...scene, { stampo: 'chiusura', etichetta: 'FreeLLMArena' }], grezzi };
+  return { notizia: n.nome, riserva: !ok, problemi, copertina, ...(fissi ? { fissi } : {}), ...(ok && migliore.promessa ? { promessa: migliore.promessa } : {}), scene: [...scene, { stampo: 'chiusura', etichetta: 'FreeLLMArena' }], grezzi };
 }
 
 if (process.argv[1] && import.meta.url.endsWith(path.basename(process.argv[1]))) {
