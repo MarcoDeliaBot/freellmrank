@@ -1,0 +1,50 @@
+{
+ "_nota": "Si corregge a mano. api: API gratuite che Free-LLM non elenca, lette da noi sulle pagine ufficiali; script/radar-api.mjs le unisce ogni giorno all'elenco e le prova come le altre. avvisi: avvertenze mostrate nella scheda dell'API con quell'id, anche se arriva da Free-LLM. Ogni voce ha la pagina ufficiale e la data in cui l'abbiamo letta: senza fonte ufficiale non si aggiunge niente.",
+ "api": [
+  {
+   "id": "experiential",
+   "nome": "Experiential",
+   "sito": "https://www.experientiallabs.ai/",
+   "pagina": null,
+   "tipo": "gateway",
+   "gratis": "rinnovabile",
+   "accessoFonte": "carta",
+   "openai": true,
+   "baseUrl": "https://api.experientiallabs.ai/v1",
+   "serveAccount": null,
+   "limiti": {
+    "minuto": "10 RPM and 250K input tokens per minute, for each free model",
+    "giorno": "1M tokens per day, input plus output, shared by the 3 free models",
+    "crediti": null,
+    "durata": null
+   },
+   "verificatoFonte": true,
+   "ue": null,
+   "modelli": [
+    { "id": "gpt-6-luna", "nome": "GPT-6 Luna", "tipo": "chat", "contesto": null, "vista": false },
+    { "id": "deepseek-flash-latest", "nome": "DeepSeek Flash Latest 1214", "tipo": "chat", "contesto": null, "vista": false },
+    { "id": "clef", "nome": "Clef", "tipo": "decision", "contesto": null, "vista": false }
+   ],
+   "lettaDaNoi": { "url": "https://www.experientiallabs.ai/pricing", "data": "2026-12-25" }
+  }
+ ],
+ "avvisi": {
+  "experiential": [
+   {
+    "titolo": "Card",
+    "testo": "you verify a card with a $1 hold, released automatically. The free plan itself is $0 a month.",
+    "url": "https://www.experientiallabs.ai/pricing",
+    "fonte": "Pricing page",
+    "data": "2026-12-25"
+   },
+   {
+    "etichetta": "Uses your data",
+    "titolo": "Your data",
+    "testo": "on the free plan your prompts and answers are stored and, once de-identified, can be sold or licensed to other companies to train AI. You cannot turn this off on the free plan.",
+    "url": "https://www.experientiallabs.ai/privacy",
+    "fonte": "Privacy policy, section 13",
+    "data": "2026-12-25"
+   }
+  ]
+ }
+}

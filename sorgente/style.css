@@ -1118,6 +1118,7 @@ dialog.cerca::backdrop{background:rgba(2,6,23,.55)}
 .radar-filtri{margin-bottom:.4rem}
 .radar-cerca{font:inherit;font-size:.92rem;padding:.42rem .7rem;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);min-width:min(100%,16rem)}
 .radar-etichette{gap:0}
+.radar-avvisi{display:grid;gap:.35rem;margin:0;padding:.55rem .7rem .55rem 1.5rem;border-radius:6px;background:color-mix(in srgb,var(--bad) 7%,transparent);overflow-wrap:anywhere}
 .radar-modelli{display:flex;flex-wrap:wrap;align-items:center;gap:.1rem}
 .radar-url{display:flex;align-items:center;gap:.4rem;min-width:0}
 .radar-url code{flex:1;min-width:0;font-size:.78rem}
@@ -1127,6 +1128,7 @@ dialog.cerca::backdrop{background:rgba(2,6,23,.55)}
 /* etichette del radar: portano informazioni, quindi leggibili (le .tag del sito sono a 10px) e a contrasto AA */
 .radar-api .tag,.radar-stato{font-size:.72rem}
 .radar-api .tag.bad{color:#be123c}
+@media (prefers-color-scheme:dark){.radar-api .tag.bad{color:#fca5a5}}
 .radar-stato::before{content:"";display:inline-block;width:.45em;height:.45em;border-radius:50%;background:currentColor;margin-right:.4em;vertical-align:.08em}
 
 /* ===== Pagine guida (tutorial e skill), 9/12/2026 =====

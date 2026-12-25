@@ -1,7 +1,8 @@
 // node --test script/radar-api.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { unisci, prova, daFonte } from './radar-api.mjs';
+import fs from 'node:fs';
+import { unisci, prova, daFonte, conNostre, FILE_NOSTRE } from './radar-api.mjs';
 
 const scheda = (id) => ({ id, nome: id.toUpperCase(), openai: true, baseUrl: `https://${id}.example/v1`, modelli: [{ id: 'm1', tipo: 'chat' }] });
 
@@ -72,4 +73,27 @@ test('limite dichiarato dalla API (x-ratelimit-limit-year): letto, tenuto dopo u
 test('daFonte: «no» di Free-LLM vuol dire senza carta, non senza account', () => {
   const a = daFonte({ slug: 'g', name: 'G', type: 'API', category: 'permanent', signup_requirement: 'no', models: [] });
   assert.equal(a.accessoFonte, 'account');
+});
+
+// ---- 25/12/2026: le voci scritte a mano (dati/api-nostre.json) ----
+const nostre = JSON.parse(fs.readFileSync(FILE_NOSTRE, 'utf8'));
+
+test('le nostre API sopravvivono al giro quotidiano, senza doppioni con Free-LLM', () => {
+  const nostra = { ...scheda('n'), lettaDaNoi: { url: 'https://n.example', data: '2026-12-01' } };
+  let s = unisci(null, [scheda('a')], {}, '2026-12-01', { primaVolta: true });
+  s = unisci(s, conNostre([scheda('a')], [nostra]), {}, '2026-12-02');
+  s = unisci(s, conNostre([scheda('a')], [nostra]), { n: { esito: 'su', codice: 401 } }, '2026-12-03');
+  const n = s.api.find((x) => x.id === 'n');
+  assert.equal(n.nascosto, null);
+  assert.equal(n.primaVista, '2026-12-02');
+  assert.equal(s.cambi.filter((c) => c.id === 'n' && c.cosa === 'nuova').length, 1, 'nuova una volta sola');
+  // Free-LLM la aggiunge con un altro id ma lo stesso indirizzo: resta solo la nostra
+  const doppia = { ...scheda('n-labs'), baseUrl: 'https://n.example/openai/v1' };
+  assert.deepEqual(conNostre([scheda('a'), doppia], [nostra]).map((x) => x.id), ['a', 'n']);
+});
+
+test('ogni voce e ogni avviso scritto a mano ha pagina ufficiale e data', () => {
+  const conFonte = (x) => /^https:\/\//.test(x.url) && /^\d{4}-\d\d-\d\d$/.test(x.data);
+  for (const a of nostre.api) assert.ok(conFonte(a.lettaDaNoi), a.id);
+  for (const [id, v] of Object.entries(nostre.avvisi)) for (const x of v) assert.ok(conFonte(x) && x.testo && x.titolo, id);
 });
