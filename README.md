@@ -4,7 +4,7 @@
 
 **Website: [freellmarena.com](https://freellmarena.com)** · [Italiano](https://freellmarena.com/it/) · [Español](https://freellmarena.com/es/) · [Deutsch](https://freellmarena.com/de/) · [Français](https://freellmarena.com/fr/) · [Português](https://freellmarena.com/pt/) · [日本語](https://freellmarena.com/ja/)
 
-[![Buy me a coffee](https://img.shields.io/badge/%E2%98%95-Buy%20me%20a%20coffee-orange)](https://github.com/sponsors/MarcoDeliaBot)
+[![Buy me a coffee](https://img.shields.io/badge/%E2%98%95-Buy%20me%20a%20coffee-orange)](https://github.com/sponsors/MarcoDeliaBot?frequency=one-time)
 
 Benchmarks made by the model makers are easy to tune. Arena scores come from millions of blind votes by real people, so FreeLLMArena starts from those and keeps only the models you can use for free:
 
