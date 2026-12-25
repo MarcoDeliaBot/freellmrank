@@ -6,6 +6,9 @@ import { pianoBreve } from './breve.mjs';
 import { controllaPiano } from './piano.mjs';
 import { parole, MAX_PAROLE_NOTIZIA } from './corto.mjs';
 import { STAMPI } from './stampi/index.mjs';
+import { attacchi } from './base.mjs';
+import { aggancia } from './aggancia.mjs';
+import { quando } from './voce.mjs';
 
 const v = (n, p = 'w') => `${Array.from({ length: n }, (_, i) => `${p}${i}`).join(' ')}.`;
 const pagina = { stampo: 'immagine', media: true, voce: 'Here is the official page.', dati: { media: 'l.png', mediaVerticale: 's.png', rapporto: 1.6, rapportoVerticale: 0.875 } };
@@ -91,4 +94,15 @@ test('un piano con la promessa non mantenuta si usa ma non è completo: il model
   const n = { nome: 'n', titolo: 'Alpha answers 1,000 questions', descr: 'Alpha answers 1,000 questions at once.', paragrafi: ['A full run costs one cent.'], perche: [], fonti: [], pubblicato: '2026-12-25' };
   const scene = [{ stampo: 'titolo', voce: apertura.voce, dati: { testo: 'Alpha answers 1,000 questions', sopra: 'AI news · 25 December 2026' } }];
   assert.ok(controllaPiano({ scene }, n).problemi.some((p) => p.startsWith('promessa:')));
+});
+
+test('«3.13-point score drop» compare quando la voce dice «3.13 points», non a fine frase', () => {
+  const voce = 'It only loses 3.13 points in mean offline QA score.'.split(' ').map((text, i) => ({ text, start: i, end: i + 1 }));
+  for (const testo of ['3.13-point score drop', '3.13\u2011point score drop']) {
+    const { istanti } = aggancia(attacchi({}, [['dx1', testo]]), (x, dopo) => quando(voce, x, dopo), 0);
+    assert.equal(istanti.dx1, 3);
+  }
+  // controllo: i nomi col trattino restano interi
+  assert.equal(attacchi({}, [['a', 'Qwen3.5-9B model']])[0].parola, 'Qwen3.5-9B');
+  assert.equal(attacchi({}, [['a', 'Reduces tokens by 52.1%']])[0].parola, 'Reduces');
 });
