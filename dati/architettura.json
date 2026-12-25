@@ -2792,5 +2792,16 @@
   "contestoMax": 262144,
   "moe": true,
   "attivi": 60927623059
+ },
+ "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1": {
+  "strati": 24,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 6,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 873438784
  }
 }
