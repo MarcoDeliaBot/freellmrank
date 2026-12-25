@@ -74,7 +74,12 @@ export function misura(testo, { larghezza, max, min = 28, fattore = 0.5, righe =
 // la parola della voce che fa comparire un pezzo: quella scelta dal piano (dati.quando[chiave]) o, se manca,
 // la parola più lunga del testo del pezzo (le parole corte come «the» si trovano ovunque)
 const VUOTE = new Set(['the', 'and', 'for', 'with', 'from', 'that', 'this', 'into', 'your', 'are', 'its', 'per']);
-const candidate = (testo) => String(testo ?? '').split(/[\s/·,]+/).map((w) => w.replace(/[^\w.%-]/g, '').replace(/\.$/, '')).filter((w) => w.length > 1 && !VUOTE.has(w.toLowerCase())).sort((a, b) => b.length - a.length);
+// «3.13-point» si cerca come «3.13» e poi «point»: la voce dice «3.13 points», e la parola intera non si trovava mai (25/12/2026:
+// il numero compariva 3 secondi dopo la voce, a scena quasi finita). Il peso resta quello della parola intera, la cifra va prima
+const CIFRA_UNITA = /^(\d[\d.]*%?)[-‐‑]([a-z]{2,})$/i;
+const candidate = (testo) => String(testo ?? '').split(/[\s/·,]+/)
+  .flatMap((w) => { const m = CIFRA_UNITA.exec(w.replace(/[^\w.%‐‑-]/g, '').replace(/\.$/, '')); return m ? [{ w: m[1], n: w.length }, { w: m[2], n: w.length }] : [{ w: w.replace(/[^\w.%-]/g, '').replace(/\.$/, '') }]; })
+  .filter(({ w }) => w.length > 1 && !VUOTE.has(w.toLowerCase())).sort((a, b) => (b.n ?? b.w.length) - (a.n ?? a.w.length)).map(({ w }) => w);
 export function attacco(dati, chiave, testo) {
   return dati?.quando?.[chiave] || candidate(testo)[0] || '';
 }
