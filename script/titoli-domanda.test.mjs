@@ -60,3 +60,14 @@ test('riserva: il nome intero del prodotto, non l\'ultima parola maiuscola (vide
   const r = metaYoutube({ ...base, n: { titolo: 'Qwen releases Qwen4-35B-A3B multimodal model on Hugging Face', descr: 'x' }, nomi: ['Qwen', 'Hugging', 'Face'], yt: {} });
   assert.equal(r.domanda, 'Would you use Qwen4-35B-A3B? Why or why not?');
 });
+
+test('il riassunto del commento salta il link di iscrizione in testa alla descrizione', () => {
+  const w = JSON.parse(fs.readFileSync(new URL('../n8n/commento-youtube.json', import.meta.url), 'utf8'));
+  const c = w.nodes.find((x) => x.name === 'Prepara il testo').parameters.jsCode;
+  const testoCommento = new Function(c.slice(0, c.indexOf('// 26/10/2026')) + '; return testoCommento;')();
+  const iscriviti = 'https://www.youtube.com/channel/UCaDO6FcvstiPM83lh5eH7_w?sub_confirmation=1';
+  const testo = testoCommento('Alfa', iscriviti + '\n💬 Would you use Alfa? Tell us in the comments.\nAlfa is free to download.\nFull story: https://freellmarena.com/blog/alfa');
+  assert.equal(testo, 'Quick summary: Alfa is free to download. Full story: https://freellmarena.com/blog/alfa\nWould you use Alfa?');
+  // descrizione con solo link: si usa il titolo, mai il link
+  assert.match(testoCommento('Beta is out', iscriviti), /^Quick summary: Beta is out\. /);
+});
