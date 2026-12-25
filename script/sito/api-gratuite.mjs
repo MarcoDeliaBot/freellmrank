@@ -45,15 +45,18 @@ export function indiceArena(modelli) {
   return mappa;
 }
 
-export function preparaRadar(file, modelli, oggi) {
+export function preparaRadar(file, modelli, oggi, fileNostre = path.join(RADICE, 'dati', 'api-nostre.json')) {
   if (!fs.existsSync(file)) return null;
   const r = JSON.parse(fs.readFileSync(file, 'utf8'));
+  // avvisi con fonte ufficiale (dati/api-nostre.json): letti qui, così il giro quotidiano del radar non li può perdere
+  const avvisi = fs.existsSync(fileNostre) ? JSON.parse(fs.readFileSync(fileNostre, 'utf8')).avvisi || {} : {};
   const arena = indiceArena(modelli);
   const nuove = new Set(r.cambi.filter((c) => c.cosa === 'nuova' && giorni(c.data, oggi) <= GIORNI_NUOVA).map((c) => c.id));
   for (const a of r.api) {
     a.ultimo = a.controlli?.[0] || null;
     a.accesso = a.senzaChiave && giorni(a.senzaChiave.data, oggi) <= GIORNI_SENZA_CHIAVE ? 'nessuno' : a.accessoFonte;
     a.nuova = nuove.has(a.id);
+    a.avvisi = avvisi[a.id] || [];
     a.arena = [];
     const viste = new Set();
     for (const m of a.modelli) {
@@ -98,7 +101,7 @@ export const limiteMisurato = (a) => {
   return n ? `${n} request${n > 1 ? 's' : ''} per model per year with no key (the API says so itself: x-ratelimit-limit-year: ${n}, read on ${fmtData(a.limiteMisurato.data)})` : null;
 };
 
-function scheda(a, oggi) {
+export function scheda(a, oggi) {
   const [acc, classe, spiegaAcc] = ACCESSO[a.accesso];
   const [gratis, spiegaGratis] = GRATIS[a.gratis] || GRATIS.permanente;
   const l = a.limiti || {};
@@ -110,7 +113,8 @@ function scheda(a, oggi) {
   const testo = [a.nome, a.id, acc, gratis, ...a.modelli.map((m) => m.nome)].join(' ').toLowerCase();
   return `<article class="agente radar-api" id="${esc(a.id)}" data-accesso="${a.accesso}" data-gratis="${esc(a.gratis)}" data-testo="${esc(testo)}">
 <div class="agente-testa"><h3>${esc(a.nome)}</h3>${a.nuova ? '<span class="badge-new">New</span>' : ''}${stato(a)}</div>
-<div class="row radar-etichette"><span class="tag ${classe}" title="${esc(spiegaAcc)}">${acc}</span><span class="tag quota" title="${esc(spiegaGratis)}">${gratis}</span>${a.tipo === 'gateway' ? '<span class="tag web" title="Routes your request to models hosted by other companies">Gateway</span>' : ''}${a.openai ? '<span class="tag web" title="Works with the OpenAI SDK: change only the base URL and the key">OpenAI-compatible</span>' : ''}${a.ue ? `<span class="tag web" title="European company">EU · ${esc(a.ue)}</span>` : ''}</div>
+<div class="row radar-etichette"><span class="tag ${classe}" title="${esc(spiegaAcc)}">${acc}</span>${a.avvisi.filter((v) => v.etichetta).map((v) => `<span class="tag bad">${esc(v.etichetta)}</span>`).join('')}<span class="tag quota" title="${esc(spiegaGratis)}">${gratis}</span>${a.tipo === 'gateway' ? '<span class="tag web" title="Routes your request to models hosted by other companies">Gateway</span>' : ''}${a.openai ? '<span class="tag web" title="Works with the OpenAI SDK: change only the base URL and the key">OpenAI-compatible</span>' : ''}${a.ue ? `<span class="tag web" title="European company">EU · ${esc(a.ue)}</span>` : ''}</div>
+${a.avvisi.length ? `<ul class="radar-avvisi small">${a.avvisi.map(avviso).join('')}</ul>` : ''}
 ${a.migliore ? `<p class="small">Best model here on our Arena: <a href="${a.migliore.u.href}"><b>${esc(a.migliore.u.nome)}</b></a>, chat score ${a.migliore.u.cat.chat.punti}.</p>` : ''}
 <dl class="agente-dati small">
 ${limiteMisurato(a) ? `<dt>Limit with no key</dt><dd>${esc(limiteMisurato(a))}</dd>${riga('Listed by our source', l.minuto)}` : riga('Rate limit', l.minuto)}${riga('Daily limit', l.giorno)}${riga('Free credit', l.crediti ? `${l.crediti}${l.durata ? ` (${l.durata})` : ''}` : null)}
@@ -119,9 +123,12 @@ ${a.modelliPubblici > a.modelli.length ? `<dt>All models</dt><dd>${a.modelliPubb
 </dl>
 ${modelliTesto ? `<div class="radar-modelli">${modelliTesto}${piu > 0 ? `<span class="small muted">+${piu} more</span>` : ''}</div>` : ''}
 ${a.baseUrl ? `<div class="radar-url"><code>${esc(a.baseUrl)}</code><button type="button" class="btn copia" data-copia="${esc(a.baseUrl)}" aria-label="Copy the base URL of ${esc(a.nome)}">Copy</button></div>` : ''}
-<p class="small muted">${a.sito ? `<a href="${esc(a.sito)}" rel="noopener nofollow" target="_blank">${esc(dominio(a.sito))}</a> · ` : ''}${a.pagina ? `<a href="${esc(a.pagina)}" rel="noopener" target="_blank">limits and setup on Free-LLM</a> · ` : ''}on our radar since ${fmtData(a.primaVista)}</p>
+<p class="small muted">${a.sito ? `<a href="${esc(a.sito)}" rel="noopener nofollow" target="_blank">${esc(dominio(a.sito))}</a> · ` : ''}${a.pagina ? `<a href="${esc(a.pagina)}" rel="noopener" target="_blank">limits and setup on Free-LLM</a> · ` : ''}${a.lettaDaNoi ? `<a href="${esc(a.lettaDaNoi.url)}" rel="noopener nofollow" target="_blank">limits read by us</a> on ${fmtData(a.lettaDaNoi.data)}, not tested with an account · ` : ''}on our radar since ${fmtData(a.primaVista)}</p>
 </article>`;
 }
+
+// un avviso: cosa succede, con la pagina ufficiale e la data in cui l'abbiamo letta
+const avviso = (v) => `<li><b>${esc(v.titolo)}:</b> ${esc(v.testo)} <a href="${esc(v.url)}" rel="noopener nofollow" target="_blank">${esc(v.fonte)}</a>, read on ${fmtData(v.data)}.</li>`;
 
 const COSA = {
   nuova: () => 'Added to the radar',

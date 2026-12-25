@@ -1,5 +1,5 @@
 {
- "_nota": "Pagina /free-ai-api. Scritto ogni giorno da script/radar-api.mjs: non si corregge a mano (le correzioni vanno a Free-LLM o nello script). controlli: ok = risposta senza chiave, su = il server risponde ma vuole la chiave, ko = nessuna risposta, np = non provabile.",
+ "_nota": "Pagina /free-ai-api. Scritto ogni giorno da script/radar-api.mjs: non si corregge a mano (le correzioni vanno a Free-LLM, in dati/api-nostre.json o nello script). controlli: ok = risposta senza chiave, su = il server risponde ma vuole la chiave, ko = nessuna risposta, np = non provabile.",
  "fonte": {
   "nome": "Free-LLM",
   "url": "https://github.com/nejib1/Free-LLM",
@@ -3139,6 +3139,60 @@
      "ms": 63
     }
    ],
+   "senzaChiave": null,
+   "giorniKo": 0,
+   "nascosto": null,
+   "modelliPubblici": null,
+   "limiteMisurato": null
+  },
+  {
+   "id": "experiential",
+   "nome": "Experiential",
+   "sito": "https://www.experientiallabs.ai/",
+   "pagina": null,
+   "tipo": "gateway",
+   "gratis": "rinnovabile",
+   "accessoFonte": "carta",
+   "openai": true,
+   "baseUrl": "https://api.experientiallabs.ai/v1",
+   "serveAccount": null,
+   "limiti": {
+    "minuto": "10 RPM and 250K input tokens per minute, for each free model",
+    "giorno": "1M tokens per day, input plus output, shared by the 3 free models",
+    "crediti": null,
+    "durata": null
+   },
+   "verificatoFonte": true,
+   "ue": null,
+   "modelli": [
+    {
+     "id": "gpt-6-luna",
+     "nome": "GPT-6 Luna",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "deepseek-flash-latest",
+     "nome": "DeepSeek Flash Latest 1214",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "clef",
+     "nome": "Clef",
+     "tipo": "decision",
+     "contesto": null,
+     "vista": false
+    }
+   ],
+   "lettaDaNoi": {
+    "url": "https://www.experientiallabs.ai/pricing",
+    "data": "2026-12-25"
+   },
+   "primaVista": "2026-12-25",
+   "controlli": [],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
@@ -13122,6 +13176,12 @@
   }
  ],
  "cambi": [
+  {
+   "data": "2026-12-25",
+   "id": "experiential",
+   "nome": "Experiential",
+   "cosa": "nuova"
+  },
   {
    "data": "2026-12-24",
    "id": "oaklm",

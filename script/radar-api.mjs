@@ -20,6 +20,9 @@ import { fileURLToPath } from 'node:url';
 
 const RADICE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const FILE = path.join(RADICE, 'dati', 'api-gratuite.json');
+// 25/12/2026: API che Free-LLM non elenca e avvisi con fonte ufficiale, scritti a mano. Stanno in un file loro perché
+// api-gratuite.json si riscrive ogni mattina.
+export const FILE_NOSTRE = path.join(RADICE, 'dati', 'api-nostre.json');
 export const FONTI = [
   'https://raw.githubusercontent.com/nejib1/Free-LLM/main/data/providers.json',
   'https://cdn.jsdelivr.net/gh/nejib1/Free-LLM@main/data/providers.json',
@@ -58,6 +61,13 @@ export function daFonte(p) {
   };
 }
 export const ospitata = (p) => p.type !== 'Local';
+// Le nostre voci entrano nell'elenco come le altre. Se un giorno anche Free-LLM elenca la stessa API (stesso id o stesso
+// indirizzo) teniamo la nostra, letta sulle pagine ufficiali: niente doppioni.
+const ospite = (u) => { try { return new URL(u).hostname; } catch { return null; } };
+export function conNostre(fonte, nostre = []) {
+  const id = new Set(nostre.map((a) => a.id)), ospiti = new Set(nostre.map((a) => ospite(a.baseUrl)).filter(Boolean));
+  return [...fonte.filter((a) => !id.has(a.id) && !ospiti.has(ospite(a.baseUrl))), ...nostre];
+}
 
 // ---------- 2. le prove ----------
 const conTempo = async (prendi, url, opz, ms) => {
@@ -180,7 +190,8 @@ async function aGruppi(voci, quanti, fai) {
 async function main() {
   const offline = process.argv.includes('--offline'), soloProva = process.argv.includes('--prova');
   const { url, dati } = await leggiFonte();
-  const fonte = dati.providers.filter(ospitata).map(daFonte);
+  const nostre = JSON.parse(fs.readFileSync(FILE_NOSTRE, 'utf8')).api;
+  const fonte = conNostre(dati.providers.filter(ospitata).map(daFonte), nostre);
   const precedente = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, 'utf8')) : null;
   let esiti = {}, giornataStorta = false;
   if (!offline) {
@@ -202,7 +213,7 @@ async function main() {
     return;
   }
   const out = {
-    _nota: 'Pagina /free-ai-api. Scritto ogni giorno da script/radar-api.mjs: non si corregge a mano (le correzioni vanno a Free-LLM o nello script). controlli: ok = risposta senza chiave, su = il server risponde ma vuole la chiave, ko = nessuna risposta, np = non provabile.',
+    _nota: 'Pagina /free-ai-api. Scritto ogni giorno da script/radar-api.mjs: non si corregge a mano (le correzioni vanno a Free-LLM, in dati/api-nostre.json o nello script). controlli: ok = risposta senza chiave, su = il server risponde ma vuole la chiave, ko = nessuna risposta, np = non provabile.',
     fonte: { nome: 'Free-LLM', url: 'https://github.com/nejib1/Free-LLM', sito: dati.source || 'https://free-llm.com', licenza: dati.license || 'MIT', aggiornata: dati.updated_at || null },
     controllato: offline ? (precedente?.controllato || null) : new Date().toISOString(),
     api,
