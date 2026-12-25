@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-25-openai-details-how-personal-data-influences-chatgpt-search-results",
+ "titolo": "OpenAI details how personal data influences ChatGPT search results",
+ "descr": "OpenAI explains that relevance, recency and intent drive rankings, while Memory and location can personalize results.",
+ "tema": "Policy",
+ "paragrafi": [
+  "OpenAI released an article describing the factors that shape the links shown by ChatGPT’s web search feature. The system builds one or more queries from the user’s prompt and the ongoing conversation.",
+  "The company says three main signals decide the order of results, including how closely a page matches the query (relevance), how recent the information is (recency), and how well the page satisfies the user’s goal (intent). An example given is that a page about seasonal allergies may outrank a generic respiratory article.",
+  "Personalization can still occur when Memory is turned off. ChatGPT may use the current chat context, custom instructions, connected apps, and the user’s approximate location derived from the IP address.",
+  "When Memory is enabled, the model can also draw on saved preferences, past chats, files stored in Library or Space, and other settings.",
+  "Users who want a non‑personalized answer can start a temporary chat and select “Unpersonalized” before sending the first message. This disables custom instructions and plugins for that session while keeping the regular account settings unchanged."
+ ],
+ "perche": [
+  "The explanation shows that search results reflect both web content and the user’s own data when Memory is active. Users who value privacy can keep Memory off or use the unpersonalized mode to limit data use. For people who rely on free or locally hosted models, the article underscores that OpenAI’s ranking relies on server‑side personalization, so replicating similar behavior will require explicit design choices about data collection and ranking criteria."
+ ],
+ "pubblicato": "2026-12-25",
+ "titoloFonte": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+ "fonti": [
+  {
+   "nome": "The Decoder",
+   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "titolo": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+   "ufficiale": false,
+   "data": "2026-12-25"
+  },
+  {
+   "nome": "help.openai.com",
+   "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization",
+   "titolo": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center",
+   "ufficiale": true,
+   "data": "2026-12-25"
+  }
+ ],
+ "frasiTolte": 1
+}

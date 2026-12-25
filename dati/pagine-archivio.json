@@ -33409,6 +33409,30 @@
     "tipo": "News"
    },
    "data": "2026-12-25"
+  },
+  "/blog/news-2026-12-25-khang99kl-ai-pentest-ai-web-shopsec-editable-edition-spa-js-ast-fuzzin.html": {
+   "post": {
+    "slug": "news-2026-12-25-khang99kl-ai-pentest-ai-web-shopsec-editable-edition-spa-js-ast-fuzzin",
+    "titolo": "khang99kl/ai-pentest: AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、Open",
+    "descr": "The open‑source Python suite adds passive scanning, SPA/JS AST enumeration, fuzzing, OpenAPI checks, verification and multi‑format reporting.",
+    "data": "2026-12-25",
+    "tema": "Software",
+    "corpo": "The repository khang99kl/ai-pentest on GitHub now offers version v3.4.2 as the current public release.\n\nIt is a Python web security assessment package designed for assets with written authorization. It performs passive checks, SPA/JS AST endpoint enumeration, parameter fuzzing, OpenAPI/schema testing, and includes verify/replay modules.\n\nThe tool can export reports in HTML, JSON, DOCX, SARIF and PDF, covering five report formats.\n\nThirteen modules are listed and marked as fully covered in the self‑test, which reports a 100 % pass rate for the v3.4.2 baseline.\n\nThe project is released under the MIT license, has 1.2k stars and 14 forks, and emphasizes use only on authorized targets.\n\n## What it means for you\n\nDevelopers who embed AI models in web services can use this free toolkit to check for common vulnerabilities before deployment. Its open‑source nature fits the demand for locally run, cost‑free security tools that complement free or self‑hosted AI models.\n\n## Sources\n\n- [khang99kl/ai-pentest: AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。](https://github.com/khang99kl/ai-pentest), GitHub trending, 22 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-25-khang99kl-ai-pentest-ai-web-shopsec-editable-edition-spa-js-ast-fuzzin).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-25"
+  },
+  "/blog/news-2026-12-25-openai-details-how-personal-data-influences-chatgpt-search-results.html": {
+   "post": {
+    "slug": "news-2026-12-25-openai-details-how-personal-data-influences-chatgpt-search-results",
+    "titolo": "OpenAI details how personal data influences ChatGPT search results",
+    "descr": "OpenAI explains that relevance, recency and intent drive rankings, while Memory and location can personalize results.",
+    "data": "2026-12-25",
+    "tema": "Policy",
+    "corpo": "OpenAI released an article describing the factors that shape the links shown by ChatGPT’s web search feature. The system builds one or more queries from the user’s prompt and the ongoing conversation.\n\nThe company says three main signals decide the order of results, including how closely a page matches the query (relevance), how recent the information is (recency), and how well the page satisfies the user’s goal (intent). An example given is that a page about seasonal allergies may outrank a generic respiratory article.\n\nPersonalization can still occur when Memory is turned off. ChatGPT may use the current chat context, custom instructions, connected apps, and the user’s approximate location derived from the IP address.\n\nWhen Memory is enabled, the model can also draw on saved preferences, past chats, files stored in Library or Space, and other settings.\n\nUsers who want a non‑personalized answer can start a temporary chat and select “Unpersonalized” before sending the first message. This disables custom instructions and plugins for that session while keeping the regular account settings unchanged.\n\n## What it means for you\n\nThe explanation shows that search results reflect both web content and the user’s own data when Memory is active. Users who value privacy can keep Memory off or use the unpersonalized mode to limit data use. For people who rely on free or locally hosted models, the article underscores that OpenAI’s ranking relies on server‑side personalization, so replicating similar behavior will require explicit design choices about data collection and ranking criteria.\n\n## Sources\n\n- [OpenAI explains how your personal data shapes what ChatGPT finds on the web](https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/), The Decoder, 25 Dec 2026\n- [ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization), help.openai.com (official), 25 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-25-openai-details-how-personal-data-influences-chatgpt-search-results).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-25"
   }
  },
  "ricostruzione": {
