@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-25-memorax-w1-introduces-dedicated-memory-writing-models-built-on-qwen3-5",
+ "titolo": "MemoraX W1 introduces dedicated memory‑writing models built on Qwen3.5‑9B",
+ "descr": "MemoraX W1 offers Quality and Efficient writers that cut memory tokens by 52.1% while leading eight public benchmarks.",
+ "tema": "Research",
+ "paragrafi": [
+  "The MemoraX AI team released MemoraX W1, a family of dedicated memory‑writing models based on Qwen3.5‑9B.",
+  "The models undergo two‑stage training: supervised fine‑tuning followed by reinforcement learning that directly optimizes downstream question‑answer quality and memory efficiency.",
+  "Two variants are provided: a Quality Writer that maximizes answer quality, and an Efficient Writer that reduces serialized memory tokens by 52.1% versus the Quality Writer, with only a 3.13‑point drop in mean offline QA score.",
+  "\"MemoraX W1 achieves the highest scores across all eight public benchmarks,\" says the team.",
+  "A single dense model can switch between quality and efficiency using system prompts."
+ ],
+ "perche": [
+  "For developers of long‑term AI agents, dedicated memory writers provide more precise control over what is stored and how compactly, lowering token usage while keeping answer quality high. Because the models run on Qwen3.5‑9B, they can be deployed on hardware that supports that size, offering a free‑research option for building memory‑aware agents without relying on general‑purpose LLM prompting."
+ ],
+ "pubblicato": "2026-12-25",
+ "titoloFonte": "MemoraX AI paper: Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.37536",
+   "titolo": "MemoraX AI paper: Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+   "ufficiale": true,
+   "data": "2026-12-21"
+  }
+ ],
+ "frasiTolte": 0
+}

@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-25-openai-adds-gpt-6-3-astra-persistent-mode-skydive-voice-computer-use-a",
+ "titolo": "OpenAI adds GPT‑6.3 Astra persistent mode, Skydive voice computer use and Dot agents",
+ "descr": "OpenAI released GPT‑6.3 Astra with persistent mode, the Skydive voice‑first computer‑use tool, and launched Dot personal agents worldwide.",
+ "tema": "Software",
+ "paragrafi": [
+  "OpenAI announced three new interaction modes in its December 2026 update. The updates include GPT‑6.3 Astra with persistent mode, the Skydive voice‑first Computer Use tool, and the worldwide rollout of Dot personal agents.",
+  "Persistent mode lets a single Codex task run for many hours or over a day. It removes the need for frequent turn‑by‑turn interactions.",
+  "Skydive runs on GPT‑6.1 Terra, which was released in October 2026. The tool is marketed as ten times faster than earlier Computer Use. It is offered on some paid ChatGPT desktop plans for macOS and Windows, with a more limited rollout in the UK and Europe. Skydive accepts voice and text commands and streams live desktop video.",
+  "The Dot agents are OpenAI’s personal AI assistants that are being deployed globally. They are positioned as personal agents for everyday tasks.",
+  "Developers are advised to define clear success criteria, use guardrails such as an AGENTS.md file, and give agents access to relevant collaboration channels. Union.ai’s runtime can manage compute resources and recover from failures."
+ ],
+ "perche": [
+  "Persistent mode may let developers automate long‑running refactoring or security audits without breaking context, but it requires upfront definition of good output. Skydive’s speed and voice interface can speed up desktop workflows, yet its token intensity and live desktop streaming raise cost and privacy concerns. Free or locally hosted models currently lack comparable integrated agentic or computer‑use capabilities."
+ ],
+ "pubblicato": "2026-12-25",
+ "titoloFonte": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+ "fonti": [
+  {
+   "nome": "Latent Space",
+   "url": "https://latent.space/p/openai-agentic-modes/",
+   "titolo": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "ufficiale": false,
+   "data": "2026-12-23"
+  },
+  {
+   "nome": "developers.openai.com",
+   "url": "https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv",
+   "titolo": "Using Goals in Codex",
+   "ufficiale": true,
+   "data": "2026-05-09"
+  }
+ ],
+ "frasiTolte": 1
+}
