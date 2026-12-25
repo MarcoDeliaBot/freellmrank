@@ -129,6 +129,18 @@ test('GitHub non risponde: i 404 restano tutti problemi', async () => {
   assert.deepEqual(r.problemi, [`Pagina non 200: ${base}/blog/a → 404`]);
 });
 
+test('sito provato in casa: ogni 404 è un problema e GitHub non si interroga', async () => {
+  const casa = 'http://127.0.0.1:4321', chiesti = [];
+  const fetcher = async (url, opts = {}) => {
+    chiesti.push(url);
+    if (url.endsWith('/sitemap.xml') && opts.method !== 'HEAD') return risposta(200, sitemap);
+    return risposta(url.endsWith('/model/finta.html') ? 404 : 200);
+  };
+  const r = await controllaSalute({ root: radice(['/model/finta.html']), base: casa, fetcher, onlyPages: true, pausa: 0, pausaNuove: 0 });
+  assert.deepEqual(r.rotte, [`${casa}/model/finta.html → 404`]);
+  assert.ok(!chiesti.some(u => u.includes('github')));
+});
+
 test('campione del giorno: pagine nuove e sitemap sempre, il resto a caso, stesso giorno stesso campione', () => {
   const tutte = Array.from({ length: 1000 }, (_, i) => `${base}/p-${i}`).concat(`${base}/it/sitemap.xml`);
   const nuove = new Set([`${base}/p-999`]);

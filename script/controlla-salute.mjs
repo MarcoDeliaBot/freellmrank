@@ -114,8 +114,10 @@ export async function controllaSalute({ root = ROOT, base = 'https://freellmaren
   }
   // L'attesa di 4 minuti non basta se Cloudflare è in ritardo: l'11/11/2026 la prima costruzione fallì e le 2 notizie andarono online
   // 38 minuti dopo il commit. Un 404 conta solo se la pagina era già nel registro del commit che Cloudflare ha messo online.
+  // Su un sito provato in casa (T7 di pagine-pubblicate.test.mjs) Cloudflare non c'entra: lì ogni 404 è un problema.
   let pubblicazione = null;
-  if (guaste.some(g => g.esito === '404')) {
+  const inCasa = ['127.0.0.1', 'localhost', '[::1]'].includes(new URL(base).hostname);
+  if (!inCasa && guaste.some(g => g.esito === '404')) {
     try {
       pubblicazione = await commitOnline(prendi, base, ora);
       const nonAncora = guaste.filter(g => g.esito === '404' && !pubblicazione.urls.has(g.u));
