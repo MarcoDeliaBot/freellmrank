@@ -56,7 +56,8 @@ DATA_FONTE = f"{_d.day} {MESI[_d.month - 1][:3]} {_d.year}"
 # il mese è quello in cui esce il video, come «NOV 2026» del primo (classifica del 28/10, uscito il 4/11)
 _oggi = date.fromisoformat(os.environ["TOP10_OGGI"]) if os.environ.get("TOP10_OGGI") else date.today()
 MESE = f"{MESI[_oggi.month - 1][:3].upper()} {_oggi.year}"
-TITOLO_YOUTUBE = f"Top 10 Free AI Models Right Now ({MESI[_oggi.month - 1]} {_oggi.year})"
+# 25/12/2026, Marco: anche il giorno, perché due Short di giorni vicini avevano lo stesso titolo
+TITOLO_YOUTUBE = f"Top 10 Free AI Models Right Now ({_oggi.day} {MESI[_oggi.month - 1]} {_oggi.year})"
 
 
 def controlla_testi_fissi(dati: dict) -> None:
