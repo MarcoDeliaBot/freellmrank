@@ -193,6 +193,8 @@ Marco: «SI» all'analisi dello Short YouTube -Tfa4dU_3qM (stesso autore). Vale 
 - **Promessa mantenuta (25/12/2026, Marco: «Sì, applicale»):** il piano porta `promessa` { frase, risposta }, copiate parola per parola
   dalle voci e controllate da `promessa.mjs`. Nello Short la frase si dice sopra la pagina della fonte (al posto di «Here is the
   official page.») e la scena con la risposta va per ultima, prima della chiusura: non si toglie e non si taglia prima della risposta.
+  La risposta deve aggiungere un fatto (una cifra o almeno due parole piene) che la promessa non dice. La foto con la frase generica
+  («And this is the picture that comes with it.») non entra nello Short se c'è già la pagina della fonte.
   Senza promessa la pagina annuncia la scena dopo («Now look at the numbers.»). Una sola attesa per Short. Il video lungo non cambia.
 - **Chiusura:** al massimo 8 parole; «Link in bio» è scritto, non detto. Il pulsante SUBSCRIBE sta nella scena: la fascia scura di
   `iscrizione.mjs` resta solo per gli Short che non finiscono con `chiusura` (copriva Bit).

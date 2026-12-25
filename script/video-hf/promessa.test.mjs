@@ -1,7 +1,7 @@
 // Uso: node --test script/video-hf/promessa.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { trovaPromessa, contiene } from './promessa.mjs';
+import { trovaPromessa, contiene, aggiunge, VOCE_FIGURA } from './promessa.mjs';
 import { pianoBreve } from './breve.mjs';
 import { controllaPiano } from './piano.mjs';
 import { parole, MAX_PAROLE_NOTIZIA } from './corto.mjs';
@@ -68,6 +68,23 @@ test('trovaPromessa: accetta solo frasi vere delle voci, con la risposta dopo', 
     assert.equal(r.promessa, null); assert.equal(r.problemi.length, 1);
   }
   assert.equal(contiene('It has 100 points in all', '10 points in'), false);
+});
+
+test('una risposta che ripete la promessa non vale', () => {
+  const frase = 'But the quality loss is tiny.';
+  const scene = [{ stampo: 'titolo', voce: `Alpha cuts tokens by 52.1%. ${frase}` }, { stampo: 'numeri', voce: 'It drops the score by 3.13 points.' }, { stampo: 'punti', voce: 'The quality loss is tiny, and it leads.' }];
+  assert.equal(trovaPromessa(scene, { promessa: frase, risposta: 'the quality loss is tiny' }).promessa, null);
+  assert.deepEqual(trovaPromessa(scene, { promessa: frase, risposta: 'drops the score by 3.13 points' }).problemi, []);
+  assert.ok(aggiunge('the price is $0.30', 'But the price is the real story.'));
+  assert.ok(!aggiunge('the price is really low', 'But the price is the real story.'));
+});
+
+test('la foto con la frase generica esce solo se c\'è la pagina della fonte', () => {
+  const foto = { stampo: 'immagine', media: true, voce: VOCE_FIGURA, dati: { media: 'f.png', rapporto: 1.8 } };
+  const voci = (scene) => pianoBreve(lungo(scene)).scene.map((s) => s.voce);
+  assert.ok(!voci([apertura, pagina, foto, limite]).includes(VOCE_FIGURA));
+  assert.ok(voci([apertura, foto, limite]).includes(VOCE_FIGURA));
+  assert.ok(voci([apertura, pagina, { ...foto, voce: 'And this is what it looks like.' }, limite]).includes('And this is what it looks like.'));
 });
 
 test('un piano con la promessa non mantenuta si usa ma non è completo: il modello riprova', () => {

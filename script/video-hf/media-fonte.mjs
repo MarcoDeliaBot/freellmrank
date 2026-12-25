@@ -12,6 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
+import { VOCE_FIGURA } from './promessa.mjs';
 
 const QUI = path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1'));
 const MAX_IMMAGINI = 4, MAX_BYTE = 8 * 1024 * 1024;
@@ -130,7 +131,7 @@ export function conMedia(piano, m) {
       voce: m.gh ? 'Here is the project page on GitHub.' : 'Here is the official page.', dati: m.pagina });
   }
   if (m.immagini.length) {
-    const voce = m.gh ? "And this is what it looks like, from the project's own page." : 'And this is the picture that comes with it.';
+    const voce = m.gh ? "And this is what it looks like, from the project's own page." : VOCE_FIGURA;
     const sc = m.immagini.length === 1
       ? { stampo: 'immagine', dati: { media: m.immagini[0].media, rapporto: m.immagini[0].rapporto, didascalia: m.gh ? 'From the project README' : 'From the official page', credito: m.credito } }
       : { stampo: 'griglia', dati: { titolo: m.gh ? 'From the project README' : 'From the official page', credito: m.credito,
