@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-25-alma-launches-cross-platform-ai-agent-harness-and-gui-client",
+ "titolo": "Alma launches cross‑platform AI agent harness and GUI client",
+ "descr": "The open‑source Alma suite offers a desktop and mobile interface for Claude, Code, Codex and Pi agents on macOS, Windows, Linux, iPhone and Android.",
+ "tema": "Software",
+ "paragrafi": [
+  "Alma is an open‑source project that combines an AI agent harness with a graphical client for the herdr platform.",
+  "It runs on macOS, Windows, Linux, iPhone and Android, displaying each Claude Code, Codex and Pi agent as a chat and indicating which requires user input.",
+  "The desktop version uses Go and a Node.js backend (alma-server) with REST, WebSocket, SQLite and AI SDK providers, while mobile apps are built with SwiftUI for iOS and Kotlin for Android.",
+  "Alma includes its own agent that supports major model providers, skills, a built‑in browser and local memory, and it offers an encrypted relay to link phones with a desktop instance.",
+  "The repository has 1.1k stars, 200 forks and is released under the MIT license."
+ ],
+ "perche": [
+  "Alma gives developers a unified interface to manage multiple AI agents across devices, reducing the need for separate tools. For users seeking free or locally hosted models, Alma’s local memory and on‑device apps provide a way to interact without relying on cloud‑only services."
+ ],
+ "pubblicato": "2026-12-25",
+ "titoloFonte": "yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/yetone/alma",
+   "titolo": "yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "ufficiale": false,
+   "data": "2026-12-24"
+  }
+ ],
+ "frasiTolte": 0
+}
