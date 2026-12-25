@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-25-nvidia-noca-free-computer-use-agent-but-the-ai-model-is-not-included",
+ "titolo": "NVIDIA NOCA: free computer-use agent, but the AI model is not included",
+ "descr": "NVIDIA's open computer agent, first released on 16 December 2026, is free under Apache-2.0. You still have to bring an AI model that can see images and use tools.",
+ "tema": "Software",
+ "video": false,
+ "paragrafi": [
+  "NOCA, short for NVIDIA-Labs Open Computer Agent, is an experimental toolkit for researchers. It lets an AI agent use the desktop, the browser and the terminal of a separate computer. Version 0.0.1 came out on 16 December 2026, and version 0.0.2 followed on 23 December.",
+  "The code written by NVIDIA is free under the Apache-2.0 license. The AI model is not in the box: the repository says no model weights are bundled. You connect an API, which usually costs money, or a model that runs on your own hardware.",
+  "Not every model will do. NVIDIA's demo guide asks for one that accepts images and tool calls, including forced tool calls, where the agent must use a tool instead of just answering. Version 0.0.2 adds automatic settings for some open models, such as Qwen4 35B A3B and Gemma 4 31B IT.",
+  "NVIDIA reports that NOCA fully completed 88.1% of the 360 tasks in OSWorld 1.0, but only 44.4% of the 108 tasks in OSWorld 2.1. Both runs used Claude Opus 5.5, a paid model. These are NVIDIA's own numbers, not ours, and they do not tell you how a free model would do.",
+  "One demo finds where a street photo was taken. It took about 30 minutes, on a photo with readable street signs. NVIDIA warns that without text or landmarks the agent can settle on a confident wrong answer. Another recording shows eight tasks running in parallel on eight virtual machines."
+ ],
+ "perche": [
+  "NOCA suits researchers and developers who are at ease with Docker and virtual machines. It is not a ready-made assistant for your everyday PC. The agent gets all the permissions of the account it controls, so give it a test machine, never the computer with your files and passwords.",
+  "For other tools of this kind, read about [OpenAI Skydive](/blog/news-2026-12-15-openai-launches-skydive-a-real-time-ai-desktop-assistant-for-macos.html), which is tied to ChatGPT plans, and [Skyfall](/blog/news-2026-12-23-skyfall-launches-as-a-local-first-macos-agent-using-gemma-4-e2b.html), which runs Gemma 4 E2B on the Mac itself. NOCA is also in our [AI apps list](/apps.html)."
+ ],
+ "pubblicato": "2026-12-25",
+ "titoloFonte": "NVIDIA/NOCA: NVIDIA Open Computer Agent",
+ "fonti": [
+  { "nome": "NVIDIA on GitHub", "url": "https://github.com/NVIDIA/NOCA", "titolo": "NVIDIA/NOCA: NVIDIA Open Computer Agent", "ufficiale": true, "data": "2026-12-23" },
+  { "nome": "NVIDIA Research", "url": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope", "titolo": "Five Controls That Help Keep Computer-Use Agents Within Scope", "ufficiale": true, "data": "2026-12-18" },
+  { "nome": "NVIDIA on GitHub", "url": "https://github.com/NVIDIA/NOCA/blob/main/examples/demos/README.md", "titolo": "NOCA demo tasks and model requirements", "ufficiale": true, "data": "2026-12-23" }
+ ],
+ "frasiTolte": 0
+}
