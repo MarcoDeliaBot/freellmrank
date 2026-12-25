@@ -33291,6 +33291,42 @@
     "tipo": "News"
    },
    "data": "2026-12-25"
+  },
+  "/blog/news-2026-12-25-lokospace-ai-desktop-launches-with-multi-agent-collaboration-and-plugi.html": {
+   "post": {
+    "slug": "news-2026-12-25-lokospace-ai-desktop-launches-with-multi-agent-collaboration-and-plugi",
+    "titolo": "LokoSpace AI Desktop launches with multi‑agent collaboration and plugin marketplace",
+    "descr": "The open‑source platform offers enterprise FDE tools, on‑premises deployment and edge AI appliances for building and selling AI plugins.",
+    "data": "2026-12-25",
+    "tema": "Software",
+    "corpo": "Lokospace AI Desktop, now at version 2.5.0, provides a suite for Forward Deployed Engineering (FDE) teams to coordinate AI agents and create plugins.\n\nThe platform includes an Agent Harness for multi‑agent chat, SOP‑driven workflows, and a marketplace where developers can list and charge for plugins built with Claude, Codex, DeepSeek Harness and other coding agents.\n\nDeployments can run on‑premises or on the R7 edge AI appliance, allowing private or commercial distribution of AI solutions.\n\nA case study describes an eight‑person export team that reduced technical inquiry time from four hours to 40 minutes and increased inquiry handling by 2.1× without hiring additional staff.\n\nDevelopers can start with a local development environment, connect to LokoSpace MCP, and use tools such as the Loko Dispatch task system, mobile app integration, and the Loko Relay mini‑app framework.\n\n## What it means for you\n\nLokospace gives enterprises a way to turn domain expertise into AI‑driven products without relying on cloud services, supporting privacy and cost control.\n\n## Sources\n\n- [xingrui7878-crypto/LokoSpace-AI-Desktop: LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop), GitHub trending, 22 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-25-lokospace-ai-desktop-launches-with-multi-agent-collaboration-and-plugi).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-25"
+  },
+  "/blog/news-2026-12-25-minimax-uses-m4-frontier-model-to-boost-chinese-chip-design-workflows.html": {
+   "post": {
+    "slug": "news-2026-12-25-minimax-uses-m4-frontier-model-to-boost-chinese-chip-design-workflows",
+    "titolo": "MiniMax uses M4 frontier model to boost Chinese chip design workflows",
+    "descr": "MiniMax partners with four domestic EDA firms, employing its M4 model to automate design tasks and validate programmable AI chips.",
+    "data": "2026-12-25",
+    "tema": "Research",
+    "corpo": "MiniMax Group Inc. announced collaborations with four Chinese electronic design automation (EDA) companies to embed its M4 frontier model into chip design processes.\n\nThe partners include Empyrean Technology, Giga Design Automation, Primarius Technologies and Xpeedic, covering digital, analog, and packaging domains.\n\nUsing M4, MiniMax automated coding, circuit verification and design optimization, and reported a 7.86‑times improvement in energy efficiency for a CUDA sparse attention workload on an Nvidia RTX Pro 6000 Blackwell GPU.\n\nThe effort has already produced two validated programmable AI chips and completed a million‑gate digital accelerator design from RTL to physical layout, verified on two FPGA platforms.\n\nMiniMax, backed by over $2 billion in funding, integrated more than 10 EDA tools into its training environment to learn from domestic workflows amid tightening U.S. export controls.\n\n## What it means for you\n\nThe integration shows how frontier models can accelerate complex engineering tasks, offering faster design cycles for chip makers. For users of free or locally run AI, it highlights the growing gap between large, well‑funded models like M4 and smaller open models, underscoring the need for specialized tools to bridge performance differences.\n\n## Sources\n\n- [China's MiniMax is using its most advanced frontier model to enhance domestic chip design](https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/), SiliconANGLE, 25 Dec 2026\n- [MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design - MiniMax Research | MiniMax](https://www.minimax.io/blog/eda-chip-design), minimax.io (official), 22 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-25-minimax-uses-m4-frontier-model-to-boost-chinese-chip-design-workflows).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-25"
+  },
+  "/blog/news-2026-12-25-natural-and-artificial-intelligence-lab-paper-websitebench-can-ai-agen.html": {
+   "post": {
+    "slug": "news-2026-12-25-natural-and-artificial-intelligence-lab-paper-websitebench-can-ai-agen",
+    "titolo": "Natural and Artificial Intelligence Lab paper: WebsiteBench: Can AI Agents Rebuild Websites Through Browser Ex",
+    "descr": "Eight frontier models were tested on 70 live sites; Claude Opus 5.5 scored 26.1% overall while open‑source models lag behind.",
+    "data": "2026-12-25",
+    "tema": "Research",
+    "corpo": "The Natural and Artificial Intelligence Lab released WebsiteBench, a benchmark that asks AI agents to reverse‑engineer and rebuild 70 expert‑crafted websites using only browser exploration.\n\nThe test suite contains 46,916 hidden checks across three categories: 2,841 HTTP requests (T1), 39,765 browser workflow checkpoints (T2), and 4,310 system/restart tasks (T3).\n\nOverall success rates ranged from 7.3% for Qwen3.8‑Max to 26.1% for Claude Opus 5.5. Open‑source models such as GLM‑5.3‑Flash (14.7%) and DeepSeek‑V4.1‑Flash (13.5%) achieved more than half of the top score while staying under $5 per task.\n\nClaude Opus 5.5 handled 71.2% of simple HTTP requests but only 21.8% of interactive browser workflows, a drop of 49.4 percentage points, and six of the eight models stopped before the 5‑hour median despite a 16‑hour budget.\n\nHuman‑guided runs with Grok 4.6 raised the mean score from 2.8% to 9.8%, showing that exploration helps but stateful implementation remains the main bottleneck.\n\n## What it means for you\n\nThe results highlight that even top‑performing models struggle with complex, stateful web tasks, so users needing reliable site reconstruction may still rely on human oversight or specialized tools. Free models like Qwen3.8‑Max, which ranks among the best free chat models, lag behind premium options such as GPT‑6.3 Astra, underscoring a trade‑off between cost and capability for developers seeking local or free AI solutions.\n\n## Sources\n\n- [Natural and Artificial Intelligence Lab paper: WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://huggingface.co/papers/2612.39766), Hugging Face Papers (official), 22 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-25-natural-and-artificial-intelligence-lab-paper-websitebench-can-ai-agen).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-25"
   }
  },
  "ricostruzione": {

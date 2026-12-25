@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-25-natural-and-artificial-intelligence-lab-paper-websitebench-can-ai-agen",
+ "titolo": "Natural and Artificial Intelligence Lab paper: WebsiteBench: Can AI Agents Rebuild Websites Through Browser Ex",
+ "descr": "Eight frontier models were tested on 70 live sites; Claude Opus 5.5 scored 26.1% overall while open‑source models lag behind.",
+ "tema": "Research",
+ "paragrafi": [
+  "The Natural and Artificial Intelligence Lab released WebsiteBench, a benchmark that asks AI agents to reverse‑engineer and rebuild 70 expert‑crafted websites using only browser exploration.",
+  "The test suite contains 46,916 hidden checks across three categories: 2,841 HTTP requests (T1), 39,765 browser workflow checkpoints (T2), and 4,310 system/restart tasks (T3).",
+  "Overall success rates ranged from 7.3% for Qwen3.8‑Max to 26.1% for Claude Opus 5.5. Open‑source models such as GLM‑5.3‑Flash (14.7%) and DeepSeek‑V4.1‑Flash (13.5%) achieved more than half of the top score while staying under $5 per task.",
+  "Claude Opus 5.5 handled 71.2% of simple HTTP requests but only 21.8% of interactive browser workflows, a drop of 49.4 percentage points, and six of the eight models stopped before the 5‑hour median despite a 16‑hour budget.",
+  "Human‑guided runs with Grok 4.6 raised the mean score from 2.8% to 9.8%, showing that exploration helps but stateful implementation remains the main bottleneck."
+ ],
+ "perche": [
+  "The results highlight that even top‑performing models struggle with complex, stateful web tasks, so users needing reliable site reconstruction may still rely on human oversight or specialized tools. Free models like Qwen3.8‑Max, which ranks among the best free chat models, lag behind premium options such as GPT‑6.3 Astra, underscoring a trade‑off between cost and capability for developers seeking local or free AI solutions."
+ ],
+ "pubblicato": "2026-12-25",
+ "titoloFonte": "Natural and Artificial Intelligence Lab paper: WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.39766",
+   "titolo": "Natural and Artificial Intelligence Lab paper: WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "ufficiale": true,
+   "data": "2026-12-22"
+  }
+ ],
+ "frasiTolte": 1
+}
