@@ -77,7 +77,8 @@ test('permanent publications T1–T7', { timeout: 480000 }, async t => {
     base = `http://127.0.0.1:${server.address().port}`;
     let checked = 0;
     for (let i = 0; i < fixtureRegistry.length; i += 8) await Promise.all(fixtureRegistry.slice(i, i + 8).map(async p => {
-      const r = await fetch(base + p.url, { method: 'HEAD' }); assert.equal(r.status, 200, p.url); await r.body?.cancel(); checked++;
+      // GET letto fino in fondo: fetch chiude la connessione dopo ogni HEAD e 25.000 connessioni finiscono le porte di Windows (ENOBUFS).
+      const r = await fetch(base + p.url); await r.arrayBuffer(); assert.equal(r.status, 200, p.url); checked++;
     }));
     results.T2 = { passed: true, before: models.length, after: remaining, removed: models.length - remaining, registeredBefore: registry.length, registeredAfter: fixtureRegistry.length, http200: checked, missing: 0, fixtureRoot: root, maxConcurrency: maxActive };
   });
@@ -161,11 +162,13 @@ test('permanent publications T1–T7', { timeout: 480000 }, async t => {
     const skills = leggi(root, 'dati/skill-pagine.json'); skills.push({ url: '/skills/fixture-does-not-exist.html' });
     salva(root, 'dati/skill-pagine.json', skills);
     const report = path.join(evidence, 'T7-health.json');
+    // --completo: senza, dal 19/12/2026 si apre solo un campione a caso e le due pagine finte possono restarne fuori.
     let result;
-    try { result = await promisify(execFile)(process.execPath, ['script/controlla-salute.mjs','--prova','--solo-pagine',`--sito=${base}`,`--radice=${root}`,`--json=${report}`], { cwd: RADICE, timeout: 120000, maxBuffer: 4e6 }); }
+    try { result = await promisify(execFile)(process.execPath, ['script/controlla-salute.mjs','--prova','--completo','--solo-pagine',`--sito=${base}`,`--radice=${root}`,`--json=${report}`], { cwd: RADICE, timeout: 120000, maxBuffer: 4e6 }); }
     catch (e) { assert.equal(e.code, 1); result = e; }
     fs.writeFileSync(path.join(evidence, 'T7-cli.log'), result.stdout + result.stderr);
     const health = json(report);
+    assert.equal(health.campione, false); assert.equal(health.checked, health.totali);
     assert(health.rotte.some(p => p.includes('/model/fixture-does-not-exist.html → 404')));
     assert(health.rotte.some(p => p.includes('/skills/fixture-does-not-exist.html → 404')));
     assert.equal(health.rotte.length, 2); assert(health.onlyRegistry >= 2); assert(maxActive <= 8);
