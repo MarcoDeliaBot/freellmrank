@@ -1,0 +1,88 @@
+{
+ "nome": "modello-ling-3.3-flash",
+ "titolo": "Ling-3.3-flash: Hardware Needed and How to Run It Free",
+ "miniatura": [
+  "~345 GB memory",
+  "564.5B parameters"
+ ],
+ "descrizione": "Ling-3.3-flash is a 560 billion-parameter multimodal MoE model with a 1 million-token context, now scoring 41 on the AI Index. It shows big gains in scientific reasoning, automation, and reduced hallucinations, all available for free download.\n\nSize: 564.5B parameters (24.8B active) · context 1 million · memory at 4-bit about 345 GB.\nMac Studio M3 Ultra 512 GB: about 32 tokens/s\nModel card: https://huggingface.co/inclusionAI/Ling-3.3-flash\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "Ling-3.3-flash",
+  "InclusionAI"
+ ],
+ "condividi": "Ling-3.3-flash by InclusionAI: 564.5B parameters, about 345 GB at 4-bit; smallest home machine that holds it: Mac Studio M3 Ultra 512 GB. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "Ling-3.3-flash: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "Ling-3.3-flash: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "Ling-3.3-flash: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "Ling-3.3-flash : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "Ling-3.3-flash: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "Ling-3.3-flash",
+    "gb": 345,
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Ling-3.3-flash",
+    "vel": 32,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "miniaturaFatta": "~345 GB memory",
+ "voce": [
+  "Ling-3.3-flash packs 560 billion parameters but only activates 25 billion per token, letting it handle text, images, and video in a 1 million-token window. According to InclusionAI, its AI Index score jumps to 41, eleven points higher than its predecessor.",
+  "Ling-3.3-flash is a native multimodal mixture-of-experts model released by InclusionAI. It contains a total of 560 billion parameters, but only 25 billion are active for each token, thanks to its MoE design. The architecture mixes hybrid-linear MoE layers with 72 transformer layers and 512 routed experts. It can process text, images, and video all within a single prompt that stretches up to one million tokens. According to the model card, the model is licensed under MIT and the weights are freely downloadable from Hugging Face.",
+  "Compared with Ling-3.2-flash, Ling-3.3-flash shows several clear upgrades. The Artificial Analysis Intelligence Index v5.1.1 score rises to 41, an increase of eleven points over the previous version. Scientific reasoning improves dramatically, with the Terminal-Bench-Science score climbing to 39.0 percent. The HLE Diamond benchmark also jumps to 37.1, while the AutomationBench-AA score reaches 78.7, indicating stronger multi-step workflow automation. Perhaps most striking is the reduction in hallucination rate on AA-Omniscience by forty percent, dropping from 34.7 to 20.8 percent. These numbers, taken directly from the model card, illustrate the model’s progress in reliability and problem-solving.",
+  "The model card provides a handful of benchmark figures that highlight Ling-3.3-flash’s capabilities. On the Artificial Analysis Intelligence Index version 5.1.1, the model scores 41, up eleven points from its predecessor. In the Terminal-Bench-Science 0.1 suite, the model reaches 39.0 percent, more than double the earlier 19.1 percent. The HLE Diamond benchmark shows a score of 37.1, up from 18.5. Finally, the AutomationBench-AA score climbs to 78.7, a substantial gain over the prior 64.4. These results, as reported by InclusionAI, suggest notable improvements in scientific reasoning, complex problem solving, and workflow automation.",
+  "Ling-3.3-flash’s strengths lie in its enhanced scientific reasoning and complex problem-solving, as shown by the benchmark jumps. It also performs better on professional document tasks, meeting requirements on 38.0 percent of GDP.pdf tasks, up from 24.8 percent. The model’s hallucination rate drops to 20.8 percent, indicating higher factual reliability. However, the model’s size brings practical limits: it needs a large amount of GPU memory, especially when loaded in 4-bit mode it still consumes about 345 GB for an 8K context. The model is not yet listed on OpenRouter, and there is no free API, so users must download the weights and run them locally. These trade-offs are important for anyone planning to run the model at home.",
+  "If you have a workstation that can accommodate the memory demand, Ling-3.3-flash is a solid choice for hobbyists who like to experiment with cutting-edge models at no cost. Researchers who need a single model that can handle text, images, and video will appreciate the native multimodal support and the one-million-token context window. Developers building agents that require extensive reasoning, scientific calculations, or multi-step automation will benefit from the benchmark improvements. Finally, anyone who prefers open weights under an MIT license can download the model from Hugging Face and run it locally, making it an attractive option for the free-AI community.",
+  "What do you need to run it at home? At 4-bit it takes about 345 gigabytes of memory. The smallest home machine that holds it fully is the Mac Studio M3 Ultra 512 GB. On the Mac Studio M3 Ultra 512 GB it writes about 32 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the MIT license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare Ling 3.3 flash with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-ling-3.3-flash",
+ "pubblicato": "2026-12-26"
+}
