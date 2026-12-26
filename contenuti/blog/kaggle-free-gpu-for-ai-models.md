@@ -152,6 +152,8 @@ A few practical limits follow from that:
 - The download is lost when the session ends, so you repeat step 5 next time.
 - Do not send private data. It runs on someone else's machine.
 
+For the alternatives, see our [comparison of free cloud GPUs](/blog/free-cloud-gpus-for-ai).
+
 ## When to skip Kaggle
 
 If you only want to chat, the [free AI chats](/) on our ranking are simpler and many score higher. If your card or Mac has enough memory, running at home has no quota and no session limit. Our guide on [how much GPU memory you need](/blog/how-much-gpu-memory-for-a-local-llm) shows what fits.
