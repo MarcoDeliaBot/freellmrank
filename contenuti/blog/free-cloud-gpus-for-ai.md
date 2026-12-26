@@ -1,11 +1,11 @@
 ---
-titolo: Free cloud GPUs for AI: 7 services compared, limits included
+titolo: Free cloud GPUs for AI: 11 services compared, limits included
 descr: What Kaggle, Colab, Hugging Face, Modal and others really give for free, which ones ask for a card, and which GPU to rent for each AI model.
 data: 2026-12-26
 tema: Hardware
 ---
 
-You can run an open AI model on a free online graphics card. Seven services come up in most lists. When we read their official pages on 26 December 2026, three of them clearly offered free GPU time without a payment card, and one was closed to new users.
+You can run an open AI model on a free online graphics card. We read the official pages of 11 services on 26 December 2026. Only three of them clearly give a GPU to anyone, with no payment card and no approval. The others ask for a card, a request, or an account on a Chinese cloud, and one is closed to new users.
 
 **In short**
 
@@ -13,28 +13,47 @@ You can run an open AI model on a free online graphics card. Seven services come
 - **Easiest to start:** Google Colab. The limits change and Google does not publish them.
 - **Best for trying a ready-made demo:** Hugging Face ZeroGPU. A few minutes a day on a very large card.
 - **Good for developers, but you need a payment method on file:** Modal, with $30 of credits a month.
+- **Free, but you must ask:** AMD Developer Cloud and molab.
 - **Closed to new users:** Amazon SageMaker Studio Lab.
 - **When free is not enough:** a rented 24 GB card starts at about $0.50 an hour. See [which card fits which model](#which-gpu-to-rent-for-each-model).
 
 ## The comparison
 
-| Service | Payment method | Free GPU | Free time |
-|---|---|---|---|
-| [Kaggle](https://www.kaggle.com/docs/notebooks) | Not needed | 2 NVIDIA T4 | 30 hours a week, sometimes more; 12 hours per session |
-| [Google Colab](https://research.google.com/colaboratory/faq.html) | Not needed | Varies | Not published; at most 12 hours per session |
-| [Hugging Face ZeroGPU](https://huggingface.co/docs/hub/spaces-zerogpu) | Not needed | Half an RTX Pro 6000 Blackwell, 48 GB | 5 minutes a day with a free account, 2 without |
-| [Modal](https://modal.com/pricing) | [Required](https://modal.com/docs/guide/billing) | Your choice, paid from the credits | $30 of credits a month |
-| [Lightning AI](https://lightning.ai/pricing) | Not needed to start | Some free accounts get credits; amount not published | One free CPU workspace, restart every 4 hours |
-| [Paperspace](https://docs.digitalocean.com/products/paperspace/pricing/) | Not confirmed | M4000, 8 GB | Not confirmed |
-| [SageMaker Studio Lab](https://docs.aws.amazon.com/sagemaker/latest/dg/studio-lab-overview.html) | Does not apply | Closed to new customers | None for new users |
+### Open to anyone, no card and no approval
 
-"Not needed" means that the free offer does not ask for one on the pages we read. We tested Kaggle ourselves. For the other services we report what the official pages say.
+| Service | Free GPU | Free time |
+|---|---|---|
+| [Kaggle](https://www.kaggle.com/docs/notebooks) | 2 NVIDIA T4 | 30 hours a week, 12 per session |
+| [Google Colab](https://research.google.com/colaboratory/faq.html) | Varies | Not published, 12 hours at most |
+| [Hugging Face ZeroGPU](https://huggingface.co/docs/hub/spaces-zerogpu) | Half an RTX Pro 6000, 48 GB | 5 minutes a day, 2 without an account |
+
+### Free with a condition
+
+| Service | You get | Condition |
+|---|---|---|
+| [Modal](https://modal.com/pricing) | $30 of credits a month | [Payment method](https://modal.com/docs/guide/billing) on file |
+| [ModelScope](https://www.modelscope.cn/docs/notebook/intro) | 36 hours in total, 24 GB card | Alibaba Cloud account |
+| [Tencent Cloud Studio](https://cloud.tencent.com/document/product/1039/131894) | About 16 hours of a T4, once | Tencent Cloud account |
+| [AMD Developer Cloud](https://www.amd.com/en/developer/resources/technical-articles/2026/how-to-claim-amd-cloud-credits.html) | Credits for AMD Instinct cards | Request and approval |
+| [molab](https://docs.marimo.io/guides/molab/) | A GPU in a free notebook | Verified academics, others case by case |
+| [Lightning AI](https://lightning.ai/pricing) | Credits, amount not published | "Eligible" free accounts only |
+
+### Uncertain or closed
+
+| Service | Status |
+|---|---|
+| [Paperspace](https://docs.digitalocean.com/products/paperspace/pricing/) | Lists a free M4000 with 8 GB; we could not confirm that one is available |
+| [SageMaker Studio Lab](https://docs.aws.amazon.com/sagemaker/latest/dg/studio-lab-overview.html) | Closed to new customers |
+
+"No card" means that the free offer does not ask for one on the pages we read. We tested Kaggle ourselves. For the other services we report what the official pages say, and we did not sign up for the ones that need a request or a Chinese cloud account.
 
 ## Kaggle: the most free hours
 
 Kaggle gives you a notebook with two T4 cards, 4 CPU cores and 29 GB of RAM. The [weekly quota](https://www.kaggle.com/docs/efficient-gpu-usage) is 30 hours, sometimes more, and it resets every week.
 
 We ran Qwen3.8-27B there, in the 4-bit Q4_K_M version. It wrote about 13 tokens per second. That is slow for daily work and fine for a test. The [step-by-step Kaggle guide](/blog/kaggle-free-gpu-for-ai-models) has every command, the screenshots and the rules.
+
+Kaggle also lends TPUs, Google's own AI chips, for [up to 20 hours a week](https://www.kaggle.com/docs/tpu) and 9 hours at a time. They suit training code written for them, not a quick test with Ollama.
 
 Two things to know first. Your account may need a verified phone number before the GPU option works. And some Kaggle pages still mention an older P100 card, so pick **GPU T4 x2** in the menu.
 
@@ -77,6 +96,20 @@ Its billing page is clear: you must have a payment method on file to use Modal, 
 Lightning's free plan includes one workspace, called a Studio, that restarts every 4 hours. The page describes it as a free **CPU** Studio. GPUs are pay as you go, and a T4 was listed at $0.55 an hour.
 
 There can be some free GPU time too. The [billing page](https://lightning.ai/docs/platform/overview/faq/billing) says that "eligible free plan users" receive complimentary credits, and that credits pay for compute. It does not say how many, or who is eligible, and Lightning can change them at any time. Other sites print exact numbers that do not agree with each other, so check your balance after you sign in. Expect to verify a real phone number.
+
+## ModelScope and Tencent: free hours on Chinese clouds
+
+**ModelScope** is Alibaba's model site, similar to Hugging Face. Each new user gets 36 hours in total on a machine with a 24 GB card, up to 10 hours at a time. You must connect an Alibaba Cloud account. The guide is in Chinese, and it says that access to some outside sites, including Hugging Face, is restricted, so plan to download models from ModelScope itself.
+
+**Tencent Cloud Studio** gives 20 machine-hour units the first time you connect a Tencent Cloud account. A T4 uses 1.2 units an hour, so that is about 16 hours; an A10 uses 3.3, so about 6 hours. The page is in Chinese.
+
+We did not check whether either service accepts sign-ups from every country.
+
+## AMD Developer Cloud and molab: free if they say yes
+
+**AMD** gives free cloud credits to members of its [AI Developer Program](https://developer.amd.com/ai-developer-program/), which is free to join. You fill in a form with your intended use and a public profile, such as GitHub or LinkedIn. AMD says approval takes 2 to 3 business days, and the credits expire 30 days after you activate them. The cards are AMD, so check that your software supports ROCm.
+
+**molab** is a free notebook from the makers of marimo. Its promotional pages speak of free 96 GB cards for all. The documentation is stricter: "Select users can attach a GPU". Verified academic users come first, and others are decided case by case.
 
 ## Paperspace and SageMaker Studio Lab
 
@@ -131,6 +164,7 @@ Prices move every week. [GetDeploying](https://getdeploying.com/gpus) compares o
 - **You want to learn Python or run a short notebook:** Google Colab.
 - **You want to try an image, voice or video demo now:** a ZeroGPU Space.
 - **Your model does not fit on the free cards:** rent one by the hour, starting from the table above.
+- **You have an AMD project to show, or you work at a university:** ask AMD or molab.
 - **You are building an app and accept a payment method on file:** Modal.
 - **You only want to chat with a free AI:** none of these. The [free AI chats on our ranking](/) are simpler.
 
