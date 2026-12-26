@@ -25,6 +25,7 @@ export const FILE_PAGINE = {
   '/uncensored-models.html': ['script/sito/uncensored.mjs', 'sorgente/uncensored.js'],
   '/home.html': ['sorgente/run-at-home.js', 'sorgente/run-at-home-testi.mjs', 'sorgente/calc.mjs'],
   '/gpus.html': ['script/sito/gpus.mjs', 'sorgente/gpus.js', 'sorgente/gpu-table.mjs'],
+  '/blog/free-cloud-gpus-for-ai.html': ['contenuti/blog/free-cloud-gpus-for-ai.md'],
   '/ram.html': ['script/sito/ram.mjs'],
   '/ai-pcs.html': ['script/sito/pc.mjs'],
   '/apps.html': ['script/sito/app.mjs', 'sorgente/apps.js'],

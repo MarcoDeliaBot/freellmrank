@@ -256,7 +256,7 @@ export function pagineBlog(dati, post) {
   const etichetta = (p) => (p.tipo === 'Guide' ? 'Guide' : p.tipo === 'Video' ? 'Video' : p.tipo === 'News' ? 'News' : 'Weekly report');
   for (const p of post) {
     pagina({
-      file: `blog/${p.slug}.html`, attiva: '/blog/', dati, blog: post, script: p.amazon ? 'amazon.js' : undefined,
+      file: `blog/${p.slug}.html`, attiva: p.slug === 'free-cloud-gpus-for-ai' ? '/blog/free-cloud-gpus-for-ai.html' : '/blog/', dati, blog: post, script: p.amazon ? 'amazon.js' : undefined,
       jsonld: [
         { '@type': 'BlogPosting', headline: p.titolo, description: p.descr, datePublished: p.data, dateModified: dati.aggiornato, url: `${URL_SITO}/blog/${p.slug}`, author: { '@type': 'Organization', name: NOME_PIENO, url: URL_SITO + '/' }, publisher: { '@type': 'Organization', name: NOME_PIENO, url: URL_SITO + '/' } },
         { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Blog', item: `${URL_SITO}/blog/` }, { '@type': 'ListItem', position: 2, name: p.titolo, item: `${URL_SITO}/blog/${p.slug}` }] },
