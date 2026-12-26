@@ -33497,6 +33497,18 @@
     "tipo": "News"
    },
    "data": "2026-12-25"
+  },
+  "/blog/news-2026-12-26-thom-heinrich-piratecontextprotocol-a-link-is-all-you-need-to-connect-.html": {
+   "post": {
+    "slug": "news-2026-12-26-thom-heinrich-piratecontextprotocol-a-link-is-all-you-need-to-connect-",
+    "titolo": "thom-heinrich/piratecontextprotocol: A link is all you need to connect your LLM to anything you control. That'",
+    "descr": "It offers an open protocol that lets any internet‑enabled LLM interact with external applications via a simple link.",
+    "data": "2026-12-26",
+    "tema": "Software",
+    "corpo": "It offers an open protocol that lets any internet‑enabled LLM interact with external applications via a simple link.\n\nThe owner defines what each link may read or change, and can revoke the link at any time. Permissions are enforced on every request.\n\nWrites are performed with HTTP GET calls, a design that conflicts with the usual safe‑method semantics.\n\nThe repository contains 27 commits, a Dockerfile, and Python‑based installation steps. Users can run a local PCP server with Python 3.11+ and manage links through a web dashboard.\n\nFreeLLMArena’s latest blind vote (Dec 25 2026) placed Gemini 3.8 Flash at the top of the free chat model list, showing strong community interest in tools that can extend such models without costly plugins.\n\n## Sources\n\n- [thom-heinrich/piratecontextprotocol: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PC](https://github.com/thom-heinrich/piratecontextprotocol), GitHub trending, 20 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-26-thom-heinrich-piratecontextprotocol-a-link-is-all-you-need-to-connect-).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-25"
   }
  },
  "ricostruzione": {
