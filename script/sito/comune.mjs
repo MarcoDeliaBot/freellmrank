@@ -74,6 +74,7 @@ export function pagina({ file, titolo, descr, attiva, corpo, script, dati, blog 
     musica: '<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
     arena: '<path d="M5 19 19 5M15 5h4v4M19 19 5 5M9 5H5v4"/>',
     gpus: '<rect x="2.5" y="6.5" width="19" height="10" rx="2"/><circle cx="8.5" cy="11.5" r="2.6"/><circle cx="15.5" cy="11.5" r="2.6"/><path d="M5 16.5v2.5M9 16.5v2.5"/>',
+    nuvola: '<path d="M7 18.5a4 4 0 0 1-.6-7.95 5.8 5.8 0 0 1 11.2-1.2A4.6 4.6 0 0 1 17 18.5z"/>',
     app: '<rect x="3.5" y="4.5" width="17" height="13" rx="2"/><path d="m8 9.5 2.5 2-2.5 2M13 13.5h3"/>',
     telefono: '<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/>',
     info: '<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.01"/>',
@@ -103,6 +104,7 @@ export function pagina({ file, titolo, descr, attiva, corpo, script, dati, blog 
     ['Run it yourself', [
       ['/home.html', `${icona('casa')}Run at home <span class="badge-hot">Hot</span>`],
       ['/gpus.html', `${icona('gpus')}GPUs`],
+      ['/blog/free-cloud-gpus-for-ai.html', `${icona('nuvola')}Free cloud GPUs${nuovo('2026-12-26')}`],
       ['/ram.html', `${icona('ram')}RAM${nuovo('2026-10-20')}`],
       ['/ai-pcs.html', `${icona('pc')}AI PCs${nuovo('2026-10-22')}`],
       ['/phone.html', `${icona('telefono')}On your phone`],
@@ -125,7 +127,7 @@ export function pagina({ file, titolo, descr, attiva, corpo, script, dati, blog 
   const canonico = URL_SITO + '/' + file.replace(/index\.html$/, '').replace(/\.html$/, '');
   // un'immagine di anteprima per sezione (disegnate da script/immagini.py)
   const ANTEPRIMA = { '/models.html': 'og-models.png', '/decision.html': 'og-decision.png', '/compare.html': 'og-compare.png', '/home.html': 'og-run-at-home.png', '/blog/': 'og-blog.png', '/gpus.html': 'og-gpus.png' };
-  const anteprima = ANTEPRIMA[attiva] || 'og-default.png';
+  const anteprima = ANTEPRIMA[attiva?.startsWith('/blog/') ? '/blog/' : attiva] || 'og-default.png';
   const condividi = encodeURIComponent(canonico), testoCond = encodeURIComponent(titolo);
   const colonne = [
     ['Leaderboards', [['/free-llm.html', 'Best free LLMs'], ['/best-free-ai.html', 'Best free AI for every task'], ['/free-ai.html', 'Free AI chats'], ...dati.categorie.map((c) => [`/#${c.id}`, `Best free ${c.nome.toLowerCase()} models`])]],
