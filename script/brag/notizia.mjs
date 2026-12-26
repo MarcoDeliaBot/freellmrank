@@ -14,7 +14,7 @@ import { chiediModello } from '../bozze.mjs';
 import { numeri } from '../video-post.mjs';
 import { nomiDi, LABORATORI, LANCIO } from '../notizie.mjs';
 import { metaYoutube, RICHIESTA_YT } from './titoli-yt.mjs';
-import { titoloYT } from './controllo-yt.mjs';
+import { titoloYT, chiaroPerTraduzione } from './controllo-yt.mjs';
 import { leggiFissi, trovaVietate } from '../video-hf/fissi.mjs';
 import { diventaVideo } from './notizia-filtro.mjs';
 
@@ -147,7 +147,7 @@ const infoC = {
   nome: GUIDA ? `breve-${nome}` : nome.replace(/^notizia-/, 'breve-'), titolo: titoloYT([yt.titolo], { shorts: true, max: 100 - 8 }), notizia: n.nome,
   // lo Short rimanda al video lungo (Marco, 23/10/2026): «lungo» per il «Video correlato» di YouTube, e il link nella descrizione
   lungo: `video-${nome}`,
-  descrizione: `${yt.apertura}\n${FISSI?.rigaDescrizione ? `${FISSI.rigaDescrizione}\n` : ''}💬 ${yt.domanda} Tell us in the comments.\nFull story: ${url}\nSources: ${fonti.join(', ')}`,
+  descrizione: `${chiaroPerTraduzione(yt.apertura)}\n${FISSI?.rigaDescrizione ? `${FISSI.rigaDescrizione}\n` : ''}💬 ${yt.domanda} Tell us in the comments.\nFull story: ${url}\nSources: ${fonti.join(', ')}`,
   tag: [...yt.tag.slice(0, 10), 'Shorts'],
   condividi: `${n.titolo} ${url}`,
   lingua: 'en', copertina: 0,
