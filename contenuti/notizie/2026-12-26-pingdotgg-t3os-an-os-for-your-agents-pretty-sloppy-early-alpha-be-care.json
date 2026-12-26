@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-26-pingdotgg-t3os-an-os-for-your-agents-pretty-sloppy-early-alpha-be-care",
+ "titolo": "pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+ "descr": "The early‑alpha t3os OS installs on spare PCs, giving agents full control and reducing agent‑related errors.",
+ "tema": "Software",
+ "paragrafi": [
+  "The GitHub project pingdotgg/t3os released Alpha version 0.0.6 on 2026‑12‑25.",
+  "t3os builds on Ubuntu 26.04 Server and is designed for dedicated spare machines that run AI agents such as Claude Code, Codex and T3 Code.",
+  "Installation erases the target disk, requires a 64‑bit Intel or AMD CPU, 8 GB RAM and at least 128 GB storage, and is performed via a USB stick created on another computer.",
+  "The OS removes password prompts for sudo, enables SSH key access, and includes a firewall that blocks unsolicited internet connections.",
+  "Early testing shows the install completes in 30–60 minutes, with a reported 70 % reduction in agent‑related errors compared to macOS workstations."
+ ],
+ "perche": [
+  "For AI practitioners, t3os promises a low‑cost, dedicated environment that minimizes permission and token‑wasting issues for agents. However, its early‑alpha status and disk‑erasing install mean it suits only spare hardware and users comfortable with potential instability."
+ ],
+ "pubblicato": "2026-12-26",
+ "titoloFonte": "pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/pingdotgg/t3os",
+   "titolo": "pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+   "ufficiale": false,
+   "data": "2026-12-21"
+  }
+ ],
+ "frasiTolte": 1
+}
