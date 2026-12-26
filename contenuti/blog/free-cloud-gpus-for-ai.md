@@ -1,6 +1,6 @@
 ---
 titolo: Free cloud GPUs for AI: 7 services compared, limits included
-descr: Kaggle, Google Colab, Hugging Face ZeroGPU, Modal, Lightning AI, Paperspace and SageMaker Studio Lab. What each one gives for free, and which ones ask for a payment card.
+descr: What Kaggle, Colab, Hugging Face, Modal and others really give for free, which ones ask for a card, and which GPU to rent for each AI model.
 data: 2026-12-26
 tema: Hardware
 ---
@@ -14,6 +14,7 @@ You can run an open AI model on a free online graphics card. Seven services come
 - **Best for trying a ready-made demo:** Hugging Face ZeroGPU. A few minutes a day on a very large card.
 - **Good for developers, but you need a payment method on file:** Modal, with $30 of credits a month.
 - **Closed to new users:** Amazon SageMaker Studio Lab.
+- **When free is not enough:** a rented 24 GB card starts at about $0.50 an hour. See [which card fits which model](#which-gpu-to-rent-for-each-model).
 
 ## The comparison
 
@@ -23,7 +24,7 @@ You can run an open AI model on a free online graphics card. Seven services come
 | [Google Colab](https://research.google.com/colaboratory/faq.html) | Not needed | Varies | Not published; at most 12 hours per session |
 | [Hugging Face ZeroGPU](https://huggingface.co/docs/hub/spaces-zerogpu) | Not needed | Half an RTX Pro 6000 Blackwell, 48 GB | 5 minutes a day with a free account, 2 without |
 | [Modal](https://modal.com/pricing) | [Required](https://modal.com/docs/guide/billing) | Your choice, paid from the credits | $30 of credits a month |
-| [Lightning AI](https://lightning.ai/pricing) | Not needed to start | No free GPU hours that we could confirm | One free CPU workspace, restart every 4 hours |
+| [Lightning AI](https://lightning.ai/pricing) | Not needed to start | Some free accounts get credits; amount not published | One free CPU workspace, restart every 4 hours |
 | [Paperspace](https://docs.digitalocean.com/products/paperspace/pricing/) | Not confirmed | M4000, 8 GB | Not confirmed |
 | [SageMaker Studio Lab](https://docs.aws.amazon.com/sagemaker/latest/dg/studio-lab-overview.html) | Does not apply | Closed to new customers | None for new users |
 
@@ -75,7 +76,7 @@ Its billing page is clear: you must have a payment method on file to use Modal, 
 
 Lightning's free plan includes one workspace, called a Studio, that restarts every 4 hours. The page describes it as a free **CPU** Studio. GPUs are pay as you go, and a T4 was listed at $0.55 an hour.
 
-Many lists promise free GPU hours here. The pricing table we read shows monthly credits for the paid plans, and we could not confirm any for the free one. Check the page after you sign in, and expect to verify a real phone number.
+There can be some free GPU time too. The [billing page](https://lightning.ai/docs/platform/overview/faq/billing) says that "eligible free plan users" receive complimentary credits, and that credits pay for compute. It does not say how many, or who is eligible, and Lightning can change them at any time. Other sites print exact numbers that do not agree with each other, so check your balance after you sign in. Expect to verify a real phone number.
 
 ## Paperspace and SageMaker Studio Lab
 
@@ -83,11 +84,53 @@ Paperspace, now part of DigitalOcean, still lists a free M4000 machine on its Fr
 
 Amazon SageMaker Studio Lab appears in many older lists. Amazon now says it is no longer open to new customers. People who already have an account can keep using it.
 
+## Offers that look free but give you no GPU
+
+These appear in many "free GPU" lists. We checked the official pages.
+
+| Offer | The catch |
+|---|---|
+| [Google Cloud free trial](https://docs.cloud.google.com/free/docs/free-cloud-features) | $300 for 90 days, but you cannot add a GPU during the trial. Payment method required. |
+| [Oracle Always Free](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm) | Small AMD and Arm machines. No GPU in the list. |
+| [Databricks Free Edition](https://docs.databricks.com/aws/en/getting-started/free-edition-limitations) | Notebooks with a quota. No custom models on GPU, no commercial use. |
+
+## Which GPU to rent for each model
+
+If the free hours are not enough, you can rent a card by the hour. Start from the model, not from the card: what matters first is whether it fits in memory.
+
+The memory column is our estimate, from the same formula as our [Run at home simulator](/home): a 4-bit Q4_K_M file, 32,000 tokens of context and a small reserve. We did not run these models on rented cards.
+
+| Model | Memory | Price per hour |
+|---|---|---|
+| Granite 4.2 8B | 11 GB | $0.50, RTX 3090 |
+| Gemma 4 26B A4B | 18 GB | $0.50, RTX 3090 |
+| Qwen3.8-27B | 20 GB | $0.50, RTX 3090 |
+| Gemma 4 31B | 26 GB | $0.59, A40 |
+| Qwen3-Next-80B-A3B | 51 GB | $1.18, 2 A40 |
+| GLM-4.6V | 73 GB | $1.18, 2 A40 |
+| Qwen3.5-122B-A10B | 78 GB | $1.18, 2 A40 |
+
+The prices are from [Runpod's price list](https://www.runpod.io/pricing) on 26 December 2026. We use one provider so that the rows compare fairly. It is an example, not a recommendation, and we earn nothing from it.
+
+The RTX 3090 has 24 GB and the A40 has 48 GB, so two A40 give you 96 GB.
+
+Two surprises in that list. A 48 GB A40 cost less than a 32 GB RTX 5090, which was $1.39. And two A40 cost less than one 80 GB A100, at $2.09. The older cards are slower, but the model fits.
+
+Prices move every week. [GetDeploying](https://getdeploying.com/gpus) compares over 100 providers; some of its links are affiliate links, and it marks them.
+
+### Before you rent
+
+- **Stop the machine when you finish.** You pay while it is on, even if it does nothing.
+- **The disk can cost money when the machine is off.** On Runpod, a stopped volume disk is $0.20 per GB a month: 50 GB is $10 a month. [Its billing page](https://docs.runpod.io/pods/pricing) explains which disks are charged.
+- **Copy your files before the credit ends.** On Runpod, a machine without a network volume is deleted when the balance reaches zero.
+- **Use Modal's $30 first** if you write Python. At its [listed prices](https://modal.com/pricing) that is about 55 hours of a T4 or 11 hours of an 80 GB A100, counting the GPU alone.
+
 ## Which one should you use?
 
 - **You want to try a 27-billion-parameter model:** Kaggle.
 - **You want to learn Python or run a short notebook:** Google Colab.
 - **You want to try an image, voice or video demo now:** a ZeroGPU Space.
+- **Your model does not fit on the free cards:** rent one by the hour, starting from the table above.
 - **You are building an app and accept a payment method on file:** Modal.
 - **You only want to chat with a free AI:** none of these. The [free AI chats on our ranking](/) are simpler.
 
