@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-25-webxtract-v0-0-7-adds-richer-markdown-and-cuts-false-article-tags",
+ "titolo": "Webxtract v0.0.7 adds richer Markdown and cuts false article tags",
+ "descr": "The 99 KB JavaScript extractor now returns better Markdown, improves fixture matches and reduces misidentified product pages, all while running locally.",
+ "tema": "Software",
+ "paragrafi": [
+  "Webxtract is a 99 KB machine‑learning model that extracts fields from HTML. It appears on GitHub trending and supports JavaScript and TypeScript.",
+  "Markdown output now includes better handling of images and captions.",
+  "Exact matches on the Defuddle suite rose from 207 to 236 out of 250 fixtures. Misidentified product pages fell from 748 to 466 in a 986‑page test.",
+  "The library runs locally without fetching pages or executing scripts. Input must be non‑empty HTML up to 10 MiB. Python support remains unreleased.",
+  "In the same period FreeLLMArena ranked Gemini 3.8 Flash as the top free chat model and GPT‑6.3 Astra as the leading paid chat model."
+ ],
+ "perche": [],
+ "pubblicato": "2026-12-25",
+ "titoloFonte": "taehnkim/webxtract: 99KB ML model for extracting fields from HTML",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/taehnkim/webxtract",
+   "titolo": "taehnkim/webxtract: 99KB ML model for extracting fields from HTML",
+   "ufficiale": false,
+   "data": "2026-12-21"
+  }
+ ],
+ "frasiTolte": 2
+}

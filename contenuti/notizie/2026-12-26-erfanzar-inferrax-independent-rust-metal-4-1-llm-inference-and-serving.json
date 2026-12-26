@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-26-erfanzar-inferrax-independent-rust-metal-4-1-llm-inference-and-serving",
+ "titolo": "erfanzar/inferrax: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B ",
+ "descr": "Inferrax is a native Rust and Metal inference engine built for Apple Silicon, supporting OpenAI‑style serving without Python or llama.cpp.",
+ "tema": "Software",
+ "paragrafi": [
+  "Inferrax is a native Rust and Metal inference engine built for Apple Silicon, supporting OpenAI‑style serving without Python or llama.cpp.",
+  "It can load 95‑billion‑parameter MoE checkpoints that occupy about 46.55 GiB on disk and run them in roughly 23 GiB of unified memory.",
+  "The engine was developed and benchmarked on Apple M5 Max (40‑core GPU, 64 GiB RAM, macOS 27.3) using Metal 4.1, with fallback paths for older Metal versions.",
+  "Features include direct Hugging Face repository access, .rax checkpoint packing, and Ollama‑style agent launchers for Claude, Codex, Hermes and OpenCode.",
+  "Benchmarks report up to 321 tokens per second with speculative decoding and INT8 KV cache for Qwen4‑35B‑A3B, and up to 207 tokens per second for Inkling‑2‑Mini."
+ ],
+ "perche": [],
+ "pubblicato": "2026-12-26",
+ "titoloFonte": "erfanzar/inferrax: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/erfanzar/inferrax",
+   "titolo": "erfanzar/inferrax: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+   "ufficiale": false,
+   "data": "2026-12-22"
+  }
+ ],
+ "frasiTolte": 4
+}
