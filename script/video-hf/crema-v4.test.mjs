@@ -62,3 +62,28 @@ test('sottotitoli di 1-3 parole, il numero resta con la sua unità', () => {
   assert.deepEqual(gruppi(w('macOS is 24.3 MB and Windows is bigger'), 3).map((g) => g.words.map((x) => x.text).join(' ')), ['macOS is 24.3 MB', 'and Windows is', 'bigger']);
   assert.equal(gruppi(w('one two three four'))[0].words.length, 4, 'gli altri video restano a 4');
 });
+
+test('spezza keeps names whole and ends lines after a slash or a space', async () => {
+  const { spezza } = await import('./grandi-v4.mjs');
+  const a = spezza('github.com/remotion-dev/skills', { larghezza: 852, altezza: 812, max: 104, min: 44 });
+  assert.deepEqual(a.testo.split('\n'), ['github.com/', 'remotion-dev/', 'skills']);
+  const b = spezza('npx skills add coreyhaines31/marketingskills', { larghezza: 852, altezza: 500, max: 84, min: 26 });
+  assert.match(b.testo.replace(/\n/g, ' '), /coreyhaines31\/ ?marketingskills$/);
+});
+
+test('lesson drawings in crema: the vertical diagram ends above Bit, the Subscribe box stays beside it', async () => {
+  const { usaTema } = await import('./base.mjs');
+  const { filtroShort } = await import('./iscrizione.mjs');
+  const { default: diagramma } = await import('./stampi/diagramma.mjs');
+  usaTema('crema');
+  try {
+    for (const testo of ['', 'One short sentence']) {
+      const html = diagramma.html({ id: 'a', px: 'a', dati: { titolo: 'Three steps', testo, nodi: ['one', 'two', 'three'], ordine: true }, durata: 7, t: 0, etichetta: '', numero: '', formato: 'verticale' });
+      const fondi = [...(typeof html === 'string' ? html : JSON.stringify(html)).matchAll(/top:(\d+)px;width:\d+px;height:(\d+)px/g)].map((m) => +m[1] + +m[2]);
+      assert.equal(fondi.length, 3);
+      assert.ok(Math.max(...fondi) <= 1430);
+    }
+  } finally { usaTema('classico'); }
+  const [, x, w] = filtroShort(20).match(/drawbox=x=iw\*([\d.]+):.*?w=iw\*([\d.]+)/);
+  assert.ok((+x + +w) * 1080 <= 690);
+});

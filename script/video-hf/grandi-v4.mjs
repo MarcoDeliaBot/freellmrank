@@ -24,6 +24,35 @@ export function adatta(testo, { max, min, larghezza, quante = 1 }) {
   return { px: min, rr: righe(testo, min, larghezza) };
 }
 // apici semplici: questi stili finiscono anche dentro style="…"
+// il carattere più grande con cui un testo riempie un riquadro (larghezza x altezza); mono: caratteri a larghezza fissa
+export function riempi(testo, { larghezza, altezza, max, min, riga = 1.16, mono = false }) {
+  for (let px = max; px > min; px -= 2) {
+    const n = mono ? String(testo).split('\n').reduce((k, r) => k + Math.max(1, Math.ceil(r.length / Math.floor(larghezza / (px * 0.61)))), 0) : righe(testo, px, larghezza).length;
+    const parola = mono ? 0 : Math.max(...txt(testo).split(/\s+/).map((w) => em(w) * px));
+    if (n * px * riga <= altezza && parola <= larghezza) return px;
+  }
+  return min;
+}
+// links and commands: lines end after "/" or a space, never inside a name, at the largest size that fits
+export function spezza(testo, { larghezza, altezza, max, min, riga = 1.32 }) {
+  let ultimo = null;
+  for (let px = max; px >= min; px -= 2) {
+    const n = Math.floor(larghezza / (px * 0.61)), out = [];
+    let intero = true;
+    for (const r of String(testo).split('\n')) {
+      let ora = '';
+      for (const p of r.match(/[^/ ]*[/ ]+|[^/ ]+/g) || ['']) {
+        if (p.trimEnd().length > n) intero = false;
+        if (ora && (ora + p.trimEnd()).length > n) { out.push(ora.trimEnd()); ora = ''; }
+        ora += p;
+      }
+      out.push(ora.trimEnd());
+    }
+    ultimo = { px, testo: out.join('\n') };
+    if (intero && out.length * px * riga <= altezza) return ultimo;
+  }
+  return { px: riempi(testo, { larghezza, altezza, max, min, riga, mono: true }), testo: String(testo) };
+}
 const N9 = "font-family:'Inter',sans-serif;font-weight:900;letter-spacing:-0.035em;", N8 = "font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-0.02em;";
 const SCHEDA = `background:#FFFFFF;border:3px solid #E0D9FC;border-radius:50px;box-shadow:${OMBRA_CREMA};`;
 const entra = (sel, t, y = 110) => `tl.fromTo(q("${sel}"),{y:${y},autoAlpha:0,filter:"blur(8px)"},{y:0,autoAlpha:1,filter:"blur(0px)",duration:0.85,ease:SM},${s3(t)});`;
