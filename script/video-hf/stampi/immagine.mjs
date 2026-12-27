@@ -4,7 +4,7 @@
 // dati.media è il percorso del file (monta.mjs lo copia in assets/media/); .mp4 diventa un <video> muto, il resto un'<img>.
 // La clip sta fuori dal palco (base.mjs, «fuori»): HyperFrames non accetta un <video data-start> dentro un contenitore
 // temporizzato. Entra quando la voce nomina la didascalia; prima c'è la barra della scena.
-import { C, TEMA, scena, s3, esc, misura, attacchi, formatoDi } from '../base.mjs';
+import { C, TEMA, scena, s3, esc, misura, attacchi, formatoDi, OMBRA_CREMA } from '../base.mjs';
 
 const MAX_DIDASCALIA = 48, MAX_CREDITO = 44;
 const testo = (x) => (typeof x === 'string' ? x.trim() : '');
@@ -39,21 +39,22 @@ export default {
   html({ id, px, dati, durata, t, etichetta, numero, formato = 'orizzontale' }) {
     const { W, fondo: fondoBase, margine: M } = formatoDi(formato);
     const vert = formato === 'verticale';
-    // Short crema: niente sottotitoli, la foto può scendere fino a sopra Bit e si legge meglio
-    const fondo = vert && TEMA.nome === 'crema' ? 1400 : fondoBase;
+    // Short crema: la foto occupa quasi tutta la larghezza
+    const v4 = vert && TEMA.nome === 'crema'; // sotto i sottotitoli della v4 (y 1300)
+    const fondo = v4 ? 1290 : fondoBase;
     const r = Number(dati.cornice ?? dati.rapporto ?? 16 / 9);
     // la cornice più grande che sta fra la barra e la didascalia, col rapporto del file
-    const alto = vert ? 230 : 160;
-    const spazioTesti = vert ? 260 : 170;
-    const maxW = W - 2 * M, maxH = fondo - alto - spazioTesti;
+    const alto = v4 ? 200 : vert ? 230 : 160;
+    const spazioTesti = v4 ? 190 : vert ? 260 : 170;
+    const maxW = v4 ? W - 100 : W - 2 * M, maxH = fondo - alto - spazioTesti;
     let w = maxW, h = Math.round(maxW / r);
     if (h > maxH) { h = maxH; w = Math.round(maxH * r); }
     // nello Short la cornice e i testi stanno a metà dello spazio libero (prova del 26/10: in alto restava vuoto sotto)
     const x = Math.round((W - w) / 2), y = vert ? alto + Math.max(0, Math.round((fondo - alto - h - spazioTesti) / 2)) : alto;
     const di = testo(dati.didascalia), cr = testo(dati.credito);
-    const fsD = misura(di, { larghezza: maxW, max: vert ? 64 : 56, min: vert ? 40 : 34, fattore: 0.5 });
+    const fsD = misura(di, { larghezza: maxW, max: v4 ? 58 : vert ? 64 : 56, min: vert ? 40 : 34, fattore: 0.5 });
     const fsC = vert ? (dati.skillTutorial?36:32) : 28;
-    const yT = y + h + (vert ? 48 : 34);
+    const yT = y + h + (v4 ? 38 : vert ? 48 : 34);
     const D = s3(durata);
     const src = `assets/media/${esc(nomeFile(dati.media))}`;
     const video = /\.mp4$/i.test(dati.media);
@@ -64,10 +65,10 @@ export default {
     const pill = prova ? testo(dati.pillola) : '';
     const righe = prova && dati.cornice == null && Array.isArray(dati.evidenze) ? dati.evidenze : [];
     const cssProva = prova ? `
-    #${px}cornice { border: 0; border-radius: 26px; background: #ffffff; box-shadow: 0 2px 6px rgba(60,50,30,0.06), 0 16px 40px rgba(60,50,30,0.16); }
+    #${px}cornice { border: 0; border-radius: 44px; background: #ffffff; box-shadow: ${OMBRA_CREMA}; }
     .${px}ev { position: absolute; border-radius: 6px; mix-blend-mode: multiply; transform-origin: left center; transform: scaleX(0); }
     #${px}pillola { position: absolute; left: ${x + 34}px; top: ${y - 30}px; font-family: "Inter", sans-serif; font-weight: 800; font-size: 34px; line-height: 44px; padding: 9px 28px; border-radius: 32px; background: ${C.accento}; color: #ffffff; white-space: nowrap; opacity: 0; }` : '';
-    const evHtml = righe.map((e, i) => `<i class="${px}ev" id="${px}ev${i}" style="left:${(e.x * 100).toFixed(2)}%;top:${(e.y * 100).toFixed(2)}%;width:${(e.w * 100).toFixed(2)}%;height:${(e.h * 100).toFixed(2)}%;background:${e.colore === 'blu' ? 'rgba(83,123,182,0.38)' : 'rgba(10,144,107,0.32)'}"></i>`).join('');
+    const evHtml = righe.map((e, i) => `<i class="${px}ev" id="${px}ev${i}" style="left:${(e.x * 100).toFixed(2)}%;top:${(e.y * 100).toFixed(2)}%;width:${(e.w * 100).toFixed(2)}%;height:${(e.h * 100).toFixed(2)}%;background:${e.colore === 'blu' ? 'rgba(74,120,216,0.34)' : 'rgba(242,199,102,0.55)'}"></i>`).join('');
     const css = `${dati.skillTutorial?`.${px}barra{gap:36px;letter-spacing:.08em}.${px}barra > span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:calc(100% - 160px);flex:1}.${px}barra > span:last-child{white-space:nowrap;flex:none}`:''}
     #${px}cornice { position: absolute; left: ${x}px; top: ${y}px; width: ${w}px; height: ${h}px; border-radius: 18px; overflow: hidden;
       border: 4px solid ${C.accento}; background: ${C.scuro}; opacity: 0; }

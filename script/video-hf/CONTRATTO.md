@@ -224,3 +224,20 @@ Marco: «deve fare da solo». Dentro la corsa, senza chiavi nuove e senza approv
 
 Negli Short crema la prima prova di ogni scena compare entro 1,2 s (`primaProva` in `aggancia.mjs`), tranne in `barre`: titolo o scheda da soli
 per 3-4 secondi sembrano un errore, e `vuoto.mjs` non li vede.
+
+### Crema v4 (27/12/2026): lo stile di tutti i video
+
+Marco: «usa questo stile ovunque, comunica a tutti quanti che bisogna utilizzare questo stile, questo movimento». Prova approvata in
+`C:\Users\Marco\prove\crema-v4-rifatto\`, ricetta nella skill `stile-crema-short`. Dove una regola qui sopra dice altro, vale questa.
+
+- **Ovunque:** `temaDi` dà crema a Short e video lunghi; `tema: "classico"` lo spegne.
+- **Colori:** fondo `#FAF9F5` con alone viola (`ALONE_CREMA`), un solo viola `#6C43F5` per la cosa importante, schede bianche con ombra viola.
+- **Grandezza:** negli Short la cosa importante occupa 960 px su 1080. `grandi-v4.mjs` ridisegna titolo, punti, lista, numeri, numero,
+  confronto e chiusura con gli stessi dati e gli stessi controlli; gli stampi con `tavola.mjs` si ingrandiscono da soli. Contenuto y 176-1262.
+- **Movimento:** `base.mjs` (MOTO) porta le entrate brevi a 0,6-0,9 s con le curve `SP` (molla) e `SM` (frena). La scena si mette a fuoco
+  entrando e si avvicina uscendo. Uno stampo nuovo può scrivere `ease: SM` o `ease: SP`, ma solo se si disegna nella crema.
+- **Flash:** `flash.mjs`, a ogni cambio di scena, sopra tutto.
+- **Suoni:** `suoni.py`, uno per movimento (`eventi()` in `flash.mjs`). Negli Short niente musica; nei lunghi resta bassa.
+- **Sottotitoli:** 1-3 parole in un'etichetta scura; il numero resta con la sua unità. Spenti nei tutorial Short.
+- **Fluidità e volume:** Short a 60 fotogrammi al secondo (tutorial 30), volume finale -15 LUFS.
+- Dentro `style="…"` i nomi dei caratteri vanno con gli apici semplici.
