@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-27-google-deepmind-adds-cryptanalysis-safeguards-to-gemini-models",
+ "titolo": "Google DeepMind adds cryptanalysis safeguards to Gemini models",
+ "descr": "Gemini's new policy blocks use for breaking cryptography while keeping defensive and educational functions.",
+ "tema": "Policy",
+ "paragrafi": [
+  "Google DeepMind announced updates to its Generative AI Prohibited Use Policy on December 27, 2026.",
+  "The changes add explicit safeguards to the latest Gemini models, Carbon and Neon, to stop users from employing them to break widely used cryptographic schemes or weaken underlying hardness assumptions.",
+  "The company says the guardrails are designed to have minimal impact on defensive security work, allowing developers to port code to post‑quantum cryptography, conduct security reviews, and rewrite systems for stronger protection.",
+  "Academic use remains supported; Gemini can still help with textbook study of cryptography, generate and check mathematical proofs, and assist broader scientific queries.",
+  "Google DeepMind acknowledges occasional false positives and says it will keep refining the safeguards while collaborating with cyberdefenders through its Fairwind Program."
+ ],
+ "perche": [
+  "The safeguards protect cryptographic security while preserving legitimate defensive and research activities. Users of free models like Gemini still benefit from strong support, and the policy highlights the balance between open AI access and preventing dual‑use risks."
+ ],
+ "pubblicato": "2026-12-27",
+ "titoloFonte": "Dedicated cryptanalysis safeguards for Gemini",
+ "fonti": [
+  {
+   "nome": "Google DeepMind",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "titolo": "Dedicated cryptanalysis safeguards for Gemini",
+   "ufficiale": true,
+   "data": "2026-12-27"
+  }
+ ],
+ "frasiTolte": 0
+}
