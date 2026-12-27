@@ -205,7 +205,7 @@ ${file === 'report.html' ? '' : `<p class="small segnala-link">Spotted a wrong n
 </div>
 <footer><div class="wrap">
   <div class="piede">
-    <div class="piede-marca"><a class="logo" href="/">${NOME.testa}<span>${NOME.coda}</span></a><p>The best AI models you can use for free, ranked by real human votes.</p></div>
+    <div class="piede-marca"><a class="logo" href="/">${NOME.testa}<span>${NOME.coda}</span></a><p>The best AI models you can use for free, ranked by real human votes.</p><p><a href="https://www.google.com/preferences/favorites?q=freellmarena.com" target="_blank" rel="noopener">Add to favorites on Google</a></p></div>
     ${colonne.map(([t, l]) => `<div><h3>${t}</h3><ul>${l.map(([h, x]) => `<li><a href="${h}"${h.startsWith('http') ? ' rel="noopener"' : ''}>${esc(x)}</a></li>`).join('')}</ul></div>`).join('')}
   </div>
   ${ARTE}
