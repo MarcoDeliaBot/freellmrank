@@ -66,6 +66,17 @@ export function extractProcedure(card) {
 
 function priority(s){return /Check application status/.test(s.title)?0:/List downloaded/.test(s.title)?1:/Load a model/.test(s.title)?2:/Stop the local/.test(s.title)?9:3;}
 
+// 28/12/2026: the Short joined the description and the first fact («You are an expert in... » + 26 words): 12 s of voice for a
+// 7 s scene, so the whole tutorial was discarded. When both do not fit, keep the one that explains the tool.
+export const SHORT_WORDS=27;
+export function shortIntro(intro,description,identity) {
+  const n=s=>s.split(/\s+/).length;
+  if(n(intro)<=SHORT_WORDS)return {voice:intro,both:true};
+  const fits=[identity,description].filter(s=>n(s)<=SHORT_WORDS&&n(s)>=12);
+  const one=fits.find(s=>!/^(?:You are|You're)\b/i.test(s))||fits[0];
+  return one?{voice:one,both:false}:{voice:intro,both:true};
+}
+
 export function tutorialLesson(card) {
   const procedure=extractProcedure(card);
   if(procedure.filter(s=>s.role!=='verify').length<3)throw Error(`A tutorial needs a documented step-by-step procedure: found ${procedure.length} usable steps, at least 3 required`);
@@ -98,6 +109,7 @@ export function tutorialLesson(card) {
   const finish=(step,label,role)=>scene(label,step.title||sectionTitle(step.heading),undefined,step.voice,role,14,step.quotes||[step.quote],step.code?{code:step.code,result:step.text}:{elements:[step.text||step.voice]});
   const intro=card.introduction?description:description+' '+identity.voice;
   const introductionQuotes=card.introduction?[card.introduction.quote]:[identity.quote,description];
+  const brief=card.introduction?{voice:intro,both:true}:shortIntro(intro,description,identity.voice);
   const pre=card.requirements||take(/install|require|before|getting started|quick start/i)||take(/./);
   if(!pre)throw Error('Tutorial prerequisites have no source evidence');
   const context=[];
@@ -110,6 +122,6 @@ export function tutorialLesson(card) {
     }
   }
   return {profile:'documented-procedure',problem:card.problem,description,prerequisites:pre.voice,check:verify.voice,next:next.voice,limits:'Read the documented requirements before running the commands.',
-    short:[scene('The problem',card.problem,undefined,'Want to use this tool on your computer?', 'problem',3,[],{elements:['Start with the documented local workflow.']}),scene('What it is',sectionTitle(card.name),undefined,intro,'identity',7,introductionQuotes,{elements:[card.introduction?.text||identity.voice]}),...selected.map((s,i)=>stepScene(s,i,true)),scene('Install','Prepare the documented tool','Read the installation requirements first.','Use the installation command shown here. Check the installation requirements in the guide before continuing with the documented usage steps.','install',8,[card.install],{code:card.install}),scene('Repository','Continue with the full guide',`github.com/${card.repository}`,'Link in the description.','link',5,[])],
+    short:[scene('The problem',card.problem,undefined,'Want to use this tool on your computer?', 'problem',3,[],{elements:['Start with the documented local workflow.']}),scene('What it is',sectionTitle(card.name),undefined,brief.voice,'identity',7,brief.both?introductionQuotes:[brief.voice===description?description:identity.quote],{elements:[card.introduction?.text||(brief.both?identity.voice:brief.voice)]}),...selected.map((s,i)=>stepScene(s,i,true)),scene('Install','Prepare the documented tool','Read the installation requirements first.','Use the installation command shown here. Check the installation requirements in the guide before continuing with the documented usage steps.','install',8,[card.install],{code:card.install}),scene('Repository','Continue with the full guide',`github.com/${card.repository}`,'Link in the description.','link',5,[])],
     long:[scene('Goal',sectionTitle(card.name),undefined,intro,'goal',14,introductionQuotes,{elements:[card.introduction?.text||identity.voice]}),scene('Before you start','Read the setup requirements',undefined,pre.voice,'prerequisites',14,[pre.quote],{elements:[pre.text||pre.voice]}),scene('Installation','Set up the official tool','Use the installation instructions for your system.','Begin with the documented installation command. Read the setup instructions for your system, then continue with the operations shown in the usage guide.','step',14,[card.install],{code:card.install}),...selected.map((s,i)=>stepScene(s,i,false)),...context,finish(verify,'Verify','verify'),finish(next,'Next steps','next'),scene('Source','Keep the documentation handy',`github.com/${card.repository}`,'Link in the description.','link',5,[])]};
 }

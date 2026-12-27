@@ -38,3 +38,18 @@ test('the spoken estimate reads hyphenated names as long as the voice does',()=>
   assert.ok(Math.abs(spokenSeconds('What does remotion-upgrade do?')-2.0)<0.5);
   assert.ok(spokenSeconds('Users may make edits in the code outside of the conversation.')>3);
 });
+
+test('the Short introduction keeps one sentence when two do not fit, and never the «You are an expert» one', async () => {
+  const { shortIntro } = await import('./procedura.mjs');
+  const a='You are an expert in revenue operations.';
+  const b='Your goal is to help design and optimize the systems that connect marketing, sales, and customer success into a unified revenue engine.';
+  assert.deepEqual(shortIntro(a+' '+b,a,b),{voice:b,both:false});
+  assert.equal(shortIntro('Feed agents the right information. It works.','x','y').both,true);
+});
+
+test('titles keep «files» whole and wiki links are never read as prose', async () => {
+  const { sectionTitle, screenSentence } = await import('./fatti.mjs');
+  assert.equal(sectionTitle("Read the file(s) you'll modify.",24),"Read the files you'll");
+  assert.equal(screenSentence('See [[#Key ideas]] for the modern playbook.'),false);
+  assert.equal(screenSentence('Read the files first.'),true);
+});
