@@ -2814,5 +2814,16 @@
   "contestoMax": 1048576,
   "moe": true,
   "attivi": 24769508144
+ },
+ "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8": {
+  "strati": 40,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 40,
+  "finestra": 0,
+  "larghezzaFinestra": 128,
+  "contestoMax": 1048576,
+  "moe": false,
+  "attivi": 14387381739
  }
 }
