@@ -1,0 +1,160 @@
+{
+ "nome": "modello-deepseek-v4.1-flash-1214-dspine2-b8",
+ "titolo": "DeepSeek-V4.1-Flash-1214-DSpine2-b8: How to Run It Free",
+ "miniatura": [
+  "~11 GB memory",
+  "14.4B parameters"
+ ],
+ "descrizione": "DeepSeek-V4.1-Flash-1214-DSpine2-b8 brings 128 K token context and a parallel draft of eight tokens, achieving a weighted mean accepted length of 4.42. Ideal for hobbyists and researchers who can run the model locally with a modest GPU.\n\nSize: 14.4B parameters · context 1 million · memory at 4-bit about 11 GB.\nRTX 3060 12 GB + 32 GB RAM: about 29 tokens/s\nRTX 4090 + 64 GB RAM: about 77 tokens/s\nRTX 5090 + 64 GB RAM: about 129 tokens/s\nMac M4 Max 128 GB: about 39 tokens/s\nNVIDIA DGX Spark 128 GB: about 22 tokens/s\nRyzen AI Max+ 395 128 GB: about 21 tokens/s\nMac Studio M3 Ultra 512 GB: about 55 tokens/s\nModel card: https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+  "Tencent"
+ ],
+ "condividi": "DeepSeek-V4.1-Flash-1214-DSpine2-b8 by Tencent: 14.4B parameters, about 11 GB at 4-bit; smallest home machine that holds it: RTX 3060 12 GB. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "DeepSeek-V4.1-Flash-1214-DSpine2-b8: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "DeepSeek-V4.1-Flash-1214-DSpine2-b8: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "DeepSeek-V4.1-Flash-1214-DSpine2-b8: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "DeepSeek-V4.1-Flash-1214-DSpine2-b8 : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "DeepSeek-V4.1-Flash-1214-DSpine2-b8: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+    "gb": 11,
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+    "vel": 29,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+    "vel": 77,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+    "vel": 129,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+    "vel": 39,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+    "vel": 22,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+    "vel": 21,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+    "vel": 55,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "miniaturaFatta": "~11 GB memory",
+ "voce": [
+  "DeepSeek-V4.1-Flash-1214-DSpine2-b8 can keep 128 K tokens of context without expanding its draft cache. At a draft width of eight tokens it reaches a weighted mean accepted length of 4.42, a 24-29 % jump over the official DSpark drafter.",
+  "According to the model card, DeepSeek-V4.1-Flash-1214-DSpine2-b8 is a 14.4 billion-parameter language model. It supports a context window of one million tokens, far larger than most open models. The weights are released under the Apache 2.0 license and can be downloaded from Hugging Face. The model was published on 18 December 2026 by Tencent. It is built as a parallel speculative draft model that works with the target DeepSeek-V4.1-Flash-1214. All of this makes it a sizable but still accessible option for hobbyists and researchers who need very long context.",
+  "The model card highlights several new mechanisms. In-Place Sparse MLA Memory reads the target model’s sparse attention cache directly, letting the drafter keep long-range context without a growing draft KV cache. Token Spine passes sparse token expectations in the target’s native embedding space before the MoE feed-forward stages, so later draft positions can condition on earlier lexical choices within one parallel pass. Fused Readout reuses the frozen token embeddings and language-model head for candidate shortlisting and a lightweight one-hop refinement, all inside a static CUDA graph. Together these innovations enable a parallel draft width of eight tokens, which is larger than the official DSpark’s default.",
+  "On the SpecDiag cross-domain benchmark the DSpine2 drafter shows a weighted mean accepted length of 4.42 when running with eight draft tokens. That figure represents a 24-29 % improvement over the official DSpark drafter at the same draft width. The model also maintains an 82.3 % conditional acceptance rate at slot eight, indicating that most of the parallel drafts are kept after the refinement step. Those gains appear consistently across code, agent, math, retrieval-augmented generation, chat, and multimodal vision-language tasks, according to the model card’s table.",
+  "The biggest strength is the ability to retain context across 128 K tokens while still delivering higher throughput than the official DSpark drafter. The parallel draft of eight tokens gives a noticeable speed advantage on supported hardware. However, the model depends on the SGLang 1.0.0 plugin and the DSpine2 extension, so users must set up that environment first. Also, there is no free API on OpenRouter yet, meaning you need to download and run the weights locally. Those constraints are the primary limits noted in the documentation.",
+  "If you have a GPU that can hold the model in memory, RTX 3060 12 GB is the smallest supported card, you can run DSpine2 locally. Researchers who need to process very long documents or multi-turn conversations will benefit from the 1 million token window. Developers interested in speculative decoding can explore the parallel draft features. Finally, the model is best suited for users who are comfortable installing the SGLang server and the DSpine plugin, since there is no hosted API at the moment.",
+  "What do you need to run it at home? At 4-bit it takes about 11 gigabytes of memory. The smallest home machine that holds it fully is an RTX 30 60 12 GB. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 29 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 77 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the Apache 2.0 license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare DeepSeek V4.1 Flash 1214 DSpine2 b8 with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-deepseek-v4.1-flash-1214-dspine2-b8",
+ "pubblicato": "2026-12-27"
+}
