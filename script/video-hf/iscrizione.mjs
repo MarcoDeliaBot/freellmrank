@@ -37,13 +37,13 @@ export function conIscrizione(piano) {
   return { ...piano, scene: [...scene.slice(0, i), scena, ...scene.slice(i)] };
 }
 
-// filtro ffmpeg per gli Short: fascia scura in basso (sotto i sottotitoli, che stanno intorno al 70% dell'altezza) e due righe di testo negli ultimi 2 secondi (font nella cartella di lavoro)
+// filtro ffmpeg per gli Short: riquadro viola in basso a sinistra (crema v4, 27/12/2026: accanto a Bit, che prima restava coperto) e due righe di testo negli ultimi 2 secondi (font nella cartella di lavoro)
 export function filtroShort(durata, font = 'iscrizione.ttf') {
   const da = Math.max(0, durata - 2).toFixed(2);
   const quando = `enable='gte(t,${da})'`;
   return [
-    `drawbox=x=0:y=ih*0.80:w=iw:h=ih*0.15:color=0x141413@0.86:t=fill:${quando}`,
-    `drawtext=fontfile=${font}:text='${SCRITTA_SHORT[0]}':fontcolor=0xfaf9f5:fontsize=58:x=(w-text_w)/2:y=h*0.818:${quando}`,
-    `drawtext=fontfile=${font}:text='${SCRITTA_SHORT[1]}':fontcolor=0xd97757:fontsize=96:x=(w-text_w)/2:y=h*0.862:${quando}`,
+    `drawbox=x=iw*0.055:y=ih*0.765:w=iw*0.58:h=ih*0.125:color=0x6C43F5@0.96:t=fill:${quando}`,
+    `drawtext=fontfile=${font}:text='${SCRITTA_SHORT[0]}':fontcolor=0xfaf9f5:fontsize=38:x=w*0.345-text_w/2:y=h*0.785:${quando}`,
+    `drawtext=fontfile=${font}:text='${SCRITTA_SHORT[1]}':fontcolor=0xffffff:fontsize=100:x=w*0.345-text_w/2:y=h*0.818:${quando}`,
   ].join(',');
 }

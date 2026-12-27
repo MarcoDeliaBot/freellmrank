@@ -15,6 +15,8 @@ import { fitWindow } from './tempo.mjs';
 import { conIscrizione, filtroShort } from './iscrizione.mjs';
 import { vuoti } from './vuoto.mjs';
 import { aggancia, primaProva } from './aggancia.mjs';
+import { GRANDI } from './grandi-v4.mjs';
+import { composizione as flash, eventi } from './flash.mjs';
 
 const QUI = path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1'));
 const CODA = 0.45; // secondi di respiro dopo la voce di ogni scena
@@ -127,7 +129,10 @@ export async function monta(piano, dir) {
     const t = (chiave, riserva) => Math.min(sc.durata - 0.6, istanti[chiave] ?? riserva);
     const id = `s${i + 1}-${sc.stampo}`;
     // bitParla: Bit è in scena per tutto il video (bit.mjs), quindi la chiusura non mette il suo
-    const html = st.html({ id, px: `s${i + 1}-`, dati: sc.dati || {}, durata: sc.durata, t, etichetta: sc.etichetta || '', formato, numero: `${sc.n} / ${String(scene.length).padStart(2, '0')}`, bitParla: true });
+    // crema v4: gli stampi più usati hanno il disegno a grandezza piena negli Short (grandi-v4.mjs)
+    const disegna = tema === 'crema' && formato === 'verticale' && GRANDI[sc.stampo] ? GRANDI[sc.stampo] : (a) => st.html(a);
+    sc.istanti = Object.fromEntries(ordine.map((k) => [k, istanti[k]]));
+    const html = disegna({ prima: i === 0, id, px: `s${i + 1}-`, dati: sc.dati || {}, durata: sc.durata, t, etichetta: sc.etichetta || '', formato, numero: `${sc.n} / ${String(scene.length).padStart(2, '0')}`, bitParla: true });
     sc.file = `compositions/frames/${sc.n}-${sc.stampo}.html`;
     sc.id = id;
     fs.writeFileSync(d(sc.file), html);
@@ -136,7 +141,8 @@ export async function monta(piano, dir) {
 
   // 3. sottotitoli e indice
   const tutte = scene.flatMap((sc) => sc.parole.map((w) => ({ text: w.text, start: +(w.start + sc.inizio).toFixed(3), end: +(w.end + sc.inizio).toFixed(3) })));
-  let g = gruppi(tutte);
+  const maxParole = tema === 'crema' && !piano.teaching ? 3 : undefined;
+  let g = gruppi(tutte, maxParole);
   if(piano.teaching){
     // The SRT and burned-in captions have the same held intervals. Never carry
     // a previous scene's final caption into the following beat.
@@ -155,7 +161,8 @@ export async function monta(piano, dir) {
   fs.writeFileSync(d('compositions/bit.html'), bitCheParla(scene, totale, formato));
   // musica di sottofondo (24/10/2026 sera, Marco: rimetterla): generata qui da musica.py, più presente negli Short,
   // bassa nei video lunghi; piano.musica = 'calma' | 'vivace' | 'nessuna'. Se Python o numpy mancano, video senza musica
-  const stile = piano.musica || (formato === 'verticale' ? 'vivace' : 'calma');
+  // crema v4: negli Short niente musica, ci sono i suoni dei movimenti; nei lunghi resta bassa
+  const stile = tema === 'crema' && formato === 'verticale' ? 'nessuna' : piano.musica || (formato === 'verticale' ? 'vivace' : 'calma');
   let musica = false;
   if (stile !== 'nessuna') {
     fs.writeFileSync(d('lavoro/musica.json'), JSON.stringify({ durata: totale, stile, livello: formato === 'verticale' ? 'presente' : 'basso',
@@ -164,18 +171,38 @@ export async function monta(piano, dir) {
     musica = m.status === 0 && fs.existsSync(d('assets/musica.wav'));
     console.log(musica ? m.stdout.trim() : `Musica non creata (video senza musica): ${(m.stderr || m.error?.message || '').slice(-400)}`);
   }
-  // 20/12/2026, crema v2: niente sottotitoli sullo schermo (la voce porta il testo, lo schermo le prove); il .srt resta
-  // per YouTube e per i controlli. piano.sottotitoli: true li rimette.
-  const conSottotitoli = tema !== 'crema' || piano.sottotitoli === true;
-  fs.writeFileSync(d('index.html'), indice(scene, totale, F, musica, conSottotitoli));
+  // 27/12/2026, crema v4: i sottotitoli tornano, 1-3 parole per volta (nella v2 non c'erano); piano.sottotitoli: false li toglie.
+  // Nei tutorial Short di 20 secondi il testo del passo arriva più in basso: lì restano spenti, come prima
+  const conSottotitoli = tema !== 'crema' || (piano.sottotitoli !== false && !(piano.teaching && formato === 'verticale'));
+  // flash a ogni cambio di scena e un suono per ogni movimento; se Python o numpy mancano, video senza suoni
+  const v4 = tema === 'crema';
+  let suoni = false;
+  if (v4) {
+    fs.writeFileSync(d('compositions/flash.html'), flash(scene.slice(1).map((sc) => sc.inizio), totale, formato));
+    fs.writeFileSync(d('lavoro/suoni.json'), JSON.stringify({ durata: totale, eventi: eventi(scene), voci: scene.map((sc) => ({ file: d(sc.wav), da: sc.inizio })) }));
+    const s = spawnSync(process.env.HYPERFRAMES_PYTHON || 'python', [path.join(QUI, 'suoni.py'), d('lavoro/suoni.json'), d('assets/suoni.wav')], { encoding: 'utf8', timeout: 300000 });
+    suoni = s.status === 0 && fs.existsSync(d('assets/suoni.wav'));
+    console.log(suoni ? s.stdout.trim() : `::warning::Suoni non creati: ${(s.stderr || s.error?.message || '').slice(-400)}`);
+  }
+  fs.writeFileSync(d('index.html'), indice(scene, totale, F, musica, conSottotitoli, v4, suoni));
   // etichetta, capitolo e titolo della scena: per i capitoli di YouTube nella descrizione (26/10/2026, script/brag/capitoli-yt.mjs)
   fs.writeFileSync(d('tempi.json'), JSON.stringify({ totale, scene: scene.map(({ n, stampo, inizio: a, durata, durVoce, timingFit, parole, testo, etichetta, capitolo, dati }) => ({ n, stampo, inizio: a, durata, durVoce, timingFit, voiceStart:parole[0]?.start, voiceEnd:parole.at(-1)?.end, testo, etichetta, capitolo, titolo: dati?.titolo })) }, null, 1));
 
   // 4. controllo e montaggio
   const controllo = hf(['lint'], { cwd: dir });
   if (/[1-9]\d* error\(s\)/.test(controllo)) throw new Error(`Il controllo HyperFrames ha trovato errori:\n${controllo.slice(-3000)}`);
-  hf(['render', '-o', 'video.mp4', '--fps', '30', '--quality', 'delivery', '--quiet'], { cwd: dir, timeout: 1800000 });
+  // 60 fotogrammi al secondo negli Short crema: il movimento è più fluido (i tutorial restano a 30, come il loro controllo)
+  hf(['render', '-o', 'video.mp4', '--fps', tema === 'crema' && formato === 'verticale' && !piano.teaching ? '60' : '30', '--quality', 'delivery', '--quiet'], { cwd: dir, timeout: 1800000 });
   if (!fs.existsSync(d('video.mp4'))) throw new Error('Montaggio non riuscito: video.mp4 mancante');
+  // crema v4: volume da Short (-15 LUFS), senza rifare le immagini; se non riesce resta il volume di prima
+  if (v4) {
+    const m = /I:\s+(-?[\d.]+) LUFS\s+Threshold/.exec(spawnSync('ffmpeg', ['-hide_banner', '-nostats', '-i', d('video.mp4'), '-vn', '-af', 'ebur128', '-f', 'null', '-'], { encoding: 'utf8', maxBuffer: 1 << 28 }).stderr || '');
+    const su = m ? Math.max(-6, Math.min(9, -15 - Number(m[1]))) : 0;
+    if (Math.abs(su) > 0.5) {
+      const r = spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', d('video.mp4'), '-c:v', 'copy', '-af', `volume=${su.toFixed(1)}dB,alimiter=limit=0.82:level=false`, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', d('video-volume.mp4')]);
+      if (r.status === 0) fs.renameSync(d('video-volume.mp4'), d('video.mp4')); else console.log(`Volume non cambiato: ${r.stderr}`);
+    }
+  }
   // 24/11/2026: negli Short la scritta «Full test on the channel. Subscribe» negli ultimi 2 secondi (iscrizione.mjs)
   // 23/12/2026: con la chiusura crema l'invito è disegnato nella scena (pulsante SUBSCRIBE): la fascia scura copriva Bit
   const invitoInScena = tema === 'crema' && scene.at(-1)?.stampo === 'chiusura';
@@ -210,12 +237,14 @@ export async function monta(piano, dir) {
   return { totale, scene: scene.length, mancate };
 }
 
-function indice(scene, totale, { W, H }, musica = false, conSottotitoli = true) {
+function indice(scene, totale, { W, H }, musica = false, conSottotitoli = true, v4 = false, suoni = false) {
   const pezzi = scene.map((sc) => `
       <div id="el-${sc.id}" class="scene" data-composition-id="${sc.id}" data-composition-src="${sc.file}" data-start="${sc.inizio}" data-duration="${sc.durata}" data-track-index="1"></div>
       <audio id="el-${sc.id}-voce" src="${sc.wav}" data-start="${sc.inizio}" data-duration="${sc.durVoce.toFixed(3)}" data-track-index="10" data-volume="1"></audio>`).join('')
     + (musica ? `
-      <audio id="el-musica" src="assets/musica.wav" data-start="0" data-duration="${totale}" data-track-index="11" data-volume="1"></audio>` : '');
+      <audio id="el-musica" src="assets/musica.wav" data-start="0" data-duration="${totale}" data-track-index="11" data-volume="1"></audio>` : '')
+    + (suoni ? `
+      <audio id="el-suoni" src="assets/suoni.wav" data-start="0" data-duration="${totale}" data-track-index="12" data-volume="1"></audio>` : '');
   return `<!doctype html>
 <html lang="en">
   <head>
@@ -232,7 +261,8 @@ function indice(scene, totale, { W, H }, musica = false, conSottotitoli = true) 
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="${totale}" data-width="${W}" data-height="${H}">${pezzi}${conSottotitoli ? `
       <div id="el-captions" class="scene" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="${totale}" data-track-index="2" data-track-kind="captions"></div>` : ''}
-      <div id="el-bit" class="scene" data-composition-id="bit" data-composition-src="compositions/bit.html" data-start="0" data-duration="${totale}" data-track-index="3"></div>
+      <div id="el-bit" class="scene" data-composition-id="bit" data-composition-src="compositions/bit.html" data-start="0" data-duration="${totale}" data-track-index="3"></div>${v4 ? `
+      <div id="el-flash" class="scene" data-composition-id="flash" data-composition-src="compositions/flash.html" data-start="0" data-duration="${totale}" data-track-index="4"></div>` : ''}
     </div>
     <script>
       window.__timelines = window.__timelines || {};

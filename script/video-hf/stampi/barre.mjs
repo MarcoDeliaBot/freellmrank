@@ -362,7 +362,7 @@ export default {
     .${px}nota { font-weight: 400; font-style: italic; color: ${C.crema2}; white-space: nowrap; }
     .${px}segno svg { display: block; }
     /* 13/12/2026: «sbarra», non «barra»: .${px}barra è anche la barra in alto di scena(), che prendeva questo fondo */
-    .${px}sbarra { background: ${TEMA.nome === 'crema' ? C.rivale : C.pannello}; border-radius: 0 6px 6px 0; transform-origin: left center; }
+    .${px}sbarra { background: ${TEMA.nome === 'crema' ? (dati.evidenza != null ? C.accentoScuro : C.accento) : C.pannello}; border-radius: 0 ${TEMA.nome === 'crema' ? '18px 18px' : '6px 6px'} 0; transform-origin: left center; }
     .${px}sbarra-accesa { background: ${C.accento}; }
     .${px}valore { font-weight: 600; color: ${C.crema}; white-space: nowrap; font-variant-numeric: tabular-nums; }
     .${px}valore-acceso { color: ${C.accento}; }

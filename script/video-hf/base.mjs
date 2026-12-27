@@ -25,17 +25,23 @@ export const C = {
 // C:\Users\Marco\prove\rev-short-azhl\, ricetta nella skill stile-crema-short): fondo più caldo #F6F1EA, verde #0A906B,
 // arancio #D68246, blu #537BB6 per il secondo rivale, binari #E5E3D7. Niente sottotitoli, nome del canale in alto a sinistra,
 // ogni scena entra ed esce in dissolvenza (0,3 s). Il giallo resta per i bollini.
+// 27/12/2026, crema v4 (Marco: «usa questo stile ovunque», dopo la prova di rifacimento dello Short ogeNvyL6VzU in
+// C:\Users\Marco\prove\crema-v4-rifatto\): fondo crema chiarissimo con alone viola, un solo viola acceso per la cosa
+// importante, schede bianche grandi, movimenti lenti e morbidi «come Apple», flash fra le scene, un suono per movimento,
+// sottotitoli di 1-3 parole. Vale per tutti i video, Short e lunghi. «verdeChiaro» resta come nome: ora è il viola tenue.
 export const CREMA = {
-  fondo: '#F6F1EA', pannello: '#FFFFFF', scuro: '#E5E3D7',
-  accento: '#0A906B', accentoScuro: '#8CCBB3',
-  crema: '#171717', crema2: '#6B6862', inchiostro: '#171717',
-  marchio: '#0A906B', aloneRgb: '10,144,107', aloneScuroRgb: '140,203,179',
-  pillola: '#FFFFFF', futura: '#171717',
-  rivale: '#D68246', giallo: '#F6CE58', rosso: '#C9433A', blu: '#537BB6',
-  verdeChiaro: '#DDF1E7', rivaleChiaro: '#FAEBDD', bluChiaro: '#E4ECF5', nomeCanale: '#8A847C',
+  fondo: '#FAF9F5', pannello: '#FFFFFF', scuro: '#E7E2F8',
+  accento: '#6C43F5', accentoScuro: '#B7A4FA',
+  crema: '#121214', crema2: '#66637C', inchiostro: '#121214',
+  marchio: '#6C43F5', aloneRgb: '108,67,245', aloneScuroRgb: '183,164,250',
+  pillola: '#3B3A3D', futura: '#FFFFFF',
+  rivale: '#D9782F', giallo: '#F2C766', rosso: '#EF3B5B', blu: '#4A78D8',
+  verdeChiaro: '#ECE6FF', rivaleChiaro: '#FCEBDD', bluChiaro: '#E3EBFB', nomeCanale: '#8A86A0',
 };
 export const CANALE = '@FreeLLMArena';
-export const OMBRA_CREMA = '0 2px 6px rgba(23,23,23,0.05), 0 18px 40px rgba(23,23,23,0.07)';
+export const OMBRA_CREMA = '0 6px 14px rgba(96,66,200,0.10), 0 26px 60px rgba(96,66,200,0.22)';
+// l'alone viola dietro le schede, uguale in tutte le scene
+export const ALONE_CREMA = 'radial-gradient(circle at 50% 42%, rgba(140,105,255,0.40) 0%, rgba(165,138,255,0.24) 30%, rgba(200,185,255,0.08) 52%, rgba(200,185,255,0) 66%)';
 export const TEMA = { nome: 'classico' };
 const CLASSICO = { ...C };
 export function usaTema(nome) {
@@ -45,7 +51,8 @@ export function usaTema(nome) {
   return TEMA.nome;
 }
 // tema di un piano: gli Short (verticale) sono crema salvo «tema: "classico"»; i video lunghi restano classici
-export const temaDi = (piano) => (piano?.formato === 'verticale' && piano?.tema !== 'classico' ? 'crema' : 'classico');
+// 27/12/2026: crema anche nei video lunghi («ovunque»); «tema: "classico"» lo spegne
+export const temaDi = (piano) => (piano?.tema === 'classico' ? 'classico' : 'crema');
 
 // il logo del sito (quadrato verde con tre barre), in linea nella barra in alto e nella chiusura
 export const LOGO = fs.readFileSync(new URL('../../sorgente/favicon.svg', import.meta.url), 'utf8').trim();
@@ -131,6 +138,25 @@ export function coriandoli(px, n, seme, { raggio = 300 } = {}) {
   return { html, anima, css };
 }
 
+// Il movimento della crema v4 (27/12/2026, Marco: «un po' più di Apple, movimenti leggermente più lenti e fluidi»), dentro
+// ogni scena: le entrate brevi degli stampi (0,3-0,6 s, a volte con rimbalzo) diventano lunghe 0,6-0,9 s e frenano dolcemente.
+// SP è una molla smorzata, SM frena senza rimbalzo. attraversa(): la scena si mette a fuoco entrando e si avvicina uscendo.
+const MOTO = `      const molla = (z, w) => { const wd = w * Math.sqrt(1 - z * z), f = (t) => 1 - Math.exp(-z * w * t) * (Math.cos(wd * t) + z * w / wd * Math.sin(wd * t)), e = f(1); return (t) => (t <= 0 ? 0 : t >= 1 ? 1 : f(t) / e); };
+      const SP = molla(0.8, 9), SM = molla(0.97, 8);
+      const tlFromTo = tl.fromTo.bind(tl);
+      tl.fromTo = function (el, a, b, p) {
+        if (typeof b.ease === "string" && /back|expo|power[234]\\.out|power2\\.out/.test(b.ease) && b.duration < 0.8 && !b.onUpdate && ("opacity" in a || "autoAlpha" in a || "scale" in a || "x" in a || "y" in a) && !("scaleX" in a) && !("scaleY" in a)) {
+          const d = Math.min(0.9, Math.max(0.6, b.duration * 1.9), Math.max(b.duration, DUR - 0.3 - (typeof p === "number" ? p : 0)));
+          b = Object.assign({}, b, { duration: d, ease: /back/.test(b.ease) ? SP : SM });
+        }
+        return tlFromTo(el, a, b, p);
+      };
+      const attraversa = (el, prima, ultima) => {
+        if (!prima) tlFromTo(el, { scale: 0.92, filter: "blur(9px)" }, { scale: 1, filter: "blur(0px)", duration: Math.min(0.9, DUR - 0.5), ease: SM }, 0);
+        if (!ultima) tl.to(el, { scale: 1.07, filter: "blur(8px)", duration: 0.34, ease: "power2.in" }, DUR - 0.34);
+      };
+`;
+
 // la scena completa: fondo verde con griglia, barra in alto, il corpo dello stampo e la sua animazione.
 // id: identificativo della composizione (es. "s3-numeri"); px: prefisso di classi e id dello stampo (es. "s3-");
 // css, corpo: dello stampo, con classi e id che iniziano con px; anima: righe JS che usano tl, q(sel), qa(sel), DUR
@@ -140,13 +166,14 @@ export function scena({ id, px, durata, etichetta = '', numero = '', css = '', c
   const D = s3(durata);
   const { W, H, margine: M } = formatoDi(formato);
   const alto = formato === 'verticale' ? 72 : 56;
-  const crema = TEMA.nome === 'crema' && !carta;
+  const v4 = TEMA.nome === 'crema';
+  const crema = v4 && !carta;
   if (crema) css = conOmbre(css);
   return `<template>
   <style>
     ${crema ? FONT_CREMA : FONT}
     #root { position: absolute; inset: 0; width: ${W}px; height: ${H}px; overflow: hidden; container-type: size; color: ${C.crema}; font-family: "Source Serif 4", Georgia, serif; }
-    #${px}fondo { position: absolute; inset: 0; background: ${carta ? (TEMA.nome === 'crema' ? C.fondo : CARTA.fondo) : crema ? C.fondo : `linear-gradient(to bottom, ${C.fondo} 0%, ${C.fondo} 50%, ${C.pannello} 100%)`}; }
+    #${px}fondo { position: absolute; inset: 0; background: ${v4 ? `${ALONE_CREMA}, ${C.fondo}` : carta ? CARTA.fondo : `linear-gradient(to bottom, ${C.fondo} 0%, ${C.fondo} 50%, ${C.pannello} 100%)`}; }
     #${px}palco { position: absolute; inset: 0; }
     .${px}barra { position: absolute; left: ${M}px; right: ${M}px; top: ${alto}px; display: flex; justify-content: space-between; align-items: center;
       font-family: "JetBrains Mono", monospace; font-weight: 500; font-size: 28px; letter-spacing: 0.18em; text-transform: uppercase; color: ${C.crema2}; }
@@ -175,11 +202,11 @@ export function scena({ id, px, durata, etichetta = '', numero = '', css = '', c
       const q = (s) => document.querySelector('[data-composition-id="' + ID + '"] ' + s);
       const qa = (s) => document.querySelectorAll('[data-composition-id="' + ID + '"] ' + s);
       const tl = gsap.timeline({ paused: true });
-      tl.fromTo(q("#${px}barra"), { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 0.05);
+${v4 ? MOTO : ''}      tl.fromTo(q("#${px}barra"), { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 0.05);
       tl.fromTo(q("#${px}riga-barra"), { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power3.out" }, 0.1);
       ${anima}
-      ${ultima || crema ? `tl.to(q("#${px}palco"), { opacity: 0, duration: ${crema ? 0.3 : 0.25}, ease: "power2.in" }, DUR - ${crema ? 0.3 : 0.25});` : ''}
-      ${crema ? `tl.fromTo(q("#${px}palco"), { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 0);` : ''}
+      ${ultima && !v4 ? `tl.to(q("#${px}palco"), { opacity: 0, duration: 0.25, ease: "power2.in" }, DUR - 0.25);` : ''}
+      ${v4 ? `attraversa(q("#${px}palco"), ${/^s1-/.test(px)}, ${!!ultima});` : ''}
       window.__timelines = window.__timelines || {};
       window.__timelines[ID] = tl;
     })();

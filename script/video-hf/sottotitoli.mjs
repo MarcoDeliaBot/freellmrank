@@ -1,4 +1,4 @@
-import { C, formatoDi, TEMA, OMBRA_CREMA } from './base.mjs';
+import { C, formatoDi, TEMA } from './base.mjs';
 // Sottotitoli dei video a stampi (24/10/2026): una pillola chiara in basso, una frase corta alla volta, la parola detta
 // si accende nel colore dell'accento (verde fino al 3/11/2026, arancio con i colori chiari; C in base.mjs). Si costruiscono dalle parole del copione con i tempi di voce.mjs.
 // Scrive anche il file .srt per YouTube, con lo stesso testo.
@@ -7,15 +7,18 @@ const MAX_PAROLE = 4;
 const MAX_CARATTERI = 28;
 
 // gruppi: [{ start, end, words: [{ text, start, end }] }] (tempi assoluti)
-export function gruppi(parole) {
+// maxParole: nella crema v4 al massimo 3 parole per volta, in un'etichetta scura (27/12/2026)
+export function gruppi(parole, maxParole = MAX_PAROLE) {
   const out = [];
   let cur = null;
   for (const w of parole) {
     const prec = cur && cur.words.at(-1);
     const lungo = cur && (cur.words.map((x) => x.text).join(' ') + ' ' + w.text).length > MAX_CARATTERI;
     // una parola che chiude la frase («day,») resta col suo gruppo invece di restare da sola
-    const chiude = /[.,!?;:]$/.test(w.text) && cur && cur.words.length === MAX_PAROLE && !lungo && w.start - prec.end <= SILENZIO;
-    if (!cur || (cur.words.length >= MAX_PAROLE && !chiude) || lungo || w.start - prec.end > SILENZIO || /[.,!?;:]$/.test(prec.text)) {
+    const chiude = /[.,!?;:]$/.test(w.text) && cur && cur.words.length === maxParole && !lungo && w.start - prec.end <= SILENZIO;
+    // un numero resta con la sua unità («24.3 MB»): la parola dopo una cifra entra anche se il gruppo è pieno
+    const unita = maxParole < MAX_PAROLE && prec && /\d$/.test(prec.text) && /^(MB|GB|TB|KB|ms|px|percent|tokens?|points?|seconds?|minutes?|hours?|dollars?|million|billion|trillion|times)\b/i.test(w.text) && cur.words.length === maxParole;
+    if (!cur || (cur.words.length >= maxParole && !chiude && !unita) || lungo || w.start - prec.end > SILENZIO || /[.,!?;:]$/.test(prec.text)) {
       cur = { words: [] }; out.push(cur);
     }
     cur.words.push(w);
@@ -24,18 +27,16 @@ export function gruppi(parole) {
   return out;
 }
 
-// tema crema (13/12/2026): pillola bianca senza bordo con ombra morbida, Inter ExtraBold; tutta la frase scura,
-// la parola detta in verde (niente riquadro colorato), come nello Short N2gGOdaR3E4
+// tema crema: dal 27/12/2026 (v4) etichetta scura con 1-3 parole bianche in maiuscolo, come nello Short ogeNvyL6VzU
 const CSS_CREMA = (vert) => `
   @font-face { font-family: 'Inter'; src: url('assets/fonts/Inter_800.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: block; }
-  .cap-pillola { border: 0; border-radius: 22px; padding: 16px 32px 20px; box-shadow: ${OMBRA_CREMA}; }
-  .cap-riga { font-family: "Inter", sans-serif; font-weight: 800; font-size: ${vert ? 62 : 56}px; letter-spacing: -0.01em; gap: 0.1em 0.26em; }
-  .cap-parola, .cap-parola.detta { color: ${C.inchiostro}; background: transparent; box-shadow: none; }
-  .cap-parola.attiva { color: ${C.accento}; background: transparent; box-shadow: none; }
+  .cap-pillola { border: 0; border-radius: 12px; padding: 13px 24px 14px; background: ${C.pillola}; max-width: 94%; }
+  .cap-riga { font-family: "Inter", sans-serif; font-weight: 800; font-size: ${vert ? 52 : 46}px; line-height: 1; letter-spacing: 0.01em; gap: 0.1em 0.28em; text-transform: uppercase; flex-wrap: nowrap; white-space: nowrap; }
+  .cap-parola, .cap-parola.detta, .cap-parola.attiva { color: #FFFFFF; background: transparent; box-shadow: none; padding: 0; }
 `;
 export function composizione(lista, durata, formato = 'orizzontale', {teaching=false}={}) {
   const { W, H, capTop:baseTop, capH } = formatoDi(formato);
-  const capTop=teaching&&formato==='verticale'?1660:baseTop;
+  const capTop=teaching&&formato==='verticale'?1660:TEMA.nome==='crema'&&formato==='verticale'?1246:baseTop;
   const vert = formato === 'verticale';
   const G = lista.map((g) => ({ start: g.start, end: g.end, words: g.words.map((w) => ({ text: w.text, start: w.start, end: w.end })) }));
   return `<template id="captions-template" data-composition-id="captions" data-width="${W}" data-height="${H}">
