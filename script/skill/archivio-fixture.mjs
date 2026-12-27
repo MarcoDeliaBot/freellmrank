@@ -9,7 +9,9 @@ import { skillTutorial } from './tutorial.mjs';
 export function createFixture(root,{days=14}={}) {
   if(path.resolve(root)===path.resolve(ROOT))throw Error('Fixtures cannot be written into the project data');
   const catalogue=structuredClone(load(ROOT,'dati/skill.json'));
-  const {category,archiveMetrics,videoVerified,...browser}=structuredClone(catalogue.skills.find(s=>s.name==='agent-browser'));
+  // Frozen card, not the live catalogue: on 21/12/2026 agent-browser left the ranking, the lookup returned undefined and
+  // every nightly run stopped here until 27/12. A test must not depend on what is trending today.
+  const {category,archiveMetrics,videoVerified,...browser}=JSON.parse(fs.readFileSync(path.join(ROOT,'script/skill/fixtures/agent-browser.json'),'utf8'));
   const cards=[{...browser,videoVerified:{cardHash:digest(JSON.stringify(browser)),testOnly:true}}];
   for(const name of ['code-simplification','api-and-interface-design','performance-optimization','video-planning']) {
     const repository=name==='video-planning'?'fixture/media':'fixture/coding';

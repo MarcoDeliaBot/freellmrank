@@ -22,6 +22,9 @@ import { preparaConfronti, fattiCoppia, leggiTesti, testoAncoraVero, CARTELLA_TE
 
 const VIETATE = ['unlock', 'game-changer', 'game changer', 'revolutionary', 'delve', 'leverage', 'say goodbye', 'next level', "here's the thing", 'fast-paced', 'worth noting', 'in conclusion', 'landscape', 'powerhouse'];
 const GIORNO = 86400000;
+// Dal 24/12/2026 la corsa falliva: Workers e gpt-oss-120b di Groq (diviso con i video e con la catena di n8n) finivano la quota.
+// Qwen 3.8 e gpt-oss-20b sono gratuiti, stessa GROQ_KEY, quota propria. Qwen sta prima di Groq per lasciargli token.
+const SCRITTORI = 'workers,qwen,groq,oss20,locale';
 const PARI = ['about even', 'too close to call', 'too small to call', 'a tie', 'tied', 'no clear winner', 'dead heat', 'cannot claim', 'roughly equal', 'neck and neck', 'half the time'];
 
 // Formato 2 (17/11/2026, Marco: title = H1 «A vs B», poi H2/H3/H4): i titoli li fissa la pagina, il modello scrive solo
@@ -146,11 +149,13 @@ export function componi(t, { a, b, fatti, oggi, scritto, scrittore }) {
 
 // Secondo lettore (17/11, prova con Qwen 3.6: titolo «Kimi Fits Home GPU» con Kimi che non entra in nessuna macchina):
 // i numeri e i nomi li controlla il codice, il senso delle frasi (chi vince, dove entra, come si usa gratis) un modello.
-export async function verifica(t, testoDati) {
+// chi ha scritto il testo rilegge per ultimo: un altro modello vede meglio i suoi errori
+export const lettoriPer = (scrittore) => { const l = SCRITTORI.split(','); return [...l.filter((x) => x !== scrittore), ...l.filter((x) => x === scrittore)].join(','); };
+export async function verifica(t, testoDati, scrittore = '') {
   const r = await chiediModello([
     { role: 'system', content: 'You are a strict fact checker. Compare ARTICLE with DATA. List every statement in ARTICLE that DATA does not support or that contradicts DATA: who leads, the rank of each model in the whole Arena ranking, which hardware a model fits on or not, how each model can be used for free, whether it can be tried on FreeLLMArena, sizes, category results, open weights. Ignore style. Return JSON {"errori": ["short description of each unsupported statement"]}, with an empty list if everything is supported.' },
     { role: 'user', content: `DATA:\n${testoDati}\n\nARTICLE (JSON):\n${JSON.stringify(t)}` },
-  ], { json: true, max: 1200, scopo: 'bozze' });
+  ], { json: true, max: 1200, scopo: 'bozze', scrittori: lettoriPer(scrittore) });
   return Array.isArray(r?.errori) ? r.errori.map(String).filter(Boolean) : ['fact checker: no "errori" list'];
 }
 
@@ -176,12 +181,12 @@ async function scrivi(c, f, altriNomi) {
   for (let giro = 1; giro <= 3; giro++) {
     const msg = giro === 1 ? domanda : [...domanda, { role: 'user', content: `Your previous answer was rejected by the fact check: ${errori.join('; ')}. Write it again and fix these points. Use only DATA.` }];
     let t;
-    try { t = await chiediModello(msg, { json: true, max: 2600, scopo: 'bozze' }); } catch (e) { errori = [`writer: ${e.message}`]; continue; }
+    try { t = await chiediModello(msg, { json: true, max: 2600, scopo: 'bozze', giro: giro - 1, scrittori: SCRITTORI }); } catch (e) { errori = [`writer: ${e.message}`]; continue; }
     const pulito = normalizza(t);
     errori = controllaTesto(pulito, { a: c.a, b: c.b, A: f.A, B: f.B, testoDati: f.testoDati, altriNomi, leader: f.leaderCorto, categorie });
     if (errori.length) continue;
     const scrittore = ultimoScrittore;
-    try { errori = await verifica(pulito, f.testoDati); } catch (e) { errori = [`fact checker: ${e.message}`]; }
+    try { errori = await verifica(pulito, f.testoDati, scrittore); } catch (e) { errori = [`fact checker: ${e.message}`]; }
     if (!errori.length) return { t: pulito, scrittore };
     console.log(`  giro ${giro}, il secondo lettore trova: ${errori.join('; ')}`);
   }
