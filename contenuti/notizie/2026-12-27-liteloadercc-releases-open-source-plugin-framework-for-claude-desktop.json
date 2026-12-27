@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-27-liteloadercc-releases-open-source-plugin-framework-for-claude-desktop",
+ "titolo": "LiteLoaderCC releases open‑source plugin framework for Claude Desktop",
+ "descr": "The LiteLoaderCC project offers a free plugin loader and anti‑detection tools for Claude Desktop on Windows and macOS (Apple silicon).",
+ "tema": "Software",
+ "paragrafi": [
+  "The GitHub repository LiteLoaderCC/LiteloaderCC was updated with a full plugin loader for Claude Desktop, described as a response to account bans and telemetry.",
+  "The loader includes a built‑in \"Anti Check\" plugin that displays device check values and disables Claude Code telemetry, error reporting, and remote control by editing ~/.claude/settings.json.",
+  "An installer provides a separate window for installation status and logs, supporting Windows and macOS (Apple silicon). The installer is unsigned on Windows and uses an ad‑hoc signature on macOS.",
+  "Additional built‑in plugins include a network inspector, a DevTools panel opened with F12, and a home plugin that shows version, update status, and privacy toggles.",
+  "The project is released under AGPL‑3.0 with a \"No‑Claude Addendum\" and warns that it is unofficial, modifies local application files, and may violate service terms."
+ ],
+ "perche": [
+  "For AI users, LiteLoaderCC gives direct control over Claude Desktop's data collection and the ability to add custom extensions without relying on the official client. It also highlights the growing demand for free, open‑source tools that let users audit and modify AI applications, especially when commercial services impose restrictions or bans."
+ ],
+ "pubblicato": "2026-12-27",
+ "titoloFonte": "LiteLoaderCC/LiteloaderCC: Fuck Claude! (╬▔皿▔)╯",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+   "titolo": "LiteLoaderCC/LiteloaderCC: Fuck Claude! (╬▔皿▔)╯",
+   "ufficiale": false,
+   "data": "2026-12-23"
+  }
+ ],
+ "frasiTolte": 0
+}
