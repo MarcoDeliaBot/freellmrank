@@ -234,6 +234,7 @@ const faqHtml = (titolo = 'Frequently asked questions') => `<div class="panel fa
 pagina({
   file: 'index.html', attiva: '/', dati, blog,
   jsonld: [
+    { '@type': 'Organization', '@id': URL_SITO + '/#organization', name: NOME_PIENO, url: URL_SITO + '/', sameAs: ['https://www.youtube.com/@FreeLLMArena', 'https://github.com/MarcoDeliaBot/freellmrank'] },
     { '@type': 'WebSite', name: NOME_PIENO, url: URL_SITO + '/', description: 'The best AI models you can use for free, ranked by real human votes from Arena.' },
     { '@type': 'FAQPage', mainEntity: FAQ.map(([d, r]) => ({ '@type': 'Question', name: d, acceptedAnswer: { '@type': 'Answer', text: r } })) },
     ...dati.categorie.slice(0, 3).map((c) => ({
