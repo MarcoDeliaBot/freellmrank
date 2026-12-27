@@ -1,12 +1,12 @@
 import { plain, labelFrom } from './fonti.mjs';
 
 export function sectionTitle(value, max=40) {
-  const clean=plain(value).replace(/^(?:(?:step|level|phase)\s+)?\d+[.:)\s-]+/i,'').replace(/[^\p{L}\p{N}\s'.-]|(?<![\p{L}\p{N}])\.|\.(?![\p{L}\p{N}])/gu,' ').replace(/\s+/g,' ').trim();
+  const clean=plain(value).replace(/(\p{L})\(s\)/gu,'$1s').replace(/^(?:(?:step|level|phase)\s+)?\d+[.:)\s-]+/i,'').replace(/[^\p{L}\p{N}\s'.-]|(?<![\p{L}\p{N}])\.|\.(?![\p{L}\p{N}])/gu,' ').replace(/\s+/g,' ').trim();
   return labelFrom(clean,max);
 }
 
 // No character clipping: a different complete sentence is the only fallback.
-export const screenSentence = t => typeof t==='string' && t.length<=155 && /[.!?]$/.test(t) && !/["“”«»—]|\.\.\./.test(t);
+export const screenSentence = t => typeof t==='string' && t.length<=155 && /[.!?]$/.test(t) && !/["“”«»—]|\.\.\.|\[\[/.test(t);
 
 export function factNodes(fact) {
   // An explicit comma-separated enumeration supplies real elements. Ordinary
@@ -30,7 +30,7 @@ export function extractFacts(card, safe=()=>true) {
       const text=plain(quote.replace(/^\s*(?:[-*+] |\d+[.)] |\[[ xX]\]\s*)/gm,''));
       for(const detail of text.split(/(?<=[.!?])\s+(?=[A-Z])/)) {
         const words=detail.split(/\s+/);
-        if(words.length<3||words.length>36||detail.length>230||/:$/.test(detail)||/[│─┌└→]|https?:|\$\{|^description:|^name:/i.test(detail))continue;
+        if(words.length<3||words.length>36||detail.length>230||/:$/.test(detail)||/[│─┌└→]|https?:|\$\{|\[\[|^description:|^name:/i.test(detail))continue;
         // A list item can omit punctuation, but still needs an action/predicate.
         if(!/[.!?]$/.test(detail)&&!/^(?:use|read|write|check|keep|choose|review|create|run|build|test|start|follow|make|avoid|prefer|define|inspect|report|ask|record|measure|verify|add|remove|update|always|never|do|don.t)\b|\b(?:is|are|will|can|should|must|has|have|provides|supports|uses|includes)\b/i.test(detail))continue;
         const voice=/[.!?]$/.test(detail)?detail:detail+'.';

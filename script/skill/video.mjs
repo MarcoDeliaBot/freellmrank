@@ -103,7 +103,9 @@ export async function render(card,folder) {
     const f=path.join(folder,`readme-${i}${path.extname(new URL(s.url).pathname)}`);
     fs.mkdirSync(folder,{recursive:true});fs.writeFileSync(f,data);screenshots.push({file:f,...s,sha256:digest(data)});
   }
-  for(const short of [false,true]) {
+  // 28/12/2026: Short first. It is the one that can fail on its reading window, and it fails in seconds: before, a whole
+  // long video (about 8 minutes) was rendered and then thrown away. The result keeps the long video first.
+  for(const short of [true,false]) {
     const piano=plan(card,short);
     // Media paths are validated separately; they are not factual text.
     const checkCard={...card};
@@ -133,7 +135,7 @@ export async function render(card,folder) {
     const files=['mp4','jpg','srt','json'].map(ext=>path.join(dir,`${nome}.${ext}`));
     evidence.push({nome,release:`video-${nome}`,dir,qa,seconds:times.totale,files,hashes:Object.fromEntries(files.map(f=>[path.basename(f),digest(fs.readFileSync(f))]))});
   }
-  return {cardHash:digest(JSON.stringify(card)),screenshots,evidence};
+  return {cardHash:digest(JSON.stringify(card)),screenshots,evidence:evidence.reverse()};
 }
 
 function validatePlanWithMedia(card,piano,shots) {
