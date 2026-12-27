@@ -39,8 +39,9 @@ export const REGOLE_SCRITTURA = `Writing rules (strict):
 // 23/12/2026 (Marco: «deve fare da solo»): nei video, se Workers e Groq non bastano, scrivono altri due modelli gratuiti con la
 // stessa chiave GROQ_KEY: Qwen 3.8 27B e gpt-oss-20b. I limiti gratuiti di Groq sono per modello, quindi hanno quota propria.
 // giro: al tentativo dopo si comincia dallo scrittore successivo, così un piano debole non torna sempre dallo stesso
-export function ordineScrittori(scopo = 'bozze', giro = 0) {
-  const lista = (process.env.SCRITTORI || (scopo === 'video' ? 'workers,groq,qwen,oss20,locale' : 'workers,groq,locale')).split(',').map((s) => s.trim()).filter(Boolean);
+// scrittori: elenco proprio di chi chiama (27/12/2026, testi dei confronti); lo scopo resta quello dei tetti di /api/scrivi
+export function ordineScrittori(scopo = 'bozze', giro = 0, scrittori = '') {
+  const lista = (process.env.SCRITTORI || scrittori || (scopo === 'video' ? 'workers,groq,qwen,oss20,locale' : 'workers,groq,locale')).split(',').map((s) => s.trim()).filter(Boolean);
   const k = lista.length ? giro % lista.length : 0;
   return [...lista.slice(k), ...lista.slice(0, k)];
 }
@@ -103,10 +104,10 @@ const SCRIVONO = {
     : null),
 };
 
-export async function chiediModello(messaggi, { json = false, max = 2500, scopo = 'bozze', giro = 0 } = {}) {
+export async function chiediModello(messaggi, { json = false, max = 2500, scopo = 'bozze', giro = 0, scrittori = '' } = {}) {
   const lista = json ? [...messaggi, { role: 'user', content: 'Reply with only the JSON object, no other text.' }] : messaggi;
   const errori = [];
-  for (const nome of ordineScrittori(scopo, giro)) {
+  for (const nome of ordineScrittori(scopo, giro, scrittori)) {
     if (!SCRIVONO[nome]) continue;
     try {
       const testo = await SCRIVONO[nome](lista, max, scopo);

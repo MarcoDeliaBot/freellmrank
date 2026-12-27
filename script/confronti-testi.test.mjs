@@ -160,3 +160,29 @@ test('«primo in classifica» solo se lo è davvero', () => {
   // «leads in Coding» non è un vanto sulla classifica intera
   assert.deepEqual(controllaTesto(buono(), opz).filter((e) => e.startsWith('neither')), []);
 });
+
+test('quota finita su Workers e su gpt-oss-120b: scrive Qwen, e rilegge un altro modello (corse fallite dal 24 al 26/12/2026)', async () => {
+  const { chiediModello, ordineScrittori } = await import('./bozze.mjs');
+  const { verifica, lettoriPer } = await import('./confronti-testi.mjs');
+  const prima = { s: process.env.SCRITTORI, g: process.env.GROQ_KEY, b: process.env.BOZZE_KEY, f: globalThis.fetch };
+  try {
+    delete process.env.SCRITTORI; process.env.GROQ_KEY = 'finta'; process.env.BOZZE_KEY = 'finta';
+    assert.deepEqual(ordineScrittori('bozze'), ['workers', 'groq', 'locale'], 'gli altri lavori non cambiano');
+    assert.equal(lettoriPer('qwen').split(',').at(-1), 'qwen');
+    const chiesti = [];
+    globalThis.fetch = async (u, o) => {
+      const c = JSON.parse(o.body), chi = String(u).includes('/api/scrivi') ? `workers:${c.scopo}` : c.model;
+      chiesti.push(chi);
+      const finita = chi.startsWith('workers') || chi === 'openai/gpt-oss-120b';
+      return { ok: !finita, status: finita ? 429 : 200, headers: new Headers(), json: async () => (finita ? { error: { message: 'tokens per day' }, errore: 'Daily writing budget used.' } : { choices: [{ message: { content: '{"errori":[]}' } }] }) };
+    };
+    await chiediModello([], { json: true, scopo: 'bozze', scrittori: lettoriPer('') });
+    assert.deepEqual(chiesti, ['workers:bozze', 'qwen/qwen3.8-27b']);
+    chiesti.length = 0;
+    assert.deepEqual(await verifica({}, 'DATA', 'qwen'), []);
+    assert.deepEqual(chiesti, ['workers:bozze', 'openai/gpt-oss-120b', 'openai/gpt-oss-20b'], 'Qwen non rilegge se stesso');
+  } finally {
+    globalThis.fetch = prima.f;
+    for (const [k, v] of [['SCRITTORI', prima.s], ['GROQ_KEY', prima.g], ['BOZZE_KEY', prima.b]]) if (v == null) delete process.env[k]; else process.env[k] = v;
+  }
+});
