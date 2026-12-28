@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-28-openfactory-launches-as-open-standard-for-multi-model-ai-factories",
+ "titolo": "OpenFactory launches as open standard for multi‑model AI factories",
+ "descr": "AgentlyLabs' OpenFactory lets users connect Claude Code, Codex, Grok and other models in a single terminal workflow.",
+ "tema": "Software",
+ "paragrafi": [
+  "AgentlyLabs released OpenFactory, an open‑source framework that coordinates several AI agents in a single terminal.",
+  "The tool can link Claude Code, Codex, Grok and other models that users already have access to, allowing one model to build code while another reviews it.",
+  "OpenFactory runs locally via an npm package; after installing with \"npm install -g @agentlylabs/openfactory\" users can start a factory with the \"openfactory\" command.",
+  "All connected accounts stay private – OpenFactory never stores passwords or keys and does not require its own account.",
+  "The project includes plain‑text files for roles, workflows, checks, limits and standards, giving teams full control over how agents operate."
+ ],
+ "perche": [
+  "OpenFactory lets developers combine free and paid models without extra hosting costs, fitting well with the growing interest in free chat models like Gemini 3.8 Flash and Kimi K3. It also offers a transparent, file‑based approach for teams that prefer local control over AI workflows."
+ ],
+ "pubblicato": "2026-12-28",
+ "titoloFonte": "AgentlyLabs/OpenFactory: The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/AgentlyLabs/OpenFactory",
+   "titolo": "AgentlyLabs/OpenFactory: The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and",
+   "ufficiale": false,
+   "data": "2026-12-24"
+  }
+ ],
+ "frasiTolte": 0
+}
