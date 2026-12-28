@@ -24,6 +24,14 @@ test('senza una scena di risultato: prima della chiusura, mai come prima scena',
   assert.equal(posizione([s('Hardware test intro', 'titolo'), s('Story'), s('End', 'chiusura')]), 2);
 });
 
+test('guide dei modelli con la risposta all inizio: la frase va dopo «Use it free», non in mezzo alla risposta', () => {
+  const [nome, cosa, bench, hw, gratis, fine] = modello.scene;
+  const guida = { ...modello, iscrizioneDopo: 'Use it free', scene: [nome, hw, gratis, cosa, bench, fine] };
+  assert.deepEqual(conIscrizione(guida).scene.map((x) => x.etichetta), ['New open model', 'Hardware', 'Use it free', ETICHETTA, 'What it is', 'Benchmarks', 'FreeLLMArena']);
+  // la scena indicata è stata tolta dal controllo: vale la regola di prima
+  assert.equal(posizione([nome, cosa, bench, fine], 'Use it free'), 3);
+});
+
 test('una volta sola, mai negli Short, e si può spegnere per un piano', () => {
   const una = conIscrizione(conIscrizione(modello));
   assert.equal(una.scene.filter((x) => x.etichetta === ETICHETTA).length, 1);

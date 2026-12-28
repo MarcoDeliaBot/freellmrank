@@ -18,7 +18,10 @@ export const scenaIscrizione = () => ({
 const RISULTATO = /hardware|result|verdict|score|test|benchmark|speed|how fast/i;
 
 // dove va la scena: dopo il risultato; se non c'è, prima della chiusura (e del suo invito finale); mai prima della scena 2
-export function posizione(scene) {
+export function posizione(scene, dopo) {
+  // 28/12/2026: nelle guide dei modelli la risposta è all'inizio; la frase va subito dopo la scena indicata dal piano (iscrizioneDopo)
+  const j = dopo ? scene.findIndex((s, k) => k > 0 && s.etichetta === dopo) : -1;
+  if (j > 0) return j + 1;
   const nome = (s) => `${s.etichetta || ''} ${s.capitolo || ''} ${s.dati?.titolo || ''}`;
   let i = scene.findLastIndex((s, k) => k > 0 && s.stampo !== 'chiusura' && RISULTATO.test(nome(s)));
   if (i >= 0) return i + 1;
@@ -31,7 +34,7 @@ export function conIscrizione(piano) {
   if (!piano || piano.formato === 'verticale' || piano.senzaIscrizione) return piano;
   const scene = piano.scene || [];
   if (scene.length < 2 || scene.some((s) => s.etichetta === ETICHETTA)) return piano;
-  const i = posizione(scene);
+  const i = posizione(scene, piano.iscrizioneDopo);
   // 30/11/2026: skill and tutorial plans have fixed scene timing; without a duration tempo.mjs saw NaN and every video stopped (from 25/11).
   const scena = piano.tempiFissi === true ? { ...scenaIscrizione(), durata: DURATA_FISSA } : scenaIscrizione();
   return { ...piano, scene: [...scene.slice(0, i), scena, ...scene.slice(i)] };
