@@ -5,9 +5,9 @@
   "url": "https://github.com/nejib1/Free-LLM",
   "sito": "https://free-llm.com",
   "licenza": "MIT",
-  "aggiornata": "2026-12-26T12:01:20+01:00"
+  "aggiornata": "2026-12-27T12:44:00+01:00"
  },
- "controllato": "2026-12-27T05:43:36.959Z",
+ "controllato": "2026-12-28T05:43:45.502Z",
  "api": [
   {
    "id": "aethercomputee",
@@ -67,6 +67,12 @@
    ],
    "primaVista": "2026-12-07",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 250
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -144,12 +150,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 791
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 251
     }
    ],
    "senzaChiave": null,
@@ -186,22 +186,35 @@
      "vista": false
     },
     {
-     "id": "agnes-2.5-flash",
-     "nome": "Agnes 2.5 Flash",
-     "tipo": "chat",
-     "contesto": 512000,
-     "vista": false
-    },
-    {
      "id": "agnes-image-2.1-flash",
      "nome": "Agnes Image 2.1 Flash (image)",
      "tipo": "image",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "agnes-image-2.5-flash",
+     "nome": "Agnes Image 2.5 Flash (image)",
+     "tipo": "image",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "agnes-video-2.5-flash",
+     "nome": "Agnes Video 2.5 Flash (video)",
+     "tipo": "video",
      "contesto": null,
      "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 401
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -279,12 +292,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 282
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 475
     }
    ],
    "senzaChiave": null,
@@ -314,22 +321,35 @@
    "ue": null,
    "modelli": [
     {
-     "id": "koboldcpp/Llama-3.2-1B-Instruct",
-     "nome": "Llama 3.2 1B Instruct",
-     "tipo": "chat",
-     "contesto": 32000,
-     "vista": false
-    },
-    {
      "id": "koboldcpp/L3-8B-Stheno-v3.2",
      "nome": "L3 8B Stheno v3.2",
      "tipo": "chat",
      "contesto": 8000,
      "vista": false
+    },
+    {
+     "id": "Qwen/Qwen3.8-Flash-Next",
+     "nome": "Qwen3.8 Flash Next",
+     "tipo": "chat",
+     "contesto": 66000,
+     "vista": true
+    },
+    {
+     "id": "koboldcpp/Llama-3.2-3B-Instruct",
+     "nome": "Llama 3.2 3B Instruct",
+     "tipo": "chat",
+     "contesto": 12000,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "ok",
+     "codice": 200,
+     "ms": 24638
+    },
     {
      "data": "2026-12-27",
      "esito": "ok",
@@ -407,21 +427,15 @@
      "esito": "su",
      "codice": 200,
      "ms": 60002
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "ok",
-     "codice": 200,
-     "ms": 40144
     }
    ],
    "senzaChiave": {
-    "data": "2026-12-27",
+    "data": "2026-12-28",
     "modello": "koboldcpp/L3-8B-Stheno-v3.2"
    },
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 23,
+   "modelliPubblici": 21,
    "limiteMisurato": null
   },
   {
@@ -506,10 +520,51 @@
      "tipo": "chat",
      "contesto": 1000000,
      "vista": false
+    },
+    {
+     "id": "glm-5.3-free",
+     "nome": "GLM 5.3 (free)",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
+    },
+    {
+     "id": "particle-1-free",
+     "nome": "Particle 1 (free)",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": true
+    },
+    {
+     "id": "nemotron-3.5-super-vl-free",
+     "nome": "Nemotron 3.5 Super VL (free)",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": true
+    },
+    {
+     "id": "nemotron-3.5-lightning-free",
+     "nome": "Nemotron 3.5 Lightning (free)",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
+    },
+    {
+     "id": "xiaomi-mimo-v2.6-flash-free",
+     "nome": "Xiaomi MiMo V2.6 Flash (free)",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 279
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -587,18 +642,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 136
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 155
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 623,
+   "modelliPubblici": 622,
    "limiteMisurato": null
   },
   {
@@ -613,8 +662,8 @@
    "baseUrl": "https://api.aionlabs.ai/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "Not published (daily credit allowance)",
-    "giorno": "Daily free credit allowance (amount not published by Aion Labs)",
+    "minuto": "Not published",
+    "giorno": "20,000 tokens a day",
     "crediti": null,
     "durata": null
    },
@@ -645,6 +694,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 122
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -722,12 +777,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 105
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 146
     }
    ],
    "senzaChiave": null,
@@ -809,6 +858,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 443
+    },
+    {
      "data": "2026-12-27",
      "esito": "su",
      "codice": 401,
@@ -885,12 +940,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 386
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 385
     }
    ],
    "senzaChiave": null,
@@ -902,7 +951,7 @@
   {
    "id": "amd-token-lab",
    "nome": "AMD Token Lab",
-   "sito": "https://developer.amd.com/member-perks/",
+   "sito": "https://notebooks.amd.com/tokenlab",
    "pagina": "https://free-llm.com/provider/amd-token-lab",
    "tipo": "api",
    "gratis": "prova",
@@ -911,10 +960,10 @@
    "baseUrl": "https://api.tokenlab.amd.com/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "20 requests/minute per key",
+    "minuto": "30 requests/minute per key",
     "giorno": "None specified",
-    "crediti": null,
-    "durata": null
+    "crediti": "5 points at sign-up",
+    "durata": "30 days"
    },
    "verificatoFonte": true,
    "ue": null,
@@ -960,10 +1009,44 @@
      "tipo": "chat",
      "contesto": null,
      "vista": false
+    },
+    {
+     "id": "Qwen4-35B-A3B",
+     "nome": "Qwen4-35B-A3B",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": true
+    },
+    {
+     "id": "GLM-5.3-Flash",
+     "nome": "GLM-5.3-Flash",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": true
+    },
+    {
+     "id": "Muse-Glimmer-1.5-30B",
+     "nome": "Muse-Glimmer-1.5-30B",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": true
+    },
+    {
+     "id": "MiniCPM-V-4.7-1B",
+     "nome": "MiniCPM-V-4.7-1B",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 274
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -1041,12 +1124,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 1331
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 178
     }
    ],
    "senzaChiave": null,
@@ -1069,7 +1146,7 @@
    "limiti": {
     "minuto": "Not published",
     "giorno": "No daily quota published",
-    "crediti": null,
+    "crediti": "1,000 credits, once",
     "durata": null
    },
    "verificatoFonte": true,
@@ -1092,6 +1169,12 @@
    ],
    "primaVista": "2026-12-23",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 978
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -1143,7 +1226,7 @@
    "limiti": {
     "minuto": "50 requests/day on zero-priced offers, when available (resets 00:00 UTC)",
     "giorno": "50 requests/day on zero-priced offers",
-    "crediti": null,
+    "crediti": "Starting credit, amount not published",
     "durata": null
    },
    "verificatoFonte": true,
@@ -1187,6 +1270,12 @@
    ],
    "primaVista": "2026-12-12",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 134
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -1264,18 +1353,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 43
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 62
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 743,
+   "modelliPubblici": 745,
    "limiteMisurato": null
   },
   {
@@ -1292,7 +1375,7 @@
    "limiti": {
     "minuto": "No per-minute or concurrency limit; requests queue when the service is busy",
     "giorno": "No per-account daily quota",
-    "crediti": null,
+    "crediti": "1M tokens per account, once",
     "durata": null
    },
    "verificatoFonte": true,
@@ -1308,6 +1391,12 @@
    ],
    "primaVista": "2026-12-27",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 75
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -1415,6 +1504,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 940
+    },
+    {
      "data": "2026-12-27",
      "esito": "su",
      "codice": 401,
@@ -1491,12 +1586,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 754
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 601
     }
    ],
    "senzaChiave": null,
@@ -1517,10 +1606,10 @@
    "baseUrl": "https://api.baichuan-ai.com/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "See provider",
-    "giorno": "See provider",
-    "crediti": null,
-    "durata": null
+    "minuto": "12 requests/minute (120 once identity is verified; 30 on M3-Plus during its free period)",
+    "giorno": "300 requests/day without identity verification",
+    "crediti": "80 CNY at sign-up",
+    "durata": "3 months"
    },
    "verificatoFonte": true,
    "ue": null,
@@ -1566,10 +1655,30 @@
      "tipo": "chat",
      "contesto": 128000,
      "vista": false
+    },
+    {
+     "id": "Baichuan-M2-Plus",
+     "nome": "Baichuan-M2-Plus",
+     "tipo": "chat",
+     "contesto": 32000,
+     "vista": false
+    },
+    {
+     "id": "Baichuan-M2",
+     "nome": "Baichuan-M2",
+     "tipo": "chat",
+     "contesto": 32000,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 944
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -1647,12 +1756,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 1077
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "ko",
-     "codice": 0,
-     "ms": 252
     }
    ],
    "senzaChiave": null,
@@ -1675,7 +1778,7 @@
    "limiti": {
     "minuto": "15 RPM (Basic unverified); 120 RPM (Basic verified); may vary by model",
     "giorno": "See provider",
-    "crediti": null,
+    "crediti": "Trial credit at sign-up ($30 mentioned by Baseten in November 2026)",
     "durata": null
    },
    "verificatoFonte": true,
@@ -1696,13 +1799,6 @@
      "vista": true
     },
     {
-     "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-     "nome": "DeepSeek V4.1 Flash",
-     "tipo": "chat",
-     "contesto": 1048000,
-     "vista": true
-    },
-    {
      "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
      "nome": "DeepSeek V4 Pro 0813",
      "tipo": "chat",
@@ -1717,22 +1813,63 @@
      "vista": true
     },
     {
-     "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
-     "nome": "Nemotron 3 Ultra",
-     "tipo": "chat",
-     "contesto": 202000,
-     "vista": false
-    },
-    {
      "id": "openai/gpt-oss-120b",
      "nome": "GPT OSS 120B",
      "tipo": "chat",
-     "contesto": 128000,
+     "contesto": 131000,
+     "vista": false
+    },
+    {
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "nome": "DeepSeek V4.1 Flash 1214",
+     "tipo": "chat",
+     "contesto": 1048000,
+     "vista": true
+    },
+    {
+     "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
+     "nome": "Nemotron 3.5 Super VL",
+     "tipo": "chat",
+     "contesto": 1048000,
+     "vista": true
+    },
+    {
+     "id": "zai-org/GLM-5.4",
+     "nome": "GLM 5.4",
+     "tipo": "chat",
+     "contesto": 1048000,
+     "vista": false
+    },
+    {
+     "id": "moonshotai/Kimi-K3.1-Pro",
+     "nome": "Kimi K3.1 Pro",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
+    },
+    {
+     "id": "reflection/Beam-1.0",
+     "nome": "Beam 1.0",
+     "tipo": "chat",
+     "contesto": 1048000,
+     "vista": false
+    },
+    {
+     "id": "meta-models/muse-spark-open",
+     "nome": "Muse Spark Open",
+     "tipo": "chat",
+     "contesto": 1048000,
      "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 118
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -1810,12 +1947,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 220
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 152
     }
    ],
    "senzaChiave": null,
@@ -1882,6 +2013,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 135
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -1959,18 +2096,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 178
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 717
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 154,
+   "modelliPubblici": 152,
    "limiteMisurato": null
   },
   {
@@ -1987,8 +2118,8 @@
    "limiti": {
     "minuto": "180 requests/minute, 3 concurrent requests",
     "giorno": "See provider",
-    "crediti": null,
-    "durata": null
+    "crediti": "$0.20 at sign-up",
+    "durata": "30 days"
    },
    "verificatoFonte": true,
    "ue": null,
@@ -2038,6 +2169,12 @@
    ],
    "primaVista": "2026-12-09",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 62
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -2115,12 +2252,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 82
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 30
     }
    ],
    "senzaChiave": null,
@@ -2144,13 +2275,19 @@
     "minuto": "1 concurrent request (open models); 10 requests/second (closed models)",
     "giorno": "Credit-based ($1 every 4 weeks)",
     "crediti": "$1 free credits, refreshed every 4 weeks",
-    "durata": "Credits expire 4 weeks after grant\" - Qwen/Qwen3-4B | Qwen3 4B | not stated - (any open chat model o"
+    "durata": "Credits expire 4 weeks after they are granted"
    },
    "verificatoFonte": true,
    "ue": null,
    "modelli": [],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 147
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -2228,12 +2365,6 @@
      "esito": "ko",
      "codice": 503,
      "ms": 128
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 97
     }
    ],
    "senzaChiave": null,
@@ -2254,8 +2385,8 @@
    "baseUrl": "https://api.cerebras.ai/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "5 RPM, 30K uncached / 90K total TPM, 1M tokens per hour and per day (Free Trial)",
-    "giorno": "1M tokens/day",
+    "minuto": "Per model on the Free Trial: GPT-OSS 120B 5 RPM, Inkling 2 Small 15 RPM, Qwen 3.8 27B 300 RPM",
+    "giorno": "1M tokens/day on GPT-OSS 120B and Inkling 2 Small; no daily cap on Qwen 3.8 27B",
     "crediti": "$5 after adding a verified payment method (expires after 30 days)",
     "durata": "30 days"
    },
@@ -2266,19 +2397,32 @@
      "id": "gpt-oss-120b",
      "nome": "GPT OSS 120B",
      "tipo": "chat",
-     "contesto": 128000,
+     "contesto": 65000,
      "vista": false
     },
     {
      "id": "qwen-3.8-27b",
      "nome": "Qwen 3.8 27B",
      "tipo": "chat",
-     "contesto": 128000,
+     "contesto": 64000,
+     "vista": true
+    },
+    {
+     "id": "inkling-2-small",
+     "nome": "Inkling 2 Small",
+     "tipo": "video",
+     "contesto": 64000,
      "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 135
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -2356,12 +2500,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 34
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 50
     }
    ],
    "senzaChiave": null,
@@ -2479,7 +2617,10 @@
    ],
    "senzaChiave": null,
    "giorniKo": 0,
-   "nascosto": null,
+   "nascosto": {
+    "dal": "2026-12-28",
+    "motivo": "fonte"
+   },
    "modelliPubblici": null,
    "limiteMisurato": null
   },
@@ -2600,8 +2741,68 @@
    ],
    "senzaChiave": null,
    "giorniKo": 0,
-   "nascosto": null,
+   "nascosto": {
+    "dal": "2026-12-28",
+    "motivo": "fonte"
+   },
    "modelliPubblici": 4,
+   "limiteMisurato": null
+  },
+  {
+   "id": "clod",
+   "nome": "CLoD",
+   "sito": "https://clod.io",
+   "pagina": "https://free-llm.com/provider/clod",
+   "tipo": "gateway",
+   "gratis": "rinnovabile",
+   "accessoFonte": "account",
+   "openai": true,
+   "baseUrl": "https://api.clod.io/v1",
+   "serveAccount": null,
+   "limiti": {
+    "minuto": "Not published for the free tier",
+    "giorno": "50 text requests, 5 images and 3 videos per day",
+    "crediti": null,
+    "durata": null
+   },
+   "verificatoFonte": true,
+   "ue": null,
+   "modelli": [
+    {
+     "id": "clod/gemma-4-31b-it",
+     "nome": "Gemma 4 31B IT",
+     "tipo": "chat",
+     "contesto": 256000,
+     "vista": true
+    },
+    {
+     "id": "clod/qwen3p5-9b",
+     "nome": "Qwen3.5 9B",
+     "tipo": "chat",
+     "contesto": 262000,
+     "vista": true
+    },
+    {
+     "id": "clod/trinity-mini",
+     "nome": "Trinity Mini",
+     "tipo": "chat",
+     "contesto": 128000,
+     "vista": false
+    }
+   ],
+   "primaVista": "2026-12-28",
+   "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 218
+    }
+   ],
+   "senzaChiave": null,
+   "giorniKo": 0,
+   "nascosto": null,
+   "modelliPubblici": 87,
    "limiteMisurato": null
   },
   {
@@ -2618,7 +2819,7 @@
     "account_id"
    ],
    "limiti": {
-    "minuto": "Varies by model",
+    "minuto": "300 requests/minute on text models, 720 on speech and images, 3,000 on embeddings",
     "giorno": "10,000 neurons/day",
     "crediti": null,
     "durata": null
@@ -2737,10 +2938,23 @@
      "tipo": "chat",
      "contesto": 128000,
      "vista": false
+    },
+    {
+     "id": "@cf/daily-co/phonellm-mini-alpha-2",
+     "nome": "PhoneLLM Mini Alpha 2",
+     "tipo": "chat",
+     "contesto": 262000,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "np",
+     "codice": null,
+     "ms": null
+    },
     {
      "data": "2026-12-27",
      "esito": "np",
@@ -2815,12 +3029,6 @@
     },
     {
      "data": "2026-12-15",
-     "esito": "np",
-     "codice": null,
-     "ms": null
-    },
-    {
-     "data": "2026-12-14",
      "esito": "np",
      "codice": null,
      "ms": null
@@ -2921,10 +3129,23 @@
      "tipo": "chat",
      "contesto": 128000,
      "vista": false
+    },
+    {
+     "id": "north-small-translate-1.0",
+     "nome": "North Small Translate",
+     "tipo": "chat",
+     "contesto": 16000,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 65
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -3002,12 +3223,56 @@
      "esito": "su",
      "codice": 401,
      "ms": 47
+    }
+   ],
+   "senzaChiave": null,
+   "giorniKo": 0,
+   "nascosto": null,
+   "modelliPubblici": null,
+   "limiteMisurato": null
+  },
+  {
+   "id": "coze",
+   "nome": "Coze",
+   "sito": "https://www.coze.com/",
+   "pagina": "https://free-llm.com/provider/coze",
+   "tipo": "api",
+   "gratis": "prova",
+   "accessoFonte": "account",
+   "openai": true,
+   "baseUrl": "https://api.coze.com/v1",
+   "serveAccount": null,
+   "limiti": {
+    "minuto": "Varies by model",
+    "giorno": "Paid with Coze tokens after the free calls",
+    "crediti": "30 free API calls, once per account",
+    "durata": null
+   },
+   "verificatoFonte": true,
+   "ue": null,
+   "modelli": [
+    {
+     "id": "gpt-4o",
+     "nome": "GPT-4o (via Coze)",
+     "tipo": "chat",
+     "contesto": 128000,
+     "vista": true
     },
     {
-     "data": "2026-12-14",
+     "id": "gemini-1.5-pro",
+     "nome": "Gemini 1.5 Pro (via Coze)",
+     "tipo": "chat",
+     "contesto": 200000,
+     "vista": true
+    }
+   ],
+   "primaVista": "2026-12-28",
+   "controlli": [
+    {
+     "data": "2026-12-28",
      "esito": "su",
-     "codice": 401,
-     "ms": 69
+     "codice": 404,
+     "ms": 190
     }
    ],
    "senzaChiave": null,
@@ -3030,7 +3295,7 @@
    "limiti": {
     "minuto": "Not published",
     "giorno": "No daily cap: one-time 100M token promotion",
-    "crediti": null,
+    "crediti": "100M tokens, once per account",
     "durata": null
    },
    "verificatoFonte": true,
@@ -3060,6 +3325,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 185
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -3137,12 +3408,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 147
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 120
     }
    ],
    "senzaChiave": null,
@@ -3181,6 +3446,12 @@
    ],
    "primaVista": "2026-12-24",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 49
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -3226,7 +3497,7 @@
    "limiti": {
     "minuto": "Not published (HTTP 429 when exceeded)",
     "giorno": "Not published",
-    "crediti": null,
+    "crediti": "$1 at sign-up",
     "durata": null
    },
    "verificatoFonte": true,
@@ -3278,6 +3549,12 @@
    "primaVista": "2026-12-27",
    "controlli": [
     {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 33
+    },
+    {
      "data": "2026-12-27",
      "esito": "su",
      "codice": 401,
@@ -3287,7 +3564,99 @@
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 741,
+   "modelliPubblici": 737,
+   "limiteMisurato": null
+  },
+  {
+   "id": "edgeone-makers",
+   "nome": "EdgeOne Makers Models",
+   "sito": "https://pages.edgeone.ai/use-cases/free-llm-api",
+   "pagina": "https://free-llm.com/provider/edgeone-makers",
+   "tipo": "gateway",
+   "gratis": "rinnovabile",
+   "accessoFonte": "account",
+   "openai": true,
+   "baseUrl": "https://ai-gateway.edgeone.link/v1",
+   "serveAccount": null,
+   "limiti": {
+    "minuto": "Not published",
+    "giorno": "Not published",
+    "crediti": null,
+    "durata": null
+   },
+   "verificatoFonte": true,
+   "ue": null,
+   "modelli": [
+    {
+     "id": "@makers/hy4",
+     "nome": "Hunyuan Hy4",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "@makers/hy4-flash",
+     "nome": "Hunyuan Hy4 Flash",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "@makers/hy3",
+     "nome": "Hunyuan Hy3",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "@makers/deepseek-flash",
+     "nome": "DeepSeek Flash",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "@makers/deepseek-v4-pro",
+     "nome": "DeepSeek V4 Pro",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "@makers/minimax-m3",
+     "nome": "MiniMax M3",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "@makers/minimax-m2.7",
+     "nome": "MiniMax M2.7",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "@makers/kimi-k2.6",
+     "nome": "Kimi K2.6",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    }
+   ],
+   "primaVista": "2026-12-28",
+   "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 2238
+    }
+   ],
+   "senzaChiave": null,
+   "giorniKo": 0,
+   "nascosto": null,
+   "modelliPubblici": null,
    "limiteMisurato": null
   },
   {
@@ -3339,6 +3708,12 @@
    "primaVista": "2026-12-25",
    "controlli": [
     {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 59
+    },
+    {
      "data": "2026-12-27",
      "esito": "su",
      "codice": 401,
@@ -3371,7 +3746,7 @@
    "limiti": {
     "minuto": "10 RPM (no payment method) / up to 6,000 RPM (with card + credits)",
     "giorno": "Credit-based",
-    "crediti": "Free starter credit for new accounts (amount no longer stated by Fireworks; historically $1)",
+    "crediti": "$1 starter credit for new accounts",
     "durata": "One-time"
    },
    "verificatoFonte": true,
@@ -3381,28 +3756,21 @@
      "id": "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
      "nome": "Nemotron 3.5 Lightning 30B A3B",
      "tipo": "chat",
-     "contesto": null,
+     "contesto": 262000,
      "vista": false
     },
     {
      "id": "accounts/fireworks/models/minimax-m3",
      "nome": "MiniMax M3",
      "tipo": "chat",
-     "contesto": null,
+     "contesto": 512000,
      "vista": true
-    },
-    {
-     "id": "accounts/fireworks/models/gpt-oss-120b",
-     "nome": "GPT-OSS 120B",
-     "tipo": "chat",
-     "contesto": null,
-     "vista": false
     },
     {
      "id": "accounts/fireworks/models/glm-5p3-flash",
      "nome": "GLM 5.3 Flash",
      "tipo": "chat",
-     "contesto": null,
+     "contesto": 1000000,
      "vista": true
     },
     {
@@ -3425,10 +3793,30 @@
      "tipo": "chat",
      "contesto": 1000000,
      "vista": true
+    },
+    {
+     "id": "accounts/fireworks/models/glm-5p4",
+     "nome": "GLM 5.4",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "accounts/fireworks/models/kimi-k3p1-pro",
+     "nome": "Kimi K3.1 Pro",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 7
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -3506,12 +3894,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 40
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 33
     }
    ],
    "senzaChiave": null,
@@ -3565,6 +3947,12 @@
    "primaVista": "2026-12-26",
    "controlli": [
     {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 239
+    },
+    {
      "data": "2026-12-27",
      "esito": "su",
      "codice": 401,
@@ -3580,7 +3968,7 @@
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 6,
+   "modelliPubblici": 5,
    "limiteMisurato": null
   },
   {
@@ -3627,6 +4015,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 297
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -3704,12 +4098,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 57
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 54
     }
    ],
    "senzaChiave": null,
@@ -3849,7 +4237,10 @@
    ],
    "senzaChiave": null,
    "giorniKo": 0,
-   "nascosto": null,
+   "nascosto": {
+    "dal": "2026-12-28",
+    "motivo": "fonte"
+   },
    "modelliPubblici": null,
    "limiteMisurato": null
   },
@@ -3866,7 +4257,7 @@
    "serveAccount": null,
    "limiti": {
     "minuto": "Network limits (see docs.gonkabroker.com Limits & Quotas)",
-    "giorno": "Monthly free token grant after SMS verification (does not accumulate)",
+    "giorno": "No daily limit published",
     "crediti": null,
     "durata": null
    },
@@ -3897,6 +4288,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 215
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -3974,12 +4371,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 133
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 107
     }
    ],
    "senzaChiave": null,
@@ -4001,7 +4392,7 @@
    "serveAccount": null,
    "limiti": {
     "minuto": "Varies by model (per-model limits are now shown only inside AI Studio)",
-    "giorno": "Varies by model (shown in AI Studio). Free: Gemini 4 Hydrogen, Gemini 3.x Flash / Flash-Lite and Gemma 4; Gemini 3.x Pro and the other Gemini 4 models are paid",
+    "giorno": "Varies by model (shown in AI Studio). Free: Gemini Helium, Gemini 4 Hydrogen, Gemini 3.x Flash / Flash-Lite and Gemma 4; Pro models, Carbon and Neon are paid",
     "crediti": null,
     "durata": null
    },
@@ -4074,6 +4465,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 400,
+     "ms": 95
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -4151,12 +4548,6 @@
      "esito": "su",
      "codice": 400,
      "ms": 53
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 400,
-     "ms": 11
     }
    ],
    "senzaChiave": null,
@@ -4177,7 +4568,7 @@
    "baseUrl": "https://aiplatform.googleapis.com/v1/publishers/google/models/MODEL_ID:generateContent",
    "serveAccount": null,
    "limiti": {
-    "minuto": "Gemini 2.5 models: 10 RPM; Gemini 3 models: dynamic limits",
+    "minuto": "Dynamic limits on Gemini 3 models",
     "giorno": "Free-tier quotas (per model)",
     "crediti": "Free-tier quota access, no billing account",
     "durata": "Up to 90 days for new Google Cloud users"
@@ -4198,31 +4589,16 @@
      "tipo": "chat",
      "contesto": 1000000,
      "vista": true
-    },
-    {
-     "id": "gemini-2.5-pro",
-     "nome": "Gemini 2.5 Pro",
-     "tipo": "chat",
-     "contesto": 1000000,
-     "vista": true
-    },
-    {
-     "id": "gemini-2.5-flash",
-     "nome": "Gemini 2.5 Flash",
-     "tipo": "chat",
-     "contesto": 1000000,
-     "vista": true
-    },
-    {
-     "id": "gemini-2.5-flash-lite",
-     "nome": "Gemini 2.5 Flash-Lite",
-     "tipo": "chat",
-     "contesto": 1000000,
-     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 404,
+     "ms": 390
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -4300,12 +4676,6 @@
      "esito": "su",
      "codice": 404,
      "ms": 143
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 404,
-     "ms": 185
     }
    ],
    "senzaChiave": null,
@@ -4507,6 +4877,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 55
+    },
+    {
      "data": "2026-12-27",
      "esito": "su",
      "codice": 401,
@@ -4583,12 +4959,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 167
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 127
     }
    ],
    "senzaChiave": null,
@@ -4611,7 +4981,7 @@
    "limiti": {
     "minuto": "See provider",
     "giorno": "None (one-time credit)",
-    "crediti": null,
+    "crediti": "$1 at sign-up",
     "durata": null
    },
    "verificatoFonte": true,
@@ -4669,6 +5039,12 @@
    ],
    "primaVista": "2026-12-21",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 93
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -4871,6 +5247,133 @@
    "limiteMisurato": null
   },
   {
+   "id": "heli",
+   "nome": "Heli",
+   "sito": "https://getheli.ru/",
+   "pagina": "https://free-llm.com/provider/heli",
+   "tipo": "gateway",
+   "gratis": "rinnovabile",
+   "accessoFonte": "account",
+   "openai": true,
+   "baseUrl": "https://getheli.ru/v1",
+   "serveAccount": null,
+   "limiti": {
+    "minuto": "10 requests/minute per account",
+    "giorno": "100 requests/day per account",
+    "crediti": null,
+    "durata": null
+   },
+   "verificatoFonte": true,
+   "ue": null,
+   "modelli": [
+    {
+     "id": "z-ai/glm-5.3:free",
+     "nome": "GLM 5.3",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
+    },
+    {
+     "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+     "nome": "Nemotron 3 Ultra",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
+    },
+    {
+     "id": "nvidia/nemotron-3.5-super-vl:free",
+     "nome": "Nemotron 3.5 Super VL",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": true
+    },
+    {
+     "id": "nvidia/nemotron-3.5-lightning:free",
+     "nome": "Nemotron 3.5 Lightning",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
+    },
+    {
+     "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+     "nome": "Nemotron 3 Nano Omni",
+     "tipo": "chat",
+     "contesto": 256000,
+     "vista": true
+    },
+    {
+     "id": "google/gemma-4-31b-it:free",
+     "nome": "Gemma 4 31B",
+     "tipo": "chat",
+     "contesto": 262000,
+     "vista": true
+    },
+    {
+     "id": "google/gemma-4-26b-a4b-it:free",
+     "nome": "Gemma 4 26B A4B",
+     "tipo": "chat",
+     "contesto": 262000,
+     "vista": true
+    },
+    {
+     "id": "prime-intellect/intellect-4:free",
+     "nome": "INTELLECT-4",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
+    },
+    {
+     "id": "recursive/flint-v1.1:free",
+     "nome": "Flint 1.1",
+     "tipo": "chat",
+     "contesto": 262000,
+     "vista": false
+    },
+    {
+     "id": "scaledown/toolcall:free",
+     "nome": "ScaleDown Toolcall",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
+    },
+    {
+     "id": "liquid/lfm-3-1.7b:free",
+     "nome": "LFM3 1.7B",
+     "tipo": "chat",
+     "contesto": 262000,
+     "vista": false
+    },
+    {
+     "id": "particle-ai/particle-1:free",
+     "nome": "Particle-1",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": true
+    },
+    {
+     "id": "nvidia/nemotron-3.5-embed-8b:free",
+     "nome": "Nemotron 3.5 Embed 8B",
+     "tipo": "embedding",
+     "contesto": 33000,
+     "vista": true
+    }
+   ],
+   "primaVista": "2026-12-28",
+   "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 180
+    }
+   ],
+   "senzaChiave": null,
+   "giorniKo": 0,
+   "nascosto": null,
+   "modelliPubblici": null,
+   "limiteMisurato": null
+  },
+  {
    "id": "hetzner-inference",
    "nome": "Hetzner Inference API",
    "sito": "https://experiments.hetzner.com/inference",
@@ -4949,7 +5452,7 @@
    "limiti": {
     "minuto": "Not published",
     "giorno": "Credit-based",
-    "crediti": "$2 free voucher on signup ($4 with an invite code, per third-party list)",
+    "crediti": "$2 free voucher on signup",
     "durata": "One-time"
    },
    "verificatoFonte": false,
@@ -4965,6 +5468,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 699
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -5042,12 +5551,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 922
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 994
     }
    ],
    "senzaChiave": null,
@@ -5267,6 +5770,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 405,
+     "ms": 184
+    },
+    {
      "data": "2026-12-27",
      "esito": "su",
      "codice": 405,
@@ -5343,12 +5852,6 @@
      "esito": "su",
      "codice": 405,
      "ms": 206
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 405,
-     "ms": 157
     }
    ],
    "senzaChiave": null,
@@ -5387,6 +5890,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 654
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -5464,12 +5973,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 842
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 903
     }
    ],
    "senzaChiave": null,
@@ -5629,7 +6132,7 @@
    "serveAccount": null,
    "limiti": {
     "minuto": "2 requests at a time on the free daily tokens (up to 64 on a plan or credits)",
-    "giorno": "5,000,000 tokens per day on DeepSeek V4.1 Flash, resets at 00:00 UTC",
+    "giorno": "Up to 10,000,000 tokens per day on DeepSeek V4.1 Flash through January 8, 2027 (max 4,000,000 per 5 hours)",
     "crediti": null,
     "durata": null
    },
@@ -5646,6 +6149,12 @@
    ],
    "primaVista": "2026-12-22",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 238
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -5695,16 +6204,16 @@
    "sito": "https://inferbase.ai",
    "pagina": "https://free-llm.com/provider/inferbase",
    "tipo": "gateway",
-   "gratis": "rinnovabile",
+   "gratis": "prova",
    "accessoFonte": "account",
    "openai": true,
    "baseUrl": "https://api.inferbase.ai/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "100 managed requests per day",
-    "giorno": "$0.50 of managed model usage per day; 5,000 requests per month",
-    "crediti": null,
-    "durata": null
+    "minuto": "10 free requests per minute per organization",
+    "giorno": "50 requests and $0.50 of managed usage per day, for 10 days (no time limit after one purchase of $10 or more); 5,000 requests per month in total",
+    "crediti": "50 requests and $0.50 of usage a day",
+    "durata": "10 days"
    },
    "verificatoFonte": true,
    "ue": null,
@@ -5740,6 +6249,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 72
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -5817,18 +6332,90 @@
      "esito": "su",
      "codice": 401,
      "ms": 198
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 117
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
    "modelliPubblici": 154,
+   "limiteMisurato": null
+  },
+  {
+   "id": "infercom",
+   "nome": "Infercom",
+   "sito": "https://infercom.ai",
+   "pagina": "https://free-llm.com/provider/infercom",
+   "tipo": "api",
+   "gratis": "prova",
+   "accessoFonte": "account",
+   "openai": true,
+   "baseUrl": "https://api.infercom.ai/v1",
+   "serveAccount": null,
+   "limiti": {
+    "minuto": "20 RPM on EU-hosted models, 5 RPM on MiniMax M3.1 Flash and GLM-5.3",
+    "giorno": "20 requests/day per model without a payment method",
+    "crediti": "5 euros at sign-up",
+    "durata": "90 days"
+   },
+   "verificatoFonte": true,
+   "ue": null,
+   "modelli": [
+    {
+     "id": "gpt-oss-120b",
+     "nome": "GPT-OSS 120B",
+     "tipo": "chat",
+     "contesto": 131000,
+     "vista": false
+    },
+    {
+     "id": "gemma-4-31B-it",
+     "nome": "Gemma 4 31B IT",
+     "tipo": "chat",
+     "contesto": 131000,
+     "vista": true
+    },
+    {
+     "id": "MiniMax-M3.1-Flash",
+     "nome": "MiniMax M3.1 Flash",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": true
+    },
+    {
+     "id": "GLM-5.3",
+     "nome": "GLM-5.3",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
+    },
+    {
+     "id": "Whisper-Large-v3",
+     "nome": "Whisper Large v3",
+     "tipo": "transcription",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "E5-Mistral-7B-Instruct",
+     "nome": "E5 Mistral 7B Instruct (embeddings)",
+     "tipo": "embedding",
+     "contesto": 4000,
+     "vista": false
+    }
+   ],
+   "primaVista": "2026-12-28",
+   "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 511
+    }
+   ],
+   "senzaChiave": null,
+   "giorniKo": 0,
+   "nascosto": null,
+   "modelliPubblici": 6,
    "limiteMisurato": null
   },
   {
@@ -5861,6 +6448,12 @@
    ],
    "primaVista": "2026-12-12",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 404,
+     "ms": 549
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -5938,12 +6531,6 @@
      "esito": "su",
      "codice": 404,
      "ms": 364
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 404,
-     "ms": 283
     }
    ],
    "senzaChiave": null,
@@ -5964,8 +6551,8 @@
    "baseUrl": "https://inpherio.co.uk/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "Up to 50 calls/hour per model (each model has its own limit); one free request at a time",
-    "giorno": "Up to 100 free calls/day across all free models",
+    "minuto": "Up to 20 calls/hour per model (each model shows its own limit); one free request at a time",
+    "giorno": "25 free calls a day in total",
     "crediti": null,
     "durata": null
    },
@@ -6017,6 +6604,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 458
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -6094,12 +6687,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 110
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 122
     }
    ],
    "senzaChiave": null,
@@ -6120,10 +6707,10 @@
    "baseUrl": "https://api.jina.ai/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "Free key: 100 RPM, 100K TPM (embeddings); IP limit 10,000 req/60s",
+    "minuto": "Free key: 100 RPM and 100K TPM (embeddings, reranker); Reader 500 RPM, search 100 RPM",
     "giorno": "Token-based",
-    "crediti": "Free tokens on an auto-generated key (amount not stated on page)",
-    "durata": "Keys do not expire"
+    "crediti": "10M free tokens per new API key, non-commercial use",
+    "durata": "One-time, per key"
    },
    "verificatoFonte": false,
    "ue": null,
@@ -6132,21 +6719,21 @@
      "id": "jina-embeddings-v5-text-small",
      "nome": "Jina Embeddings v5 Text Small",
      "tipo": "embedding",
-     "contesto": null,
+     "contesto": 32000,
      "vista": false
     },
     {
      "id": "jina-embeddings-v5-text-nano",
      "nome": "Jina Embeddings v5 Text Nano",
      "tipo": "embedding",
-     "contesto": null,
+     "contesto": 8000,
      "vista": false
     },
     {
      "id": "jina-embeddings-v5-omni-small",
      "nome": "Jina Embeddings v5 Omni Small",
      "tipo": "embedding",
-     "contesto": null,
+     "contesto": 32000,
      "vista": true
     },
     {
@@ -6162,10 +6749,37 @@
      "tipo": "chat",
      "contesto": 8000,
      "vista": false
+    },
+    {
+     "id": "jina-embeddings-v5.1-omni-small",
+     "nome": "Jina Embeddings v5.1 Omni Small",
+     "tipo": "embedding",
+     "contesto": 32000,
+     "vista": true
+    },
+    {
+     "id": "jina-embeddings-v5.1-omni-nano",
+     "nome": "Jina Embeddings v5.1 Omni Nano",
+     "tipo": "embedding",
+     "contesto": 8000,
+     "vista": true
+    },
+    {
+     "id": "jina-reranker-v3.5",
+     "nome": "Jina Reranker v3.5",
+     "tipo": "rerank",
+     "contesto": 131000,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 2262
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -6243,12 +6857,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 42
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 52
     }
    ],
    "senzaChiave": null,
@@ -6270,7 +6878,7 @@
    "serveAccount": null,
    "limiti": {
     "minuto": "60 requests/min and 5 concurrent requests per end user",
-    "giorno": "1,000 requests per end user per UTC day (routed to overflow after 200)",
+    "giorno": "1,000 requests per end user per UTC day",
     "crediti": null,
     "durata": null
    },
@@ -6287,6 +6895,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 44
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -6364,12 +6978,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 313
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 229
     }
    ],
    "senzaChiave": null,
@@ -6448,6 +7056,13 @@
      "vista": false
     },
     {
+     "id": "particle-ai/particle-1:free",
+     "nome": "Particle-1",
+     "tipo": "chat",
+     "contesto": 1050000,
+     "vista": true
+    },
+    {
      "id": "prime-intellect/intellect-4:free",
      "nome": "INTELLECT-4",
      "tipo": "chat",
@@ -6476,13 +7091,6 @@
      "vista": false
     },
     {
-     "id": "scaledown/toolcall-fast:free",
-     "nome": "ScaleDown Toolcall Fast",
-     "tipo": "chat",
-     "contesto": 100000,
-     "vista": false
-    },
-    {
      "id": "upstage/solar-mini-4-5-free",
      "nome": "Upstage Solar Mini 4.5",
      "tipo": "chat",
@@ -6492,6 +7100,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "ok",
+     "codice": 200,
+     "ms": 732
+    },
     {
      "data": "2026-12-27",
      "esito": "ok",
@@ -6569,21 +7183,15 @@
      "esito": "ok",
      "codice": 200,
      "ms": 1469
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "ok",
-     "codice": 200,
-     "ms": 619
     }
    ],
    "senzaChiave": {
-    "data": "2026-12-27",
+    "data": "2026-12-28",
     "modello": "nvidia/nemotron-3.5-lightning:free"
    },
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 485,
+   "modelliPubblici": 486,
    "limiteMisurato": null
   },
   {
@@ -6630,6 +7238,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 34
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -6707,18 +7321,119 @@
      "esito": "su",
      "codice": 401,
      "ms": 35
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 49
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
    "modelliPubblici": 130,
+   "limiteMisurato": null
+  },
+  {
+   "id": "krafton-raon",
+   "nome": "KRAFTON Raon",
+   "sito": "https://raon.krafton.ai/en/",
+   "pagina": "https://free-llm.com/provider/krafton-raon",
+   "tipo": "api",
+   "gratis": "permanente",
+   "accessoFonte": "account",
+   "openai": true,
+   "baseUrl": "https://raon-api.krafton.ai/v1",
+   "serveAccount": null,
+   "limiti": {
+    "minuto": "Requests and tokens per minute, shown only in the console",
+    "giorno": "Not published",
+    "crediti": null,
+    "durata": null
+   },
+   "verificatoFonte": true,
+   "ue": null,
+   "modelli": [
+    {
+     "id": "raon-1-mini",
+     "nome": "Raon-1 Mini",
+     "tipo": "chat",
+     "contesto": 262000,
+     "vista": false
+    }
+   ],
+   "primaVista": "2026-12-28",
+   "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 94
+    }
+   ],
+   "senzaChiave": null,
+   "giorniKo": 0,
+   "nascosto": null,
+   "modelliPubblici": null,
+   "limiteMisurato": null
+  },
+  {
+   "id": "liquid-ai",
+   "nome": "Liquid AI",
+   "sito": "https://www.liquid.ai/api",
+   "pagina": "https://free-llm.com/provider/liquid-ai",
+   "tipo": "api",
+   "gratis": "prova",
+   "accessoFonte": "account",
+   "openai": true,
+   "baseUrl": "https://api.liquid.ai/openai/v1",
+   "serveAccount": null,
+   "limiti": {
+    "minuto": "Shown in the Liquid console",
+    "giorno": "Credit-based",
+    "crediti": "$2 at sign-up",
+    "durata": "364 days"
+   },
+   "verificatoFonte": true,
+   "ue": null,
+   "modelli": [
+    {
+     "id": "lfm3-1.7b",
+     "nome": "LFM3 1.7B",
+     "tipo": "chat",
+     "contesto": 262000,
+     "vista": false
+    },
+    {
+     "id": "lfm3-vl-2b",
+     "nome": "LFM3 VL 2B",
+     "tipo": "chat",
+     "contesto": 128000,
+     "vista": true
+    },
+    {
+     "id": "lfm3-omni-2b",
+     "nome": "LFM3 Omni 2B",
+     "tipo": "chat",
+     "contesto": 32000,
+     "vista": true
+    },
+    {
+     "id": "lfm2.5-24b-a2b",
+     "nome": "LFM2.5 24B A2B",
+     "tipo": "chat",
+     "contesto": 131000,
+     "vista": false
+    }
+   ],
+   "primaVista": "2026-12-28",
+   "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 119
+    }
+   ],
+   "senzaChiave": null,
+   "giorniKo": 0,
+   "nascosto": null,
+   "modelliPubblici": null,
    "limiteMisurato": null
   },
   {
@@ -6779,6 +7494,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 403,
+     "ms": 159
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -6856,12 +7577,6 @@
      "esito": "ko",
      "codice": 0,
      "ms": 10493
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "ko",
-     "codice": 0,
-     "ms": 10491
     }
    ],
    "senzaChiave": null,
@@ -6905,13 +7620,6 @@
      "vista": true
     },
     {
-     "id": "qwen/qwen3.8-27b-free",
-     "nome": "Qwen3.8 27B (free)",
-     "tipo": "chat",
-     "contesto": 131000,
-     "vista": true
-    },
-    {
      "id": "openai/gpt-oss-safeguard-20b",
      "nome": "GPT-OSS Safeguard 20B",
      "tipo": "moderation",
@@ -6923,20 +7631,6 @@
      "nome": "DeepSeek V4.1 Flash",
      "tipo": "chat",
      "contesto": 1050000,
-     "vista": true
-    },
-    {
-     "id": "evren/glm-5.3-fp8",
-     "nome": "GLM-5.3",
-     "tipo": "chat",
-     "contesto": 512000,
-     "vista": false
-    },
-    {
-     "id": "evren/gemma-4-31b",
-     "nome": "Gemma 4 31B",
-     "tipo": "chat",
-     "contesto": 256000,
      "vista": true
     },
     {
@@ -6963,6 +7657,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 204
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -7040,18 +7740,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 142
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 134
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 441,
+   "modelliPubblici": 440,
    "limiteMisurato": null
   },
   {
@@ -7076,14 +7770,14 @@
    "modelli": [
     {
      "id": "meganova-ai/manta-pro-1.0",
-     "nome": "Manta Pro 1.0",
+     "nome": "Manta Pro 1.0 (needs a $1 deposit)",
      "tipo": "chat",
      "contesto": 65000,
      "vista": false
     },
     {
      "id": "meganova-ai/manta-flash-1.0",
-     "nome": "Manta Flash 1.0",
+     "nome": "Manta Flash 1.0 (needs a $1 deposit)",
      "tipo": "chat",
      "contesto": 16000,
      "vista": false
@@ -7118,7 +7812,7 @@
     },
     {
      "id": "zai-org/GLM-4.7-Flash",
-     "nome": "GLM 4.7 Flash (needs $1 top-up per third-party list)",
+     "nome": "GLM 4.7 Flash (needs a $1 deposit)",
      "tipo": "chat",
      "contesto": 131000,
      "vista": false
@@ -7161,6 +7855,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 221
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -7238,12 +7938,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 156
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 119
     }
    ],
    "senzaChiave": null,
@@ -7282,6 +7976,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 217
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -7359,12 +8059,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 151
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 200
     }
    ],
    "senzaChiave": null,
@@ -7417,6 +8111,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 291
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -7494,18 +8194,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 350
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 355
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 180,
+   "modelliPubblici": 177,
    "limiteMisurato": null
   },
   {
@@ -7566,6 +8260,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "np",
+     "codice": null,
+     "ms": null
+    },
     {
      "data": "2026-12-27",
      "esito": "np",
@@ -7643,12 +8343,6 @@
      "esito": "np",
      "codice": null,
      "ms": null
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "np",
-     "codice": null,
-     "ms": null
     }
    ],
    "senzaChiave": null,
@@ -7670,7 +8364,7 @@
    "serveAccount": null,
    "limiti": {
     "minuto": "Concurrency limited dynamically according to platform load",
-    "giorno": "Counted in Magicubes: about 0.5, 1 or 2 per call depending on model size",
+    "giorno": "200 Magicubes per day at login, +50 with a linked Alibaba Cloud account; about 0.5, 1 or 2 per call depending on the model",
     "crediti": null,
     "durata": null
    },
@@ -7823,10 +8517,37 @@
      "tipo": "chat",
      "contesto": null,
      "vista": true
+    },
+    {
+     "id": "Qwen/Qwen4-35B-A3B",
+     "nome": "Qwen4 35B A3B",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": true
+    },
+    {
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "nome": "DeepSeek V4.1 Flash (1214)",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": true
+    },
+    {
+     "id": "moonshotai/Kimi-K3.1-Pro",
+     "nome": "Kimi K3.1 Pro",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 571
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -7904,18 +8625,55 @@
      "esito": "su",
      "codice": 401,
      "ms": 1363
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 1439
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
    "modelliPubblici": 112,
+   "limiteMisurato": null
+  },
+  {
+   "id": "munito-ai",
+   "nome": "Munito AI",
+   "sito": "https://munito.ai",
+   "pagina": "https://free-llm.com/provider/munito-ai",
+   "tipo": "api",
+   "gratis": "rinnovabile",
+   "accessoFonte": "telefono",
+   "openai": true,
+   "baseUrl": "https://api.munito.ai/inference/v1",
+   "serveAccount": null,
+   "limiti": {
+    "minuto": "2.5 to 20 requests/minute depending on the model (2.5 on DeepSeek V4.1 Flash 1214)",
+    "giorno": "1M tokens/day on DeepSeek V4.1 Flash, 4M on other chat models, per organization, reset at 00:00 UTC",
+    "crediti": null,
+    "durata": null
+   },
+   "verificatoFonte": true,
+   "ue": null,
+   "modelli": [
+    {
+     "id": "deepseek-ai/deepseek-v4.1-flash-1214",
+     "nome": "DeepSeek V4.1 Flash 1214",
+     "tipo": "chat",
+     "contesto": 256000,
+     "vista": true
+    }
+   ],
+   "primaVista": "2026-12-28",
+   "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 468
+    }
+   ],
+   "senzaChiave": null,
+   "giorniKo": 0,
+   "nascosto": null,
+   "modelliPubblici": 11,
    "limiteMisurato": null
   },
   {
@@ -8049,7 +8807,10 @@
    ],
    "senzaChiave": null,
    "giorniKo": 0,
-   "nascosto": null,
+   "nascosto": {
+    "dal": "2026-12-28",
+    "motivo": "fonte"
+   },
    "modelliPubblici": null,
    "limiteMisurato": null
   },
@@ -8083,6 +8844,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 402,
+     "ms": 103
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -8160,12 +8927,6 @@
      "esito": "su",
      "codice": 404,
      "ms": 67
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 404,
-     "ms": 91
     }
    ],
    "senzaChiave": null,
@@ -8298,7 +9059,10 @@
    ],
    "senzaChiave": null,
    "giorniKo": 0,
-   "nascosto": null,
+   "nascosto": {
+    "dal": "2026-12-28",
+    "motivo": "fonte"
+   },
    "modelliPubblici": 43,
    "limiteMisurato": null
   },
@@ -8333,7 +9097,7 @@
      "id": "nvidia/riva-translate-4b-instruct-v2",
      "nome": "Riva Translate 4B v2",
      "tipo": "chat",
-     "contesto": null,
+     "contesto": 8000,
      "vista": false
     },
     {
@@ -8344,18 +9108,11 @@
      "vista": false
     },
     {
-     "id": "google/gemma-3-12b-it",
-     "nome": "Gemma 3 12B IT",
-     "tipo": "chat",
-     "contesto": 128000,
-     "vista": true
-    },
-    {
      "id": "nvidia/nemotron-3.5-bolt-e4b",
-     "nome": "Nemotron 3.5 Bolt E4B (vision)",
+     "nome": "Nemotron 3.5 Bolt E4B",
      "tipo": "chat",
-     "contesto": 128000,
-     "vista": true
+     "contesto": 64000,
+     "vista": false
     },
     {
      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
@@ -8368,7 +9125,7 @@
      "id": "minimaxai/minimax-m3.1-flash",
      "nome": "MiniMax M3.1 Flash",
      "tipo": "chat",
-     "contesto": 1000000,
+     "contesto": 262000,
      "vista": true
     },
     {
@@ -8382,7 +9139,7 @@
      "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
      "nome": "Nemotron 3.5 Super VL",
      "tipo": "chat",
-     "contesto": 1000000,
+     "contesto": 262000,
      "vista": true
     },
     {
@@ -8403,40 +9160,39 @@
      "id": "moonshotai/kimi-k3.1-pro",
      "nome": "Kimi K3.1 Pro",
      "tipo": "chat",
-     "contesto": null,
+     "contesto": 1000000,
      "vista": true
     },
     {
      "id": "poolside/laguna-xs-2.1",
      "nome": "Laguna XS 2.1",
      "tipo": "chat",
-     "contesto": null,
+     "contesto": 262000,
      "vista": false
-    },
-    {
-     "id": "qwen/qwen4-35b-a3b",
-     "nome": "Qwen4 35B A3B",
-     "tipo": "chat",
-     "contesto": null,
-     "vista": true
     },
     {
      "id": "thinkingmachines/inkling-2-mini",
      "nome": "Inkling 2 Mini",
      "tipo": "video",
-     "contesto": null,
+     "contesto": 1000000,
      "vista": true
     },
     {
      "id": "thinkingmachines/inkling-2-small",
      "nome": "Inkling 2 Small",
      "tipo": "video",
-     "contesto": null,
+     "contesto": 1000000,
      "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 87
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -8514,12 +9270,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 89
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 36
     }
    ],
    "senzaChiave": null,
@@ -8542,7 +9292,7 @@
    "limiti": {
     "minuto": "Not published",
     "giorno": "Limited number of free credits granted each day",
-    "crediti": null,
+    "crediti": "$0.25 at sign-up",
     "durata": null
    },
    "verificatoFonte": true,
@@ -8586,6 +9336,12 @@
    ],
    "primaVista": "2026-12-24",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 87
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -8687,6 +9443,13 @@
      "vista": false
     },
     {
+     "id": "particle-ai/particle-1:free",
+     "nome": "Particle-1",
+     "tipo": "chat",
+     "contesto": 1050000,
+     "vista": true
+    },
+    {
      "id": "prime-intellect/intellect-4:free",
      "nome": "INTELLECT-4",
      "tipo": "chat",
@@ -8708,13 +9471,6 @@
      "vista": false
     },
     {
-     "id": "scaledown/toolcall-fast:free",
-     "nome": "ScaleDown Toolcall Fast",
-     "tipo": "chat",
-     "contesto": 100000,
-     "vista": false
-    },
-    {
      "id": "z-ai/glm-5.3:free",
      "nome": "GLM 5.3",
      "tipo": "chat",
@@ -8724,6 +9480,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 29
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -8801,12 +9563,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 23
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 16
     }
    ],
    "senzaChiave": null,
@@ -8839,7 +9595,7 @@
      "id": "typhoon-v2.5-30b-a3b-instruct",
      "nome": "Typhoon 2.5 30B A3B Instruct",
      "tipo": "chat",
-     "contesto": null,
+     "contesto": 128000,
      "vista": false
     },
     {
@@ -8848,10 +9604,23 @@
      "tipo": "ocr",
      "contesto": null,
      "vista": false
+    },
+    {
+     "id": "typhoon-asr-realtime",
+     "nome": "Typhoon ASR Realtime (speech to text)",
+     "tipo": "transcription",
+     "contesto": null,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 612
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -8929,12 +9698,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 306
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 344
     }
    ],
    "senzaChiave": null,
@@ -8980,6 +9743,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 61
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -9057,12 +9826,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 127
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 94
     }
    ],
    "senzaChiave": null,
@@ -9170,14 +9933,14 @@
     },
     {
      "id": "Qwen3Guard-Gen-0.6B",
-     "nome": "Qwen3Guard-Gen-0.6B (Beta)",
+     "nome": "Qwen3Guard-Gen-0.6B",
      "tipo": "moderation",
      "contesto": 32000,
      "vista": false
     },
     {
      "id": "Qwen3Guard-Gen-8B",
-     "nome": "Qwen3Guard-Gen-8B (Beta)",
+     "nome": "Qwen3Guard-Gen-8B",
      "tipo": "moderation",
      "contesto": 32000,
      "vista": false
@@ -9284,7 +10047,7 @@
      "id": "Olala-v1.0-summarise",
      "nome": "Olala v1.0 Summarise",
      "tipo": "chat",
-     "contesto": 33000,
+     "contesto": 62000,
      "vista": false
     },
     {
@@ -9297,6 +10060,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "ok",
+     "codice": 200,
+     "ms": 1225
+    },
     {
      "data": "2026-12-27",
      "esito": "ok",
@@ -9374,23 +10143,17 @@
      "esito": "ok",
      "codice": 200,
      "ms": 879
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "ok",
-     "codice": 200,
-     "ms": 736
     }
    ],
    "senzaChiave": {
-    "data": "2026-12-27",
+    "data": "2026-12-28",
     "modello": "gpt-oss-120b"
    },
    "giorniKo": 0,
    "nascosto": null,
    "modelliPubblici": 33,
    "limiteMisurato": {
-    "data": "2026-12-27",
+    "data": "2026-12-28",
     "anno": 1
    }
   },
@@ -9431,6 +10194,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 177
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -9508,12 +10277,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 135
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 119
     }
    ],
    "senzaChiave": null,
@@ -9594,6 +10357,12 @@
    ],
    "primaVista": "2026-12-20",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 400,
+     "ms": 227
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -9708,6 +10477,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 227
+    },
+    {
      "data": "2026-12-27",
      "esito": "su",
      "codice": 401,
@@ -9784,18 +10559,83 @@
      "esito": "su",
      "codice": 401,
      "ms": 197
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 132
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 539,
+   "modelliPubblici": 537,
+   "limiteMisurato": null
+  },
+  {
+   "id": "public-ai",
+   "nome": "Public AI",
+   "sito": "https://platform.publicai.co/docs",
+   "pagina": "https://free-llm.com/provider/public-ai",
+   "tipo": "api",
+   "gratis": "prova",
+   "accessoFonte": "account",
+   "openai": true,
+   "baseUrl": "https://api.publicai.co/v1",
+   "serveAccount": null,
+   "limiti": {
+    "minuto": "Not published",
+    "giorno": "Credit-based",
+    "crediti": "$2 at sign-up",
+    "durata": "Not published"
+   },
+   "verificatoFonte": true,
+   "ue": null,
+   "modelli": [
+    {
+     "id": "swiss-ai/apertus-v1.5-70b",
+     "nome": "Apertus v1.5 70B",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "aisingapore/Qwen-SEA-LION-v5-27B",
+     "nome": "Qwen SEA-LION v5 27B",
+     "tipo": "chat",
+     "contesto": 262000,
+     "vista": false
+    },
+    {
+     "id": "aisingapore/Gemma-SEA-LION-v4-27B-IT",
+     "nome": "Gemma SEA-LION v4 27B IT",
+     "tipo": "chat",
+     "contesto": 131000,
+     "vista": false
+    },
+    {
+     "id": "BSC-LT/ALIA-40b-instruct",
+     "nome": "ALIA 40B Instruct",
+     "tipo": "chat",
+     "contesto": 65000,
+     "vista": false
+    },
+    {
+     "id": "speakleash/Bielik-11B-v3.2-Instruct",
+     "nome": "Bielik 11B v3.2 Instruct",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    }
+   ],
+   "primaVista": "2026-12-28",
+   "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 331
+    }
+   ],
+   "senzaChiave": null,
+   "giorniKo": 0,
+   "nascosto": null,
+   "modelliPubblici": 10,
    "limiteMisurato": null
   },
   {
@@ -9810,9 +10650,9 @@
    "baseUrl": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "60 RPM",
+    "minuto": "Tokens per minute by model and spending tier (Qwen4 Max: 5M TPM on the first tier)",
     "giorno": "Credit-based",
-    "crediti": "~1M tokens per model, 90 days (Singapore; newer models only since Oct 29, 2026)",
+    "crediti": "~1M tokens per model, 90 days (Singapore region; selected models, list last reduced Dec 23, 2026)",
     "durata": "One-time per model"
    },
    "verificatoFonte": true,
@@ -9822,26 +10662,40 @@
      "id": "qwen3.8-flash",
      "nome": "Qwen3.8 Flash",
      "tipo": "chat",
-     "contesto": null,
-     "vista": true
-    },
-    {
-     "id": "qwen3.7-plus",
-     "nome": "Qwen3.7 Plus",
-     "tipo": "chat",
-     "contesto": null,
+     "contesto": 1000000,
      "vista": true
     },
     {
      "id": "qwen3.8-max",
      "nome": "Qwen3.8 Max",
      "tipo": "chat",
-     "contesto": null,
+     "contesto": 1000000,
      "vista": true
     },
     {
-     "id": "qwen3.7-max",
-     "nome": "Qwen3.7 Max",
+     "id": "qwen4-max",
+     "nome": "Qwen4 Max",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": true
+    },
+    {
+     "id": "qwen4-35b-a3b",
+     "nome": "Qwen4 35B A3B",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": true
+    },
+    {
+     "id": "qwen3.8-27b",
+     "nome": "Qwen3.8 27B",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
+    },
+    {
+     "id": "deepseek-v4-pro-0813",
+     "nome": "DeepSeek V4 Pro 0813",
      "tipo": "chat",
      "contesto": null,
      "vista": false
@@ -9849,6 +10703,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 223
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -9926,12 +10786,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 260
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 277
     }
    ],
    "senzaChiave": null,
@@ -10001,10 +10855,44 @@
      "tipo": "chat",
      "contesto": null,
      "vista": false
+    },
+    {
+     "id": "deepseek-v4.1-flash",
+     "nome": "DeepSeek V4.1 Flash",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": true
+    },
+    {
+     "id": "qwen3.5-122b",
+     "nome": "Qwen3.5 122B",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": true
+    },
+    {
+     "id": "qwen3.5-9b",
+     "nome": "Qwen3.5 9B",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": true
+    },
+    {
+     "id": "gpt-oss-20b",
+     "nome": "GPT-OSS 20B",
+     "tipo": "chat",
+     "contesto": 128000,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 671
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -10082,12 +10970,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 565
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 518
     }
    ],
    "senzaChiave": null,
@@ -10108,7 +10990,7 @@
    "baseUrl": "https://api.replicate.com/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "Varies by model",
+    "minuto": "600 predictions/minute (6 per minute without a payment method)",
     "giorno": "Credit-based",
     "crediti": "Limited free runs on select models",
     "durata": "One-time"
@@ -10118,6 +11000,12 @@
    "modelli": [],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 356
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -10195,12 +11083,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 149
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 81
     }
    ],
    "senzaChiave": null,
@@ -10260,6 +11142,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 201
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -10337,18 +11225,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 196
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 39
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 839,
+   "modelliPubblici": 841,
    "limiteMisurato": null
   },
   {
@@ -10416,6 +11298,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 403,
+     "ms": 8
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -10493,12 +11381,6 @@
      "esito": "su",
      "codice": 403,
      "ms": 9
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 403,
-     "ms": 24
     }
    ],
    "senzaChiave": null,
@@ -10544,6 +11426,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 41
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -10621,12 +11509,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 27
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 25
     }
    ],
    "senzaChiave": null,
@@ -10700,6 +11582,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 82
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -10777,12 +11665,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 277
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 267
     }
    ],
    "senzaChiave": null,
@@ -10803,10 +11685,10 @@
    "baseUrl": "https://api.sarvam.ai/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "Not published (higher on Enterprise)",
+    "minuto": "60 requests/minute on Sarvam 105B, 50 on the other chat models",
     "giorno": "Credit-based",
     "crediti": "INR 100 free credits on signup",
-    "durata": "One-time; credits do not expire (per third-party list)"
+    "durata": "One-time; credits never expire"
    },
    "verificatoFonte": true,
    "ue": null,
@@ -10828,6 +11710,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 403,
+     "ms": 1009
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -10905,12 +11793,6 @@
      "esito": "su",
      "codice": 403,
      "ms": 1222
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 403,
-     "ms": 1052
     }
    ],
    "senzaChiave": null,
@@ -10926,12 +11808,12 @@
    "pagina": "https://free-llm.com/provider/scaleway",
    "tipo": "api",
    "gratis": "prova",
-   "accessoFonte": "account",
+   "accessoFonte": "carta",
    "openai": true,
    "baseUrl": "https://api.scaleway.ai/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "Organization quota in tokens/minute (see console)",
+    "minuto": "300 requests/minute and 200K tokens/minute (600 RPM once identity is verified)",
     "giorno": "Credit-based",
     "crediti": "1M tokens (+60 min audio transcription), all serverless models",
     "durata": "One-time"
@@ -10951,48 +11833,6 @@
      "nome": "Whisper Large v3",
      "tipo": "transcription",
      "contesto": null,
-     "vista": false
-    },
-    {
-     "id": "voxtral-small-24b-2507",
-     "nome": "Voxtral Small 24B",
-     "tipo": "chat",
-     "contesto": 32000,
-     "vista": false
-    },
-    {
-     "id": "holo2-30b-a3b",
-     "nome": "Holo2 30B A3B",
-     "tipo": "chat",
-     "contesto": 22000,
-     "vista": false
-    },
-    {
-     "id": "pixtral-12b-2409",
-     "nome": "Pixtral 12B",
-     "tipo": "chat",
-     "contesto": 128000,
-     "vista": true
-    },
-    {
-     "id": "gemma-3-27b-it",
-     "nome": "Gemma 3 27B IT",
-     "tipo": "chat",
-     "contesto": 40000,
-     "vista": true
-    },
-    {
-     "id": "qwen3-coder-30b-a3b-instruct",
-     "nome": "Qwen3 Coder 30B A3B",
-     "tipo": "chat",
-     "contesto": 128000,
-     "vista": false
-    },
-    {
-     "id": "devstral-2-123b-instruct-2512",
-     "nome": "Devstral 2 123B",
-     "tipo": "chat",
-     "contesto": 200000,
      "vista": false
     },
     {
@@ -11041,7 +11881,7 @@
      "id": "mistral-medium-3.5-128b",
      "nome": "Mistral Medium 3.5 128B",
      "tipo": "chat",
-     "contesto": 128000,
+     "contesto": 180000,
      "vista": false
     },
     {
@@ -11055,26 +11895,53 @@
      "id": "llama-3.3-70b-instruct",
      "nome": "Llama 3.3 70B Instruct",
      "tipo": "chat",
-     "contesto": 128000,
+     "contesto": 100000,
      "vista": false
     },
     {
      "id": "qwen3.5-397b-a17b",
      "nome": "Qwen3.5 397B A17B",
      "tipo": "chat",
-     "contesto": null,
+     "contesto": 250000,
      "vista": true
     },
     {
      "id": "qwen3.8-27b",
      "nome": "Qwen3.8 27B",
      "tipo": "chat",
+     "contesto": 256000,
+     "vista": true
+    },
+    {
+     "id": "deepseek-v4.1-flash-1214",
+     "nome": "DeepSeek V4.1 Flash (1214)",
+     "tipo": "chat",
+     "contesto": 256000,
+     "vista": true
+    },
+    {
+     "id": "lightonocr-3-0.8b",
+     "nome": "LightOnOCR 3 0.8B",
+     "tipo": "ocr",
      "contesto": null,
      "vista": true
+    },
+    {
+     "id": "qwen3-embedding-8b",
+     "nome": "Qwen3 Embedding 8B",
+     "tipo": "embedding",
+     "contesto": 32000,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 1096
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -11152,12 +12019,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 956
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 777
     }
    ],
    "senzaChiave": null,
@@ -11213,10 +12074,23 @@
      "tipo": "embedding",
      "contesto": 8000,
      "vista": false
+    },
+    {
+     "id": "aisingapore/Qwen-SEA-LION-v5-27B",
+     "nome": "Qwen SEA-LION v5 27B",
+     "tipo": "chat",
+     "contesto": 262000,
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 2254
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -11294,12 +12168,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 103
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 545
     }
    ],
    "senzaChiave": null,
@@ -11320,8 +12188,8 @@
    "baseUrl": "https://token.sensenova.cn/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "Not published",
-    "giorno": "Not published (\\\"限时放量\\\" during public beta)",
+    "minuto": "120,000 points per rolling 5 hours",
+    "giorno": "1,200,000 points per rolling week, plus a separate Flash-Lite pool (60,000 per 5 hours, 600,000 per week)",
     "crediti": null,
     "durata": null
    },
@@ -11334,10 +12202,44 @@
      "tipo": "chat",
      "contesto": null,
      "vista": false
+    },
+    {
+     "id": "sensenova-6.9-flash",
+     "nome": "SenseNova 6.9 Flash",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": true
+    },
+    {
+     "id": "deepseek-flash",
+     "nome": "DeepSeek V4.1 Flash (1214)",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": true
+    },
+    {
+     "id": "glm-5.3",
+     "nome": "GLM-5.3",
+     "tipo": "chat",
+     "contesto": 1000000,
+     "vista": false
+    },
+    {
+     "id": "sensenova-u1.6-lite",
+     "nome": "SenseNova U1.6 Lite (image)",
+     "tipo": "image",
+     "contesto": null,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 832
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -11415,12 +12317,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 1094
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 1533
     }
    ],
    "senzaChiave": null,
@@ -11453,21 +12349,14 @@
      "id": "THUDM/GLM-Z1-9B-0414",
      "nome": "GLM-Z1 9B",
      "tipo": "chat",
-     "contesto": null,
+     "contesto": 131000,
      "vista": false
     },
     {
      "id": "Qwen/Qwen2.5-7B-Instruct",
      "nome": "Qwen2.5 7B Instruct",
      "tipo": "chat",
-     "contesto": null,
-     "vista": false
-    },
-    {
-     "id": "XingChenAGI/Xing4.0-29B",
-     "nome": "Xing4.0 29B A4B",
-     "tipo": "chat",
-     "contesto": 256000,
+     "contesto": 32000,
      "vista": false
     },
     {
@@ -11495,12 +12384,39 @@
      "id": "Qwen/Qwen3-8B",
      "nome": "Qwen3 8B",
      "tipo": "chat",
-     "contesto": 128000,
+     "contesto": 131000,
      "vista": false
+    },
+    {
+     "id": "tencent/Hunyuan-MT-7B",
+     "nome": "Hunyuan MT 7B",
+     "tipo": "chat",
+     "contesto": 32000,
+     "vista": false
+    },
+    {
+     "id": "deepseek-ai/DeepSeek-OCR",
+     "nome": "DeepSeek OCR",
+     "tipo": "ocr",
+     "contesto": 8000,
+     "vista": true
+    },
+    {
+     "id": "PaddlePaddle/PaddleOCR-VL-1.5",
+     "nome": "PaddleOCR VL 1.5",
+     "tipo": "ocr",
+     "contesto": null,
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 494
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -11578,12 +12494,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 591
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 652
     }
    ],
    "senzaChiave": null,
@@ -11629,6 +12539,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 756
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -11706,12 +12622,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 570
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 335
     }
    ],
    "senzaChiave": null,
@@ -11732,8 +12642,8 @@
    "baseUrl": "https://std.ai.id/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "Not published for free models",
-    "giorno": "Shared-key free tier: daily quota shared by all users, reset at 00:00 UTC (amount not published)",
+    "minuto": "Not published; HTTP 429 when a free model is busy or used up",
+    "giorno": "Shared key: 200M tokens per day for all users together, reset at 00:00 UTC",
     "crediti": null,
     "durata": null
    },
@@ -11774,10 +12684,44 @@
      "tipo": "chat",
      "contesto": null,
      "vista": false
+    },
+    {
+     "id": "supertoken/deepseek-v4.1-flash",
+     "nome": "DeepSeek V4.1 Flash (shared key)",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "supertoken/DeepSeek-V4-Flash-0731",
+     "nome": "DeepSeek V4 Flash 0731 (shared key)",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "supertoken/GLM-5.3-Flash",
+     "nome": "GLM 5.3 Flash (shared key)",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "supertoken/MiniMax-M2.7",
+     "nome": "MiniMax M2.7 (shared key)",
+     "tipo": "chat",
+     "contesto": null,
+     "vista": false
     }
    ],
    "primaVista": "2026-12-26",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 744
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -11812,13 +12756,19 @@
     "minuto": "Not published",
     "giorno": "Credit-based",
     "crediti": "1M free tokens per language model, once per account per model",
-    "durata": "90 days after claim (intl promo page; docs say 1 year); campaign ends 2026-12-31\" - DeepSeek-V4-Pro "
+    "durata": "90 days after claim (promo page; the docs say 1 year); campaign announced until December 31, 2026"
    },
    "verificatoFonte": false,
    "ue": null,
    "modelli": [],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 667
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -11896,12 +12846,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 1348
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 996
     }
    ],
    "senzaChiave": null,
@@ -11941,6 +12885,12 @@
    "primaVista": "2026-12-26",
    "controlli": [
     {
+     "data": "2026-12-28",
+     "esito": "ok",
+     "codice": 200,
+     "ms": 2117
+    },
+    {
      "data": "2026-12-27",
      "esito": "ok",
      "codice": 200,
@@ -11954,7 +12904,7 @@
     }
    ],
    "senzaChiave": {
-    "data": "2026-12-27",
+    "data": "2026-12-28",
     "modello": "qwen/qwen3-14b"
    },
    "giorniKo": 0,
@@ -12006,6 +12956,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 260
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -12083,12 +13039,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 154
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 78
     }
    ],
    "senzaChiave": null,
@@ -12109,7 +13059,7 @@
    "baseUrl": "https://uncensoredlabs.dev/v1",
    "serveAccount": null,
    "limiti": {
-    "minuto": "Not published (HTTP 429 with Retry-After when limited)",
+    "minuto": "Free models: 10 requests/minute, 1 or 2 at a time; not published for the trial credit",
     "giorno": "No daily quota published",
     "crediti": null,
     "durata": null
@@ -12179,10 +13129,23 @@
      "tipo": "chat",
      "contesto": 256000,
      "vista": false
+    },
+    {
+     "id": "muse-glimmer-1.5-abliterated:free",
+     "nome": "Muse Glimmer 1.5 Abliterated (free)",
+     "tipo": "chat",
+     "contesto": 256000,
+     "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 36
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -12260,12 +13223,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 42
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 35
     }
    ],
    "senzaChiave": null,
@@ -12383,7 +13340,10 @@
    ],
    "senzaChiave": null,
    "giorniKo": 0,
-   "nascosto": null,
+   "nascosto": {
+    "dal": "2026-12-28",
+    "motivo": "fonte"
+   },
    "modelliPubblici": null,
    "limiteMisurato": null
   },
@@ -12445,6 +13405,12 @@
    ],
    "primaVista": "2026-12-11",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 128
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -12522,12 +13488,6 @@
      "esito": "su",
      "codice": 502,
      "ms": 1898
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 502,
-     "ms": 1126
     }
    ],
    "senzaChiave": null,
@@ -12637,6 +13597,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 66
+    },
+    {
      "data": "2026-12-27",
      "esito": "su",
      "codice": 401,
@@ -12713,12 +13679,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 28
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 19
     }
    ],
    "senzaChiave": null,
@@ -12778,6 +13738,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 78
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -12855,12 +13821,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 75
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 57
     }
    ],
    "senzaChiave": null,
@@ -12883,7 +13843,7 @@
    "limiti": {
     "minuto": "Up to 500 RPM and 1M TPM for the listed models (not guaranteed)",
     "giorno": "See provider",
-    "crediti": null,
+    "crediti": "500K tokens per model, once",
     "durata": null
    },
    "verificatoFonte": true,
@@ -12913,6 +13873,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 612
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -12990,12 +13956,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 252
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "ko",
-     "codice": 0,
-     "ms": 251
     }
    ],
    "senzaChiave": null,
@@ -13018,7 +13978,7 @@
    "limiti": {
     "minuto": "Reduced until a payment method is added (Tier 1 = 2000 RPM, 2M-16M TPM)",
     "giorno": "Token-based",
-    "crediti": "First 200M tokens free per model (voyage-4 family, rerank-2.5); 50M on domain models",
+    "crediti": "200M free tokens per current model (voyage-4, code-4, rerank-3); 50M on finance and law",
     "durata": "One-time per account per model"
    },
    "verificatoFonte": true,
@@ -13028,47 +13988,67 @@
      "id": "voyage-4-large",
      "nome": "Voyage 4 Large",
      "tipo": "embedding",
-     "contesto": null,
+     "contesto": 32000,
      "vista": false
     },
     {
      "id": "voyage-4",
      "nome": "Voyage 4",
      "tipo": "embedding",
-     "contesto": null,
+     "contesto": 32000,
      "vista": false
     },
     {
      "id": "voyage-4-lite",
      "nome": "Voyage 4 Lite",
      "tipo": "embedding",
-     "contesto": null,
-     "vista": false
-    },
-    {
-     "id": "voyage-code-3",
-     "nome": "Voyage Code 3",
-     "tipo": "embedding",
-     "contesto": null,
-     "vista": false
-    },
-    {
-     "id": "rerank-2.5",
-     "nome": "Rerank 2.5",
-     "tipo": "rerank",
-     "contesto": null,
+     "contesto": 32000,
      "vista": false
     },
     {
      "id": "voyage-multimodal-3.5",
      "nome": "Voyage Multimodal 3.5",
      "tipo": "embedding",
+     "contesto": 32000,
+     "vista": false
+    },
+    {
+     "id": "voyage-code-4",
+     "nome": "Voyage Code 4",
+     "tipo": "embedding",
+     "contesto": 32000,
+     "vista": false
+    },
+    {
+     "id": "voyage-context-4",
+     "nome": "Voyage Context 4",
+     "tipo": "embedding",
+     "contesto": 32000,
+     "vista": false
+    },
+    {
+     "id": "rerank-3",
+     "nome": "Rerank 3",
+     "tipo": "rerank",
+     "contesto": null,
+     "vista": false
+    },
+    {
+     "id": "rerank-3-lite",
+     "nome": "Rerank 3 Lite",
+     "tipo": "rerank",
      "contesto": null,
      "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 404,
+     "ms": 89
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -13146,12 +14126,6 @@
      "esito": "su",
      "codice": 404,
      "ms": 129
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 404,
-     "ms": 116
     }
    ],
    "senzaChiave": null,
@@ -13184,7 +14158,7 @@
      "id": "glm-4.6v-flash",
      "nome": "GLM-4.6V-Flash (vision)",
      "tipo": "chat",
-     "contesto": null,
+     "contesto": 128000,
      "vista": true
     },
     {
@@ -13198,12 +14172,18 @@
      "id": "glm-4.7-flash",
      "nome": "GLM-4.7-Flash",
      "tipo": "chat",
-     "contesto": 128000,
+     "contesto": 200000,
      "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 179
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -13281,12 +14261,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 322
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 240
     }
    ],
    "senzaChiave": null,
@@ -13354,12 +14328,18 @@
      "id": "glm-4v-flash",
      "nome": "GLM-4V-Flash",
      "tipo": "chat",
-     "contesto": 16000,
+     "contesto": 4000,
      "vista": false
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 189
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -13437,12 +14417,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 318
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 268
     }
    ],
    "senzaChiave": null,
@@ -13475,12 +14449,18 @@
      "id": "deepseek-v4.1-flash",
      "nome": "DeepSeek V4.1 Flash",
      "tipo": "chat",
-     "contesto": 1000000,
+     "contesto": 256000,
      "vista": true
     }
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-28",
+     "esito": "su",
+     "codice": 401,
+     "ms": 174
+    },
     {
      "data": "2026-12-27",
      "esito": "su",
@@ -13558,12 +14538,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 150
-    },
-    {
-     "data": "2026-12-14",
-     "esito": "su",
-     "codice": 401,
-     "ms": 128
     }
    ],
    "senzaChiave": null,
@@ -13574,6 +14548,102 @@
   }
  ],
  "cambi": [
+  {
+   "data": "2026-12-28",
+   "id": "upstage",
+   "nome": "Upstage",
+   "cosa": "nascosta",
+   "nota": "no longer listed as free by our source"
+  },
+  {
+   "data": "2026-12-28",
+   "id": "novita-ai",
+   "nome": "Novita AI",
+   "cosa": "nascosta",
+   "nota": "no longer listed as free by our source"
+  },
+  {
+   "data": "2026-12-28",
+   "id": "nlp-cloud",
+   "nome": "NLP Cloud",
+   "cosa": "nascosta",
+   "nota": "no longer listed as free by our source"
+  },
+  {
+   "data": "2026-12-28",
+   "id": "friendli-ai",
+   "nome": "Friendli AI",
+   "cosa": "nascosta",
+   "nota": "no longer listed as free by our source"
+  },
+  {
+   "data": "2026-12-28",
+   "id": "cheapllm",
+   "nome": "CheapLLM",
+   "cosa": "nascosta",
+   "nota": "no longer listed as free by our source"
+  },
+  {
+   "data": "2026-12-28",
+   "id": "cerebrium",
+   "nome": "Cerebrium",
+   "cosa": "nascosta",
+   "nota": "no longer listed as free by our source"
+  },
+  {
+   "data": "2026-12-28",
+   "id": "public-ai",
+   "nome": "Public AI",
+   "cosa": "nuova"
+  },
+  {
+   "data": "2026-12-28",
+   "id": "munito-ai",
+   "nome": "Munito AI",
+   "cosa": "nuova"
+  },
+  {
+   "data": "2026-12-28",
+   "id": "liquid-ai",
+   "nome": "Liquid AI",
+   "cosa": "nuova"
+  },
+  {
+   "data": "2026-12-28",
+   "id": "krafton-raon",
+   "nome": "KRAFTON Raon",
+   "cosa": "nuova"
+  },
+  {
+   "data": "2026-12-28",
+   "id": "infercom",
+   "nome": "Infercom",
+   "cosa": "nuova"
+  },
+  {
+   "data": "2026-12-28",
+   "id": "heli",
+   "nome": "Heli",
+   "cosa": "nuova"
+  },
+  {
+   "data": "2026-12-28",
+   "id": "edgeone-makers",
+   "nome": "EdgeOne Makers Models",
+   "cosa": "nuova"
+  },
+  {
+   "data": "2026-12-28",
+   "id": "coze",
+   "nome": "Coze",
+   "cosa": "nuova"
+  },
+  {
+   "data": "2026-12-28",
+   "id": "clod",
+   "nome": "CLoD",
+   "cosa": "nuova"
+  },
   {
    "data": "2026-12-27",
    "id": "droprouter",
