@@ -11,6 +11,9 @@ export function cosaFa(descr) {
   // «Router for all Remotion skills» (13/12/2026): una skill che smista alle altre è un indice
   const router = cosa.match(/^Router for (?:the )?(.+)$/i);
   if (router) cosa = `Index of ${router[1]}`;
+  // «GATEWAY — load FIRST before composing any HyperFrames animation or video» (28/12/2026): says when to load it, not what it is
+  const guida = cosa.match(/^(?:[A-Z]+\s*[—–-]\s*)?(?:load|read|use) (?:this )?first before \w+ing (?:any |a |an |the |every )?(.+)$/i);
+  if (guida) cosa = `Guide to ${guida[1]}`;
   if (/^(?:When |Use (?:this|when|it)|You |Your |This skill)/i.test(cosa)) return '';
   return cosa ? cosa[0].toUpperCase() + cosa.slice(1) : '';
 }
@@ -22,7 +25,7 @@ export function titoliSkill(card) {
   // una versione più corta, a parola intera, quando la frase intera non sta in 60 caratteri
   const parole = cosa.split(' '), corta = [];
   for (const w of parole) { if (`${card.name}: ${[...corta, w].join(' ')}`.length > 60) break; corta.push(w); }
-  while (corta.length && /^(?:a|an|the|of|to|in|on|for|and|or|with|by|from|using|instead|into|across|via|than|that|which|such|as|-|–)$/i.test(corta.at(-1))) corta.pop();
+  while (corta.length && /^(?:a|an|the|of|to|in|on|for|and|or|with|by|from|using|instead|into|across|via|than|that|which|such|as|any|every|each|all|your|their|its|this|these|is|are|before|after|when|while|if|-|–)$/i.test(corta.at(-1))) corta.pop();
   // solo a una pausa naturale: dopo una virgola o prima di una parola che apre una parte nuova («or», «with», «for»…)
   const dopo = parole[corta.length] || '';
   const pausa = /[,;:]$/.test(corta.at(-1) || '') || /^(?:or|and|with|for|to|in|on|from|using|via|-|–)$/i.test(dopo);

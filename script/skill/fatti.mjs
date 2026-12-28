@@ -2,7 +2,10 @@ import { plain, labelFrom } from './fonti.mjs';
 
 export function sectionTitle(value, max=40) {
   const clean=plain(value).replace(/(\p{L})\(s\)/gu,'$1s').replace(/^(?:(?:step|level|phase)\s+)?\d+[.:)\s-]+/i,'').replace(/[^\p{L}\p{N}\s'.-]|(?<![\p{L}\p{N}])\.|\.(?![\p{L}\p{N}])/gu,' ').replace(/\s+/g,' ').trim();
-  return labelFrom(clean,max);
+  let s=labelFrom(clean,max);
+  // 28/12/2026: a cut title never ends on a word that needs the next one («Check landing page is», «Read the files you'll»)
+  if(s.length<clean.length)while(/\s\S+\s+\S+$/.test(s)&&/\s(?:is|are|was|be|any|every|each|your|their|its|this|that|these|which|if|when|before|after|not|and|or|the|a|an|of|to|with|for|in|on|at|by|from|\w+'(?:ll|re|ve|d))$/i.test(s))s=s.replace(/\s+\S+$/,'');
+  return s;
 }
 
 // No character clipping: a different complete sentence is the only fallback.

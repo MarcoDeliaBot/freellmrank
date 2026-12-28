@@ -49,7 +49,7 @@ test('the Short introduction keeps one sentence when two do not fit, and never t
 
 test('titles keep «files» whole and wiki links are never read as prose', async () => {
   const { sectionTitle, screenSentence } = await import('./fatti.mjs');
-  assert.equal(sectionTitle("Read the file(s) you'll modify.",24),"Read the files you'll");
+  assert.equal(sectionTitle("Read the file(s) you'll modify.",24),'Read the files');
   assert.equal(screenSentence('See [[#Key ideas]] for the modern playbook.'),false);
   assert.equal(screenSentence('Read the files first.'),true);
 });
