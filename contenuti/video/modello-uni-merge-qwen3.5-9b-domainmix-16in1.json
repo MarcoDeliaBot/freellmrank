@@ -1,0 +1,160 @@
+{
+ "nome": "modello-uni-merge-qwen3.5-9b-domainmix-16in1",
+ "titolo": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1: How to Run It Free",
+ "miniatura": [
+  "~9 GB memory",
+  "9.7B parameters"
+ ],
+ "descrizione": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1 merges sixteen specialists into one 9 B model, delivering big gains on math, code and multilingual benchmarks. Free to download, it runs on a single 10 GB GPU and includes lightweight GGUF quantizations.\n\nSize: 9.7B parameters · context 256K · memory at 4-bit about 9 GB.\nRTX 3060 12 GB + 32 GB RAM: about 44 tokens/s\nRTX 4090 + 64 GB RAM: about 113 tokens/s\nRTX 5090 + 64 GB RAM: about 185 tokens/s\nMac M4 Max 128 GB: about 56 tokens/s\nNVIDIA DGX Spark 128 GB: about 33 tokens/s\nRyzen AI Max+ 395 128 GB: about 31 tokens/s\nMac Studio M3 Ultra 512 GB: about 76 tokens/s\nModel card: https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+  "InclusionAI"
+ ],
+ "condividi": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1 by InclusionAI: 9.7B parameters, about 9 GB at 4-bit; smallest home machine that holds it: RTX 3080 10 GB. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1 : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+    "gb": 9,
+    "scheda": {
+     "id": "rtx3080-10",
+     "nome": "RTX 3080 10 GB",
+     "gb": 10,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+    "vel": 44,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+    "vel": 113,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+    "vel": 185,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+    "vel": 56,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+    "vel": 33,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+    "vel": 31,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+    "vel": 76,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "miniaturaFatta": "~9 GB memory",
+ "voce": [
+  "InclusionAI fused sixteen open-source specialist models into a single 9-billion-parameter checkpoint. The merge boosts MATH-500 accuracy from 51.2 to 81.0 without any extra training.",
+  "Uni-Merge-Qwen3.5-9B-DomainMix-16in1 is a 9 billion-parameter language model released by InclusionAI. It uses bfloat16 weights and supports a 256 K token context. The checkpoint is derived from the open Qwen3.5-9B model and is distributed under Apache-2.0, with additional upstream licenses for the merged experts.",
+  "The key novelty is a merger of sixteen community checkpoints, ten general-purpose and six vertical experts, into a single model. InclusionAI used CalibFlow with a two-pass process and a λ_gen of 1.0, so the model needs no additional training and adds no inference latency. The repository ships the original BF16 weights and two GGUF quantizations: a virtually lossless Q8_0 at 9.12 GiB and a recommended Q4_K_M at 6.14 GiB.",
+  "According to the model card, the merged model shows large gains over the base Qwen3.5-9B. On the 16-K token math benchmark MATH-500 the score jumps from 51.2 to 81.0, a rise of 29.8 points. GSM8K improves by 25.6 points, MMLU by 17.4 points, and LiveCodeBench by 11.4 points. General benchmark averages also rise, with Common-8 improving from 68.98 to 70.62.",
+  "The model shines in math, reasoning and code tasks, as shown by the large jumps on MATH-500 and GSM8K. It also lifts specialist areas like African language understanding (AfriMMLU) and medical QA. However, there is no free hosted API, so users must run the weights locally.",
+  "If you have a GPU with at least 10 GB of memory, such as an RTX 3080, you can load the full model. The inclusion of a vision tower makes it useful for multimodal projects. Its strong math and code scores suit developers building reasoning or coding assistants. And because it bundles many domain experts, it’s a convenient all-in-one choice for anyone who wants to experiment across several tasks without juggling separate models.",
+  "What do you need to run it at home? At 4-bit it takes about 9 gigabytes of memory. The smallest home machine that holds it fully is an RTX 30 80 10 GB. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 44 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 113 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the Apache 2.0 license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare Uni Merge Qwen3.5 9B DomainMix 16in1 with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-uni-merge-qwen3.5-9b-domainmix-16in1",
+ "pubblicato": "2026-12-28"
+}

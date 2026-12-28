@@ -1,0 +1,160 @@
+{
+ "nome": "modello-uni-merge-qwen4-35b-a3b-general-10in1",
+ "titolo": "Uni-Merge-Qwen4-35B-A3B-General-10in1: How to Run It Free",
+ "miniatura": [
+  "~37 GB memory",
+  "56.8B parameters"
+ ],
+ "descrizione": "Uni-Merge-Qwen4-35B-A3B-General-10in1 blends ten open-source specialists into a single sparse-MoE model, delivering large gains on security and coding benchmarks. All weights are free under Apache 2.0 and available in both BF16 and GGUF formats.\n\nSize: 56.8B parameters (3B active) · context 1 million · memory at 4-bit about 37 GB.\nRTX 3060 12 GB + 32 GB RAM: about 47 tokens/s\nRTX 4090 + 64 GB RAM: about 82 tokens/s\nRTX 5090 + 64 GB RAM: about 159 tokens/s\nMac M4 Max 128 GB: about 90 tokens/s\nNVIDIA DGX Spark 128 GB: about 82 tokens/s\nRyzen AI Max+ 395 128 GB: about 78 tokens/s\nMac Studio M3 Ultra 512 GB: about 104 tokens/s\nModel card: https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+  "InclusionAI"
+ ],
+ "condividi": "Uni-Merge-Qwen4-35B-A3B-General-10in1 by InclusionAI: 56.8B parameters, about 37 GB at 4-bit; smallest home machine that holds it: RTX A6000. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "Uni-Merge-Qwen4-35B-A3B-General-10in1: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "Uni-Merge-Qwen4-35B-A3B-General-10in1: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "Uni-Merge-Qwen4-35B-A3B-General-10in1: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "Uni-Merge-Qwen4-35B-A3B-General-10in1 : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "Uni-Merge-Qwen4-35B-A3B-General-10in1: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+    "gb": 37,
+    "scheda": {
+     "id": "rtxa6000",
+     "nome": "RTX A6000",
+     "gb": 48,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+    "vel": 47,
+    "dove": "ram"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+    "vel": 82,
+    "dove": "ram"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+    "vel": 159,
+    "dove": "ram"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+    "vel": 90,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+    "vel": 82,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+    "vel": 78,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+    "vel": 104,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "miniaturaFatta": "~37 GB memory",
+ "voce": [
+  "Uni-Merge-Qwen4-35B-A3B-General-10in1 blends ten open-source specialists into one model, and it lifts the SecEval security benchmark from 60.6 to 78.0.",
+  "Uni-Merge-Qwen4-35B-A3B-General-10in1 is a 56.8 billion-parameter mixture-of-experts model built on Qwen4-35B-A3B. Only three billion weights are active for each token, thanks to its sparse MoE design. The model supports up to one million tokens of context, which is far beyond typical 8 K windows. All weights are released under the Apache 2.0 license, and the checkpoint is available as both full-precision BF16 safetensors and GGUF quantizations for easy download from Hugging Face.",
+  "According to InclusionAI, the model fuses ten Apache-2.0 specialists, three full-precision BF16 experts and seven LoRA or surgical adapters, using a method called CalibFlow, which creates a base-anchored sparse MoE without any extra training. The merge adds no inference cost, so the model runs as fast as the original Qwen4-35B-A3B. The repository ships both the original BF16 safetensors (about 105.9 GiB) and the official GGUF quantizations, including Q8_0 and the lightweight Q4_K_M formats, plus an unquantized FP16 vision tower.",
+  "The model card shows clear gains over the base Qwen4-35B-A3B across a range of benchmarks. Security testing on SecEval jumps from 60.6 to 78.0, a rise of 17.4 points. The text benchmark C-Eval improves from 59.8 to 76.1, adding 16.3 points. Coding ability measured by HumanEval+ goes from 87.8 to 90.9, a 3.1 point lift. Across six general benchmarks the average score climbs from 76.54 to 80.53, an overall increase of 3.99 points. Specialist categories also see boosts, for example CTI-MCQ rises from 63.0 to 74.4.",
+  "The merged model shines in security, coding, and general language tasks, delivering double-digit improvements on SecEval and solid lifts on HumanEval+. Vision benchmarks like MMMU and MMBench-EN see smaller gains, around one point. Perplexity remains close to the BF16 reference: the Q4_K_M quantization adds only 0.35 % to PPL, while Q8_0 adds 0.46 %. However, the full model still needs a powerful GPU; the smallest machine that can hold it entirely is an RTX A6000. On more modest hardware, performance drops, with token rates around 47 t/s on an RTX 3060 with system RAM support.",
+  "If you work on security analysis, tool-use agents, or code generation, the specialist boosts make Uni-Merge a compelling free option. The model runs best on high-end GPUs such as RTX 4090, RTX 5090, or Apple M4 Max, where token throughput reaches 82 to 159 tokens per second. It also supports multimodal inference thanks to the included FP16 vision tower. Since the weights are fully open under Apache 2.0, you can fine-tune or adapt them without licensing worries. Users comfortable handling large BF16 safetensors or the lighter GGUF quantizations will get the most out of this merge.",
+  "What do you need to run it at home? At 4-bit it takes about 37 gigabytes of memory. The smallest home machine that holds it fully is an RTX A6000. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 47 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 82 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the Apache 2.0 license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "Compare Uni Merge Qwen4 35B A3B General 10in1 with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-uni-merge-qwen4-35b-a3b-general-10in1",
+ "pubblicato": "2026-12-28"
+}
