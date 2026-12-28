@@ -27,6 +27,8 @@ const giorno = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { d
 const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9.]+/g, '-').replace(/^-|-$/g, '');
 const voceNome = (n) => String(n).replace(/[-_]?\b20\d{6}\b/g, '').replace(/[-_]/g, ' ').replace(/\b(RTX|GTX)\s?(\d\d)(\d\d)\b/g, '$1 $2 $3').replace(/[()]/g, '').replace(/\s+/g, ' ').trim();
 
+// articolo inglese davanti al nome detto dalla voce: «the Mac», «an RTX», «a GTX» (28/12/2026: diceva «an GTX»)
+const articolo = (n) => (/^(Mac|NVIDIA)/.test(n) ? 'the' : /^(RTX|RX|[AEIOU])/.test(n) ? 'an' : 'a');
 // ---------- 1. quale modello: il più recente con dimensioni note non ancora fatto ----------
 const fatti = process.env.BRAG_FATTI && fs.existsSync(process.env.BRAG_FATTI) ? new Set(fs.readFileSync(process.env.BRAG_FATTI, 'utf8').split(/\s+/).filter(Boolean)) : new Set();
 // 24/11/2026 (Marco): nella scelta automatica solo modelli usciti da non più di 30 giorni (i video «Hardware Needed» vanno in cima alla coda di YouTube)
@@ -87,8 +89,8 @@ Topic: the new open model ${m.nome} by ${lab}. Audience: people who run AI at ho
 Use ONLY facts from MODEL CARD and DATA. Never invent a benchmark, a number, a feature, a date or a comparison. If the model card makes a claim, say "according to ${lab}" or "the model card says".
 Every number you write must appear in MODEL CARD or DATA exactly. Prefer few numbers, explained simply.
 Style: spoken English, short sentences, concrete. No hype words (game-changer, revolutionary, insane, beast), no emojis, no "in this video we will". Say numbers as digits.
-Return JSON: {"hook": "2 sentences that open the video, with the single most interesting fact", "sezioni": [{"titolo": "3 to 6 words", "punti": ["3 or 4 on-screen bullets, max 9 words each"], "voce": "narration for this part, 110 to 160 words"}], "descrizione": "2 sentences for the YouTube description"}.
-Write 5 or 6 sections in this order when the card supports them: what the model is; what is new or different; what the benchmarks in the model card show (skip if the card has none); strengths and limits; who should try it. Do not write about hardware or where to use it: we add those parts from our data.`;
+Return JSON: {"hook": "2 short sentences that open the video, max 30 words in total, with the single most interesting fact", "sezioni": [{"titolo": "3 to 6 words", "punti": ["3 or 4 on-screen bullets, max 9 words each"], "voce": "narration for this part, 110 to 160 words"}], "descrizione": "2 sentences for the YouTube description"}.
+Write 5 or 6 sections in this order when the card supports them: what the model is; what is new or different; what the benchmarks in the model card show (skip if the card has none); strengths and limits; who should try it. Do not write about hardware or where to use it: we add those parts from our data, right after the hook. Your sections come after them, so do not introduce the model again from zero.`;
 let copione;
 if (process.env.BRAG_COPIONE) copione = JSON.parse(fs.readFileSync(process.env.BRAG_COPIONE, 'utf8'));
 else copione = await chiediModello([{ role: 'system', content: REGOLE }, { role: 'user', content: `MODEL CARD:\n${readme}\n\nDATA:\n${FATTI}` }], { json: true, max: 3500, scopo: 'video' });
@@ -117,14 +119,16 @@ const scene = [
   // capitolo: il titolo del capitolo di YouTube della scena (26/10/2026, script/brag/capitoli-yt.mjs)
   { min: 8, capitolo: 'Intro', voce: gancio,
     corpo: `<span class="chip riga" data-in="0">New open model · ${esc(giorno(m.creato))}</span><p class="grande riga verde" data-in="0.2" style="font-size:${m.nome.length > 26 ? 92 : m.nome.length > 18 ? 116 : 140}px;overflow-wrap:anywhere">${esc(m.nome)}</p><p class="titolo riga" data-in="0.5">by ${esc(lab)}</p><p class="sotto-titolo riga" data-in="0.8">${miliardi}B parameters${moe ? ` · ${attivi}B active` : ''} · ${esc(ctxTesto)} context${licenza ? ` · ${esc(licenza)} license` : ''}</p>` },
-  ...sezioni.map((s) => ({ min: 10, capitolo: s.titolo, voce: s.voce,
-    corpo: `<p class="titolo riga" data-in="0">${esc(s.titolo)}</p><div class="griglia due">${s.punti.map((p, i) => `<div class="carta riga" data-in="${0.6 + i * 0.5}"><b style="font-size:34px">${esc(p)}</b></div>`).join('')}</div>` })),
+  // 28/12/2026 (Marco): la risposta del titolo (memoria e dove usarlo gratis) subito dopo l'apertura. Prima arrivava
+  // intorno a 3:57, ma in media chi guarda resta 1:09 (dati di YouTube Studio)
   { min: 12, capitolo: `Hardware needed: about ${gb4} GB at 4-bit`,
-    voce: `What do you need to run it at home? At 4-bit it takes about ${gb4} gigabytes of memory. ${piccola ? `The smallest home machine that holds it fully is ${/^(Mac|NVIDIA)/.test(piccola.nome) ? 'the' : 'an'} ${voceNome(piccola.nome)}.` : 'No single home machine on our list holds it fully.'} ${veloci.length ? `${veloci.slice(0, 2).map((x) => `On ${/^(Mac|NVIDIA)/.test(x.s.nome) ? 'the' : 'an'} ${voceNome(x.s.nome)}${x.ram ? ` with ${x.ram} gigabytes of RAM` : ''} it writes about ${fmtVel(x.r.vel)} tokens per second.`).join(' ')}` : casa.length ? `It runs, but slowly: about ${fmtVel(casa[0].r.vel)} tokens per second on ${/^(Mac|NVIDIA)/.test(casa[0].s.nome) ? 'the' : 'an'} ${voceNome(casa[0].s.nome)}.` : ''}`,
+    voce: `What do you need to run it at home? At 4-bit it takes about ${gb4} gigabytes of memory. ${piccola ? `The smallest home machine that holds it fully is ${articolo(piccola.nome)} ${voceNome(piccola.nome)}.` : 'No single home machine on our list holds it fully.'} ${veloci.length ? `${veloci.slice(0, 2).map((x) => `On ${articolo(x.s.nome)} ${voceNome(x.s.nome)}${x.ram ? ` with ${x.ram} gigabytes of RAM` : ''} it writes about ${fmtVel(x.r.vel)} tokens per second.`).join(' ')}` : casa.length ? `It runs, but slowly: about ${fmtVel(casa[0].r.vel)} tokens per second on ${articolo(casa[0].s.nome)} ${voceNome(casa[0].s.nome)}.` : ''}`,
     corpo: `<p class="titolo riga" data-in="0">Hardware: ~${gb4} GB at 4-bit</p><div class="griglia">${(casa.length ? casa.slice(0, 6) : []).map((x, i) => carta(esc(x.s.nome) + (x.ram ? ` + ${x.ram} GB RAM` : ''), `~${fmtVel(x.r.vel)} tok/s`, x.r.dove === 'gpu' ? 'fully in memory' : 'part in system RAM', i)).join('') || carta('Home machines', 'Too big', 'no single home machine on our list holds it', 0)}</div><p class="sotto-titolo riga" data-in="2">${piccola ? `Smallest machine that holds it: ${esc(piccola.nome)}` : 'Needs a data center or several GPUs'} · estimates from our simulator</p>` },
   { min: 8, capitolo: 'Where to use it for free',
     voce: `${api ? `You can try it for free through OpenRouter, without a GPU.` : 'There is no free API for it yet.'} The weights are open: you can download them from Hugging Face${licenza ? ` under the ${licenza} license` : ', under the license written in its model card'}.${voto ? ` On the Arena leaderboard it scores ${voto.x.punti}.` : ' Arena has not ranked it yet: we add the score as soon as the votes arrive.'}`,
     corpo: `<p class="titolo riga" data-in="0">Where to use it for free</p><div class="griglia">${carta('Free API', api ? 'OpenRouter' : 'Not yet', api ? esc(api) : 'we check every night', 0)}${carta('Open weights', 'Hugging Face', esc(m.hf.repo), 1)}${carta('Arena', voto ? `${voto.x.punti} points` : 'Not ranked yet', voto ? `#${voto.x.pos} in ${esc(voto.c.nome)}` : 'waiting for votes', 2)}</div>` },
+  ...sezioni.map((s) => ({ min: 10, capitolo: s.titolo, voce: s.voce,
+    corpo: `<p class="titolo riga" data-in="0">${esc(s.titolo)}</p><div class="griglia due">${s.punti.map((p, i) => `<div class="carta riga" data-in="${0.6 + i * 0.5}"><b style="font-size:34px">${esc(p)}</b></div>`).join('')}</div>` })),
   { min: 7, capitolo: 'Compare every free model', voce: `Compare ${voceNome(m.nome)} with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description.`,
     corpo: `<p class="titolo riga" data-in="0">Every free AI model, updated every night</p><p class="url riga" data-in="0.3">freellmarena.com</p><p class="sotto-titolo riga" data-in="0.6">Link in the description</p>` },
 ];
@@ -174,17 +178,17 @@ const piano = [
   visto(m.nome).length <= 18
     ? { stampo: 'nome', etichetta: 'New open model', voce: scene[0].voce, dati: { nome: visto(m.nome), sopra: corto(`by ${lab}`, 30), etichette: [corto(`${miliardi}B parameters${moe ? ` · ${attivi}B active` : ''}`, 34), corto(`${ctxTesto} context${licenza ? ` · ${licenza}` : ''}`, 34)] } }
     : { stampo: 'titolo', etichetta: 'New open model', voce: scene[0].voce, dati: { testo: corto(visto(m.nome), 60), sopra: corto(`New open model · by ${lab}`, 40) } },
+  casa.length >= 2
+    ? { stampo: 'barre', etichetta: 'Hardware', subitoTutto: true, capitolo: scene[1].capitolo, voce: scene[1].voce, dati: { titolo: `About ${gb4} GB at 4-bit`, sotto: corto(piccola ? `Smallest machine that holds it: ${piccola.nome}` : 'No single home machine holds it', 50), voci: casa.slice(0, 6).map((x) => ({ nome: corto(`${x.s.nome.replace(/ \d+ GB$/, '')}${x.ram ? ` + ${x.ram} GB` : ''}`, 28), valore: Number(fmtVel(x.r.vel)), testo: `${fmtVel(x.r.vel)} tok/s`, nota: x.r.dove === 'gpu' ? 'fully in memory' : 'part in system RAM' })) } }
+    : { stampo: 'numero', etichetta: 'Hardware', capitolo: scene[1].capitolo, voce: scene[1].voce, dati: { valore: String(gb4), unita: 'GB', etichetta: 'memory at 4-bit', dettaglio: corto(piccola ? `fits a ${piccola.nome}` : 'too big for home', 24) } },
+  { stampo: 'punti', etichetta: 'Use it free', capitolo: scene[2].capitolo, voce: scene[2].voce, dati: { titolo: 'Where to use it for free', punti: [api ? 'Free API on OpenRouter' : 'No free API yet', 'Open weights on Hugging Face', voto ? `Arena: ${voto.x.punti} points` : 'Arena: not ranked yet'] } },
   ...sezioni.map((s, i) => {
     const punti = s.punti.filter((p) => p.length <= 60 && !/\S{23,}/.test(p)).slice(0, 4);
     return punti.length >= 2
-      ? { stampo: 'punti', etichetta: corto(s.titolo, 24), capitolo: s.titolo, voce: scene[1 + i].voce, dati: { titolo: corto(s.titolo, 32), punti } }
-      : { stampo: 'titolo', etichetta: corto(s.titolo, 24), capitolo: s.titolo, voce: scene[1 + i].voce, dati: { testo: corto(s.titolo, 60), sopra: corto(lab, 40) } };
+      ? { stampo: 'punti', etichetta: corto(s.titolo, 24), capitolo: s.titolo, voce: scene[3 + i].voce, dati: { titolo: corto(s.titolo, 32), punti } }
+      : { stampo: 'titolo', etichetta: corto(s.titolo, 24), capitolo: s.titolo, voce: scene[3 + i].voce, dati: { testo: corto(s.titolo, 60), sopra: corto(lab, 40) } };
   }),
-  casa.length >= 2
-    ? { stampo: 'barre', etichetta: 'Hardware', capitolo: scene.at(-3).capitolo, voce: scene.at(-3).voce, dati: { titolo: `About ${gb4} GB at 4-bit`, sotto: corto(piccola ? `Smallest machine that holds it: ${piccola.nome}` : 'No single home machine holds it', 50), voci: casa.slice(0, 6).map((x) => ({ nome: corto(`${x.s.nome.replace(/ \d+ GB$/, '')}${x.ram ? ` + ${x.ram} GB` : ''}`, 28), valore: Number(fmtVel(x.r.vel)), testo: `${fmtVel(x.r.vel)} tok/s`, nota: x.r.dove === 'gpu' ? 'fully in memory' : 'part in system RAM' })) } }
-    : { stampo: 'numero', etichetta: 'Hardware', capitolo: scene.at(-3).capitolo, voce: scene.at(-3).voce, dati: { valore: String(gb4), unita: 'GB', etichetta: 'memory at 4-bit', dettaglio: corto(piccola ? `fits a ${piccola.nome}` : 'too big for home', 24) } },
-  { stampo: 'punti', etichetta: 'Use it free', capitolo: scene.at(-2).capitolo, voce: scene.at(-2).voce, dati: { titolo: 'Where to use it for free', punti: [api ? 'Free API on OpenRouter' : 'No free API yet', 'Open weights on Hugging Face', voto ? `Arena: ${voto.x.punti} points` : 'Arena: not ranked yet'] } },
   { stampo: 'chiusura', etichetta: 'FreeLLMArena', capitolo: scene.at(-1).capitolo },
 ];
-fs.writeFileSync(path.join(OUT, 'piano-modello.json'), JSON.stringify({ formato: 'orizzontale', musica: 'vivace', copertina: 0, scene: piano }, null, 1));
+fs.writeFileSync(path.join(OUT, 'piano-modello.json'), JSON.stringify({ formato: 'orizzontale', musica: 'vivace', copertina: 0, iscrizioneDopo: 'Use it free', scene: piano }, null, 1));
 console.log('ok', { modello: m.nome, parti: sezioni.length, minimo: t, tolte: tolte.length, casa: casa.map((x) => `${x.s.nome} ${fmtVel(x.r.vel)}`) });
