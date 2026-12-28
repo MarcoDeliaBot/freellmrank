@@ -2825,5 +2825,27 @@
   "contestoMax": 1048576,
   "moe": false,
   "attivi": 14387381739
+ },
+ "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1": {
+  "strati": 40,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 10,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 1048576,
+  "moe": true,
+  "attivi": 3000000000
+ },
+ "inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1": {
+  "strati": 32,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 8,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 9653104368
  }
 }
