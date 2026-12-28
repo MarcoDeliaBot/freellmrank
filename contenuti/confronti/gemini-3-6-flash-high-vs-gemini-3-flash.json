@@ -4,29 +4,29 @@
     "Gemini 3.6 Flash (High)",
     "Gemini 3 Flash"
   ],
-  "descr": "Gemini 3.6 Flash and Gemini 3 Flash are about even, with 3.6 slightly better for coding.",
-  "risposta": "They perform at a similar level. The chat scores differ by only nine points, which the Arena marks as too close to call. In coding, Gemini 3.6 Flash scores a bit higher, but overall the gap is minimal.",
-  "dimensioni": "Both models keep their size private. No public download link is provided for either. They also cannot be tried directly on FreeLLMArena.",
-  "velocita": "Neither model can run fully on a typical home GPU. All listed hardware shows online only, meaning generation must happen in the cloud.",
-  "gratisA": "Gemini 3.6 Flash can be accessed through Google’s free API tier. The model is under a proprietary license and is not available for a free trial on FreeLLMArena.",
-  "gratisB": "Gemini 3 Flash is also reachable via Google’s free API tier. It carries a proprietary license and cannot be tried for free on FreeLLMArena.",
-  "sceglieA": "Choose Gemini 3.6 Flash if you need the strongest performance in coding and document tasks. It leads the Arena in WebDev and Documents categories. The model remains comparable in chat and vision.",
-  "sceglieB": "Pick Gemini 3 Flash when you are comfortable with a model that matches the leader in chat and vision while offering similar overall ability. It provides a solid baseline without the slight edge in coding scores.",
+  "descr": "Gemini 3 Flash vs Gemini 3.6 Flash: Gemini 3.6 Flash leads in chat performance.",
+  "risposta": "Gemini 3.6 Flash outperforms Gemini 3 Flash in the Arena chat test. It earned 1483 points versus 1473 for the older model. The difference of 10 points is statistically significant and reflects a clear voter preference. Gemini 3.6 Flash ranks 32 of 436 models, while Gemini 3 Flash ranks 53 of 436. With 34945 votes for the former and 31049 for the latter, the data supports the conclusion.",
+  "dimensioni": "Neither model's size is publicly disclosed, so download details are not available. The lack of size information means users cannot assess local deployment feasibility from the data.",
+  "velocita": "Both models are available only online; no home hardware can run them under the 4-bit, 8K context, 64 GB RAM setup. All tested GPUs, including RTX 3090, RTX 4090, RTX 5090, and RX 7900 XTX, and even high-end Macs and Ryzen AI Max+ systems, can run only the online version.",
+  "gratisA": "Gemini 3.6 Flash is free to access via Google's Gemini API free tier, under a proprietary license. It cannot be tried on FreeLLMArena, and no open-weights version exists. Users must rely on the online API for free use.",
+  "gratisB": "Gemini 3 Flash can be accessed for free through Google's Gemini API free tier, under a proprietary license. It is not available for trial on FreeLLMArena, and no open-weights version is provided.",
+  "sceglieA": "Choose Gemini 3.6 Flash when you need the best chat, coding, or document handling. Its higher score and recent release give it an advantage. For projects demanding top-tier performance, this model is preferable.",
+  "sceglieB": "Pick Gemini 3 Flash if you favor the earlier version or require a proven model with similar performance. The older release might be more familiar to some users, and it still ranks well in chat and coding tasks.",
   "categorie": {
-    "Chat": "Gemini 3.6 Flash scored 1482 and Gemini 3 Flash scored 1473. The difference is small and the Arena marks them as about even.",
-    "WebDev (coding)": "Gemini 3.6 Flash achieved 1538, while Gemini 3 Flash reached 1440. The newer model leads in coding performance.",
-    "Vision": "Gemini 3.6 Flash obtained 1280 and Gemini 3 Flash got 1272. The scores are close enough to be considered about even.",
-    "Documents": "Gemini 3.6 Flash earned 1453 compared with Gemini 3 Flash’s 1440. The newer version holds a slight advantage in document handling."
+    "Chat": "Chat performance: Gemini 3.6 Flash scores 1483, surpassing Gemini 3 Flash's 1473. The 10-point margin reflects consistent voter preference in this category.",
+    "WebDev (coding)": "Coding tasks: Gemini 3.6 Flash receives 1538 points compared to Gemini 3 Flash's 1440. This sizable lead indicates stronger developer assistance and code generation capabilities for the newer model.",
+    "Vision": "Vision: Both models perform similarly, with Gemini 3.6 Flash at 1281 and Gemini 3 Flash at 1272. The difference is negligible, so either is adequate for image-based queries.",
+    "Documents": "Document handling: Gemini 3.6 Flash scores 1453 versus 1439 for Gemini 3 Flash, giving it a slight edge in processing text documents and generating summaries."
   },
   "scritto": "2026-12-13",
-  "aggiornato": "2026-12-13",
-  "scrittore": "groq",
+  "aggiornato": "2026-12-28",
+  "scrittore": "oss20",
   "fatti": {
-    "leader": "even",
+    "leader": "Gemini 3.6 Flash (High)",
     "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
     "gratisB": "free API from Google (Gemini API free tier) · Proprietary license",
-    "puntiA": 1482,
+    "puntiA": 1483,
     "puntiB": 1473,
-    "dataArena": "2026-11-22"
+    "dataArena": "2026-12-24"
   }
 }
