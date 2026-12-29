@@ -99,7 +99,8 @@ function leggiNotizie(perNome, dati) {
       if (citati.length >= 5) break;
     }
     const nostri = citati.map((c) => `- [${md(c.nome)}](${perNome.get(c.nome)}): ${posizioni.get(c.nome) || 'on our model list'}`);
-    const fonti = n.fonti.map((s) => `- [${md(s.titolo)}](${s.url}), ${md(s.nome)}${s.ufficiale ? ' (official)' : ''}, ${fmtData(s.data)}`);
+    // senzaLink (29/12/2026, chiesto da Marco): la fonte resta citata senza link; l'indirizzo resta nel json perché notizie.mjs lo usa contro i doppioni
+    const fonti = n.fonti.map((s) => `- ${s.senzaLink ? `${md(s.titolo)} (link removed)` : `[${md(s.titolo)}](${s.url})`}, ${md(s.nome)}${s.ufficiale ? ' (official)' : ''}, ${fmtData(s.data)}`);
     // nota di correzione: il pubblicato si corregge dichiarandolo, non si cancella (regola di Marco, 23/10/2026)
     const parti = [...(n.nota ? [`> ${n.nota}`] : []), n.paragrafi.join('\n\n')];
     if (n.perche?.length) parti.push(`## What it means for you\n\n${n.perche.join('\n\n')}`);
