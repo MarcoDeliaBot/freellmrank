@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-29-anthropic-apologizes-for-hidden-device-fingerprinting-test-in-claude-a",
+ "titolo": "Anthropic apologizes for hidden device‑fingerprinting test in Claude apps",
+ "descr": "Anthropic shut down the “Umber Finch” fraud‑prevention test, deleted collected data and issued an apology after backlash.",
+ "tema": "Policy",
+ "paragrafi": [
+  "Anthropic disclosed that a hidden testing module called “Umber Finch” ran in Claude Desktop from Dec.",
+  "The test collected device identifiers, hardware specs, OS version, encryption status, network settings and regional data, all hashed locally before transmission; it did not read chats, documents or control the computer.",
+  "Team, Enterprise, API accounts and Claude Code in the terminal were excluded, and similar checks were present in the iOS and Android apps but have also been disabled.",
+  "Anthropic is deleting the collected data except where legal obligations require retention, and is releasing updates (Desktop version 20.3155.2 on stable) to remove the inactive code.",
+  "Addy Osmani, who works on Claude Code, said the company should have been more transparent and promised to work hard to earn back user trust."
+ ],
+ "perche": [
+  "Users of Claude now have assurance that the hidden fingerprinting code is disabled and that their device data will be removed, restoring confidence in privacy practices. For those evaluating AI services, the incident highlights the importance of clear data‑collection policies, especially when comparing free or locally‑run models that may not perform such remote checks."
+ ],
+ "pubblicato": "2026-12-29",
+ "titoloFonte": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+ "fonti": [
+  {
+   "nome": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+   "titolo": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+   "ufficiale": false,
+   "data": "2026-12-29"
+  },
+  {
+   "nome": "support.claude.com",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "titolo": "Removing a fraud prevention test from Claude | Claude Help Center",
+   "ufficiale": true,
+   "data": "2026-12-29"
+  }
+ ],
+ "frasiTolte": 1
+}

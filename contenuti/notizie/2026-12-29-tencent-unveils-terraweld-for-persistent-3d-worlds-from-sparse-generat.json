@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-29-tencent-unveils-terraweld-for-persistent-3d-worlds-from-sparse-generat",
+ "titolo": "Tencent unveils TerraWeld for persistent 3D worlds from sparse generated panoramas",
+ "descr": "TerraWeld builds coherent geometry from camera‑conditioned reconstructions, then welds diffusion‑restored textures location by location.",
+ "tema": "Research",
+ "paragrafi": [
+  "Tencent researchers published the paper \"TerraWeld: Persistent 3D Worlds from Imperfect Generated Views\" on 25 December 2026.",
+  "The system first creates a geometric scaffold by refining depth predictions from a camera‑conditioned 3D reconstruction model using patch‑wise depth alignment, called TerraAlign.",
+  "A feed‑forward Gaussian predictor named TerraInit then initializes scene attributes, after which a location‑wise welding stage (3D Spot‑Welding) renders directional views and restores them with a reference‑conditioned diffusion transformer, TerraFix.",
+  "Multiple Gaussian updates consolidate local texture details before moving to the next location. Tests on 50 scenes report higher mean visual‑quality and aesthetic scores and lower tracking and flow‑cycle errors than baseline reconstructions.",
+  "Ablation studies highlight the importance of depth alignment and learned initialization, while reusing restored targets reduces the number of diffusion calls. More details are on the project page."
+ ],
+ "perche": [
+  "TerraWeld lets creators generate persistent 3D environments from sparse, AI‑generated panoramas, cutting the need for dense capture pipelines. For developers seeking free or locally hosted tools, the method shows how diffusion models can enhance texture fidelity while keeping geometry coherent, though the iterative welding process still demands substantial compute."
+ ],
+ "pubblicato": "2026-12-29",
+ "titoloFonte": "Tencent paper: TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.42213",
+   "titolo": "Tencent paper: TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+   "ufficiale": true,
+   "data": "2026-12-24"
+  }
+ ],
+ "frasiTolte": 0
+}

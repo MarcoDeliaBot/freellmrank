@@ -34376,6 +34376,42 @@
     "tipo": "News"
    },
    "data": "2026-12-29"
+  },
+  "/blog/news-2026-12-29-anthropic-apologizes-for-hidden-device-fingerprinting-test-in-claude-a.html": {
+   "post": {
+    "slug": "news-2026-12-29-anthropic-apologizes-for-hidden-device-fingerprinting-test-in-claude-a",
+    "titolo": "Anthropic apologizes for hidden device‑fingerprinting test in Claude apps",
+    "descr": "Anthropic shut down the “Umber Finch” fraud‑prevention test, deleted collected data and issued an apology after backlash.",
+    "data": "2026-12-29",
+    "tema": "Policy",
+    "corpo": "Anthropic disclosed that a hidden testing module called “Umber Finch” ran in Claude Desktop from Dec.\n\nThe test collected device identifiers, hardware specs, OS version, encryption status, network settings and regional data, all hashed locally before transmission; it did not read chats, documents or control the computer.\n\nTeam, Enterprise, API accounts and Claude Code in the terminal were excluded, and similar checks were present in the iOS and Android apps but have also been disabled.\n\nAnthropic is deleting the collected data except where legal obligations require retention, and is releasing updates (Desktop version 20.3155.2 on stable) to remove the inactive code.\n\nAddy Osmani, who works on Claude Code, said the company should have been more transparent and promised to work hard to earn back user trust.\n\n## What it means for you\n\nUsers of Claude now have assurance that the hidden fingerprinting code is disabled and that their device data will be removed, restoring confidence in privacy practices. For those evaluating AI services, the incident highlights the importance of clear data‑collection policies, especially when comparing free or locally‑run models that may not perform such remote checks.\n\n## Sources\n\n- [Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it](https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/), The Decoder, 29 Dec 2026\n- [Removing a fraud prevention test from Claude | Claude Help Center](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), support.claude.com (official), 29 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-29-anthropic-apologizes-for-hidden-device-fingerprinting-test-in-claude-a).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-29"
+  },
+  "/blog/news-2026-12-29-bua-dive-launches-ultra-fast-rust-based-computer-use-agent-for-windows.html": {
+   "post": {
+    "slug": "news-2026-12-29-bua-dive-launches-ultra-fast-rust-based-computer-use-agent-for-windows",
+    "titolo": "BUA Dive launches ultra‑fast Rust‑based computer use agent for Windows, macOS and Linux",
+    "descr": "The open‑source BUA Dive agent lets users speak commands, edit tasks mid‑run and connect to multiple AI providers without extra fees.",
+    "data": "2026-12-29",
+    "tema": "Software",
+    "corpo": "BUA Dive is a free, Rust‑written computer use agent that runs on Windows, macOS and Linux.\n\nUsers can trigger tasks by voice or typing, interrupt the run, and see each action in real time.\n\nThe agent works with existing AI subscriptions, linking to providers such as ChatGPT, Claude, Antigravity, Cursor, OpenCode, Grok, Kiro and Pi.\n\nNo additional subscription or per‑task charge is required; the user’s provider quota and pricing still apply.\n\nA “Codex Fast mode” option lets the tool prioritize supported Codex models for quicker processing.\n\n## What it means for you\n\nFor AI users, BUA Dive offers a way to automate desktop actions while keeping control of costs by using existing model subscriptions. Developers seeking free, locally compiled tools can adopt the Rust codebase without needing a separate paid plan.\n\n## Sources\n\n- [AliSharjeell/BUADive: Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task](https://github.com/AliSharjeell/BUADive), GitHub trending, 25 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-29-bua-dive-launches-ultra-fast-rust-based-computer-use-agent-for-windows).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-29"
+  },
+  "/blog/news-2026-12-29-tencent-unveils-terraweld-for-persistent-3d-worlds-from-sparse-generat.html": {
+   "post": {
+    "slug": "news-2026-12-29-tencent-unveils-terraweld-for-persistent-3d-worlds-from-sparse-generat",
+    "titolo": "Tencent unveils TerraWeld for persistent 3D worlds from sparse generated panoramas",
+    "descr": "TerraWeld builds coherent geometry from camera‑conditioned reconstructions, then welds diffusion‑restored textures location by location.",
+    "data": "2026-12-29",
+    "tema": "Research",
+    "corpo": "Tencent researchers published the paper \"TerraWeld: Persistent 3D Worlds from Imperfect Generated Views\" on 25 December 2026.\n\nThe system first creates a geometric scaffold by refining depth predictions from a camera‑conditioned 3D reconstruction model using patch‑wise depth alignment, called TerraAlign.\n\nA feed‑forward Gaussian predictor named TerraInit then initializes scene attributes, after which a location‑wise welding stage (3D Spot‑Welding) renders directional views and restores them with a reference‑conditioned diffusion transformer, TerraFix.\n\nMultiple Gaussian updates consolidate local texture details before moving to the next location. Tests on 50 scenes report higher mean visual‑quality and aesthetic scores and lower tracking and flow‑cycle errors than baseline reconstructions.\n\nAblation studies highlight the importance of depth alignment and learned initialization, while reusing restored targets reduces the number of diffusion calls. More details are on the project page.\n\n## What it means for you\n\nTerraWeld lets creators generate persistent 3D environments from sparse, AI‑generated panoramas, cutting the need for dense capture pipelines. For developers seeking free or locally hosted tools, the method shows how diffusion models can enhance texture fidelity while keeping geometry coherent, though the iterative welding process still demands substantial compute.\n\n## Sources\n\n- [Tencent paper: TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](https://huggingface.co/papers/2612.42213), Hugging Face Papers (official), 24 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-29-tencent-unveils-terraweld-for-persistent-3d-worlds-from-sparse-generat).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-29"
   }
  },
  "ricostruzione": {
