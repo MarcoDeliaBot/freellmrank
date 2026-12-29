@@ -34045,6 +34045,30 @@
     "tipo": "News"
    },
    "data": "2026-12-28"
+  },
+  "/blog/news-2026-12-29-nvidia-claims-up-to-35-lower-token-cost-with-blackwell-versus-hopper.html": {
+   "post": {
+    "slug": "news-2026-12-29-nvidia-claims-up-to-35-lower-token-cost-with-blackwell-versus-hopper",
+    "titolo": "NVIDIA claims up to 35× lower token cost with Blackwell versus Hopper",
+    "descr": "New NVIDIA data shows Blackwell GPUs cut token cost dramatically, while Vera Rubin platform promises further gains for AI factories.",
+    "data": "2026-12-29",
+    "tema": "Hardware",
+    "corpo": "NVIDIA’s technical blog details how its Blackwell architecture improves token‑factory efficiency over the previous Hopper generation.\n\nBlackwell’s upgraded HBM, NVLink switch, fabric and NVFP4‑enabled Tensor Cores deliver up to 50× higher throughput per megawatt and 35× lower token cost for the DeepSeek‑R1 workload.\n\nThe follow‑on Vera Rubin platform adds co‑designed Rubin GPUs, Vera CPUs and NVLink 6, achieving roughly 10× higher inference throughput per megawatt and about 10× lower token cost versus Blackwell for Kimi K2 workloads.\n\nNVIDIA also highlights DSX technology, which runs AI factories at Max‑Q to fit up to 30 % more GPUs inside a 500 MW facility, further boosting token throughput within a fixed power envelope.\n\n## What it means for you\n\nFor AI operators, the reported efficiency gains mean more tokens can be generated for the same electricity cost, lowering operating expenses. For users of free or locally hosted models, these advances could reduce the price gap between cloud‑based token factories and on‑premise inference, potentially making high‑throughput services more affordable.\n\n## Sources\n\n- [What Is a Token Factory? How It Works, Costs and Limits](https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/), MarkTechPost, 28 Dec 2026\n- [Scaling Token Factory Revenue and AI Efficiency by Maximizing Performance per Watt | NVIDIA Technical Blog](https://developer.nvidia.com/blog/?p=114827), developer.nvidia.com (official), 25 Mar 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-29-nvidia-claims-up-to-35-lower-token-cost-with-blackwell-versus-hopper).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-28"
+  },
+  "/blog/news-2026-12-29-openai-launches-live-iphone-and-ipad-previews-in-codex-cloud.html": {
+   "post": {
+    "slug": "news-2026-12-29-openai-launches-live-iphone-and-ipad-previews-in-codex-cloud",
+    "titolo": "OpenAI launches live iPhone and iPad previews in Codex Cloud",
+    "descr": "ChatGPT Plus, Pro and Business users can now build and preview iOS apps in the browser without Xcode.",
+    "data": "2026-12-29",
+    "tema": "Software",
+    "corpo": "OpenAI announced that Codex Cloud now offers live previews for iPhone and iPad apps.\n\nThe feature works in a cloud task: users describe the app, request a preview, interact with controls, and iterate directly in the chat.\n\nPreview capability is limited to iPhone and iPad; Android and Apple Watch previews are not supported.\n\nAccess requires a ChatGPT Plus, Pro, or Business plan, and a private link must be opened on the phone using the same account.\n\nBuilding, signing and installing the native app still needs a Mac with Xcode, and the preview does not install the app.\n\n## What it means for you\n\nThe preview lowers the barrier for developers who lack a Mac, allowing rapid UI feedback on iOS devices. However, because it is tied to paid ChatGPT plans, users of free or locally hosted models must continue to rely on traditional Xcode workflows.\n\n## Sources\n\n- [OpenAI adds iPhone and iPad app previews to Codex Cloud](https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/), TestingCatalog, 28 Dec 2026\n- [Using Codex Cloud | OpenAI Help Center](https://help.openai.com/en/articles/20001545-using-codex-cloud?ref=testingcatalog.com), help.openai.com (official), 28 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-29-openai-launches-live-iphone-and-ipad-previews-in-codex-cloud).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-28"
   }
  },
  "ricostruzione": {

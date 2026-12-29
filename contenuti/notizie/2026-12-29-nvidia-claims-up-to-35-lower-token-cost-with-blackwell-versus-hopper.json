@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-29-nvidia-claims-up-to-35-lower-token-cost-with-blackwell-versus-hopper",
+ "titolo": "NVIDIA claims up to 35× lower token cost with Blackwell versus Hopper",
+ "descr": "New NVIDIA data shows Blackwell GPUs cut token cost dramatically, while Vera Rubin platform promises further gains for AI factories.",
+ "tema": "Hardware",
+ "paragrafi": [
+  "NVIDIA’s technical blog details how its Blackwell architecture improves token‑factory efficiency over the previous Hopper generation.",
+  "Blackwell’s upgraded HBM, NVLink switch, fabric and NVFP4‑enabled Tensor Cores deliver up to 50× higher throughput per megawatt and 35× lower token cost for the DeepSeek‑R1 workload.",
+  "The follow‑on Vera Rubin platform adds co‑designed Rubin GPUs, Vera CPUs and NVLink 6, achieving roughly 10× higher inference throughput per megawatt and about 10× lower token cost versus Blackwell for Kimi K2 workloads.",
+  "NVIDIA also highlights DSX technology, which runs AI factories at Max‑Q to fit up to 30 % more GPUs inside a 500 MW facility, further boosting token throughput within a fixed power envelope."
+ ],
+ "perche": [
+  "For AI operators, the reported efficiency gains mean more tokens can be generated for the same electricity cost, lowering operating expenses. For users of free or locally hosted models, these advances could reduce the price gap between cloud‑based token factories and on‑premise inference, potentially making high‑throughput services more affordable."
+ ],
+ "pubblicato": "2026-12-29",
+ "titoloFonte": "What Is a Token Factory? How It Works, Costs and Limits",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+   "titolo": "What Is a Token Factory? How It Works, Costs and Limits",
+   "ufficiale": false,
+   "data": "2026-12-28"
+  },
+  {
+   "nome": "developer.nvidia.com",
+   "url": "https://developer.nvidia.com/blog/?p=114827",
+   "titolo": "Scaling Token Factory Revenue and AI Efficiency by Maximizing Performance per Watt | NVIDIA Technical Blog",
+   "ufficiale": true,
+   "data": "2026-03-25"
+  }
+ ],
+ "frasiTolte": 1
+}
