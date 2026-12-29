@@ -2869,5 +2869,60 @@
   "contestoMax": 1048576,
   "moe": true,
   "attivi": 75950504493
+ },
+ "inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1": {
+  "strati": 32,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 8,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 9653104368
+ },
+ "inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1": {
+  "strati": 32,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 8,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 4659865088
+ },
+ "inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1": {
+  "strati": 24,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 6,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 873438784
+ },
+ "inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1": {
+  "strati": 24,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 6,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": false,
+  "attivi": 2274069824
+ },
+ "ibm-granite/granite-switch-4.2-preview": {
+  "strati": 42,
+  "tipo": "GQA",
+  "kvPerStrato": 4096,
+  "pieni": 42,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 131072,
+  "moe": false,
+  "attivi": 9573036230
  }
 }
