@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-29-konyok-rust-engine-doubles-llama-cpp-speed-on-apple-silicon-macs",
+ "titolo": "konyok Rust engine doubles llama.cpp speed on Apple silicon Macs",
+ "descr": "Open‑source Rust inference engine for macOS 15+ claims over 2× llama.cpp throughput on 64 parallel requests, supporting GGUF models and an OpenAI‑compatible API.",
+ "tema": "Software",
+ "paragrafi": [
+  "konyok is a local LLM inference engine written in Rust for Macs with Apple silicon.",
+  "\"More than 2x llama.cpp at 64 parallel requests.\" Benchmarks on an M5 Ultra Mac Studio show 1,036 tokens per second total, compared with 492 tokens per second for llama.cpp.",
+  "A single request reaches about 172 tokens per second, and generation‑only runs hit 1,535 tokens per second total.",
+  "konyok currently runs models such as Qwen4‑35B‑A3B and Qwen3.6‑35B‑A3B. It requires macOS 15 or newer on Apple silicon; Windows and Linux builds are experimental."
+ ],
+ "perche": [
+  "For users who need free or offline AI, konyok enables local execution of large Qwen models on a Mac without cloud costs. The high throughput supports multi‑user or batch workloads."
+ ],
+ "pubblicato": "2026-12-29",
+ "titoloFonte": "oy-ai/konyok: Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/oy-ai/konyok",
+   "titolo": "oy-ai/konyok: Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+   "ufficiale": false,
+   "data": "2026-12-22"
+  }
+ ],
+ "frasiTolte": 3
+}
