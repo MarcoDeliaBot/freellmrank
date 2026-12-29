@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-29-model-context-protocol-mcp-2026-07-28-spec-makes-tool-calls-stateless-",
+ "titolo": "Model Context Protocol (MCP) 2026-07-28 spec makes tool calls stateless and token‑efficient",
+ "descr": "The latest MCP version removes sessions, adds on‑demand tool discovery and reduces token overhead for AI agents.",
+ "tema": "Guides",
+ "paragrafi": [
+  "The Model Context Protocol (MCP) released a new specification on July 28, 2026 that makes every request independent, eliminating the previous session and handshake steps.",
+  "MCP servers now expose tools, resources and prompts, with tool definitions costing tokens, so applications are advised to load only the tools needed for a task.",
+  "Anthropic’s recent Tool Search Tool, announced in November 2025, aligns with the stateless design by discovering tools on demand, cutting context usage from roughly 77 K tokens to under 9 K tokens in tests.",
+  "The protocol remains a transport layer only; security, permissions and API logic must still be handled by the host and server implementations."
+ ],
+ "perche": [
+  "Developers can now build agents that call external systems without inflating the model’s context window, enabling more complex workflows on limited hardware. For users of free or locally‑run models, the token savings mean longer interactions and lower costs when integrating with MCP‑enabled tools."
+ ],
+ "pubblicato": "2026-12-29",
+ "titoloFonte": "What Is MCP? How It Works, What It Costs and Where It Fails",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+   "titolo": "What Is MCP? How It Works, What It Costs and Where It Fails",
+   "ufficiale": false,
+   "data": "2026-12-28"
+  },
+  {
+   "nome": "anthropic.com",
+   "url": "https://www.anthropic.com/engineering/advanced-tool-use",
+   "titolo": "Introducing advanced tool use for Claude \\ Anthropic",
+   "ufficiale": true,
+   "data": "2025-11-24"
+  }
+ ],
+ "frasiTolte": 1
+}
