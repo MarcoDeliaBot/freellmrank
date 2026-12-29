@@ -4,27 +4,27 @@
     "GLM-5.3-Flash",
     "Kimi K3.1 Pro (Max)"
   ],
-  "descr": "Kimi K3.1 Pro leads GLM-5.3-Flash by 10 points in Arena chat scores.",
-  "risposta": "Kimi K3.1 Pro is better. It scores 1484 versus 1474 for GLM-5.3-Flash. The margin of ten points translates to a clear lead in blind votes. People preferred Kimi K3.1 Pro about 51% of the time.",
-  "dimensioni": "GLM-5.3-Flash weighs 321.3 B with 24.7 B active and needs about 196 GB to download in 4-bit mode. Kimi K3.1 Pro is larger at 2780.1 B, 104.8 B active, and requires roughly 1686 GB for a 4-bit download.",
-  "velocita": "Neither model fits on any listed home hardware at 4-bit, 8K context, and 64 GB RAM. RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB all report ‘does not fit’ for both models.",
-  "gratisA": "GLM-5.3-Flash can be used for free by downloading the open weights under an MIT license and running it at home. It is also available to try on FreeLLMArena’s Try & compare page.",
-  "gratisB": "Kimi K3.1 Pro can be used for free by downloading the open weights under its own license and running it at home. It is not listed on FreeLLMArena’s Try & compare page.",
-  "sceglieA": "Pick GLM-5.3-Flash if you need a smaller download size and can accommodate a 196 GB model on your storage. Its MIT license may suit projects that require permissive terms. It also offers a free try on FreeLLMArena for quick evaluation.",
-  "sceglieB": "Pick Kimi K3.1 Pro if you prioritize higher Arena scores in both chat and coding categories. Its larger model delivers better performance in blind votes. The free download and license let you run it locally despite the larger size.",
+  "descr": "GLM-5.3-Flash and Kimi K3.1 Pro are nearly even on chat Arena scores.",
+  "risposta": "The Arena chat scores for GLM-5.3-Flash and Kimi K3.1 Pro differ by only 6 points, making the models about even in blind human votes. GLM-5.3-Flash has a score of 1475, while Kimi K3.1 Pro has 1481. Each model wins approximately half of the comparisons in the Arena. The result is too close to name a single winner in overall chat performance.",
+  "dimensioni": "GLM-5.3-Flash is 321.3 B with 24.7 B active parameters, and its 4-bit download is about 196 GB. Kimi K3.1 Pro is significantly larger at 2780.1 B with 104.8 B active, requiring a 4-bit download of about 1686 GB. Both models have open weights, but the size difference is substantial for local storage.",
+  "velocita": "Neither model fits fully on the listed home hardware configurations, including the RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB. Because of their large sizes, running these models at home requires setups beyond the standard tested machines. Users should expect significant offloading needs for both models.",
+  "gratisA": "You can use GLM-5.3-Flash for free by downloading it and running it at home. The model uses an MIT license, which allows broad usage. It is not available to try directly on the FreeLLMArena compare page.",
+  "gratisB": "Kimi K3.1 Pro is accessible for free via download and local execution. It operates under the Kimi K3.1 Pro License. Like GLM-5.3-Flash, it cannot be tested on the FreeLLMArena try-and-compare page.",
+  "sceglieA": "Choose GLM-5.3-Flash if you prioritize a smaller file size for your storage. The 196 GB download is more manageable than the alternative. It also holds a higher vote count, with 83837 votes compared to 16655.",
+  "sceglieB": "Pick Kimi K3.1 Pro if coding performance is your main goal. It leads in the WebDev category on Arena. Your local setup must handle the 1686 GB download for 4-bit weights.",
   "categorie": {
-    "Chat": "In the Chat category GLM-5.3-Flash scores 1474 while Kimi K3.1 Pro scores 1484, giving the lead to Kimi K3.1 Pro.",
-    "WebDev (coding)": "For coding tasks GLM-5.3-Flash reaches 1613 points, but Kimi K3.1 Pro attains 1683, again ahead."
+    "Chat": "The Arena chat scores are 1475 for GLM-5.3-Flash and 1481 for Kimi K3.1 Pro. The difference is minimal, so the category is considered about even.",
+    "WebDev (coding)": "Kimi K3.1 Pro leads this category with a score of 1683. GLM-5.3-Flash follows with a score of 1612, putting the larger model ahead in coding tasks."
   },
   "scritto": "2026-12-06",
-  "aggiornato": "2026-12-18",
-  "scrittore": "workers",
+  "aggiornato": "2026-12-29",
+  "scrittore": "qwen",
   "fatti": {
-    "leader": "Kimi K3.1 Pro (Max)",
+    "leader": "even",
     "gratisA": "download and run at home · MIT license",
     "gratisB": "download and run at home · Kimi K3.1 Pro License",
-    "puntiA": 1474,
-    "puntiB": 1484,
-    "dataArena": "2026-12-15"
+    "puntiA": 1475,
+    "puntiB": 1481,
+    "dataArena": "2026-12-28"
   }
 }

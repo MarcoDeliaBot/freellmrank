@@ -4,27 +4,29 @@
     "Gemini 3.8 Flash (High)",
     "Kimi K3 (Max)"
   ],
-  "descr": "Gemini 3.8 Flash and Kimi K3 perform about the same in Arena chat tests.",
-  "risposta": "The two models are essentially tied. Their chat scores differ by only eight points, which the Arena calls too close to call. Neither model shows a clear advantage in overall performance.",
-  "dimensioni": "Gemini 3.8 Flash does not publish its model size. Kimi K3 is 2779.9 B total, with 104.6 B active, and requires about a 1686 GB download at 4-bit precision.",
-  "velocita": "Both models need more memory than any listed home GPU can accommodate. They are marked as online-only for RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB, meaning they cannot run fully on typical consumer hardware.",
-  "gratisA": "Gemini 3.8 Flash can be accessed for free through Google’s Gemini API free tier. The model is proprietary and does not have open weights, so it cannot be downloaded for local use.",
-  "gratisB": "Kimi K3 is available for free download and can be run at home under the Kimi K3 license. Its weights are open, allowing hobbyists to install the model locally.",
-  "sceglieA": "Choose Gemini 3.8 Flash if you prefer a cloud-based solution with no need to manage large files. It is ideal for users who want a quick start via Google’s free API and do not require local execution.",
-  "sceglieB": "Pick Kimi K3 when you want full control over the model and are comfortable handling a multi-terabyte download. It suits developers who need open weights and the ability to run the model on their own machines, despite the memory constraints.",
+  "descr": "Gemini 3.8 Flash vs Kimi K3: compare scores, speed, size and free access.",
+  "risposta": "Gemini 3.8 Flash is ahead in the blind Arena vote. It scores 1498 compared to Kimi K3's 1488. The margin is about 51% of votes.",
+  "dimensioni": "Gemini 3.8 Flash does not disclose its model size. Kimi K3 totals 2779.9 B parameters, with 104.6 B active. A 4-bit download is roughly 1686 GB.",
+  "velocita": "Both models require cloud access for generation. Gemini 3.8 Flash is listed as online only on all tested hardware. Kimi K3 does not fit on RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, or Ryzen AI Max+ 395 128 GB, meaning a local run would need larger resources.",
+  "gratisA": "Gemini 3.8 Flash can be used for free through Google’s Gemini API free tier. The model is under a proprietary license and cannot be tried directly on FreeLLMArena.",
+  "gratisB": "Kimi K3 is available as open weights. You can download the model and run it at home under the Kimi K3 license. It is not offered on FreeLLMArena's try page.",
+  "sceglieA": "Pick Gemini 3.8 Flash if you prefer the higher overall chat score and better vision performance. Its free API makes it easy to integrate without handling large files. The model is suited for users who need quick cloud access.",
+  "sceglieB": "Choose Kimi K3 when coding assistance is a priority, as it leads in the WebDev (coding) category. Open weights let you run the model locally if you have sufficient hardware. It also offers a large parameter count for research purposes.",
   "categorie": {
-    "Chat": "In the Chat category Gemini 3.8 Flash scores 1496 while Kimi K3 scores 1488, making the results about even. Both models are competitive for conversational tasks.",
-    "WebDev (coding)": "Kimi K3 leads in WebDev with a score of 1660 against Gemini 3.8 Flash’s 1584. For coding assistance, Kimi K3 shows a measurable edge."
+    "Chat": "Gemini 3.8 Flash leads with a chat score of 1498, while Kimi K3 has 1488. The difference reflects the blind vote preference.",
+    "WebDev (coding)": "Kimi K3 scores 1658, ahead of Gemini 3.8 Flash's 1585. It is the stronger option for coding tasks.",
+    "Vision": "Gemini 3.8 Flash attains 1294, marginally higher than Kimi K3's 1282. Vision tasks favor the Gemini model.",
+    "Documents": "Gemini 3.8 Flash reaches 1469 and Kimi K3 gets 1474, making the results nearly even for document work."
   },
   "scritto": "2026-11-17",
-  "aggiornato": "2026-12-17",
-  "scrittore": "workers",
+  "aggiornato": "2026-12-29",
+  "scrittore": "groq",
   "fatti": {
-    "leader": "even",
+    "leader": "Gemini 3.8 Flash (High)",
     "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
     "gratisB": "download and run at home · Kimi K3 license",
-    "puntiA": 1496,
+    "puntiA": 1498,
     "puntiB": 1488,
-    "dataArena": "2026-12-15"
+    "dataArena": "2026-12-28"
   }
 }
