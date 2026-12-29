@@ -5,9 +5,9 @@
   "url": "https://github.com/nejib1/Free-LLM",
   "sito": "https://free-llm.com",
   "licenza": "MIT",
-  "aggiornata": "2026-12-27T12:44:00+01:00"
+  "aggiornata": "2026-12-28T21:00:43+01:00"
  },
- "controllato": "2026-12-28T05:43:45.502Z",
+ "controllato": "2026-12-29T05:46:56.490Z",
  "api": [
   {
    "id": "aethercomputee",
@@ -67,6 +67,12 @@
    ],
    "primaVista": "2026-12-07",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 263
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -144,12 +150,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 250
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 791
     }
    ],
    "senzaChiave": null,
@@ -209,6 +209,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 346
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -286,12 +292,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 392
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 282
     }
    ],
    "senzaChiave": null,
@@ -344,6 +344,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "ok",
+     "codice": 200,
+     "ms": 50771
+    },
     {
      "data": "2026-12-28",
      "esito": "ok",
@@ -421,21 +427,15 @@
      "esito": "su",
      "codice": 200,
      "ms": 60001
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 200,
-     "ms": 60002
     }
    ],
    "senzaChiave": {
-    "data": "2026-12-28",
+    "data": "2026-12-29",
     "modello": "koboldcpp/L3-8B-Stheno-v3.2"
    },
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 21,
+   "modelliPubblici": 22,
    "limiteMisurato": null
   },
   {
@@ -560,6 +560,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 217
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -636,18 +642,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 239
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 136
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 622,
+   "modelliPubblici": 623,
    "limiteMisurato": null
   },
   {
@@ -694,6 +694,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 117
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -771,12 +777,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 161
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 105
     }
    ],
    "senzaChiave": null,
@@ -858,6 +858,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 379
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -934,12 +940,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 396
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 386
     }
    ],
    "senzaChiave": null,
@@ -1042,6 +1042,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 465
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -1118,12 +1124,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 300
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 1331
     }
    ],
    "senzaChiave": null,
@@ -1169,6 +1169,12 @@
    ],
    "primaVista": "2026-12-23",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 812
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -1271,6 +1277,12 @@
    "primaVista": "2026-12-12",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 133
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -1347,18 +1359,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 74
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 43
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 745,
+   "modelliPubblici": 746,
    "limiteMisurato": null
   },
   {
@@ -1391,6 +1397,12 @@
    ],
    "primaVista": "2026-12-27",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 51
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -1504,6 +1516,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 754
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -1580,12 +1598,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 741
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 754
     }
    ],
    "senzaChiave": null,
@@ -1674,6 +1686,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 875
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -1750,12 +1768,6 @@
      "esito": "ko",
      "codice": 0,
      "ms": 252
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 1077
     }
    ],
    "senzaChiave": null,
@@ -1865,6 +1877,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 398
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -1941,12 +1959,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 133
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 220
     }
    ],
    "senzaChiave": null,
@@ -2013,6 +2025,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 698
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -2090,12 +2108,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 675
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 178
     }
    ],
    "senzaChiave": null,
@@ -2169,6 +2181,12 @@
    ],
    "primaVista": "2026-12-09",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 91
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -2246,12 +2264,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 95
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 82
     }
    ],
    "senzaChiave": null,
@@ -2282,6 +2294,12 @@
    "modelli": [],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 196
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -2359,12 +2377,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 422
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "ko",
-     "codice": 503,
-     "ms": 128
     }
    ],
    "senzaChiave": null,
@@ -2417,6 +2429,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 159
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -2494,12 +2512,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 40
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 34
     }
    ],
    "senzaChiave": null,
@@ -2793,6 +2805,12 @@
    "primaVista": "2026-12-28",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 118
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -2802,7 +2820,7 @@
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 87,
+   "modelliPubblici": 81,
    "limiteMisurato": null
   },
   {
@@ -2950,6 +2968,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "np",
+     "codice": null,
+     "ms": null
+    },
+    {
      "data": "2026-12-28",
      "esito": "np",
      "codice": null,
@@ -3023,12 +3047,6 @@
     },
     {
      "data": "2026-12-16",
-     "esito": "np",
-     "codice": null,
-     "ms": null
-    },
-    {
-     "data": "2026-12-15",
      "esito": "np",
      "codice": null,
      "ms": null
@@ -3141,6 +3159,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 58
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -3217,12 +3241,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 42
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 47
     }
    ],
    "senzaChiave": null,
@@ -3268,6 +3286,12 @@
    ],
    "primaVista": "2026-12-28",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 404,
+     "ms": 257
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -3325,6 +3349,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 163
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -3402,12 +3432,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 118
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 147
     }
    ],
    "senzaChiave": null,
@@ -3446,6 +3470,12 @@
    ],
    "primaVista": "2026-12-24",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 192
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -3549,6 +3579,12 @@
    "primaVista": "2026-12-27",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 18
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -3564,7 +3600,7 @@
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 737,
+   "modelliPubblici": 732,
    "limiteMisurato": null
   },
   {
@@ -3647,6 +3683,12 @@
    "primaVista": "2026-12-28",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 1142
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -3707,6 +3749,12 @@
    },
    "primaVista": "2026-12-25",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 105
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -3812,6 +3860,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 98
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -3888,12 +3942,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 94
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 40
     }
    ],
    "senzaChiave": null,
@@ -3947,6 +3995,12 @@
    "primaVista": "2026-12-26",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 145
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -3968,7 +4022,7 @@
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 5,
+   "modelliPubblici": 2,
    "limiteMisurato": null
   },
   {
@@ -4015,6 +4069,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 59
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -4092,12 +4152,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 64
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 57
     }
    ],
    "senzaChiave": null,
@@ -4289,6 +4343,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 205
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -4365,12 +4425,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 51
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 133
     }
    ],
    "senzaChiave": null,
@@ -4466,6 +4520,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 400,
+     "ms": 57
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 400,
@@ -4542,12 +4602,6 @@
      "esito": "su",
      "codice": 400,
      "ms": 8
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 400,
-     "ms": 53
     }
    ],
    "senzaChiave": null,
@@ -4593,6 +4647,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 404,
+     "ms": 250
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -4670,12 +4730,6 @@
      "esito": "su",
      "codice": 404,
      "ms": 122
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 404,
-     "ms": 143
     }
    ],
    "senzaChiave": null,
@@ -4877,6 +4931,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 184
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -4953,12 +5013,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 52
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 167
     }
    ],
    "senzaChiave": null,
@@ -5039,6 +5093,12 @@
    ],
    "primaVista": "2026-12-21",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 102
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -5361,6 +5421,12 @@
    "primaVista": "2026-12-28",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 2908
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -5469,6 +5535,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 889
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -5545,12 +5617,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 678
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 922
     }
    ],
    "senzaChiave": null,
@@ -5770,6 +5836,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 405,
+     "ms": 200
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 405,
@@ -5846,12 +5918,6 @@
      "esito": "su",
      "codice": 405,
      "ms": 94
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 405,
-     "ms": 206
     }
    ],
    "senzaChiave": null,
@@ -5890,6 +5956,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 694
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -5967,12 +6039,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 881
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 842
     }
    ],
    "senzaChiave": null,
@@ -6150,6 +6216,12 @@
    "primaVista": "2026-12-22",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 674
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -6250,6 +6322,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 268
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -6326,12 +6404,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 94
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 198
     }
    ],
    "senzaChiave": null,
@@ -6406,6 +6478,12 @@
    "primaVista": "2026-12-28",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 477
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -6448,6 +6526,12 @@
    ],
    "primaVista": "2026-12-12",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 404,
+     "ms": 345
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -6525,12 +6609,6 @@
      "esito": "su",
      "codice": 404,
      "ms": 259
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 404,
-     "ms": 364
     }
    ],
    "senzaChiave": null,
@@ -6604,6 +6682,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 339
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -6681,12 +6765,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 114
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 110
     }
    ],
    "senzaChiave": null,
@@ -6775,6 +6853,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 51
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -6851,12 +6935,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 57
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 42
     }
    ],
    "senzaChiave": null,
@@ -6895,6 +6973,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 78
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -6972,12 +7056,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 231
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 313
     }
    ],
    "senzaChiave": null,
@@ -7101,6 +7179,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "ok",
+     "codice": 200,
+     "ms": 532
+    },
+    {
      "data": "2026-12-28",
      "esito": "ok",
      "codice": 200,
@@ -7177,21 +7261,15 @@
      "esito": "ok",
      "codice": 200,
      "ms": 622
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "ok",
-     "codice": 200,
-     "ms": 1469
     }
    ],
    "senzaChiave": {
-    "data": "2026-12-28",
+    "data": "2026-12-29",
     "modello": "nvidia/nemotron-3.5-lightning:free"
    },
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 486,
+   "modelliPubblici": 482,
    "limiteMisurato": null
   },
   {
@@ -7238,6 +7316,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 43
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -7315,18 +7399,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 22
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 35
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 130,
+   "modelliPubblici": 129,
    "limiteMisurato": null
   },
   {
@@ -7359,6 +7437,12 @@
    ],
    "primaVista": "2026-12-28",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 243
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -7423,6 +7507,12 @@
    ],
    "primaVista": "2026-12-28",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 222
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -7494,6 +7584,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 403,
+     "ms": 133
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -7568,12 +7664,6 @@
     },
     {
      "data": "2026-12-16",
-     "esito": "ko",
-     "codice": 0,
-     "ms": 10493
-    },
-    {
-     "data": "2026-12-15",
      "esito": "ko",
      "codice": 0,
      "ms": 10493
@@ -7658,6 +7748,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 153
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -7734,12 +7830,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 129
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 142
     }
    ],
    "senzaChiave": null,
@@ -7856,6 +7946,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 187
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -7932,12 +8028,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 140
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 156
     }
    ],
    "senzaChiave": null,
@@ -7976,6 +8066,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 205
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -8053,12 +8149,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 145
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 151
     }
    ],
    "senzaChiave": null,
@@ -8111,6 +8201,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 273
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -8188,12 +8284,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 369
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 350
     }
    ],
    "senzaChiave": null,
@@ -8260,6 +8350,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "np",
+     "codice": null,
+     "ms": null
+    },
     {
      "data": "2026-12-28",
      "esito": "np",
@@ -8334,12 +8430,6 @@
     },
     {
      "data": "2026-12-16",
-     "esito": "np",
-     "codice": null,
-     "ms": null
-    },
-    {
-     "data": "2026-12-15",
      "esito": "np",
      "codice": null,
      "ms": null
@@ -8543,6 +8633,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 864
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -8619,12 +8715,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 3935
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 1363
     }
    ],
    "senzaChiave": null,
@@ -8663,6 +8753,12 @@
    ],
    "primaVista": "2026-12-28",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 377
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -8845,6 +8941,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 402,
+     "ms": 517
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 402,
@@ -8921,18 +9023,12 @@
      "esito": "su",
      "codice": 404,
      "ms": 87
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 404,
-     "ms": 67
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 438,
+   "modelliPubblici": 436,
    "limiteMisurato": null
   },
   {
@@ -9188,6 +9284,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 110
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -9264,12 +9366,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 35
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 89
     }
    ],
    "senzaChiave": null,
@@ -9369,7 +9465,10 @@
    ],
    "senzaChiave": null,
    "giorniKo": 0,
-   "nascosto": null,
+   "nascosto": {
+    "dal": "2026-12-29",
+    "motivo": "fonte"
+   },
    "modelliPubblici": null,
    "limiteMisurato": null
   },
@@ -9481,6 +9580,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 17
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -9557,18 +9662,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 1215
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 23
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 496,
+   "modelliPubblici": 491,
    "limiteMisurato": null
   },
   {
@@ -9615,6 +9714,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 318
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -9692,12 +9797,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 257
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 306
     }
    ],
    "senzaChiave": null,
@@ -9743,6 +9842,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 93
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -9820,12 +9925,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 80
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 127
     }
    ],
    "senzaChiave": null,
@@ -10061,6 +10160,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 429,
+     "ms": 781
+    },
+    {
      "data": "2026-12-28",
      "esito": "ok",
      "codice": 200,
@@ -10137,12 +10242,6 @@
      "esito": "ok",
      "codice": 200,
      "ms": 667
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "ok",
-     "codice": 200,
-     "ms": 879
     }
    ],
    "senzaChiave": {
@@ -10153,7 +10252,7 @@
    "nascosto": null,
    "modelliPubblici": 33,
    "limiteMisurato": {
-    "data": "2026-12-28",
+    "data": "2026-12-29",
     "anno": 1
    }
   },
@@ -10194,6 +10293,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 147
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -10271,12 +10376,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 120
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 135
     }
    ],
    "senzaChiave": null,
@@ -10357,6 +10456,12 @@
    ],
    "primaVista": "2026-12-20",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 400,
+     "ms": 164
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -10477,6 +10582,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 221
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -10553,18 +10664,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 156
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 197
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 537,
+   "modelliPubblici": 549,
    "limiteMisurato": null
   },
   {
@@ -10626,6 +10731,12 @@
    "primaVista": "2026-12-28",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 36
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -10635,7 +10746,7 @@
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 10,
+   "modelliPubblici": 9,
    "limiteMisurato": null
   },
   {
@@ -10703,6 +10814,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 250
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -10780,12 +10897,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 276
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 260
     }
    ],
    "senzaChiave": null,
@@ -10888,6 +10999,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 968
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -10964,12 +11081,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 449
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 565
     }
    ],
    "senzaChiave": null,
@@ -11000,6 +11111,12 @@
    "modelli": [],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 436
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -11077,12 +11194,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 474
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 149
     }
    ],
    "senzaChiave": null,
@@ -11142,6 +11253,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 254
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -11219,12 +11336,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 73
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 196
     }
    ],
    "senzaChiave": null,
@@ -11298,6 +11409,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 403,
+     "ms": 14
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -11375,12 +11492,6 @@
      "esito": "su",
      "codice": 403,
      "ms": 24
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 403,
-     "ms": 9
     }
    ],
    "senzaChiave": null,
@@ -11426,6 +11537,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 26
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -11503,18 +11620,12 @@
      "esito": "su",
      "codice": 401,
      "ms": 37
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 27
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 111,
+   "modelliPubblici": 113,
    "limiteMisurato": null
   },
   {
@@ -11582,6 +11693,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 266
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -11659,12 +11776,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 258
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 277
     }
    ],
    "senzaChiave": null,
@@ -11710,6 +11821,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 403,
+     "ms": 1599
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -11787,12 +11904,6 @@
      "esito": "su",
      "codice": 403,
      "ms": 1522
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 403,
-     "ms": 1222
     }
    ],
    "senzaChiave": null,
@@ -11937,6 +12048,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 1107
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -12013,12 +12130,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 1124
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 956
     }
    ],
    "senzaChiave": null,
@@ -12085,6 +12196,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 878
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -12162,12 +12279,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 958
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 103
     }
    ],
    "senzaChiave": null,
@@ -12234,6 +12345,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 604
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -12311,12 +12428,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 819
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 1094
     }
    ],
    "senzaChiave": null,
@@ -12412,6 +12523,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 613
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -12488,12 +12605,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 654
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 591
     }
    ],
    "senzaChiave": null,
@@ -12539,6 +12650,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 669
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -12616,12 +12733,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 499
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 570
     }
    ],
    "senzaChiave": null,
@@ -12717,6 +12828,12 @@
    "primaVista": "2026-12-26",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 976
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -12763,6 +12880,12 @@
    "modelli": [],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 628
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -12840,12 +12963,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 622
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 1348
     }
    ],
    "senzaChiave": null,
@@ -12885,6 +13002,12 @@
    "primaVista": "2026-12-26",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "ok",
+     "codice": 200,
+     "ms": 4840
+    },
+    {
      "data": "2026-12-28",
      "esito": "ok",
      "codice": 200,
@@ -12904,7 +13027,7 @@
     }
    ],
    "senzaChiave": {
-    "data": "2026-12-28",
+    "data": "2026-12-29",
     "modello": "qwen/qwen3-14b"
    },
    "giorniKo": 0,
@@ -12956,6 +13079,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 266
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -13033,12 +13162,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 98
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 154
     }
    ],
    "senzaChiave": null,
@@ -13141,6 +13264,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 35
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -13217,12 +13346,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 36
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 42
     }
    ],
    "senzaChiave": null,
@@ -13406,6 +13529,12 @@
    "primaVista": "2026-12-11",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 72
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -13482,18 +13611,12 @@
      "esito": "su",
      "codice": 502,
      "ms": 1541
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 502,
-     "ms": 1898
     }
    ],
    "senzaChiave": null,
    "giorniKo": 0,
    "nascosto": null,
-   "modelliPubblici": 349,
+   "modelliPubblici": 345,
    "limiteMisurato": null
   },
   {
@@ -13597,6 +13720,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 36
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 401,
@@ -13673,12 +13802,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 20
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 28
     }
    ],
    "senzaChiave": null,
@@ -13738,6 +13861,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 67
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -13815,12 +13944,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 58
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 75
     }
    ],
    "senzaChiave": null,
@@ -13873,6 +13996,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 706
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -13949,12 +14078,6 @@
      "data": "2026-12-16",
      "esito": "ko",
      "codice": 0,
-     "ms": 252
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
      "ms": 252
     }
    ],
@@ -14044,6 +14167,12 @@
    "primaVista": "2026-12-06",
    "controlli": [
     {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 404,
+     "ms": 221
+    },
+    {
      "data": "2026-12-28",
      "esito": "su",
      "codice": 404,
@@ -14120,12 +14249,6 @@
      "esito": "su",
      "codice": 404,
      "ms": 134
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 404,
-     "ms": 129
     }
    ],
    "senzaChiave": null,
@@ -14178,6 +14301,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 291
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -14255,12 +14384,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 218
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 322
     }
    ],
    "senzaChiave": null,
@@ -14334,6 +14457,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 304
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -14411,12 +14540,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 481
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 318
     }
    ],
    "senzaChiave": null,
@@ -14455,6 +14578,12 @@
    ],
    "primaVista": "2026-12-06",
    "controlli": [
+    {
+     "data": "2026-12-29",
+     "esito": "su",
+     "codice": 401,
+     "ms": 151
+    },
     {
      "data": "2026-12-28",
      "esito": "su",
@@ -14532,12 +14661,6 @@
      "esito": "su",
      "codice": 401,
      "ms": 121
-    },
-    {
-     "data": "2026-12-15",
-     "esito": "su",
-     "codice": 401,
-     "ms": 150
     }
    ],
    "senzaChiave": null,
@@ -14548,6 +14671,13 @@
   }
  ],
  "cambi": [
+  {
+   "data": "2026-12-29",
+   "id": "oaklm",
+   "nome": "OakLM",
+   "cosa": "nascosta",
+   "nota": "no longer listed as free by our source"
+  },
   {
    "data": "2026-12-28",
    "id": "upstage",
