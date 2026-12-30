@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-30-meta-launches-stem-fission-a-state-of-the-art-music-source-separation-",
+ "titolo": "Meta launches Stem Fission, a state‑of‑the‑art music source separation model",
+ "descr": "Stem Fission separates songs into vocals, drums, bass and other instruments with quality comparable to ground‑truth stems.",
+ "tema": "Research",
+ "paragrafi": [
+  "Meta released Stem Fission on Hugging Face, a music source separation model that splits a track into vocals, drums, bass and other instruments.",
+  "The repository provides three model sizes: v1‑Large (1,034 M parameters, 4.1 GB storage, 7 GB BF16 vRAM), v1‑Small (444 M parameters, 1.8 GB storage, 4 GB BF16 vRAM) and dereverb‑v1‑Large for isolated vocals (909 M parameters, 3.6 GB storage, 7 GB BF16 vRAM).",
+  "Inference runs via pip install from the GitHub URL and the weights download on first use. Both code and weights are released under the MIT license, with audio encoder weights also MIT‑licensed.",
+  "The authors ask users to cite their arXiv paper (Dunn et al., 2026) when employing Stem Fission in research. No deployment or download statistics are currently available."
+ ],
+ "perche": [
+  "Stem Fission gives creators and researchers a free, high‑quality tool for audio separation without needing proprietary software."
+ ],
+ "pubblicato": "2026-12-30",
+ "titoloFonte": "Meta releases stem-fission on Hugging Face",
+ "fonti": [
+  {
+   "nome": "Hugging Face trending",
+   "url": "https://huggingface.co/facebook/stem-fission",
+   "titolo": "Meta releases stem-fission on Hugging Face",
+   "ufficiale": true,
+   "data": "2026-12-24"
+  }
+ ],
+ "frasiTolte": 1
+}

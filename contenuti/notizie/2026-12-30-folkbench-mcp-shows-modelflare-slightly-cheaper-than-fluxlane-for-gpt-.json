@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-30-folkbench-mcp-shows-modelflare-slightly-cheaper-than-fluxlane-for-gpt-",
+ "titolo": "Folkbench MCP shows Modelflare slightly cheaper than FluxLane for GPT‑6.3 Astra runs",
+ "descr": "A Folkbench MCP comparison finds Modelflare’s GPT‑6.3 Astra pricing ¥0.06 lower than FluxLane for 100 code‑review runs.",
+ "tema": "Software",
+ "paragrafi": [
+  "The Folkbench MCP server lets developers query real‑time API relay data for models like GPT‑6.3 Astra.",
+  "Both relays handled 1 M input and 200 k output tokens per run, totaling 100 runs of 10 k input and 2 k output tokens each.",
+  "Modelflare reported a 98.09 % availability and 95.45 % stability, costing ¥15.94, while FluxLane showed 100 % availability, 81.35 % stability, and cost ¥16.00.",
+  "The price difference amounts to roughly ¥0.06 for the full 100‑run workload."
+ ],
+ "perche": [
+  "For developers, the modest cost saving suggests Modelflare may be the more economical choice for heavy token workloads, though FluxLane offers marginally higher availability. Users seeking free or locally hosted models can still rely on Folkbench MCP to compare relay options without incurring extra integration effort."
+ ],
+ "pubblicato": "2026-12-30",
+ "titoloFonte": "realMatthewhsu/folkbench-mcp: Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+   "titolo": "realMatthewhsu/folkbench-mcp: Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比",
+   "ufficiale": false,
+   "data": "2026-12-22"
+  }
+ ],
+ "frasiTolte": 1
+}
