@@ -41,9 +41,9 @@ test('il commento di n8n usa la domanda del video', () => {
   const testoCommento = new Function(c.slice(0, c.indexOf('// 26/10/2026')) + '; return testoCommento;')();
   const fatto = testoCommento('Muse Ember', 'Meta launched Muse Ember.\n\n💬 Would you switch to Muse Ember? Tell us in the comments.\n\nFull story: https://freellmarena.com/blog/x');
   assert.match(fatto, /\nWould you switch to Muse Ember\?$/);
-  assert.doesNotMatch(fatto, /Quick summary: 💬/);
-  // controllo positivo: senza la riga resta la domanda generica di prima
-  assert.match(testoCommento('Old', 'Meta launched it.\n\nFull story: https://freellmarena.com/blog/x'), /\nWhich AI story should we cover next\?$/);
+  assert.doesNotMatch(fatto, /Quick summary/);
+  // controllo positivo: senza la riga vale la domanda di default
+  assert.match(testoCommento('Old', 'Meta launched it.\n\nFull story: https://freellmarena.com/blog/x'), /\nWhat should we test next on free AI models\?$/);
 });
 
 test('riserva: il nome intero del prodotto, non l\'ultima parola maiuscola (video del 4-5/12/2026)', () => {
@@ -61,13 +61,12 @@ test('riserva: il nome intero del prodotto, non l\'ultima parola maiuscola (vide
   assert.equal(r.domanda, 'Would you use Qwen4-35B-A3B? Why or why not?');
 });
 
-test('il riassunto del commento salta il link di iscrizione in testa alla descrizione', () => {
+test('il primo commento comincia con «Subscribe:» e il link del canale (Marco, 30/12/2026)', () => {
   const w = JSON.parse(fs.readFileSync(new URL('../n8n/commento-youtube.json', import.meta.url), 'utf8'));
   const c = w.nodes.find((x) => x.name === 'Prepara il testo').parameters.jsCode;
   const testoCommento = new Function(c.slice(0, c.indexOf('// 26/10/2026')) + '; return testoCommento;')();
   const iscriviti = 'https://www.youtube.com/channel/UCaDO6FcvstiPM83lh5eH7_w?sub_confirmation=1';
-  const testo = testoCommento('Alfa', iscriviti + '\n💬 Would you use Alfa? Tell us in the comments.\nAlfa is free to download.\nFull story: https://freellmarena.com/blog/alfa');
-  assert.equal(testo, 'Quick summary: Alfa is free to download. Full story: https://freellmarena.com/blog/alfa\nWould you use Alfa?');
-  // descrizione con solo link: si usa il titolo, mai il link
-  assert.match(testoCommento('Beta is out', iscriviti), /^Quick summary: Beta is out\. /);
+  assert.equal(testoCommento('Alfa', iscriviti + '\n💬 Would you use Alfa? Tell us in the comments.\nAlfa is free.\nFull story: https://freellmarena.com/blog/alfa'),
+    `Subscribe: ${iscriviti} Full story: https://freellmarena.com/blog/alfa\nWould you use Alfa?`);
+  assert.equal(testoCommento('Beta', ''), `Subscribe: ${iscriviti} Full rankings: https://freellmarena.com\nWhat should we test next on free AI models?`);
 });
