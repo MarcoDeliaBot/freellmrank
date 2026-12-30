@@ -1,0 +1,35 @@
+{
+ "nome": "2026-12-30-google-cloud-releases-spannercg-an-open-source-code-graph-for-ai-codin",
+ "titolo": "Google Cloud releases SpannerCG, an open‑source code graph for AI coding agents",
+ "descr": "SpannerCG lets coding agents query a shared code graph hosted on Cloud Spanner, reducing token use and removing per‑repo indexing.",
+ "tema": "Software",
+ "paragrafi": [
+  "Google Cloud announced the open‑source project SpannerCG, a code graph that AI coding agents can query instead of scanning individual files.",
+  "The system indexes each repository once, stores the graph in a shared Cloud Spanner instance, and serves the same graph to all engineers on a team.",
+  "Google claims the approach can cut token consumption by up to 50% compared with traditional file‑search methods, though independent tests have shown mixed results.",
+  "SpannerCG can be installed as a plugin for agents such as Antigravity, Claude Code, and Codex, or used via a CLI for platform teams managing repository onboarding and syncing.",
+  "For users without Cloud Spanner access, a local mode called Spanner Omni allows the graph to run on a single machine."
+ ],
+ "perche": [
+  "Developers gain a single source of truth for code context, which can speed up AI‑driven assistance and reduce token costs. Teams that prefer free or locally hosted tools can still use SpannerCG through the Omni mode, keeping the workflow independent of cloud resources."
+ ],
+ "pubblicato": "2026-12-30",
+ "titoloFonte": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+   "titolo": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+   "ufficiale": false,
+   "data": "2026-12-30"
+  },
+  {
+   "nome": "github.com",
+   "url": "https://github.com/cloudspannerecosystem/spannercg",
+   "titolo": "GitHub - cloudspannerecosystem/spannercg: Spanner Code Graph empowers coding agents with enterprise codebase context. · GitHub",
+   "ufficiale": true,
+   "data": "2026-12-30"
+  }
+ ],
+ "frasiTolte": 0
+}
