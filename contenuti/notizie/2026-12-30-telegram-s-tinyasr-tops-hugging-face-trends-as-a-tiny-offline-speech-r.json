@@ -1,0 +1,34 @@
+{
+ "nome": "2026-12-30-telegram-s-tinyasr-tops-hugging-face-trends-as-a-tiny-offline-speech-r",
+ "titolo": "Telegram's TinyASR tops Hugging Face trends as a tiny offline speech recognizer",
+ "descr": "Telegram released a 30‑38 MiB multilingual ASR model that runs fully offline on phones, desktops and browsers, achieving 12.3% average WER.",
+ "tema": "Software",
+ "paragrafi": [
+  "Telegram's TinyASR became the number‑one trending model on Hugging Face on 29 December 2026.",
+  "The model uses compressed 4‑bit Zipformer packs covering 75 languages, each pack sized between 30 MiB and 38 MiB and loading about 100 MiB in RAM.",
+  "A Rust library provides on‑device inference, with WebAssembly support for browsers, and a companion language‑identification model for 78 languages.",
+  "Developers can integrate TinyASR under an Apache 2.0 license; the code, models and a live web demo are hosted on Hugging Face and GitHub."
+ ],
+ "perche": [
+  "TinyASR offers a compact, offline speech‑to‑text solution that can be embedded in mobile apps, desktop tools or web pages without cloud dependence. Its low storage footprint and strong accuracy make it attractive for developers seeking free, privacy‑preserving ASR alternatives to large cloud services."
+ ],
+ "pubblicato": "2026-12-30",
+ "titoloFonte": "Telegram&#x27;s TinyASR is now trending on Hugging Face",
+ "fonti": [
+  {
+   "nome": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/telegrams-tinyasr-is-now-trending-on-hugging-face/",
+   "titolo": "Telegram&#x27;s TinyASR is now trending on Hugging Face",
+   "ufficiale": false,
+   "data": "2026-12-29"
+  },
+  {
+   "nome": "huggingface.co",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR?ref=testingcatalog.com",
+   "titolo": "TelegramMessenger/TinyASR · Hugging Face",
+   "ufficiale": true,
+   "data": "2026-12-29"
+  }
+ ],
+ "frasiTolte": 1
+}
