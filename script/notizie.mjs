@@ -16,6 +16,7 @@ import { RADICE } from './sito/comune.mjs';
 import { chiediModello, REGOLE_SCRITTURA } from './bozze.mjs';
 import { numeri } from './video-post.mjs';
 import { gratis as gratisRegola } from './gratis.mjs';
+import { perAdulti } from './notizie-adulti.mjs';
 
 const FONTI = [
   { nome: 'OpenAI', url: 'https://openai.com/news/rss.xml', ufficiale: true },
@@ -441,6 +442,11 @@ async function main() {
   }
   // il radar guarda una settimana: un modello di tendenza è notizia anche se è uscito 5 giorni fa e nessun giornale l'ha scritto
   voci.push(...(await radar()).filter((x) => !linkFatti.has(linkNorma(x.link)) &&x.data.getTime() > Date.now() - 10 * 864e5));
+  // niente pubblicità di siti per adulti (31/12/2026): via prima di raggruppare e scegliere
+  for (let i = voci.length - 1; i >= 0; i--) {
+    const motivo = perAdulti(voci[i]);
+    if (motivo) { console.log(`notizie: ${motivo}: salto «${voci[i].titolo.slice(0, 110)}» (${voci[i].fonte})`); voci.splice(i, 1); }
+  }
   const perFonte = {};
   for (const v of voci) perFonte[v.fonte] = (perFonte[v.fonte] || 0) + 1;
   console.log(`notizie: voci per fonte ${JSON.stringify(perFonte)}`);
@@ -498,6 +504,8 @@ async function main() {
       try { testo = testoDa(await scarica(v.link)).slice(0, 6000); } catch (e) { console.log(`notizie: pagina chiusa ${v.link} (${e.message})`); }
       fonti.push({ ...v, testo: testo.length > 600 ? testo : `${v.titolo}. ${v.sommario}` });
     }
+    const adulti = fonti.map(perAdulti).find(Boolean);
+    if (adulti) { console.log(`notizie: NON pubblicata «${s.voci[0].titolo.slice(0, 110)}»: ${adulti}`); continue; }
     const blocco = fonti.map((f, i) => `SOURCE ${i + 1} (${f.fonte}${f.ufficiale ? ', official' : ''}, ${f.data.toISOString().slice(0, 10)}): ${f.titolo}\n${f.testo}`).join('\n\n');
     let r;
     try {
