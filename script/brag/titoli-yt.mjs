@@ -9,7 +9,7 @@
 // di trasparenza va subito sotto la prima frase della descrizione, e ogni proposta del modello con una frase vietata si scarta.
 
 import { trovaVietate } from '../video-hf/fissi.mjs';
-import { chiaroPerTraduzione } from './controllo-yt.mjs';
+import { chiaroPerTraduzione, rifinisci } from './controllo-yt.mjs';
 
 const MAX_TITOLO = 60;
 const MAX_APERTURA = 160;
@@ -18,6 +18,8 @@ const MAX_TAG = 450; // YouTube accetta 500 caratteri di tag in tutto
 // 5/12/2026: i trattini che non vanno a capo (U+2010/U+2011) scritti dal modello diventano trattini normali: in 5 titoli su 40
 // («61‑billion‑parameter») chi cerca «61-billion» non trovava la stessa parola
 const pulito = (t) => String(t || '').replace(/[\u2010\u2011]/g, '-').replace(/\s+/g, ' ').trim();
+
+const VERBI = /\s(?:achieves?|launche?s?|releases?|adds?|brings?|gets?|makes?|reache?s?|cuts?|introduces?|unveils?|lets?|uses?|gains?|enables?|offers?|using|is|are)$/i;
 
 // il titolo del post accorciato: prima della prima virgola se basta, se no a parola intera
 export function titoloCorto(titolo) {
@@ -28,7 +30,10 @@ export function titoloCorto(titolo) {
   const w = t.split(' ');
   let s = '';
   for (const x of w) { if ((s + ' ' + x).trim().length > MAX_TITOLO) break; s = (s + ' ' + x).trim(); }
-  return s.replace(/[,:;\-–]+$/, '');
+  // 30/12/2026: due titoli usciti a metà frase («…plugin framework for», «…Agent Teams Achieve»)
+  s = rifinisci(s);
+  while (s.split(' ').length > 3 && VERBI.test(s)) s = rifinisci(s.replace(/\s\S+$/, ''));
+  return s;
 }
 
 // n: la notizia; ai.yt: { titolo, apertura, tag } proposti da Workers AI; regge(t): il controllo dei fatti del generatore;
