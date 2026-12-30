@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-30-context-dot-dev-slopsans-an-opentype-font-that-underlines-ai-clich-s-a",
+ "titolo": "context-dot-dev/slopsans: An OpenType font that underlines AI clichés as you type. Try it locally in your brow",
+ "descr": "An OpenType font underlines common AI buzzwords as you type, offering a browser‑based editor and optional EcoGPT passage scorer.",
+ "tema": "Software",
+ "paragrafi": [
+  "The GitHub project slopsans, created by Michael Ryaboy, provides an OpenType font that underlines AI clichés while you type.",
+  "The font works through OpenType contextual alternates; the underline disappears when a flagged phrase is altered, such as changing “in” to “into.”",
+  "A web‑based editor runs locally in Chrome, saving drafts, counting words, and checking the first 160 words of drafts longer than 45 words. Users can also install SlopSans.ttf on their computer for use in any editor that supports contextual alternates.",
+  "Benchmarks on 432 synthetic English sentences show the font underlined the entire target phrase in 165 of 215 cases, partially in 12, and missed 38. A separate 100‑target set kept full matches at 55 with two false alarms.",
+  "An optional passage scorer, distilled from DualDet‑v3‑9B by EcoGPT, flags longer drafts."
+ ],
+ "perche": [
+  "For writers and reviewers, SlopSans offers immediate visual feedback on overused AI terminology, helping to improve originality. Because the tool runs entirely in the browser and can be installed locally, it supports privacy‑focused users and those preferring free, offline solutions over cloud‑based editors."
+ ],
+ "pubblicato": "2026-12-30",
+ "titoloFonte": "context-dot-dev/slopsans: An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/context-dot-dev/slopsans",
+   "titolo": "context-dot-dev/slopsans: An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+   "ufficiale": false,
+   "data": "2026-12-22"
+  }
+ ],
+ "frasiTolte": 2
+}
