@@ -2924,5 +2924,27 @@
   "contestoMax": 131072,
   "moe": false,
   "attivi": 9573036230
+ },
+ "google/cellgemma-e4b": {
+  "strati": 42,
+  "tipo": "GQA",
+  "kvPerStrato": 2048,
+  "pieni": 7,
+  "finestra": 35,
+  "larghezzaFinestra": 512,
+  "contestoMax": 131072,
+  "moe": false,
+  "attivi": 7730531370
+ },
+ "inclusionAI/LLaDA3.0-Air-Preview": {
+  "strati": 42,
+  "tipo": "MLA",
+  "kvPerStrato": 1152,
+  "pieni": 42,
+  "finestra": 0,
+  "larghezzaFinestra": null,
+  "contestoMax": 262144,
+  "moe": true,
+  "attivi": 5557198513
  }
 }

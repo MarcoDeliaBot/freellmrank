@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-30",
  "suite": {
   "versione": "decision-index-0.3",
   "test": 42,
@@ -47,6 +47,110 @@
  },
  "modelli": [
   {
+   "id": "decitron-pulse-1.0",
+   "nome": "Decitron Pulse 1.0",
+   "org": "",
+   "tipo": "inference technique",
+   "b": 58.2,
+   "stimato": false,
+   "repo": "wenge-research/Decitron-Pulse-1.0",
+   "base": null,
+   "nota": null,
+   "punti": 75.22,
+   "pubblico": 75.95,
+   "ms": 245.1,
+   "p95": 1115.2,
+   "ece": 0.0206,
+   "acc": 0.8387,
+   "aree": {
+    "knowledge": 67.3,
+    "language": 77.6,
+    "retrieval": 77.3,
+    "tools": 89.4,
+    "arts": 66.9
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
+   "id": "lp-decision-31b-3127381",
+   "nome": "LP-Decision 31B",
+   "org": "Listening Post",
+   "tipo": "full fine-tune",
+   "b": 33.2,
+   "stimato": false,
+   "repo": "listeningpost/LP-Decision-31B",
+   "base": "google/gemma-4-31B-it",
+   "nota": null,
+   "punti": 75.04,
+   "pubblico": 76.32,
+   "ms": 77,
+   "p95": 1754.7,
+   "ece": 0.0463,
+   "acc": 0.838,
+   "aree": {
+    "knowledge": 69.6,
+    "language": 77.1,
+    "retrieval": 76.9,
+    "tools": 88.5,
+    "arts": 68.3
+   },
+   "vision": null,
+   "licenza": "other"
+  },
+  {
+   "id": "zeppelin-v1",
+   "nome": "Zeppelin v1",
+   "org": "Zils",
+   "tipo": "inference technique",
+   "b": 88.6,
+   "stimato": false,
+   "repo": "zils-ai/zeppelin-v1",
+   "base": null,
+   "nota": null,
+   "punti": 74.67,
+   "pubblico": 77.01,
+   "ms": 152.1,
+   "p95": 802.7,
+   "ece": 0.023,
+   "acc": 0.842,
+   "aree": {
+    "knowledge": 68.4,
+    "language": 79.2,
+    "retrieval": 78,
+    "tools": 89.7,
+    "arts": 68.5
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
+   "id": "sanad-duet",
+   "nome": "Sanad-Duet",
+   "org": "",
+   "tipo": "inference technique",
+   "b": 58.2,
+   "stimato": false,
+   "repo": "johnthegreat/Sanad-Duet",
+   "base": null,
+   "nota": null,
+   "punti": 74.62,
+   "pubblico": 75.9,
+   "ms": 209.9,
+   "p95": 1820.8,
+   "ece": 0.0324,
+   "acc": 0.8349,
+   "aree": {
+    "knowledge": 66.8,
+    "language": 77.3,
+    "retrieval": 77.5,
+    "tools": 89.2,
+    "arts": 68.3
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
    "id": "duumvir-decider",
    "nome": "Duumvir Decider (31B)",
    "org": "",
@@ -73,27 +177,53 @@
    "licenza": "apache-2.0"
   },
   {
-   "id": "reax-1.5",
-   "nome": "REAX 1.5",
+   "id": "reax-1.5-pro",
+   "nome": "REAX 1.5 Pro",
    "org": "",
    "tipo": "inference technique",
    "b": 88.6,
    "stimato": false,
-   "repo": "decisionmodels/REAX-1.5",
+   "repo": "decisionmodels/REAX-1.5-Pro",
    "base": null,
    "nota": null,
-   "punti": 74.03,
-   "pubblico": 75.48,
-   "ms": 62,
-   "p95": 612,
-   "ece": 0.0206,
-   "acc": 0.8338,
+   "punti": 74.08,
+   "pubblico": 75.55,
+   "ms": 152.1,
+   "p95": 811.3,
+   "ece": 0.0203,
+   "acc": 0.834,
    "aree": {
-    "knowledge": 65.5,
+    "knowledge": 65.7,
     "language": 77.5,
-    "retrieval": 77.3,
+    "retrieval": 77.4,
     "tools": 89,
-    "arts": 67.6
+    "arts": 67.7
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
+   "id": "minimodels-fusion",
+   "nome": "minimodels-fusion (31B)",
+   "org": "",
+   "tipo": "inference technique",
+   "b": 31.3,
+   "stimato": false,
+   "repo": "minimodels-ai/minimodels-fusion",
+   "base": "MachinePulseAI/karpo-decision-31B",
+   "nota": null,
+   "punti": 74.07,
+   "pubblico": 75.14,
+   "ms": 113.5,
+   "p95": 794,
+   "ece": 0.0166,
+   "acc": 0.8317,
+   "aree": {
+    "knowledge": 65,
+    "language": 77.1,
+    "retrieval": 77,
+    "tools": 88.7,
+    "arts": 67.8
    },
    "vision": null,
    "licenza": "apache-2.0"
@@ -203,6 +333,61 @@
    "licenza": "apache-2.0"
   },
   {
+   "id": "singvl-s1-27b-pr662",
+   "nome": "SingVL-S1 27B",
+   "org": "inclusionAI",
+   "tipo": "full fine-tune",
+   "b": 27.8,
+   "stimato": false,
+   "repo": "inclusionAI/SingVL_S1_27B",
+   "base": "Qwen/Qwen3.5-27B",
+   "nota": null,
+   "punti": 72.95,
+   "pubblico": 75.76,
+   "ms": 102,
+   "p95": 973.3,
+   "ece": 0.0221,
+   "acc": 0.8409,
+   "aree": {
+    "knowledge": 68.3,
+    "language": 77.5,
+    "retrieval": 75.9,
+    "tools": 87.6,
+    "arts": 68.5
+   },
+   "vision": {
+    "punti": 78.7,
+    "ms": 298.9
+   },
+   "licenza": "apache-2.0"
+  },
+  {
+   "id": "xiaoyi-searchjev-27b-a4",
+   "nome": "Xiaoyi SearchJev 27B A4",
+   "org": "",
+   "tipo": "inference technique",
+   "b": 27.4,
+   "stimato": false,
+   "repo": "jun-axi-2024/xiaoyi-searchjev-27b-A4",
+   "base": "fastino/GLiDE-27B",
+   "nota": null,
+   "punti": 72.57,
+   "pubblico": 73.95,
+   "ms": 142.5,
+   "p95": 1624.1,
+   "ece": 0.0319,
+   "acc": 0.8255,
+   "aree": {
+    "knowledge": 63.3,
+    "language": 76.7,
+    "retrieval": 75.4,
+    "tools": 88.9,
+    "arts": 64.4
+   },
+   "vision": null,
+   "licenza": "other"
+  },
+  {
    "id": "logits-sigma-1-duo",
    "nome": "Logits Sigma-1 Duo",
    "org": "Logits",
@@ -252,6 +437,35 @@
     "arts": 65.7
    },
    "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
+   "id": "wemm-decision-27b-pr684",
+   "nome": "WeMM-Decision-27B",
+   "org": "Tencent",
+   "tipo": "full fine-tune",
+   "b": 26.1,
+   "stimato": false,
+   "repo": "tencent/WeMM-Decision-27B",
+   "base": "Qwen/Qwen3.5-27B",
+   "nota": null,
+   "punti": 72.24,
+   "pubblico": 71.72,
+   "ms": 179.8,
+   "p95": 2364.4,
+   "ece": 0.0679,
+   "acc": 0.8083,
+   "aree": {
+    "knowledge": 64.2,
+    "language": 75.4,
+    "retrieval": 68.4,
+    "tools": 85.7,
+    "arts": 62.8
+   },
+   "vision": {
+    "punti": 78.4,
+    "ms": 501.8
+   },
    "licenza": "apache-2.0"
   },
   {
@@ -331,6 +545,58 @@
    },
    "vision": null,
    "licenza": null
+  },
+  {
+   "id": "ubiagent-meteor-v1.0-27b",
+   "nome": "UbiAgent-Meteor v1.0 27B",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 26.1,
+   "stimato": false,
+   "repo": "chiranko/UbiAgent-Meteor-v1.0-27B",
+   "base": "Qwen/Qwen3.8-27B",
+   "nota": null,
+   "punti": 72.1,
+   "pubblico": 73.43,
+   "ms": 87.8,
+   "p95": 1069.2,
+   "ece": 0.0572,
+   "acc": 0.8291,
+   "aree": {
+    "knowledge": 64.3,
+    "language": 76.6,
+    "retrieval": 72.2,
+    "tools": 88.3,
+    "arts": 64.2
+   },
+   "vision": null,
+   "licenza": "cc-by-nc-4.0"
+  },
+  {
+   "id": "seligo2-31b-pr688",
+   "nome": "Seligo2-31B",
+   "org": "OmniJev",
+   "tipo": "full fine-tune",
+   "b": 31.3,
+   "stimato": false,
+   "repo": "OmniJev/Seligo2-31B",
+   "base": "google/gemma-4-31B-it",
+   "nota": null,
+   "punti": 71.9,
+   "pubblico": 74.2,
+   "ms": 139.2,
+   "p95": 1411.7,
+   "ece": 0.0142,
+   "acc": 0.8293,
+   "aree": {
+    "knowledge": 63.1,
+    "language": 77,
+    "retrieval": 76,
+    "tools": 87.9,
+    "arts": 67.1
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
   },
   {
    "id": "copernicus-57b-fla",
@@ -622,6 +888,87 @@
    "licenza": "apache-2.0"
   },
   {
+   "id": "wetext-decision-v1",
+   "nome": "WeText-Decision v1",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 26.1,
+   "stimato": false,
+   "repo": "fushh7/WeText-Decision-v1",
+   "base": null,
+   "nota": null,
+   "punti": 70.93,
+   "pubblico": 71.98,
+   "ms": 142.1,
+   "p95": 1528.5,
+   "ece": 0.0276,
+   "acc": 0.8197,
+   "aree": {
+    "knowledge": 61.8,
+    "language": 75.5,
+    "retrieval": 70.8,
+    "tools": 88,
+    "arts": 62
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
+   "id": "onepass-gemma-4-31b-v7",
+   "nome": "OnePass Gemma 4 31B v7",
+   "org": "",
+   "tipo": "LoRA + head",
+   "b": 31.3,
+   "stimato": false,
+   "repo": "adamhadani/onepass-gemma-4-31b-v7",
+   "base": "google/gemma-4-31B-it",
+   "nota": null,
+   "punti": 70.87,
+   "pubblico": 68.82,
+   "ms": 123.3,
+   "p95": 665,
+   "ece": 0.102,
+   "acc": 0.8011,
+   "aree": {
+    "knowledge": 57.4,
+    "language": 69.5,
+    "retrieval": 73.5,
+    "tools": 85.9,
+    "arts": 56.3
+   },
+   "vision": null,
+   "licenza": "cc-by-sa-4.0"
+  },
+  {
+   "id": "mobius-1",
+   "nome": "vLLM-SR MOBIUS-1 (30B)",
+   "org": "vLLM Semantic Router",
+   "tipo": "full fine-tune",
+   "b": 26.5,
+   "stimato": false,
+   "repo": "vllm-sr/mobius-1",
+   "base": null,
+   "nota": null,
+   "punti": 70.51,
+   "pubblico": 73.47,
+   "ms": 117.9,
+   "p95": 489.4,
+   "ece": 0.0539,
+   "acc": 0.8167,
+   "aree": {
+    "knowledge": 62.6,
+    "language": 75.6,
+    "retrieval": 77.8,
+    "tools": 87.4,
+    "arts": 62.1
+   },
+   "vision": {
+    "punti": 74.3,
+    "ms": 509.5
+   },
+   "licenza": "apache-2.0"
+  },
+  {
    "id": "turion-jev-31b",
    "nome": "Turion Jev 31B",
    "org": "Turion.AI",
@@ -646,32 +993,6 @@
    },
    "vision": null,
    "licenza": "apache-2.0"
-  },
-  {
-   "id": "pku-kcl-meteor-27b-v1.5",
-   "nome": "PKU-KCL-Meteor-27B v1.5",
-   "org": "",
-   "tipo": "full fine-tune",
-   "b": 26.1,
-   "stimato": false,
-   "repo": "chiranko/PKU-KCL-Meteor-v1.5-27B",
-   "base": "Qwen/Qwen3.8-27B",
-   "nota": null,
-   "punti": 70.41,
-   "pubblico": 70.86,
-   "ms": 87.9,
-   "p95": 1059.3,
-   "ece": 0.0643,
-   "acc": 0.8074,
-   "aree": {
-    "knowledge": 62.8,
-    "language": 71.5,
-    "retrieval": 71.3,
-    "tools": 89.1,
-    "arts": 55.8
-   },
-   "vision": null,
-   "licenza": "cc-by-nc-4.0"
   },
   {
    "id": "eshbar-lulilla",
@@ -721,32 +1042,6 @@
     "retrieval": 76.1,
     "tools": 89.5,
     "arts": 61.9
-   },
-   "vision": null,
-   "licenza": "apache-2.0"
-  },
-  {
-   "id": "seligo2-31b",
-   "nome": "Seligo2-31B",
-   "org": "OmniJev",
-   "tipo": "full fine-tune",
-   "b": 31.3,
-   "stimato": false,
-   "repo": "OmniJev/Seligo2-31B",
-   "base": "google/gemma-4-31B-it",
-   "nota": null,
-   "punti": 70.21,
-   "pubblico": 73.58,
-   "ms": 78.2,
-   "p95": 549.5,
-   "ece": 0.0134,
-   "acc": 0.8252,
-   "aree": {
-    "knowledge": 61.6,
-    "language": 76.9,
-    "retrieval": 75.7,
-    "tools": 87.5,
-    "arts": 66.4
    },
    "vision": null,
    "licenza": "apache-2.0"
@@ -917,6 +1212,32 @@
    "licenza": "other"
   },
   {
+   "id": "vlx-decide-1.0-27b-95b466f",
+   "nome": "VLX-Decide 1.0 27B",
+   "org": "OmAI Lab",
+   "tipo": "full fine-tune",
+   "b": 26.1,
+   "stimato": false,
+   "repo": "omlab/VLX-Decide-1.0-27B",
+   "base": "Qwen/Qwen3.5-27B",
+   "nota": null,
+   "punti": 69.9,
+   "pubblico": 75.12,
+   "ms": 94.4,
+   "p95": 1022.4,
+   "ece": 0.042,
+   "acc": 0.8358,
+   "aree": {
+    "knowledge": 64.2,
+    "language": 76.7,
+    "retrieval": 78.1,
+    "tools": 88.9,
+    "arts": 68.2
+   },
+   "vision": null,
+   "licenza": "other"
+  },
+  {
    "id": "jeffan-31b-1710",
    "nome": "Jeffan-31b-1710",
    "org": "",
@@ -969,35 +1290,6 @@
    "licenza": "apache-2.0"
   },
   {
-   "id": "wemm-decision",
-   "nome": "WeMM-Decision",
-   "org": "",
-   "tipo": "full fine-tune",
-   "b": 26.1,
-   "stimato": false,
-   "repo": "Rover00/WeMM-Decision",
-   "base": "Qwen/Qwen3.8-27B",
-   "nota": null,
-   "punti": 69.39,
-   "pubblico": 70.28,
-   "ms": 92.2,
-   "p95": 1062.7,
-   "ece": 0.0469,
-   "acc": 0.8115,
-   "aree": {
-    "knowledge": 60.8,
-    "language": 74.4,
-    "retrieval": 70.9,
-    "tools": 85.6,
-    "arts": 54.9
-   },
-   "vision": {
-    "punti": 76,
-    "ms": 340.9
-   },
-   "licenza": "apache-2.0"
-  },
-  {
    "id": "liquamen",
    "nome": "liquamen (Gemma 4 31B)",
    "org": "",
@@ -1019,6 +1311,32 @@
     "retrieval": 65.1,
     "tools": 81.4,
     "arts": 52.4
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
+   "id": "autolab-jev-27b",
+   "nome": "AutoLab-Jev 27B",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 26.1,
+   "stimato": false,
+   "repo": "tinnel123/autolab-jev-27b",
+   "base": "Qwen/Qwen3.5-27B",
+   "nota": null,
+   "punti": 69.04,
+   "pubblico": 72.84,
+   "ms": 131.3,
+   "p95": 1510.7,
+   "ece": 0.0407,
+   "acc": 0.8219,
+   "aree": {
+    "knowledge": 63.6,
+    "language": 76.3,
+    "retrieval": 71.6,
+    "tools": 88.9,
+    "arts": 60.7
    },
    "vision": null,
    "licenza": "apache-2.0"
@@ -1071,32 +1389,6 @@
     "retrieval": 78.5,
     "tools": 91,
     "arts": 75.6
-   },
-   "vision": null,
-   "licenza": "cc-by-nc-nd-4.0"
-  },
-  {
-   "id": "starlord-27b-v2.1-preview",
-   "nome": "Starlord 27B v2.1 Preview",
-   "org": "",
-   "tipo": "full fine-tune",
-   "b": 27.4,
-   "stimato": false,
-   "repo": "xsdfasfgsa/Starlord-27B-v2.1-preview",
-   "base": "Qwen/Qwen3.8-27B",
-   "nota": null,
-   "punti": 68.84,
-   "pubblico": 80.91,
-   "ms": 76.2,
-   "p95": 497.6,
-   "ece": 0.0191,
-   "acc": 0.8676,
-   "aree": {
-    "knowledge": 82,
-    "language": 76.4,
-    "retrieval": 78.7,
-    "tools": 91.1,
-    "arts": 75.5
    },
    "vision": null,
    "licenza": "cc-by-nc-nd-4.0"
@@ -1400,32 +1692,6 @@
    "licenza": null
   },
   {
-   "id": "searchone-27b-v2",
-   "nome": "SearchOne-27b v2",
-   "org": "",
-   "tipo": "full fine-tune",
-   "b": 27.4,
-   "stimato": false,
-   "repo": "jun-axi-2024/SearchOne-27b-v2",
-   "base": "Qwen/Qwen3.8-27B",
-   "nota": null,
-   "punti": 67.67,
-   "pubblico": 71.7,
-   "ms": 141.1,
-   "p95": 1617.3,
-   "ece": 0.0314,
-   "acc": 0.8071,
-   "aree": {
-    "knowledge": 58.8,
-    "language": 75.1,
-    "retrieval": 73.2,
-    "tools": 89,
-    "arts": 61.6
-   },
-   "vision": null,
-   "licenza": null
-  },
-  {
    "id": "oak-1.1",
    "nome": "MISA AI 2.0 Decision Plus · oak 1.1 (31B)",
    "org": "MISA JSC",
@@ -1611,6 +1877,32 @@
    "licenza": "apache-2.0"
   },
   {
+   "id": "flyai-decision-27b-pr620",
+   "nome": "FlyAI-Decision-27B",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 27.4,
+   "stimato": false,
+   "repo": "FlyaiLab/FlyAI-Decision-27B",
+   "base": "Qwen/Qwen3.8-27B",
+   "nota": null,
+   "punti": 67.29,
+   "pubblico": 72.46,
+   "ms": 95.2,
+   "p95": 933,
+   "ece": 0.0362,
+   "acc": 0.8186,
+   "aree": {
+    "knowledge": 58.2,
+    "language": 76,
+    "retrieval": 77,
+    "tools": 87.1,
+    "arts": 64.2
+   },
+   "vision": null,
+   "licenza": "cc-by-nc-4.0"
+  },
+  {
    "id": "vllm-sr-d3-v310",
    "nome": "vLLM-SR d3 (27B)",
    "org": "vLLM Semantic Router",
@@ -1693,6 +1985,32 @@
     "ms": 406.8
    },
    "licenza": "apache-2.0"
+  },
+  {
+   "id": "starlord-27b-v2.4",
+   "nome": "Starlord 27B v2.4",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 27.4,
+   "stimato": false,
+   "repo": "xsdfasfgsa/Starlord-27B-v2.4",
+   "base": "Qwen/Qwen3.8-27B",
+   "nota": null,
+   "punti": 66.77,
+   "pubblico": 82.56,
+   "ms": 73.8,
+   "p95": 1088.5,
+   "ece": 0.0254,
+   "acc": 0.891,
+   "aree": {
+    "knowledge": 87.3,
+    "language": 77.3,
+    "retrieval": 77.8,
+    "tools": 91.5,
+    "arts": 77.2
+   },
+   "vision": null,
+   "licenza": "cc-by-nc-nd-4.0"
   },
   {
    "id": "drex-max-v1",
@@ -1881,6 +2199,32 @@
    },
    "vision": null,
    "licenza": "cc-by-nc-4.0"
+  },
+  {
+   "id": "mobius-1-flash",
+   "nome": "vLLM-SR MOBIUS-1 Flash (9B)",
+   "org": "vLLM Semantic Router",
+   "tipo": "full fine-tune",
+   "b": 7.9,
+   "stimato": false,
+   "repo": "vllm-sr/mobius-1-flash",
+   "base": null,
+   "nota": null,
+   "punti": 65.83,
+   "pubblico": 71.51,
+   "ms": 88.1,
+   "p95": 245.4,
+   "ece": 0.0633,
+   "acc": 0.8012,
+   "aree": {
+    "knowledge": 56.4,
+    "language": 74.4,
+    "retrieval": 76.9,
+    "tools": 88.3,
+    "arts": 61.6
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
   },
   {
    "id": "knowline-35b-a3b-gen1.5",
@@ -2149,30 +2493,30 @@
    "licenza": "apache-2.0"
   },
   {
-   "id": "flyai-decision-27b",
-   "nome": "FlyAI-Decision-27B",
+   "id": "metror-r1",
+   "nome": "Metror-R1 (9B)",
    "org": "",
-   "tipo": "full fine-tune",
-   "b": 27.4,
+   "tipo": "inference technique",
+   "b": 8.4,
    "stimato": false,
-   "repo": "FlyaiLab/FlyAI-Decision-27B",
-   "base": "Qwen/Qwen3.8-27B",
+   "repo": "Wxy1304/Metror-R1",
+   "base": "chiranko/PKU-KCL-Meteor-v1.5-9B",
    "nota": null,
-   "punti": 64.25,
-   "pubblico": 65.74,
-   "ms": 80.2,
-   "p95": 922.7,
-   "ece": 0.0435,
-   "acc": 0.7895,
+   "punti": 64.24,
+   "pubblico": 70.83,
+   "ms": 50.6,
+   "p95": 396.5,
+   "ece": 0.0278,
+   "acc": 0.8048,
    "aree": {
-    "knowledge": 52.2,
-    "language": 73,
-    "retrieval": 64.8,
-    "tools": 80.2,
-    "arts": 57.4
+    "knowledge": 56.8,
+    "language": 73.8,
+    "retrieval": 73.1,
+    "tools": 88.4,
+    "arts": 62.7
    },
    "vision": null,
-   "licenza": "cc-by-nc-4.0"
+   "licenza": null
   },
   {
    "id": "darwin-27b-rsi-decision",
@@ -2199,6 +2543,32 @@
    },
    "vision": null,
    "licenza": "apache-2.0"
+  },
+  {
+   "id": "ubiagent-meteor-v1.0-9b",
+   "nome": "UbiAgent-Meteor v1.0 9B",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 8.4,
+   "stimato": false,
+   "repo": "chiranko/UbiAgent-Meteor-v1.0-9B",
+   "base": "Qwen/Qwen3.5-9B",
+   "nota": null,
+   "punti": 64.08,
+   "pubblico": 70.3,
+   "ms": 43.5,
+   "p95": 321.1,
+   "ece": 0.072,
+   "acc": 0.8023,
+   "aree": {
+    "knowledge": 56.5,
+    "language": 74.3,
+    "retrieval": 71.2,
+    "tools": 87.8,
+    "arts": 61.7
+   },
+   "vision": null,
+   "licenza": "cc-by-nc-4.0"
   },
   {
    "id": "nirnaya-turbo-1.0",
@@ -2280,32 +2650,6 @@
    },
    "vision": null,
    "licenza": "other"
-  },
-  {
-   "id": "pku-kcl-meteor-9b-v1.5",
-   "nome": "PKU-KCL-Meteor-9B v1.5",
-   "org": "",
-   "tipo": "full fine-tune",
-   "b": 8.4,
-   "stimato": false,
-   "repo": "chiranko/PKU-KCL-Meteor-v1.5-9B",
-   "base": "Qwen/Qwen3.5-9B",
-   "nota": null,
-   "punti": 63.55,
-   "pubblico": 70.48,
-   "ms": 44.4,
-   "p95": 322,
-   "ece": 0.0269,
-   "acc": 0.8032,
-   "aree": {
-    "knowledge": 56.2,
-    "language": 73.4,
-    "retrieval": 72.4,
-    "tools": 88.3,
-    "arts": 63.2
-   },
-   "vision": null,
-   "licenza": "cc-by-nc-4.0"
   },
   {
    "id": "quyet-1.2-large",
@@ -2464,6 +2808,32 @@
    "licenza": "apache-2.0"
   },
   {
+   "id": "jevora-27b-v1",
+   "nome": "Jevora 27B v1",
+   "org": "",
+   "tipo": "LoRA + head",
+   "b": 27.4,
+   "stimato": false,
+   "repo": "kadirbekovvv/jevora-27b-v1",
+   "base": "Qwen/Qwen3.5-27B",
+   "nota": null,
+   "punti": 62.28,
+   "pubblico": 59.52,
+   "ms": 143.3,
+   "p95": 1486.4,
+   "ece": 0.1187,
+   "acc": 0.7512,
+   "aree": {
+    "knowledge": 46.4,
+    "language": 63.6,
+    "retrieval": 61.4,
+    "tools": 77.7,
+    "arts": 46.1
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
    "id": "starlord-9b-v2.1-evod-preview",
    "nome": "Starlord 9B v2.1 EVoD Preview",
    "org": "",
@@ -2594,6 +2964,58 @@
    "licenza": "cc-by-nc-nd-4.0"
   },
   {
+   "id": "kai-decider-27b-qwen3.8",
+   "nome": "Kai Decider 27B (Qwen3.8)",
+   "org": "Kroonen AI",
+   "tipo": "LoRA",
+   "b": 27.4,
+   "stimato": false,
+   "repo": "kroonen-ai/kai-decider-27b-qwen3.8",
+   "base": "Qwen/Qwen3.8-27B",
+   "nota": null,
+   "punti": 61.7,
+   "pubblico": 58.55,
+   "ms": 100,
+   "p95": 688.8,
+   "ece": 0.0378,
+   "acc": 0.7501,
+   "aree": {
+    "knowledge": 42.5,
+    "language": 65.4,
+    "retrieval": 59.4,
+    "tools": 78.5,
+    "arts": 43.9
+   },
+   "vision": null,
+   "licenza": "other"
+  },
+  {
+   "id": "lp-decision-12b-b11944b",
+   "nome": "LP-Decision 12B",
+   "org": "Listening Post",
+   "tipo": "inference technique",
+   "b": 12,
+   "stimato": false,
+   "repo": "listeningpost/LP-Decision-12B",
+   "base": "google/gemma-4-12B-it",
+   "nota": null,
+   "punti": 61.65,
+   "pubblico": 70.69,
+   "ms": 47.3,
+   "p95": 5931.7,
+   "ece": 0.0429,
+   "acc": 0.7961,
+   "aree": {
+    "knowledge": 57.7,
+    "language": 72.6,
+    "retrieval": 74.3,
+    "tools": 86.4,
+    "arts": 63.5
+   },
+   "vision": null,
+   "licenza": "other"
+  },
+  {
    "id": "decider-chat-gemma4-31b",
    "nome": "Decider chat · Gemma-4-31B",
    "org": "",
@@ -2719,6 +3141,58 @@
     "retrieval": 57.8,
     "tools": 80.2,
     "arts": 43.1
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
+   "id": "lp-decision-5b-7d3cae6",
+   "nome": "LP-Decision 5B",
+   "org": "Listening Post",
+   "tipo": "inference technique",
+   "b": 4.5,
+   "stimato": false,
+   "repo": "listeningpost/LP-Decision-5B",
+   "base": "chiranko/PKU-KCL-Meteor-v1.5-4B",
+   "nota": null,
+   "punti": 60.68,
+   "pubblico": 71.84,
+   "ms": 43.3,
+   "p95": 488.5,
+   "ece": 0.0574,
+   "acc": 0.8112,
+   "aree": {
+    "knowledge": 57.8,
+    "language": 73.1,
+    "retrieval": 77,
+    "tools": 88.8,
+    "arts": 63.7
+   },
+   "vision": null,
+   "licenza": "cc-by-nc-4.0"
+  },
+  {
+   "id": "adjudex-9b-v6",
+   "nome": "Adjudex-9B v6",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 8.4,
+   "stimato": false,
+   "repo": "newsbang/adjudex-9b-v6",
+   "base": "Qwen/Qwen3.5-9B",
+   "nota": null,
+   "punti": 60.61,
+   "pubblico": 70.06,
+   "ms": 48.3,
+   "p95": 357.9,
+   "ece": 0.0382,
+   "acc": 0.8137,
+   "aree": {
+    "knowledge": 55,
+    "language": 74.6,
+    "retrieval": 72.2,
+    "tools": 87.8,
+    "arts": 60.6
    },
    "vision": null,
    "licenza": "apache-2.0"
@@ -3169,32 +3643,6 @@
    "licenza": "cc-by-nc-4.0"
   },
   {
-   "id": "adjudex-9b-v5",
-   "nome": "Adjudex-9B v5",
-   "org": "",
-   "tipo": "full fine-tune",
-   "b": 8.4,
-   "stimato": false,
-   "repo": "newsbang/adjudex-9b-v5",
-   "base": "Qwen/Qwen3.5-9B",
-   "nota": null,
-   "punti": 59.19,
-   "pubblico": 69.28,
-   "ms": 65.3,
-   "p95": 588.3,
-   "ece": 0.0467,
-   "acc": 0.8072,
-   "aree": {
-    "knowledge": 53.7,
-    "language": 73.1,
-    "retrieval": 72.2,
-    "tools": 87.8,
-    "arts": 60
-   },
-   "vision": null,
-   "licenza": "apache-2.0"
-  },
-  {
    "id": "span-02",
    "nome": "span-02 (Gemma 4 26B-A4B)",
    "org": "",
@@ -3247,6 +3695,35 @@
     "arts": 53.7
    },
    "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
+   "id": "dawdun-4b-v1.2",
+   "nome": "DawDun-4B v1.2",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 4.5,
+   "stimato": false,
+   "repo": "mzl163/DawDun-4B-v1.2",
+   "base": null,
+   "nota": null,
+   "punti": 58.98,
+   "pubblico": 71.71,
+   "ms": 43.2,
+   "p95": 223,
+   "ece": 0.0519,
+   "acc": 0.8155,
+   "aree": {
+    "knowledge": 57.8,
+    "language": 73.5,
+    "retrieval": 74.8,
+    "tools": 89.1,
+    "arts": 64.9
+   },
+   "vision": {
+    "punti": 71.8,
+    "ms": 159.2
+   },
    "licenza": "apache-2.0"
   },
   {
@@ -3352,6 +3829,32 @@
    },
    "vision": null,
    "licenza": null
+  },
+  {
+   "id": "starlord-4b-v2.5",
+   "nome": "Starlord 4B v2.5",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 4.5,
+   "stimato": false,
+   "repo": "xsdfasfgsa/Starlord-4B-v2.5",
+   "base": "Qwen/Qwen3.5-4B",
+   "nota": null,
+   "punti": 58.67,
+   "pubblico": 77.47,
+   "ms": 14,
+   "p95": 517.2,
+   "ece": 0.0206,
+   "acc": 0.8447,
+   "aree": {
+    "knowledge": 75.3,
+    "language": 72.7,
+    "retrieval": 77.9,
+    "tools": 89.8,
+    "arts": 72.1
+   },
+   "vision": null,
+   "licenza": "cc-by-nc-nd-4.0"
   },
   {
    "id": "rsi-jev-v6.1-vl-27b-auto",
@@ -3490,27 +3993,27 @@
    "licenza": "apache-2.0"
   },
   {
-   "id": "starlord-4b-v2.1-preview",
-   "nome": "Starlord 4B v2.1 Preview",
+   "id": "starlord-4b-v2.6-evod-preview",
+   "nome": "Starlord 4B v2.6 EVoD Preview",
    "org": "",
    "tipo": "full fine-tune",
    "b": 4.5,
    "stimato": false,
-   "repo": "xsdfasfgsa/Starlord-4B-v2.1-preview",
+   "repo": "vincentjinchuan/Starlord-4B-v2.6-EVoD-preview",
    "base": "Qwen/Qwen3.5-4B",
    "nota": null,
-   "punti": 58.12,
-   "pubblico": 77.86,
-   "ms": 19.8,
-   "p95": 99.5,
-   "ece": 0.0448,
-   "acc": 0.8529,
+   "punti": 58.16,
+   "pubblico": 78.57,
+   "ms": 30.9,
+   "p95": 1607.2,
+   "ece": 0.0143,
+   "acc": 0.8524,
    "aree": {
-    "knowledge": 76.6,
-    "language": 72.2,
-    "retrieval": 77.9,
-    "tools": 90.3,
-    "arts": 72.9
+    "knowledge": 78,
+    "language": 73.7,
+    "retrieval": 78.4,
+    "tools": 89.3,
+    "arts": 73.3
    },
    "vision": null,
    "licenza": "cc-by-nc-nd-4.0"
@@ -3592,6 +4095,32 @@
    },
    "vision": null,
    "licenza": "apache-2.0"
+  },
+  {
+   "id": "kai-decider-35b-qwen4",
+   "nome": "Kai Decider 35B (Qwen4)",
+   "org": "Kroonen AI",
+   "tipo": "LoRA",
+   "b": 56.8,
+   "stimato": false,
+   "repo": "kroonen-ai/kai-decider-35b-qwen4",
+   "base": "Qwen/Qwen4-35B-A3B",
+   "nota": null,
+   "punti": 57.8,
+   "pubblico": 55.72,
+   "ms": 55.9,
+   "p95": 318.3,
+   "ece": 0.0334,
+   "acc": 0.7305,
+   "aree": {
+    "knowledge": 40.6,
+    "language": 60.1,
+    "retrieval": 58.6,
+    "tools": 77.2,
+    "arts": 38.4
+   },
+   "vision": null,
+   "licenza": "other"
   },
   {
    "id": "jev-35b",
@@ -3750,6 +4279,32 @@
    "licenza": "apache-2.0"
   },
   {
+   "id": "evo-decision-text-4b-v1.1",
+   "nome": "Evo Decision Text 4B v1.1",
+   "org": "",
+   "tipo": "inference technique",
+   "b": 4.5,
+   "stimato": false,
+   "repo": "yujie11112222/evo-decision-text-4b-v1.1",
+   "base": "newsbang/adjudex-4b-v7",
+   "nota": null,
+   "punti": 57.11,
+   "pubblico": 67.87,
+   "ms": 45.1,
+   "p95": 244.7,
+   "ece": 0.048,
+   "acc": 0.8035,
+   "aree": {
+    "knowledge": 51.2,
+    "language": 71.4,
+    "retrieval": 70.7,
+    "tools": 88.1,
+    "arts": 59.5
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
    "id": "simple-jev-qwen3.8-27b",
    "nome": "simple-jev · Qwen3.8-27B (featherless)",
    "org": "",
@@ -3828,6 +4383,32 @@
    "licenza": "openmdw-1.1"
   },
   {
+   "id": "hdatf-decision-4b-ko-v1",
+   "nome": "hdatf-Decision-4B-ko v1",
+   "org": "",
+   "tipo": "LoRA",
+   "b": 4.5,
+   "stimato": false,
+   "repo": "Hdatf/hdatf-Decision-4B-ko-v1",
+   "base": "newsbang/adjudex-4b-v7",
+   "nota": null,
+   "punti": 56.5,
+   "pubblico": 67.63,
+   "ms": 46.6,
+   "p95": 244.7,
+   "ece": 0.064,
+   "acc": 0.8015,
+   "aree": {
+    "knowledge": 50.8,
+    "language": 71.4,
+    "retrieval": 70.3,
+    "tools": 88.1,
+    "arts": 58.5
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
    "id": "rune-26b-a4b-v3",
    "nome": "Surogate Rune 26B-A4B v3",
    "org": "Surogate",
@@ -3855,6 +4436,61 @@
     "ms": 143.4
    },
    "licenza": "apache-2.0"
+  },
+  {
+   "id": "gs1-9b-v1",
+   "nome": "GS1 9B v1",
+   "org": "Beijing Institute for General Artificial Intelligence",
+   "tipo": "full fine-tune",
+   "b": 8.8,
+   "stimato": false,
+   "repo": "bigai/GS1-9B",
+   "base": null,
+   "nota": null,
+   "punti": 56.39,
+   "pubblico": 82.19,
+   "ms": 102.8,
+   "p95": 609.7,
+   "ece": 0.0178,
+   "acc": 0.8693,
+   "aree": {
+    "knowledge": 72.8,
+    "language": 90,
+    "retrieval": 80.1,
+    "tools": 92.1,
+    "arts": 72.3
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
+   "id": "linden-4b",
+   "nome": "Linden-4B",
+   "org": "",
+   "tipo": "inference technique",
+   "b": 4.5,
+   "stimato": false,
+   "repo": "OrilinZ/Linden-4B",
+   "base": "inclusionAI/SingVL_S1_4B",
+   "nota": null,
+   "punti": 56.27,
+   "pubblico": 70.07,
+   "ms": 194.6,
+   "p95": 609.1,
+   "ece": 0.0914,
+   "acc": 0.7939,
+   "aree": {
+    "knowledge": 54.1,
+    "language": 71.7,
+    "retrieval": 76.3,
+    "tools": 87.1,
+    "arts": 63.9
+   },
+   "vision": {
+    "punti": 68.9,
+    "ms": 634.3
+   },
+   "licenza": null
   },
   {
    "id": "synack-decide-26b-a4b-v7",
@@ -3961,35 +4597,6 @@
    "licenza": "apache-2.0"
   },
   {
-   "id": "dawdun-4b-v1",
-   "nome": "DawDun-4B v1",
-   "org": "",
-   "tipo": "full fine-tune",
-   "b": 4.5,
-   "stimato": false,
-   "repo": "Doffe/DawDun-4B-v1",
-   "base": "Qwen/Qwen3.5-4B",
-   "nota": null,
-   "punti": 55.89,
-   "pubblico": 68.5,
-   "ms": 43.3,
-   "p95": 349.7,
-   "ece": 0.0383,
-   "acc": 0.7862,
-   "aree": {
-    "knowledge": 50.6,
-    "language": 72.4,
-    "retrieval": 74.7,
-    "tools": 86.8,
-    "arts": 58.7
-   },
-   "vision": {
-    "punti": 65.5,
-    "ms": 117.4
-   },
-   "licenza": "cc-by-nc-4.0"
-  },
-  {
    "id": "valen-1.5-9b",
    "nome": "Valen-Decision 1.5 9B",
    "org": "Valen",
@@ -4017,6 +4624,35 @@
     "ms": 152.5
    },
    "licenza": "apache-2.0"
+  },
+  {
+   "id": "willow-4b-adc0a49",
+   "nome": "Willow-4B",
+   "org": "",
+   "tipo": "inference technique",
+   "b": 4.5,
+   "stimato": false,
+   "repo": "OrilinZ/Willow-4B",
+   "base": null,
+   "nota": null,
+   "punti": 55.84,
+   "pubblico": 70.31,
+   "ms": 199.4,
+   "p95": 615,
+   "ece": 0.1142,
+   "acc": 0.7953,
+   "aree": {
+    "knowledge": 54,
+    "language": 71.9,
+    "retrieval": 76.8,
+    "tools": 87.4,
+    "arts": 64.2
+   },
+   "vision": {
+    "punti": 69.1,
+    "ms": 651.1
+   },
+   "licenza": null
   },
   {
    "id": "boole-4b",
@@ -4233,30 +4869,30 @@
    "licenza": "apache-2.0"
   },
   {
-   "id": "gs1-9b",
-   "nome": "GS1 9B",
-   "org": "Beijing Institute for General Artificial Intelligence",
-   "tipo": "full fine-tune",
-   "b": 8.8,
+   "id": "artemis-decision-9b",
+   "nome": "Artemis-Decision-9B",
+   "org": "TurinTech AI",
+   "tipo": "LoRA",
+   "b": 9,
    "stimato": false,
-   "repo": "bigai/GS1-9B",
-   "base": null,
+   "repo": "turintech/Artemis-Decision-9B",
+   "base": "Qwen/Qwen3.5-9B",
    "nota": null,
-   "punti": 54.92,
-   "pubblico": 70.45,
-   "ms": 101.7,
-   "p95": 598.1,
-   "ece": 0.0331,
-   "acc": 0.8143,
+   "punti": 54.89,
+   "pubblico": 64.35,
+   "ms": 108.2,
+   "p95": 248.8,
+   "ece": 0.0944,
+   "acc": 0.7605,
    "aree": {
-    "knowledge": 56,
-    "language": 72.6,
-    "retrieval": 75.6,
-    "tools": 87.6,
-    "arts": 60.6
+    "knowledge": 49.9,
+    "language": 62,
+    "retrieval": 73.6,
+    "tools": 83,
+    "arts": 55.3
    },
    "vision": null,
-   "licenza": "apache-2.0"
+   "licenza": "cc-by-nc-4.0"
   },
   {
    "id": "startlux-decision-v1.1-4b-instant",
@@ -4447,6 +5083,32 @@
    "licenza": "apache-2.0"
   },
   {
+   "id": "lion",
+   "nome": "LION-4B-V1.0",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 4.2,
+   "stimato": false,
+   "repo": "SEAS-AI/LION-4B-V1.0",
+   "base": null,
+   "nota": null,
+   "punti": 53.92,
+   "pubblico": 65.56,
+   "ms": 61.5,
+   "p95": 288.8,
+   "ece": 0.0164,
+   "acc": 0.7738,
+   "aree": {
+    "knowledge": 47,
+    "language": 68.5,
+    "retrieval": 76.3,
+    "tools": 79,
+    "arts": 59.8
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
    "id": "cerno-4b-v1.2",
    "nome": "Cerno 4B v1.2",
    "org": "",
@@ -4468,32 +5130,6 @@
     "retrieval": 70.5,
     "tools": 87.9,
     "arts": 49.6
-   },
-   "vision": null,
-   "licenza": "apache-2.0"
-  },
-  {
-   "id": "evo-decision-text-4b-v1",
-   "nome": "Evo Decision Text 4B v1",
-   "org": "",
-   "tipo": "LoRA",
-   "b": 4.5,
-   "stimato": false,
-   "repo": "yujie11112222/evo-decision-text-4b-v1",
-   "base": "PelaAI/KnowLine-4B-Gen5.5",
-   "nota": null,
-   "punti": 53.68,
-   "pubblico": 64.78,
-   "ms": 47.3,
-   "p95": 215,
-   "ece": 0.0404,
-   "acc": 0.7724,
-   "aree": {
-    "knowledge": 45.4,
-    "language": 67.4,
-    "retrieval": 70.7,
-    "tools": 84.4,
-    "arts": 60.3
    },
    "vision": null,
    "licenza": "apache-2.0"
@@ -4552,6 +5188,32 @@
    },
    "vision": null,
    "licenza": "apache-2.0"
+  },
+  {
+   "id": "luopan-4b-v1.1",
+   "nome": "Luopan 4B v1.1",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 4.2,
+   "stimato": false,
+   "repo": "SEAS-AI/luopan-4b-v1.1",
+   "base": "Qwen/Qwen3.5-4B",
+   "nota": null,
+   "punti": 53.11,
+   "pubblico": 71.71,
+   "ms": 47.3,
+   "p95": 183.9,
+   "ece": 0.0268,
+   "acc": 0.8124,
+   "aree": {
+    "knowledge": 58.2,
+    "language": 74.1,
+    "retrieval": 75.1,
+    "tools": 87.5,
+    "arts": 64.8
+   },
+   "vision": null,
+   "licenza": "cc-by-nc-4.0"
   },
   {
    "id": "onejev1.6-9b",
@@ -4794,6 +5456,32 @@
    "licenza": "cc-by-nc-4.0"
   },
   {
+   "id": "gs1-4b-v1",
+   "nome": "GS1 4B v1",
+   "org": "Beijing Institute for General Artificial Intelligence",
+   "tipo": "full fine-tune",
+   "b": 4.7,
+   "stimato": false,
+   "repo": "bigai/GS1-4B",
+   "base": null,
+   "nota": null,
+   "punti": 52.34,
+   "pubblico": 79.89,
+   "ms": 101.6,
+   "p95": 598.6,
+   "ece": 0.0329,
+   "acc": 0.857,
+   "aree": {
+    "knowledge": 69.4,
+    "language": 86.3,
+    "retrieval": 79.2,
+    "tools": 91.4,
+    "arts": 70.9
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
    "id": "jeffan-4b-2010",
    "nome": "Jeffan-4B-2010",
    "org": "",
@@ -4896,6 +5584,58 @@
    },
    "vision": null,
    "licenza": "other"
+  },
+  {
+   "id": "rsi-jev-v7.1-vl-4b",
+   "nome": "RSI-Jev v7.1 VL 4B",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 4.7,
+   "stimato": false,
+   "repo": "shgao/rsi-jev-v7.1-vl-4b",
+   "base": "Qwen/Qwen3.5-4B",
+   "nota": null,
+   "punti": 51.54,
+   "pubblico": 63.04,
+   "ms": 58,
+   "p95": 227.8,
+   "ece": 0.0594,
+   "acc": 0.7657,
+   "aree": {
+    "knowledge": 45.1,
+    "language": 67.1,
+    "retrieval": 69.8,
+    "tools": 83.3,
+    "arts": 48.4
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
+   "id": "flyai-decision-4b",
+   "nome": "FlyAI-Decision-4B",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 4.5,
+   "stimato": false,
+   "repo": "FlyaiLab/FlyAI-Decision-4B",
+   "base": "Qwen/Qwen3.5-4B",
+   "nota": null,
+   "punti": 51.42,
+   "pubblico": 66.34,
+   "ms": 40.5,
+   "p95": 164.9,
+   "ece": 0.0342,
+   "acc": 0.7783,
+   "aree": {
+    "knowledge": 45.5,
+    "language": 70.6,
+    "retrieval": 75.3,
+    "tools": 85.2,
+    "arts": 56.6
+   },
+   "vision": null,
+   "licenza": "cc-by-nc-4.0"
   },
   {
    "id": "vev-4b-v2",
@@ -5005,27 +5745,27 @@
    "licenza": null
   },
   {
-   "id": "gs1-4b",
-   "nome": "GS1 4B",
-   "org": "Beijing Institute for General Artificial Intelligence",
-   "tipo": "full fine-tune",
-   "b": 4.7,
+   "id": "rsi-jev-v7.1-vl-3b",
+   "nome": "RSI-Jev v7.1 VL 3B",
+   "org": "",
+   "tipo": "inference technique",
+   "b": 3.3,
    "stimato": false,
-   "repo": "bigai/GS1-4B",
-   "base": null,
+   "repo": "shgao/rsi-jev-v7.1-vl-3b",
+   "base": "Qwen/Qwen3.5-4B",
    "nota": null,
-   "punti": 50.11,
-   "pubblico": 68.97,
-   "ms": 98.8,
-   "p95": 580.7,
-   "ece": 0.0464,
-   "acc": 0.7974,
+   "punti": 50.09,
+   "pubblico": 62.36,
+   "ms": 39.8,
+   "p95": 153.1,
+   "ece": 0.0393,
+   "acc": 0.7686,
    "aree": {
-    "knowledge": 52.4,
-    "language": 71.1,
-    "retrieval": 75.5,
-    "tools": 87.5,
-    "arts": 59.3
+    "knowledge": 43.2,
+    "language": 66.2,
+    "retrieval": 69.9,
+    "tools": 82.6,
+    "arts": 49.7
    },
    "vision": null,
    "licenza": "apache-2.0"
@@ -5057,32 +5797,6 @@
     "punti": 63.2,
     "ms": 117.7
    },
-   "licenza": "apache-2.0"
-  },
-  {
-   "id": "rsi-jev-v7.0-vl-4b",
-   "nome": "RSI-Jev v7.0 VL 4B",
-   "org": "",
-   "tipo": "full fine-tune",
-   "b": 4.7,
-   "stimato": false,
-   "repo": "shgao/rsi-jev-v7.0-vl-4b",
-   "base": "Qwen/Qwen3.5-4B",
-   "nota": null,
-   "punti": 49.93,
-   "pubblico": 60.61,
-   "ms": 63.6,
-   "p95": 234.2,
-   "ece": 0.031,
-   "acc": 0.7599,
-   "aree": {
-    "knowledge": 42.3,
-    "language": 62.6,
-    "retrieval": 67.8,
-    "tools": 82.4,
-    "arts": 48.4
-   },
-   "vision": null,
    "licenza": "apache-2.0"
   },
   {
@@ -5141,32 +5855,6 @@
    "licenza": "apache-2.0"
   },
   {
-   "id": "rsi-jev-v7.0-vl-3b",
-   "nome": "RSI-Jev v7.0 VL 3B",
-   "org": "",
-   "tipo": "full fine-tune",
-   "b": 3.3,
-   "stimato": false,
-   "repo": "shgao/rsi-jev-v7.0-vl-3b",
-   "base": "Qwen/Qwen3.5-4B",
-   "nota": null,
-   "punti": 49.68,
-   "pubblico": 60,
-   "ms": 97.4,
-   "p95": 459.8,
-   "ece": 0.0263,
-   "acc": 0.7587,
-   "aree": {
-    "knowledge": 40.8,
-    "language": 62.1,
-    "retrieval": 67.7,
-    "tools": 81.9,
-    "arts": 48.8
-   },
-   "vision": null,
-   "licenza": "apache-2.0"
-  },
-  {
    "id": "joshua-diffusion-full",
    "nome": "JoshuaSP diffusiongemma (open-jev)",
    "org": "",
@@ -5188,6 +5876,32 @@
     "retrieval": 58.4,
     "tools": 70.2,
     "arts": 32
+   },
+   "vision": null,
+   "licenza": null
+  },
+  {
+   "id": "probnya-4b",
+   "nome": "ProbNya-4B",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 4.5,
+   "stimato": false,
+   "repo": "pipazi/ProbNya-4B",
+   "base": "Qwen/Qwen3.5-4B",
+   "nota": null,
+   "punti": 49.53,
+   "pubblico": 55.95,
+   "ms": 36.4,
+   "p95": 163.5,
+   "ece": 0.1193,
+   "acc": 0.7174,
+   "aree": {
+    "knowledge": 33.9,
+    "language": 61.9,
+    "retrieval": 63.1,
+    "tools": 79.1,
+    "arts": 41.3
    },
    "vision": null,
    "licenza": null
@@ -5243,6 +5957,32 @@
     "retrieval": 64,
     "tools": 73.4,
     "arts": 37.8
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
+   "id": "lgd-branch-4b",
+   "nome": "lgd-branch-4B",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 4.2,
+   "stimato": false,
+   "repo": "dream-only/lgd-branch-4B",
+   "base": "Qwen/Qwen3.5-4B",
+   "nota": null,
+   "punti": 49.06,
+   "pubblico": 66.12,
+   "ms": 187.8,
+   "p95": 1959.7,
+   "ece": 0.0502,
+   "acc": 0.7757,
+   "aree": {
+    "knowledge": 43.9,
+    "language": 70.3,
+    "retrieval": 73.2,
+    "tools": 86.4,
+    "arts": 61.5
    },
    "vision": null,
    "licenza": "apache-2.0"
@@ -5378,6 +6118,32 @@
     "punti": 52,
     "ms": 145.9
    },
+   "licenza": "other"
+  },
+  {
+   "id": "kai-decider-26b-inkling2-mini",
+   "nome": "Kai Decider 26B (Inkling 2 Mini)",
+   "org": "Kroonen AI",
+   "tipo": "LoRA",
+   "b": 26.4,
+   "stimato": false,
+   "repo": "kroonen-ai/kai-decider-26b-inkling2-mini",
+   "base": "thinkingmachines/Inkling-2-Mini",
+   "nota": null,
+   "punti": 47.79,
+   "pubblico": 48.69,
+   "ms": 175.4,
+   "p95": 1446.3,
+   "ece": 0.0369,
+   "acc": 0.7106,
+   "aree": {
+    "knowledge": 33,
+    "language": 52.3,
+    "retrieval": 50.1,
+    "tools": 71.5,
+    "arts": 35.4
+   },
+   "vision": null,
    "licenza": "other"
   },
   {
@@ -5592,32 +6358,6 @@
    "licenza": "apache-2.0"
   },
   {
-   "id": "lp-decision-2b",
-   "nome": "LP-Decision-2B",
-   "org": "Listening Post",
-   "tipo": "inference technique",
-   "b": 2.2,
-   "stimato": false,
-   "repo": "listeningpost/LP-Decision-2B",
-   "base": "chiranko/PKU-KCL-Meteor-v1.5-2B",
-   "nota": null,
-   "punti": 46.58,
-   "pubblico": 66.13,
-   "ms": 33.6,
-   "p95": 10497.9,
-   "ece": 0.0518,
-   "acc": 0.7751,
-   "aree": {
-    "knowledge": 46.8,
-    "language": 66,
-    "retrieval": 76.6,
-    "tools": 86.7,
-    "arts": 58
-   },
-   "vision": null,
-   "licenza": "cc-by-nc-4.0"
-  },
-  {
    "id": "winnow-12b-q8",
    "nome": "Winnow-12B",
    "org": "",
@@ -5645,6 +6385,32 @@
     "ms": 567.5
    },
    "licenza": "apache-2.0"
+  },
+  {
+   "id": "lp-decision-2b-f09fbf6",
+   "nome": "LP-Decision-2B",
+   "org": "Listening Post",
+   "tipo": "inference technique",
+   "b": 2.2,
+   "stimato": false,
+   "repo": "listeningpost/LP-Decision-2B",
+   "base": "chiranko/PKU-KCL-Meteor-v1.5-2B",
+   "nota": null,
+   "punti": 46.53,
+   "pubblico": 66.13,
+   "ms": 33,
+   "p95": 10122.7,
+   "ece": 0.0518,
+   "acc": 0.7751,
+   "aree": {
+    "knowledge": 46.8,
+    "language": 66,
+    "retrieval": 76.6,
+    "tools": 86.7,
+    "arts": 58
+   },
+   "vision": null,
+   "licenza": "cc-by-nc-4.0"
   },
   {
    "id": "aplomb-2",
@@ -5937,6 +6703,32 @@
    },
    "vision": null,
    "licenza": "apache-2.0"
+  },
+  {
+   "id": "votum-4b-bidir",
+   "nome": "Votum-4B-bidir",
+   "org": "Ethinc",
+   "tipo": "LoRA",
+   "b": 4.5,
+   "stimato": false,
+   "repo": "Ethinc/Votum-4B-bidir",
+   "base": "Qwen/Qwen3.5-4B",
+   "nota": null,
+   "punti": 45.52,
+   "pubblico": 62.62,
+   "ms": 84.9,
+   "p95": 123.1,
+   "ece": 0.0599,
+   "acc": 0.7659,
+   "aree": {
+    "knowledge": 39.8,
+    "language": 65.8,
+    "retrieval": 73.5,
+    "tools": 85.3,
+    "arts": 50.4
+   },
+   "vision": null,
+   "licenza": "cc-by-nc-4.0"
   },
   {
    "id": "clef-omni",
@@ -6679,6 +7471,32 @@
    "licenza": "cc-by-nc-4.0"
   },
   {
+   "id": "tractus-decision-9b",
+   "nome": "Tractus-decision-9B",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 9,
+   "stimato": false,
+   "repo": "Ethan33X/Tractus-decision-9B",
+   "base": "Qwen/Qwen3.5-9B-Base",
+   "nota": null,
+   "punti": 39.86,
+   "pubblico": 44.9,
+   "ms": 23.2,
+   "p95": 130.8,
+   "ece": 0.0471,
+   "acc": 0.6872,
+   "aree": {
+    "knowledge": 31.6,
+    "language": 50.5,
+    "retrieval": 43.2,
+    "tools": 61.7,
+    "arts": 37.8
+   },
+   "vision": null,
+   "licenza": "other"
+  },
+  {
    "id": "decision-4b-v1.6",
    "nome": "FlyMy.AI Decision 4B v1.6",
    "org": "FlyMy.AI",
@@ -6726,32 +7544,6 @@
     "retrieval": 67,
     "tools": 85.7,
     "arts": 47.5
-   },
-   "vision": null,
-   "licenza": "apache-2.0"
-  },
-  {
-   "id": "gs1-2b",
-   "nome": "GS1 2B",
-   "org": "Beijing Institute for General Artificial Intelligence",
-   "tipo": "full fine-tune",
-   "b": 2.3,
-   "stimato": false,
-   "repo": "bigai/GS1-2B",
-   "base": null,
-   "nota": null,
-   "punti": 39.72,
-   "pubblico": 62.22,
-   "ms": 75.8,
-   "p95": 440.6,
-   "ece": 0.0585,
-   "acc": 0.7555,
-   "aree": {
-    "knowledge": 41.8,
-    "language": 63.7,
-    "retrieval": 71.2,
-    "tools": 83.6,
-    "arts": 54.2
    },
    "vision": null,
    "licenza": "apache-2.0"
@@ -6810,6 +7602,32 @@
    },
    "vision": null,
    "licenza": "cc-by-nc-4.0"
+  },
+  {
+   "id": "gs1-2b-v1",
+   "nome": "GS1 2B v1",
+   "org": "Beijing Institute for General Artificial Intelligence",
+   "tipo": "full fine-tune",
+   "b": 2.3,
+   "stimato": false,
+   "repo": "bigai/GS1-2B",
+   "base": null,
+   "nota": null,
+   "punti": 39.33,
+   "pubblico": 73.4,
+   "ms": 76.6,
+   "p95": 444.7,
+   "ece": 0.0453,
+   "acc": 0.8123,
+   "aree": {
+    "knowledge": 57.1,
+    "language": 78.2,
+    "retrieval": 76.3,
+    "tools": 90.8,
+    "arts": 65.6
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
   },
   {
    "id": "classone-qwen3.5-9b",
@@ -7778,6 +8596,32 @@
    "licenza": null
   },
   {
+   "id": "tractus-decision-4b",
+   "nome": "Tractus-decision-4B",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 4.8,
+   "stimato": false,
+   "repo": "Ethan33X/Tractus-decision-4B",
+   "base": "Qwen/Qwen3.5-4B-Base",
+   "nota": null,
+   "punti": 32.46,
+   "pubblico": 38.91,
+   "ms": 15.3,
+   "p95": 82.2,
+   "ece": 0.0657,
+   "acc": 0.6521,
+   "aree": {
+    "knowledge": 25.8,
+    "language": 43.5,
+    "retrieval": 38.3,
+    "tools": 56.9,
+    "arts": 29.2
+   },
+   "vision": null,
+   "licenza": "other"
+  },
+  {
    "id": "jevstral-8b",
    "nome": "Jevstral 8B",
    "org": "",
@@ -7856,6 +8700,32 @@
    "licenza": null
   },
   {
+   "id": "gs1-0.8b-v1",
+   "nome": "GS1 0.8B v1",
+   "org": "Beijing Institute for General Artificial Intelligence",
+   "tipo": "full fine-tune",
+   "b": 0.9,
+   "stimato": false,
+   "repo": "bigai/GS1-0.8B",
+   "base": null,
+   "nota": null,
+   "punti": 31.78,
+   "pubblico": 66.16,
+   "ms": 76.8,
+   "p95": 444.9,
+   "ece": 0.0419,
+   "acc": 0.7716,
+   "aree": {
+    "knowledge": 46.1,
+    "language": 68.3,
+    "retrieval": 72.6,
+    "tools": 87.9,
+    "arts": 59.7
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
    "id": "intelif-qwen3-4b",
    "nome": "Intelif Qwen3-4B",
    "org": "",
@@ -7932,32 +8802,6 @@
    },
    "vision": null,
    "licenza": "cc-by-nc-4.0"
-  },
-  {
-   "id": "gs1-0.8b",
-   "nome": "GS1 0.8B",
-   "org": "Beijing Institute for General Artificial Intelligence",
-   "tipo": "full fine-tune",
-   "b": 0.9,
-   "stimato": false,
-   "repo": "bigai/GS1-0.8B",
-   "base": null,
-   "nota": null,
-   "punti": 31.09,
-   "pubblico": 56.12,
-   "ms": 75.3,
-   "p95": 434.4,
-   "ece": 0.0501,
-   "acc": 0.7156,
-   "aree": {
-    "knowledge": 33.3,
-    "language": 56.3,
-    "retrieval": 68.6,
-    "tools": 79.3,
-    "arts": 47.5
-   },
-   "vision": null,
-   "licenza": "apache-2.0"
   },
   {
    "id": "vela3.1-fast",
@@ -9012,7 +9856,7 @@
    "licenza": "cc-by-nc-4.0"
   },
   {
-   "id": "sysone-micro-v1-e2",
+   "id": "sysone-micro-v1",
    "nome": "SysOne-Micro v1",
    "org": "",
    "tipo": "full fine-tune",
@@ -9021,18 +9865,18 @@
    "repo": "sulabhkatiyar/SysOne-Micro-v1",
    "base": "jhu-clsp/ettin-encoder-68m",
    "nota": null,
-   "punti": 22.82,
-   "pubblico": 41.98,
-   "ms": 42.7,
-   "p95": 128.7,
-   "ece": 0.1075,
-   "acc": 0.6433,
+   "punti": 22.94,
+   "pubblico": 42.74,
+   "ms": 7.3,
+   "p95": 58.9,
+   "ece": 0.1187,
+   "acc": 0.6465,
    "aree": {
-    "knowledge": 27.5,
-    "language": 32.9,
-    "retrieval": 54,
-    "tools": 61.3,
-    "arts": 43.3
+    "knowledge": 27.8,
+    "language": 33.5,
+    "retrieval": 55.9,
+    "tools": 62.3,
+    "arts": 43.1
    },
    "vision": null,
    "licenza": "mit"
@@ -9377,6 +10221,32 @@
    },
    "vision": null,
    "licenza": "apache-2.0"
+  },
+  {
+   "id": "tractus-decision-2b",
+   "nome": "Tractus-decision-2B",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 1.9,
+   "stimato": false,
+   "repo": "Ethan33X/Tractus-decision-2B",
+   "base": "Qwen/Qwen3.5-2B-Base",
+   "nota": null,
+   "punti": 19.13,
+   "pubblico": 26.45,
+   "ms": 10.6,
+   "p95": 49.2,
+   "ece": 0.0368,
+   "acc": 0.5592,
+   "aree": {
+    "knowledge": 13.7,
+    "language": 28,
+    "retrieval": 33.3,
+    "tools": 43.1,
+    "arts": 11.1
+   },
+   "vision": null,
+   "licenza": "other"
   },
   {
    "id": "lp-decision-150m",
@@ -10085,6 +10955,32 @@
    },
    "vision": null,
    "licenza": "apache-2.0"
+  },
+  {
+   "id": "tractus-decision-0.8b",
+   "nome": "Tractus-decision-0.8B",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 1,
+   "stimato": false,
+   "repo": "Ethan33X/Tractus-decision-0.8B",
+   "base": "Qwen/Qwen3.5-0.8B-Base",
+   "nota": null,
+   "punti": 12.99,
+   "pubblico": 15.59,
+   "ms": 7.5,
+   "p95": 35.9,
+   "ece": 0.2458,
+   "acc": 0.4796,
+   "aree": {
+    "knowledge": 6.6,
+    "language": 20.3,
+    "retrieval": 18,
+    "tools": 23.4,
+    "arts": 7.5
+   },
+   "vision": null,
+   "licenza": "other"
   },
   {
    "id": "intern-decision-0.8b",
