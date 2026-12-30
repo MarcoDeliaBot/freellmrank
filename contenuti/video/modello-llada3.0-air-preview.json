@@ -1,0 +1,136 @@
+{
+ "nome": "modello-llada3.0-air-preview",
+ "titolo": "LLaDA3.0-Air-Preview: Hardware Needed and How to Run It Free",
+ "miniatura": [
+  "~78 GB memory",
+  "124.9B parameters"
+ ],
+ "descrizione": "LLaDA3.0-Air-Preview is a 124.9 billion parameter vision-language model with 5.6 billion active per token. It offers self-speculative decoding that speeds up generation by up to 3.27×.\n\nSize: 124.9 billion parameters (5.6 billion active per token) · context window of 256K tokens · memory at 4-bit about 78 GB.\nRTX 5090 + 64 GB RAM: about 33 tokens/s\nMac M4 Max 128 GB: about 65 tokens/s\nNVIDIA DGX Spark 128 GB: about 49 tokens/s\nRyzen AI Max+ 395 128 GB: about 46 tokens/s\nMac Studio M3 Ultra 512 GB: about 80 tokens/s\nModel card: https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "LLaDA3.0-Air-Preview",
+  "InclusionAI"
+ ],
+ "condividi": "LLaDA3.0-Air-Preview by InclusionAI: 124.9B parameters, about 78 GB at 4-bit; smallest home machine that holds it: RTX PRO 6000 Blackwell. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "LLaDA3.0-Air-Preview: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "LLaDA3.0-Air-Preview: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "LLaDA3.0-Air-Preview: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "LLaDA3.0-Air-Preview : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "LLaDA3.0-Air-Preview: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "LLaDA3.0-Air-Preview",
+    "gb": 78,
+    "scheda": {
+     "id": "rtxpro6000",
+     "nome": "RTX PRO 6000 Blackwell",
+     "gb": 96,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "LLaDA3.0-Air-Preview",
+    "vel": 33,
+    "dove": "ram"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "LLaDA3.0-Air-Preview",
+    "vel": 65,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "LLaDA3.0-Air-Preview",
+    "vel": 49,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "LLaDA3.0-Air-Preview",
+    "vel": 46,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "LLaDA3.0-Air-Preview",
+    "vel": 80,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "miniaturaFatta": "~78 GB memory",
+ "voce": [
+  "LLaDA3.0-Air-Preview runs three times faster than standard decoding. It does this without a separate draft model.",
+  "What do you need to run it at home? At 4-bit it takes about 78 gigabytes of memory. The smallest home machine that holds it fully is an RTX PRO 6000 Blackwell. On an RTX 50 90 with 64 gigabytes of RAM it writes about 33 tokens per second. On the Mac M4 Max 128 GB it writes about 65 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the MIT license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "According to InclusionAI, LLaDA3.0-Air-Preview is a vision-language model built on the Ling-3.2-Air backbone. It contains 124.9 billion parameters and uses a mixture-of-experts design, with 5.6 billion active per token. The model can handle up to 256K tokens in a single context, enabling long multimodal conversations. It integrates a vision encoder alongside the text decoder, so you can feed images and ask questions in the same request. The architecture combines hybrid attention called KDA with a gated MLA, allowing tokens to attend both forward and backward inside blocks while keeping causal order across blocks. This makes it a powerful option for anyone who wants a single model that understands both language and visual data.",
+  "The standout feature is self-speculative decoding, abbreviated Self-Spec. The model drafts a block of tokens in parallel using block diffusion, then runs a single autoregressive pass to verify those drafts. Because the verification uses the same backbone, there is no need for a separate draft model, which simplifies deployment. The correction head rescales draft candidates using earlier tokens, improving quality without extra compute. According to the model card, this approach yields end-to-end speedups of 3.27× on general tasks, 2.44× on agentic tasks, and 2.58× on vision-language tasks compared with pure autoregressive decoding. The design keeps causal order across blocks while allowing richer context inside each block, delivering both speed and accuracy.",
+  "In its evaluation the model was run on 19 benchmarks covering reasoning, coding, tool use and vision. The model card reports a reasoning score of 93.33 on the AIME 2026 benchmark and 86.11 on GPQA Diamond, placing it among the higher-scoring systems for pure text reasoning. Vision and tool use are strong as well, with a 90.82 score on OmniDocBench 1.5 and 73.03 on Terminal-Bench 2.1. Across the full suite, the model achieved a 1496.90 score on GDPval-AA v2.1, the highest numeric result in the list. Speed measurements show average end-to-end improvements of 3.27× for general workloads, 2.44× for agentic tasks, and 2.58× for vision-language tasks when using Self-Spec.",
+  "The biggest strength is the parallel drafting that gives the model a three-fold speed advantage on many tasks while keeping quality high, especially in reasoning and vision-language benchmarks. Its scores on AIME, GPQA Diamond and OmniDocBench show it can handle complex logic and visual question answering. However, the model card warns that visual label and unit calculations can be off, so you should double-check small labels and numbers in image-based outputs. Speedups also vary with workload and serving settings, and the tool-use component can execute calls that need careful permission checks. Overall, it delivers strong performance but requires the usual vigilance when using AI for factual or consequential decisions.",
+  "LLaDA3.0-Air-Preview is released under the MIT license, so the weights are free to download and run. Its size of 124.9 billion parameters makes it appealing for hobbyists with a capable GPU who want to experiment with a state-of-the-art vision-language system without paying for an API. Researchers exploring multimodal reasoning can benefit from the strong benchmark scores and the built-in self-speculative decoding. Developers building tool-calling agents will find the integrated vision encoder useful for image-based tasks. In short, anyone who wants a free, large-scale model that handles both text and images, and who can meet the hardware requirements, should give LLaDA3.0-Air-Preview a try.",
+  "Compare LLaDA3.0 Air Preview with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-llada3.0-air-preview",
+ "pubblicato": "2026-12-30"
+}

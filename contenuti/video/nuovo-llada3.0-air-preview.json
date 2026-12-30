@@ -1,0 +1,79 @@
+{
+ "nome": "nuovo-llada3.0-air-preview",
+ "titolo": "LLaDA3.0-Air-Preview: 125B parameters, free to download #Shorts",
+ "descrizione": "LLaDA3.0-Air-Preview by InclusionAI came out on 30 Dec 2026, with open weights on Hugging Face. At 4-bit it needs about 78 GB of memory.\nCompare it with every free model: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "LLaDA3.0-Air-Preview"
+ ],
+ "condividi": "LLaDA3.0-Air-Preview is out: 125B parameters and open weights. At 4-bit it needs about 78 GB, so the smallest card that holds it fully is the RTX PRO 6000 Blackwell. https://freellmarena.com",
+ "lingua": "en",
+ "localizzazioni": {
+  "it": {
+   "titolo": "LLaDA3.0-Air-Preview: 125 miliardi di parametri, gratis #Shorts",
+   "descrizione": "LLaDA3.0-Air-Preview di InclusionAI è uscito il 30 dicembre 2026, con i pesi aperti su Hugging Face. A 4 bit servono circa 78 GB di memoria.\nConfrontalo con tutti i modelli gratis: https://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "LLaDA3.0-Air-Preview: 125 mil millones de parámetros, gratis #Shorts",
+   "descrizione": "LLaDA3.0-Air-Preview de InclusionAI salió el 30 de diciembre de 2026, con pesos abiertos en Hugging Face. A 4 bits necesita unos 78 GB de memoria.\nCompáralo con todos los modelos gratis: https://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "LLaDA3.0-Air-Preview: 125 Mrd. Parameter, kostenlos #Shorts",
+   "descrizione": "LLaDA3.0-Air-Preview von InclusionAI ist am 30. Dezember 2026 erschienen, mit offenen Gewichten auf Hugging Face. Mit 4 Bit braucht es etwa 78 GB Speicher.\nVergleiche es mit allen kostenlosen Modellen: https://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "LLaDA3.0-Air-Preview : 125 milliards de paramètres, gratuit #Shorts",
+   "descrizione": "LLaDA3.0-Air-Preview de InclusionAI est sorti le 30 décembre 2026, avec des poids ouverts sur Hugging Face. En 4 bits, il faut environ 78 Go de mémoire.\nComparez-le à tous les modèles gratuits : https://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "LLaDA3.0-Air-Preview: 125 bilhões de parâmetros, grátis #Shorts",
+   "descrizione": "LLaDA3.0-Air-Preview da InclusionAI saiu em 30 de dezembro de 2026, com pesos abertos no Hugging Face. Em 4 bits precisa de cerca de 78 GB de memória.\nCompare com todos os modelos grátis: https://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "LLaDA3.0-Air-Preview",
+    "gb": 78,
+    "scheda": {
+     "id": "rtxpro6000",
+     "nome": "RTX PRO 6000 Blackwell",
+     "gb": 96,
+     "tiene": true
+    }
+   }
+  ],
+  "schede": [
+   {
+    "id": "rtx6000ada",
+    "nome": "RTX 6000 Ada",
+    "gb": 48,
+    "tiene": false
+   },
+   {
+    "id": "m4pro-64",
+    "nome": "Mac mini M4 Pro 64 GB",
+    "gb": 64,
+    "tiene": false
+   },
+   {
+    "id": "rtxpro6000",
+    "nome": "RTX PRO 6000 Blackwell",
+    "gb": 96,
+    "tiene": true
+   }
+  ]
+ },
+ "voce": [
+  "A new free AI model with 125 billion parameters.",
+  "It comes from InclusionAI, with open weights.",
+  "Can your PC run it? At 4-bit it needs about 78 gigabytes. You need at least an RTX PRO 6000 Blackwell.",
+  "It reads up to 256 thousand tokens at once.",
+  "Compare it with every free model.",
+  "Find it all on FreeLLMArena. Link in bio."
+ ],
+ "release": "video-nuovo-llada3.0-air-preview",
+ "pubblicato": "2026-12-30"
+}
