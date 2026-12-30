@@ -1,0 +1,26 @@
+{
+ "nome": "2026-12-30-openbmb-launches-minicpm-o-5-5-model-on-hugging-face",
+ "titolo": "openbmb launches MiniCPM-o-5_5 model on Hugging Face",
+ "descr": "The model is listed under the repository openbmb/MiniCPM-o-5_5 and includes token definitions such as <|im_end|> for end of sequence, <unk> for unknown tokens, ",
+ "tema": "LLMs",
+ "paragrafi": [
+  "The model is listed under the repository openbmb/MiniCPM-o-5_5 and includes token definitions such as <|im_end|> for end of sequence, <unk> for unknown tokens, and <|endoftext|> for padding.",
+  "The release includes a chat template written in Jinja that formats messages, handles images, videos, audio, and text, and enforces system‑message rules.",
+  "The template also defines how tool calls should be formatted if the model is used with function‑calling capabilities."
+ ],
+ "perche": [
+  "The addition of MiniCPM-o-5_5 expands the pool of free, openly available language models for developers and researchers. Those seeking local or low‑cost AI solutions gain another option that can be run from the Hugging Face ecosystem."
+ ],
+ "pubblicato": "2026-12-30",
+ "titoloFonte": "openbmb releases MiniCPM-o-5_5 on Hugging Face",
+ "fonti": [
+  {
+   "nome": "Hugging Face trending",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "titolo": "openbmb releases MiniCPM-o-5_5 on Hugging Face",
+   "ufficiale": true,
+   "data": "2026-12-28"
+  }
+ ],
+ "frasiTolte": 2
+}
