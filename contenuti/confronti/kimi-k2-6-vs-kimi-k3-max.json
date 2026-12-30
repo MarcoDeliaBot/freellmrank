@@ -1,0 +1,32 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Kimi K2.6",
+    "Kimi K3 (Max)"
+  ],
+  "descr": "Kimi K3 outperforms Kimi K2.6 in Arena scores while both require very large hardware to run.",
+  "risposta": "Kimi K3 is the better model. In a blind vote it wins about 54% of the time. Its chat score is 1488 compared with 1462 for K2.6, giving it a clear lead.",
+  "dimensioni": "Kimi K2.6 totals 1026.9 B with 32.2 B active parameters and needs about 624 GB for a 4-bit download. Kimi K3 is larger at 2779.9 B with 104.6 B active parameters and requires roughly 1686 GB for a 4-bit download. The size difference is significant, with K3 more than double the model weight of K2.6.",
+  "velocita": "Both models exceed the capacity of the listed home hardware. RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB all report that the models do not fit. Consequently, none of these consumer GPUs can run either model fully at 4-bit precision with an 8K context and 64 GB RAM offload.",
+  "gratisA": "Kimi K2.6 can be used for free by downloading the open-weight files and running the model locally. The distribution uses a Modified MIT license, so there are no usage fees once the files are on your machine.",
+  "gratisB": "Kimi K3 is also free to use after download. The model is released under the Kimi K3 license, allowing you to run it at home without any cost.",
+  "sceglieA": "Pick Kimi K2.6 if storage or download bandwidth is a constraint. Its model size and download size are much smaller than K3, making it easier to store and transfer. It still achieves respectable scores across all categories while being the lighter option.",
+  "sceglieB": "Pick Kimi K3 when top performance matters more than model size. It leads K2.6 in chat, coding, vision, and document categories, and its higher Arena rank (26 of 437) reflects broader user preference. Choose it if you can accommodate the larger download and storage requirements.",
+  "categorie": {
+    "Chat": "Kimi K3 leads with a chat score of 1488 versus 1462 for K2.6, making it the stronger conversational model.",
+    "WebDev (coding)": "In coding tasks K3 scores 1659, outpacing K2.6's 1509, so it is the better choice for developers.",
+    "Vision": "For vision tasks K3 scores 1282 against K2.6's 1264, giving it a slight edge.",
+    "Documents": "Document handling sees K3 at 1474 compared with K2.6's 1451, again favoring K3."
+  },
+  "scritto": "2026-12-30",
+  "aggiornato": "2026-12-30",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "Kimi K3 (Max)",
+    "gratisA": "download and run at home · Modified MIT license",
+    "gratisB": "download and run at home · Kimi K3 license",
+    "puntiA": 1462,
+    "puntiB": 1488,
+    "dataArena": "2026-12-28"
+  }
+}

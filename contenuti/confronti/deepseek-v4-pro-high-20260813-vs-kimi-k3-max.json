@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "DeepSeek-V4-Pro (High, 20260813)",
+    "Kimi K3 (Max)"
+  ],
+  "descr": "Kimi K3 vs DeepSeek-V4-Pro: Kimi K3 is ahead in Arena scores.",
+  "risposta": "Kimi K3 is the better model. In blind voting it wins about 53 % of the time. It leads DeepSeek-V4-Pro by 24 chat points. The lead appears in both chat and coding categories.",
+  "dimensioni": "DeepSeek-V4-Pro contains 1598.8 B parameters, of which 74.7 B are active. A 4-bit download requires about 970 GB. Kimi K3 holds 2779.9 B parameters with 104.6 B active and needs roughly 1686 GB for a 4-bit download. Both models store their weights in billions of parameters and use 4-bit quantisation for storage.",
+  "velocita": "The estimated generation speed for both models assumes a 4-bit setup, 8K context and 64 GB system RAM for offload. None of the listed home machines, RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, or Ryzen AI Max+ 395 128 GB, can hold the full model. Consequently, speed cannot be measured on any of these configurations.",
+  "gratisA": "DeepSeek-V4-Pro can be used for free by downloading the weights and running the model locally. The repository is released under an MIT license. It is not available for direct trial on the FreeLLMArena Try & Compare page.",
+  "gratisB": "Kimi K3 can be used for free by downloading the weights and running the model locally. The distribution follows the Kimi K3 license. Like DeepSeek-V4-Pro, it cannot be tried directly on FreeLLMArena’s Try & Compare page.",
+  "sceglieA": "Pick DeepSeek-V4-Pro when a smaller footprint matters. Its download size of about 970 GB is considerably lower than Kimi K3’s 1686 GB, easing storage and bandwidth constraints. The model still achieves a solid chat score of 1464, making it a reasonable choice for projects with limited resources.",
+  "sceglieB": "Choose Kimi K3 if you want the highest performance available among the two. It leads in both chat (1488) and coding (1659) categories, reflecting stronger results in blind human evaluation. The larger download size may be justified for demanding applications that can accommodate the extra storage.",
+  "categorie": {
+    "Chat": "In the Chat arena DeepSeek-V4-Pro scores 1464 while Kimi K3 scores 1488. Kimi K3 is ahead.",
+    "WebDev (coding)": "For coding tasks DeepSeek-V4-Pro reaches 1582 and Kimi K3 reaches 1659. Kimi K3 leads."
+  },
+  "scritto": "2026-12-30",
+  "aggiornato": "2026-12-30",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "Kimi K3 (Max)",
+    "gratisA": "download and run at home · MIT license",
+    "gratisB": "download and run at home · Kimi K3 license",
+    "puntiA": 1464,
+    "puntiB": 1488,
+    "dataArena": "2026-12-28"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "MiMo-V2.5-Pro",
+    "Qwen3.8-Max"
+  ],
+  "descr": "Qwen3.8-Max leads with a higher Arena chat score and stronger coding performance.",
+  "risposta": "Qwen3.8-Max is ahead in the Arena blind vote. It earned 1485 points compared with 1466 for MiMo-V2.5-Pro. The vote margin translates to about 53 % preference for Qwen3.8-Max. MiMo-V2.5-Pro collected 75885 votes while Qwen3.8-Max received 52192 votes, yet Qwen still wins.",
+  "dimensioni": "MiMo-V2.5-Pro weighs 1023.2 B in total, with 42.9 B active parameters. The 4-bit version requires roughly 621 GB to download. Qwen3.8-Max does not publish its size, so no download estimate is available.",
+  "velocita": "Neither model fits within the memory limits of the listed home GPUs or CPUs. RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB all report that the models do not fit. The speed estimate assumes a 4-bit model, 8K context, and 64 GB system RAM for offload, but even with that configuration the models cannot be loaded on any of the listed hardware. Consequently both run only via online services.",
+  "gratisA": "MiMo-V2.5-Pro can be used for free by downloading the weights and running the model locally under an MIT license. The site does not offer a free trial on FreeLLMArena.",
+  "gratisB": "Qwen3.8-Max is available through a free trial quota on Alibaba Cloud for 90 days. The model is distributed under a proprietary license and cannot be tried on FreeLLMArena.",
+  "sceglieA": "Choose MiMo-V2.5-Pro if you need an open-weight model that you can host yourself. The MIT license permits unrestricted modification and redistribution. It may suit projects that require full control over the code despite the large download size.",
+  "sceglieB": "Pick Qwen3.8-Max when higher chat and coding scores matter most. The free Alibaba Cloud trial gives short-term access without installation. It is suited for users who prefer a managed service and do not need open weights.",
+  "categorie": {
+    "Chat": "In the Arena chat category Qwen3.8-Max scores 1485 while MiMo-V2.5-Pro scores 1466, giving Qwen3.8-Max the edge.",
+    "WebDev (coding)": "For coding tasks Qwen3.8-Max achieves 1670 points against 1479 for MiMo-V2.5-Pro, so Qwen3.8-Max leads clearly."
+  },
+  "scritto": "2026-12-30",
+  "aggiornato": "2026-12-30",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "Qwen3.8-Max",
+    "gratisA": "download and run at home · MIT license",
+    "gratisB": "free trial quota on Alibaba Cloud (90 days) · Proprietary license",
+    "puntiA": 1466,
+    "puntiB": 1485,
+    "dataArena": "2026-12-28"
+  }
+}
