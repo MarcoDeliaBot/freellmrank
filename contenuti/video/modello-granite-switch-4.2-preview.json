@@ -1,0 +1,160 @@
+{
+ "nome": "modello-granite-switch-4.2-preview",
+ "titolo": "granite-switch-4.2-preview: How to Run It Free",
+ "miniatura": [
+  "~9 GB memory",
+  "9.6B parameters"
+ ],
+ "descrizione": "Granite Switch 4.2 Preview is a modular 9.6 billion-parameter model with an 128 k token context, offering a Shadow Residual adapter and eleven activation probes. Download it for free from Hugging Face and run it on a consumer GPU.\n\nSize: 9.6 billion parameters · context window of 128K tokens · memory at 4-bit about 9 GB.\nRTX 3060 12 GB + 32 GB RAM: about 37 tokens/s\nRTX 4090 + 64 GB RAM: about 98 tokens/s\nRTX 5090 + 64 GB RAM: about 162 tokens/s\nMac M4 Max 128 GB: about 49 tokens/s\nNVIDIA DGX Spark 128 GB: about 29 tokens/s\nRyzen AI Max+ 395 128 GB: about 27 tokens/s\nMac Studio M3 Ultra 512 GB: about 68 tokens/s\nModel card: https://huggingface.co/ibm-granite/granite-switch-4.2-preview\nEvery free model, compared: https://freellmarena.com",
+ "tag": [
+  "free AI",
+  "open source AI",
+  "local LLM",
+  "granite-switch-4.2-preview",
+  "Ibm-granite"
+ ],
+ "condividi": "granite-switch-4.2-preview by Ibm-granite: 9.6B parameters, about 9 GB at 4-bit; smallest home machine that holds it: RTX 3080 10 GB. https://freellmarena.com",
+ "lingua": "en",
+ "formato": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fps": 24,
+ "copertina": 0,
+ "localizzazioni": {
+  "it": {
+   "titolo": "granite-switch-4.2-preview: novità, hardware necessario, come usarlo gratis",
+   "descrizione": "Il nuovo modello aperto spiegato: cosa fa, quanta memoria serve, dove provarlo gratis.\nhttps://freellmarena.com/it"
+  },
+  "es": {
+   "titolo": "granite-switch-4.2-preview: novedades, hardware necesario, cómo usarlo gratis",
+   "descrizione": "El nuevo modelo abierto explicado: qué hace, cuánta memoria necesita, dónde probarlo gratis.\nhttps://freellmarena.com/es"
+  },
+  "de": {
+   "titolo": "granite-switch-4.2-preview: Neuerungen, nötige Hardware, kostenlos nutzen",
+   "descrizione": "Das neue offene Modell erklärt: was es kann, wie viel Speicher es braucht, wo man es kostenlos testet.\nhttps://freellmarena.com/de"
+  },
+  "fr": {
+   "titolo": "granite-switch-4.2-preview : nouveautés, matériel nécessaire, l’utiliser gratuitement",
+   "descrizione": "Le nouveau modèle ouvert expliqué : ce qu’il fait, la mémoire nécessaire, où l’essayer gratuitement.\nhttps://freellmarena.com/fr"
+  },
+  "pt": {
+   "titolo": "granite-switch-4.2-preview: novidades, hardware necessário, como usar grátis",
+   "descrizione": "O novo modelo aberto explicado: o que faz, quanta memória precisa, onde testar grátis.\nhttps://freellmarena.com/pt"
+  }
+ },
+ "hardware": {
+  "modelli": [
+   {
+    "nome": "granite-switch-4.2-preview",
+    "gb": 9,
+    "scheda": {
+     "id": "rtx3080-10",
+     "nome": "RTX 3080 10 GB",
+     "gb": 10,
+     "tiene": true
+    }
+   }
+  ],
+  "casa": [
+   {
+    "scheda": {
+     "id": "rtx3060-12",
+     "nome": "RTX 3060 12 GB",
+     "gb": 12,
+     "tiene": true
+    },
+    "ram": 32,
+    "modello": "granite-switch-4.2-preview",
+    "vel": 37,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx4090",
+     "nome": "RTX 4090",
+     "gb": 24,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "granite-switch-4.2-preview",
+    "vel": 98,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "rtx5090",
+     "nome": "RTX 5090",
+     "gb": 32,
+     "tiene": true
+    },
+    "ram": 64,
+    "modello": "granite-switch-4.2-preview",
+    "vel": 162,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m4max-128",
+     "nome": "Mac M4 Max 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "granite-switch-4.2-preview",
+    "vel": 49,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "dgxspark",
+     "nome": "NVIDIA DGX Spark 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "granite-switch-4.2-preview",
+    "vel": 29,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "strixhalo-128",
+     "nome": "Ryzen AI Max+ 395 128 GB",
+     "gb": 128,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "granite-switch-4.2-preview",
+    "vel": 27,
+    "dove": "gpu"
+   },
+   {
+    "scheda": {
+     "id": "m3ultra-512",
+     "nome": "Mac Studio M3 Ultra 512 GB",
+     "gb": 512,
+     "tiene": true
+    },
+    "ram": 0,
+    "modello": "granite-switch-4.2-preview",
+    "vel": 68,
+    "dove": "gpu"
+   }
+  ]
+ },
+ "miniaturaFatta": "~9 GB memory",
+ "voce": [
+  "Granite Switch 4.2 Preview packs an 8 b base model, a Shadow Residual adapter and eleven activation probes into a single checkpoint. All of that runs on a 9.6 b parameter model with 128 k token context.",
+  "What do you need to run it at home? At 4-bit it takes about 9 gigabytes of memory. The smallest home machine that holds it fully is an RTX 30 80 10 GB. On an RTX 30 60 12 GB with 32 gigabytes of RAM it writes about 37 tokens per second. On an RTX 40 90 with 64 gigabytes of RAM it writes about 98 tokens per second.",
+  "There is no free API for it yet. The weights are open: you can download them from Hugging Face under the Apache 2.0 license. Arena has not ranked it yet: we add the score as soon as the votes arrive.",
+  "According to the model card, Granite Switch 4.2 Preview is a modular large language model built on the ibm-granite/granite-4.2-8b base. The base has eight billion parameters and a context length of one hundred twenty-eight thousand tokens. The checkpoint adds a Shadow Residual adapter and eleven activation probes, bringing the total parameter count to nine point six billion. The model is released under the Apache 2.0 license and can be used through HuggingFace Transformers or vLLM. It was released on December 17, 2026 and is available for download from Hugging Face.",
+  "The model card highlights three main changes from Granite Switch 4.1. First, the base model is the newer Granite 4.2 reasoning model, which uses the ChatML template and has thinking turned on by default; you can turn it off with enable_thinking equals false. Second, the guardian-core adapter is now a Shadow Residual adapter rather than an aLoRA, running a second adapter stream alongside the frozen base. Third, eleven activation probes are included, each a small linear head that emits a single label word when triggered by a control token. These probes let the same endpoint switch between normal chat, safety judgments, and fast single-token classification.",
+  "According to the documentation, the Shadow Residual adapter can judge a conversation against free-text criteria and return a JSON yes or no verdict, while the probes give instant safety, hallucination, relevance, and routing labels. Because the adapter stream uses the same key-value cache as the frozen base, you can alternate base turns and guardian-core judgments without recomputing the prefix, saving latency. Each probe emits exactly one label word, making the response lightweight and easy to parse. The model can be loaded in four-bit mode on an RTX 3080 with ten gigabytes of memory, and it runs at reasonable speeds on a range of consumer GPUs.",
+  "The model card notes that there is currently no free API on OpenRouter, so you must download the weights and run the model yourself. Each activation probe can only emit a single label word, which limits the amount of information returned per request. Using the adapters and probes requires inserting specific control tokens into the chat template, adding a small amount of prompt engineering. Even on a high-end RTX 5090, the model generates about one hundred sixty two tokens per second, so it is not suited for very high-throughput generation tasks.",
+  "Granite Switch 4.2 Preview is a good fit for hobbyists who run AI models at home and want a single checkpoint that can switch between chat, safety, and classification modes. Developers building applications that need quick single-token labels, such as safety checks or routing decisions, will appreciate the on-demand probes. Researchers interested in experimenting with Shadow Residual adapters or modular LLM architectures can use the built-in adapters without additional fine-tuning. Finally, anyone familiar with HuggingFace Transformers or vLLM will find the integration straightforward.",
+  "Compare granite switch 4.2 preview with every free model, and check what your own GPU can run, on FreeLLMArena. The link is in the description."
+ ],
+ "release": "video-modello-granite-switch-4.2-preview",
+ "pubblicato": "2026-12-30"
+}
