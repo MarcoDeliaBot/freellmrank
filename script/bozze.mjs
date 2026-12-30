@@ -40,18 +40,22 @@ export const REGOLE_SCRITTURA = `Writing rules (strict):
 // stessa chiave GROQ_KEY: Qwen 3.8 27B e gpt-oss-20b. I limiti gratuiti di Groq sono per modello, quindi hanno quota propria.
 // giro: al tentativo dopo si comincia dallo scrittore successivo, così un piano debole non torna sempre dallo stesso
 // scrittori: elenco proprio di chi chiama (27/12/2026, testi dei confronti); lo scopo resta quello dei tetti di /api/scrivi
+// 30/12/2026: GLM-5.3, Gemma 4 31B and Nemotron Ultra on OpenRouter, only their ":free" versions (secret OPENROUTER_KEY).
+// Without the secret they are not in the list at all, so the turns of the other writers stay as they were. max_price 0 is a
+// second lock: if a version stops being free, OpenRouter answers with an error and the next writer goes on. Nothing is spent.
+export const OPENROUTER = { glm: 'z-ai/glm-5.3:free', gemma: 'google/gemma-4-31b-it:free', nemotron: 'nvidia/nemotron-3-ultra-550b-a55b:free' };
 export function ordineScrittori(scopo = 'bozze', giro = 0, scrittori = '') {
-  const lista = (process.env.SCRITTORI || scrittori || (scopo === 'video' ? 'workers,groq,qwen,oss20,locale' : 'workers,groq,locale')).split(',').map((s) => s.trim()).filter(Boolean);
+  const lista = (process.env.SCRITTORI || scrittori || (scopo === 'video' ? (process.env.OPENROUTER_KEY ? 'workers,groq,glm,gemma,nemotron,qwen,oss20,locale' : 'workers,groq,qwen,oss20,locale') : 'workers,groq,locale')).split(',').map((s) => s.trim()).filter(Boolean);
   const k = lista.length ? giro % lista.length : 0;
   return [...lista.slice(k), ...lista.slice(0, k)];
 }
 export let ultimoScrittore = '';
 
-async function compatibileOpenAI(url, chiave, modello, messaggi, max, attesa, tentativo = 1, ragionamento = 'low') {
+async function compatibileOpenAI(url, chiave, modello, messaggi, max, attesa, tentativo = 1, ragionamento = 'low', extra = {}) {
   const r = await fetch(`${url}/chat/completions`, {
     method: 'POST',
     headers: { ...(chiave ? { Authorization: `Bearer ${chiave}` } : {}), 'Content-Type': 'application/json' },
-    body: JSON.stringify({ model: modello, messages: messaggi, max_tokens: max, ...(ragionamento ? { reasoning_effort: ragionamento } : {}) }),
+    body: JSON.stringify({ model: modello, messages: messaggi, max_tokens: max, ...(ragionamento ? { reasoning_effort: ragionamento } : {}), ...extra }),
     signal: AbortSignal.timeout(attesa),
   });
   const d = await r.json().catch(() => ({}));
@@ -60,10 +64,10 @@ async function compatibileOpenAI(url, chiave, modello, messaggi, max, attesa, te
   const dopo = Number(r.headers.get('retry-after'));
   if (r.status === 429 && tentativo < 3 && dopo > 0 && dopo <= 90) {
     await new Promise((ok) => setTimeout(ok, dopo * 1000 + 500));
-    return compatibileOpenAI(url, chiave, modello, messaggi, max, attesa, tentativo + 1, ragionamento);
+    return compatibileOpenAI(url, chiave, modello, messaggi, max, attesa, tentativo + 1, ragionamento, extra);
   }
   // un modello che non conosce «reasoning_effort» risponde 400: si riprova senza
-  if (r.status === 400 && ragionamento && /reasoning/i.test(JSON.stringify(d.error || ''))) return compatibileOpenAI(url, chiave, modello, messaggi, max, attesa, tentativo, null);
+  if (r.status === 400 && ragionamento && /reasoning/i.test(JSON.stringify(d.error || ''))) return compatibileOpenAI(url, chiave, modello, messaggi, max, attesa, tentativo, null, extra);
   if (!r.ok) throw new Error(`${r.status}: ${String(d.error?.message || d.error || '').slice(0, 160)}`);
   return String(d.choices?.[0]?.message?.content || '').replace(/<think>[\s\S]*?<\/think>/g, '').trim();
 }
@@ -98,6 +102,9 @@ const SCRIVONO = {
     : null),
   qwen: (messaggi, max) => (process.env.GROQ_KEY ? compatibileOpenAI('https://api.groq.com/openai/v1', process.env.GROQ_KEY, 'qwen/qwen3.8-27b', messaggi, max + 1500, 120000, 1, null) : null),
   oss20: (messaggi, max) => (process.env.GROQ_KEY ? compatibileOpenAI('https://api.groq.com/openai/v1', process.env.GROQ_KEY, 'openai/gpt-oss-20b', messaggi, max + 1500, 120000, 1, 'medium') : null),
+  ...Object.fromEntries(Object.entries(OPENROUTER).map(([nome, modello]) => [nome, (messaggi, max) => (process.env.OPENROUTER_KEY && modello.endsWith(':free')
+    ? compatibileOpenAI('https://openrouter.ai/api/v1', process.env.OPENROUTER_KEY, modello, messaggi, max + 3000, 120000, 1, 'low', { provider: { max_price: { prompt: 0, completion: 0 } } })
+    : null)])),
   // sul computer della corsa può metterci minuti: attesa lunga
   locale: (messaggi, max) => (process.env.LLM_LOCALE_URL
     ? compatibileOpenAI(process.env.LLM_LOCALE_URL, '', process.env.LLM_LOCALE_MODELLO || 'gpt-oss:20b', messaggi, max, 900000)

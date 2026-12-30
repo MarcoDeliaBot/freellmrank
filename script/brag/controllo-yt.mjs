@@ -46,7 +46,7 @@ const pulito = (t) => String(t ?? '').replace(/\s+/g, ' ').trim();
 const senzaShorts = (t) => pulito(t).replace(/\s*#Shorts?$/i, '').trim();
 
 // toglie in fondo punteggiatura e parole pendenti (anche più di una: «Top 10 and the»)
-function rifinisci(t) {
+export function rifinisci(t) {
   let s = pulito(t);
   for (let giro = 0; giro < 10; giro++) {
     const prima = s;

@@ -165,6 +165,8 @@ const bloccoFissi = (f) => (!f ? '' : `
 FIXED TEXTS from the author of this guide. The code checks them and adds any you leave out. Never rewrite, shorten or contradict them:
 ${f.apertura ? `- The narration of scene 1 starts with exactly this sentence (it is the hook, so the hook rules above do not apply to it): "${f.apertura}" Then add one short sentence that opens the loop. Scene 1 is a "titolo" scene.\n` : ''}${f.obbligatorie.length ? `- The narration says these sentences word for word, in any scene: ${f.obbligatorie.map((x) => `"${x}"`).join(' ')}\n` : ''}${f.vietate.length ? `- Never write these phrases, in the narration or on screen, not even inside a longer sentence: ${f.vietate.map((x) => `"${x}"`).join(', ')}.\n` : ''}`);
 
+const quasiBuono = (x) => x.scene.length >= 3 && x.totale >= 45;
+
 export async function pianoPer(n, { chiedi = chiediModello } = {}) {
   const fissi = n.tipo === 'guida' ? leggiFissi(n) : null;
   const elenco = Object.values(STAMPI).filter((s) => s.nome !== 'chiusura').map((s) => `- "${s.nome}": ${s.descrizione}\n  dati: ${s.schema}`).join('\n');
@@ -198,7 +200,9 @@ Return JSON: {"promessa": "...", "risposta": "...", "scene": [{"stampo": "...", 
       const c = controllaPiano(grezzo, n, fissi);
       problemi.push(...c.problemi.map((p) => `tentativo ${tentativo}: ${p}`));
       // il migliore: completo, poi accettabile, poi con meno scene perse, poi più parole
-      const voto = (x) => [x.completo ? 1 : 0, x.ok ? 1 : 0, -x.tolte, x.promessa ? 1 : 0, x.totale];
+      // 30/12/2026: un piano non accettabile si misura da quanto ne resta, non da quanto si è tolto. Il 24/12 (Rustyard) un piano
+      // con 1 scena e nessuna tolta ha battuto due piani con 3 scene e 87-100 parole: è uscito il video di riserva
+      const voto = (x) => [x.completo ? 1 : 0, x.ok ? 1 : 0, quasiBuono(x) ? 1 : 0, x.ok ? -x.tolte : x.scene.length, x.promessa ? 1 : 0, x.totale];
       const meglio = (a, b) => { const va = voto(a), vb = voto(b); for (let i = 0; i < va.length; i++) if (va[i] !== vb[i]) return va[i] > vb[i]; return false; };
       if (!migliore || meglio(c, migliore)) migliore = c;
       // resta solo l'ultimo giro di correzioni: con tutti i precedenti la domanda superava gli 8.000 token al minuto di Groq
@@ -212,7 +216,7 @@ Return JSON: {"promessa": "...", "risposta": "...", "scene": [{"stampo": "...", 
     }
   }
   // un piano quasi buono (almeno 3 scene e 45 parole, tutte controllate) è meglio della riserva, che mostra solo i titoli
-  const ok = !!migliore?.ok || (migliore?.scene.length >= 3 && migliore.totale >= 45);
+  const ok = !!migliore?.ok || (!!migliore && quasiBuono(migliore));
   if (ok && !migliore.ok) problemi.push(`piano del modello quasi buono usato lo stesso (${migliore.scene.length} scene, ${migliore.totale} parole)`);
   let scene = ok ? migliore.scene : pianoDiRiserva(n);
   // 14/11/2026: l'apertura e le frasi di trasparenza della guida le mette il codice, anche nel piano di riserva
