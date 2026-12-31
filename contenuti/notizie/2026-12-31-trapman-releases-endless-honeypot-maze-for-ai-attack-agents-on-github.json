@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-31-trapman-releases-endless-honeypot-maze-for-ai-attack-agents-on-github",
+ "titolo": "Trapman releases endless honeypot maze for AI attack agents on GitHub",
+ "descr": "The open‑source Trapman project offers a deterministic, low‑interaction honeynet that wastes AI attackers' time and tokens.",
+ "tema": "Software",
+ "paragrafi": [
+  "It describes an endless honeypot maze designed to attract AI attack agents such as ARTEX.",
+  "Trapman runs on Node 20 or newer and requires no external dependencies except optional Cloudflare for public deployment.",
+  "Each service leaks a small piece of information – an address, a low‑privilege token or a handover note – that leads the visitor to another service, creating a never‑ending chain of clues.",
+  "The project provides quick‑start commands using git, npm and Docker. A dashboard is available locally at port 9091, while the maze itself runs on port 8088.",
+  "The authors note that the system is deterministic: the same request always returns the same answer, and no real shells or outgoing connections exist. Tokens are generated from a secret file and never stored."
+ ],
+ "perche": [
+  "Trapman gives defenders a way to divert AI‑driven attackers into a resource‑draining environment, buying time for real defenses. For users of free or locally hosted models, the project offers a low‑cost, self‑contained testbed to study how such agents behave without exposing production systems."
+ ],
+ "pubblicato": "2026-12-31",
+ "titoloFonte": "colombo-77/Trapman: Endless honeypot maze for AI attack agents",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/colombo-77/Trapman",
+   "titolo": "colombo-77/Trapman: Endless honeypot maze for AI attack agents",
+   "ufficiale": false,
+   "data": "2026-12-28"
+  }
+ ],
+ "frasiTolte": 2
+}
