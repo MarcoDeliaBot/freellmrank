@@ -34804,6 +34804,30 @@
     "tipo": "News"
    },
    "data": "2026-12-31"
+  },
+  "/blog/news-2026-12-31-reelvolve-paper-shows-self-evolving-code-video-agents-boost-control-an.html": {
+   "post": {
+    "slug": "news-2026-12-31-reelvolve-paper-shows-self-evolving-code-video-agents-boost-control-an",
+    "titolo": "Reelvolve paper shows self‑evolving code‑video agents boost control and quality",
+    "descr": "Recursive evolution of code‑video agents raised CVRSI‑Bench scores from 71.7 to 76.8 with MiniMax H3 and from 76.6 to 81.2 with Seedance 2.5.",
+    "data": "2026-12-31",
+    "tema": "Research",
+    "corpo": "Tencent researchers introduced Reelvolve, a system that lets code‑video agents run controlled experiments and evolve their programs.\n\nThe agents learn which code sections should drive actions and which video model outputs to produce, improving spatiotemporal control.\n\nAfter seven evolution rounds, the agents generate more accurate camera angles and finer scene detail, as shown in Alpine Crossing samples.\n\nBenchmarks on the CVRSI‑Bench set recorded overall score improvements from 71.7 to 76.8 using MiniMax H3 and from 76.6 to 81.2 with Seedance 2.5.\n\nThe project page hosts videos, a comparison tool, and a public GitHub repository for replication.\n\n## What it means for you\n\nFor AI developers, Reelvolve demonstrates that recursive program evolution can raise video generation performance without manual tuning. Researchers exploring free or locally run models can study the code and adopt similar self‑evolving pipelines to enhance their own multimodal systems.\n\n## On FreeLLMArena\n\nFrom our rankings on 31 Dec 2026, based on Arena's blind votes:\n\n- [MiniMax H3](/model/minimax-h3.html): #1 among free video models\n\n## Sources\n\n- [Tencent paper: Reelvolve: Recursively Self-Evolving Code-Video Agents](https://huggingface.co/papers/2612.45391), Hugging Face Papers (official), 27 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-31-reelvolve-paper-shows-self-evolving-code-video-agents-boost-control-an).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-31"
+  },
+  "/blog/news-2026-12-31-sandai-org-magi-2-inference-code-for-magi-2-an-open-weight-audio-video.html": {
+   "post": {
+    "slug": "news-2026-12-31-sandai-org-magi-2-inference-code-for-magi-2-an-open-weight-audio-video",
+    "titolo": "SandAI-org/MAGI-2: Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+    "descr": "MAGI-2 can generate synced video and audio from text, image or reference media, running on 8 GPUs with 240 GB each.",
+    "data": "2026-12-31",
+    "tema": "Research",
+    "corpo": "SandAI announced MAGI-2, an open-weight model that creates audio‑video clips in a single pass.\n\nThe transformer holds 482 billion parameters, about 27 billion active per token, and produces 540p or 720p video at 12.5 or 25 fps.\n\nInference runs on eight GPUs, each needing roughly 240 GB of memory; GPUs with only 80 GB or 141 GB cannot hold the weights.\n\nThe codebase uses plain PyTorch with FlashAttention, requires PyTorch 2.9, CUDA 13.0, flash‑attn 2.7.4+, and transformers 5.17.0 for the Qwen3.5‑27B text encoder.\n\nWeights are hosted on Hugging Face (sand‑ai/MAGI-2 and sand‑ai/MAGI-2‑TurboVAED) and can be accessed via Docker or a manual Python environment.\n\n## What it means for you\n\nMAGI-2 gives researchers and hobbyists a freely available, high‑capacity video generation model, but its hardware demands limit local deployment to specialized multi‑GPU clusters. For users seeking free or on‑premise AI, the release highlights the growing gap between model capability and accessible hardware, encouraging development of more efficient alternatives.\n\n## Sources\n\n- [SandAI-org/MAGI-2: Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)](https://github.com/SandAI-org/MAGI-2), GitHub trending, 28 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2026-12-31-sandai-org-magi-2-inference-code-for-magi-2-an-open-weight-audio-video).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2026-12-31"
   }
  },
  "ricostruzione": {

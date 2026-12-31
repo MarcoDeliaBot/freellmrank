@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-31-reelvolve-paper-shows-self-evolving-code-video-agents-boost-control-an",
+ "titolo": "Reelvolve paper shows self‑evolving code‑video agents boost control and quality",
+ "descr": "Recursive evolution of code‑video agents raised CVRSI‑Bench scores from 71.7 to 76.8 with MiniMax H3 and from 76.6 to 81.2 with Seedance 2.5.",
+ "tema": "Research",
+ "paragrafi": [
+  "Tencent researchers introduced Reelvolve, a system that lets code‑video agents run controlled experiments and evolve their programs.",
+  "The agents learn which code sections should drive actions and which video model outputs to produce, improving spatiotemporal control.",
+  "After seven evolution rounds, the agents generate more accurate camera angles and finer scene detail, as shown in Alpine Crossing samples.",
+  "Benchmarks on the CVRSI‑Bench set recorded overall score improvements from 71.7 to 76.8 using MiniMax H3 and from 76.6 to 81.2 with Seedance 2.5.",
+  "The project page hosts videos, a comparison tool, and a public GitHub repository for replication."
+ ],
+ "perche": [
+  "For AI developers, Reelvolve demonstrates that recursive program evolution can raise video generation performance without manual tuning. Researchers exploring free or locally run models can study the code and adopt similar self‑evolving pipelines to enhance their own multimodal systems."
+ ],
+ "pubblicato": "2026-12-31",
+ "titoloFonte": "Tencent paper: Reelvolve: Recursively Self-Evolving Code-Video Agents",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.45391",
+   "titolo": "Tencent paper: Reelvolve: Recursively Self-Evolving Code-Video Agents",
+   "ufficiale": true,
+   "data": "2026-12-27"
+  }
+ ],
+ "frasiTolte": 0
+}

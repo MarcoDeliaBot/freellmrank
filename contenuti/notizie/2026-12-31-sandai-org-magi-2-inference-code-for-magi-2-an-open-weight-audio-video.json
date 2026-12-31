@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-31-sandai-org-magi-2-inference-code-for-magi-2-an-open-weight-audio-video",
+ "titolo": "SandAI-org/MAGI-2: Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+ "descr": "MAGI-2 can generate synced video and audio from text, image or reference media, running on 8 GPUs with 240 GB each.",
+ "tema": "Research",
+ "paragrafi": [
+  "SandAI announced MAGI-2, an open-weight model that creates audio‑video clips in a single pass.",
+  "The transformer holds 482 billion parameters, about 27 billion active per token, and produces 540p or 720p video at 12.5 or 25 fps.",
+  "Inference runs on eight GPUs, each needing roughly 240 GB of memory; GPUs with only 80 GB or 141 GB cannot hold the weights.",
+  "The codebase uses plain PyTorch with FlashAttention, requires PyTorch 2.9, CUDA 13.0, flash‑attn 2.7.4+, and transformers 5.17.0 for the Qwen3.5‑27B text encoder.",
+  "Weights are hosted on Hugging Face (sand‑ai/MAGI-2 and sand‑ai/MAGI-2‑TurboVAED) and can be accessed via Docker or a manual Python environment."
+ ],
+ "perche": [
+  "MAGI-2 gives researchers and hobbyists a freely available, high‑capacity video generation model, but its hardware demands limit local deployment to specialized multi‑GPU clusters. For users seeking free or on‑premise AI, the release highlights the growing gap between model capability and accessible hardware, encouraging development of more efficient alternatives."
+ ],
+ "pubblicato": "2026-12-31",
+ "titoloFonte": "SandAI-org/MAGI-2: Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/SandAI-org/MAGI-2",
+   "titolo": "SandAI-org/MAGI-2: Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+   "ufficiale": false,
+   "data": "2026-12-28"
+  }
+ ],
+ "frasiTolte": 1
+}
