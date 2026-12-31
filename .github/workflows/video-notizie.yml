@@ -65,7 +65,7 @@ jobs:
       # installazioni (testi fissi delle guide, gancio dei video, domanda per i commenti, immagini della fonte). Se uno non regge
       # la corsa si ferma in pochi secondi e nessun video va in release
       - name: Test della pipeline video (senza rete né chiavi)
-        run: node --test script/guide-testi-fissi.test.mjs script/piano-gancio.test.mjs script/titoli-domanda.test.mjs script/skill/media-fonte.test.mjs script/brag/notizia-filtro.test.mjs script/n8n-video-youtube.test.mjs script/video-hf/iscrizione.test.mjs script/video-hf/miniatura.test.mjs script/video-hf/corto.test.mjs script/video-hf/promessa.test.mjs script/video-hf/tema.test.mjs script/video-hf/crema-v3.test.mjs script/video-hf/crema-v4.test.mjs script/video-hf/riserve.test.mjs
+        run: node --test script/guide-testi-fissi.test.mjs script/piano-gancio.test.mjs script/titoli-domanda.test.mjs script/skill/media-fonte.test.mjs script/brag/notizia-filtro.test.mjs script/n8n-video-youtube.test.mjs script/video-hf/iscrizione.test.mjs script/video-hf/miniatura.test.mjs script/video-hf/corto.test.mjs script/video-hf/promessa.test.mjs script/video-hf/tema.test.mjs script/video-hf/crema-v3.test.mjs script/video-hf/crema-v4.test.mjs script/video-hf/riserve.test.mjs script/brag/pubblica-release.test.mjs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -121,7 +121,7 @@ jobs:
           for g in "${guide[@]}"; do g=$(echo "$g" | xargs); [ -n "$g" ] && giri+=("guida:$g"); done
           if [ -n "${{ inputs.notizia }}" ]; then giri+=("notizia:${{ inputs.notizia }}"); else
             for i in $(seq 1 "${{ inputs.quante || '2' }}"); do giri+=("notizia:"); done; fi
-          fatti=0
+          fatti=0; falliti=""
           for giro in "${giri[@]}"; do
             tipo="${giro%%:*}"; valore="${giro#*:}"
             rm -f video/brag/info-notizia.json
@@ -155,7 +155,7 @@ jobs:
             if bash script/video-hf/registra.sh notizia-corto; then
               s="video/brag/brag-output-notizia-corto"
               cp "$s/brag.mp4" "$s/$breve.mp4"; cp "$s/brag.jpg" "$s/$breve.jpg"; cp "$s/brag.srt" "$s/$breve.srt"; cp video/brag/info-notizia-corto.json "$s/$breve.json"
-              mkdir -p "video/esito/$breve"; cp "$s/$breve.mp4" "$s/$breve.jpg" "$s/$breve.json" "video/esito/$breve/"
+              mkdir -p "video/esito/$breve"; cp "$s/$breve.mp4" "$s/$breve.jpg" "$s/$breve.json" "$s/$breve.srt" "$s/share-copy.txt" "video/esito/$breve/"
             else echo "::warning::Short non registrato per $nome"; breve=""; fi
             # 14/11/2026: testi fissi della guida (campo «fissi» del file, script/video-hf/fissi.mjs): il codice controlla i file veri
             # (titolo e descrizione del .json, parlato del .srt). Se non reggono la corsa si ferma e NESSUN video di questa guida va in release
@@ -167,17 +167,20 @@ jobs:
             fi
             if [ "$PROVA" = "true" ]; then echo "Prova: $nome ${breve:+e $breve }fatti, non pubblicati"; continue; fi
             titolo=$(node -p "require('./$d/$nome.json').titolo")
-            gh release create "video-$nome" "$d/$nome.mp4" "$d/$nome.jpg" "$d/$nome.srt" "$d/$nome.json" --title "$titolo" --notes-file "$d/share-copy.txt" --latest=false
-            echo "Pubblicato: $nome"
+            # 31/12/2026: un errore di GitHub (HTTP 500) si riprova; se una release non riesce lo stesso, gli altri video e i
+            # legami vanno avanti e la corsa risulta fallita solo alla fine. Senza il video lungo la notizia si rifà al giro dopo
+            if node script/brag/pubblica-release.mjs "video-$nome" "$d/$nome.mp4" "$d/$nome.jpg" "$d/$nome.srt" "$d/$nome.json" --title "$titolo" --notes-file "$d/share-copy.txt" --latest=false; then echo "Pubblicato: $nome"
+            else falliti="$falliti $nome"; continue; fi
             if [ -n "$breve" ]; then
               titolo=$(node -p "require('./$s/$breve.json').titolo")
-              gh release create "video-$breve" "$s/$breve.mp4" "$s/$breve.jpg" "$s/$breve.srt" "$s/$breve.json" --title "$titolo" --notes-file "$s/share-copy.txt" --latest=false
-              echo "Pubblicato: $breve (collegato a $nome)"
+              if node script/brag/pubblica-release.mjs "video-$breve" "$s/$breve.mp4" "$s/$breve.jpg" "$s/$breve.srt" "$s/$breve.json" --title "$titolo" --notes-file "$s/share-copy.txt" --latest=false; then echo "Pubblicato: $breve (collegato a $nome)"
+              else falliti="$falliti $breve"; breve=""; fi
             fi
             post=$(node -p "require('./video/brag/info-notizia.json').post")
             node script/brag/lega.mjs "$post" "$nome" $breve
           done
           echo "Video fatti: $fatti"
+          if [ -n "$falliti" ]; then echo "::error::Release non pubblicate:$falliti (i file sono nell'artefatto video-notizie)"; exit 1; fi
       - name: Video della corsa (artefatto, 7 giorni)
         if: always()
         uses: actions/upload-artifact@v4
@@ -187,7 +190,7 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
       - name: Video in cima ai post (commit)
-        if: ${{ !inputs.prova }}
+        if: ${{ !cancelled() && !inputs.prova }}
         run: |
           git add contenuti/legami-video.json
           if git diff --cached --quiet; then echo "Niente da salvare"; exit 0; fi

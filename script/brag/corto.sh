@@ -15,7 +15,7 @@ d="video/brag/brag-output-nuovo"
 cp "$d/brag.mp4" "$d/$nome.mp4"; cp "$d/brag.jpg" "$d/$nome.jpg"; cp "$d/brag.srt" "$d/$nome.srt"; cp video/brag/info-nuovo.json "$d/$nome.json"
 python script/brag/collega.py "$d/$nome.json" "$lungo"
 titolo=$(python -c "import json; print(json.load(open('$d/$nome.json', encoding='utf-8'))['titolo'])")
-gh release create "video-$nome" "$d/$nome.mp4" "$d/$nome.jpg" "$d/$nome.srt" "$d/$nome.json" --title "$titolo" --notes-file "$d/share-copy.txt" --latest=false
+node script/brag/pubblica-release.mjs "video-$nome" "$d/$nome.mp4" "$d/$nome.jpg" "$d/$nome.srt" "$d/$nome.json" --title "$titolo" --notes-file "$d/share-copy.txt" --latest=false
 echo "Pubblicato: $nome (collegato a $lungo)"
 node script/video-post.mjs video/brag/info-nuovo.json "$d/brag.jpg" video/brag/scena-nuovo.html "video-$nome" || echo "Post non scritto per $nome: controllo dei fatti non superato"
 exit 0
