@@ -4,7 +4,7 @@
   "nome": "Qwen3-14B",
   "org": "Qwen",
   "parametri": 14768307200,
-  "download": 10352453,
+  "download": 10278096,
   "like": 614,
   "tipo": "text-generation",
   "creato": "2025-04-27",
@@ -18,7 +18,7 @@
   "nome": "Qwen3-0.6B",
   "org": "Qwen",
   "parametri": 751632384,
-  "download": 9029112,
+  "download": 8809252,
   "like": 1926,
   "tipo": "text-generation",
   "creato": "2025-04-27",
@@ -32,8 +32,8 @@
   "nome": "Qwen3-8B",
   "org": "Qwen",
   "parametri": 8190735360,
-  "download": 4403554,
-  "like": 1615,
+  "download": 4313335,
+  "like": 1619,
   "tipo": "text-generation",
   "creato": "2025-04-27",
   "gated": false,
@@ -47,7 +47,7 @@
   "org": "Qwen",
   "parametri": 4659865088,
   "download": 3366643,
-  "like": 1479,
+  "like": 1483,
   "tipo": "image-text-to-text",
   "creato": "2026-02-27",
   "gated": false,
@@ -57,31 +57,32 @@
   ]
  },
  {
-  "repo": "Qwen/Qwen3-4B-Instruct-2507",
-  "nome": "Qwen3-4B-Instruct-2507",
-  "org": "Qwen",
-  "parametri": 4022468096,
-  "download": 3272315,
-  "like": 1137,
-  "tipo": "text-generation",
-  "creato": "2025-08-05",
-  "gated": false,
-  "cat": [
-   "chat"
-  ]
- },
- {
   "repo": "Qwen/Qwen3-4B",
   "nome": "Qwen3-4B",
   "org": "Qwen",
   "parametri": 4022468096,
-  "download": 3052212,
+  "download": 3024577,
   "like": 817,
   "tipo": "text-generation",
   "creato": "2025-04-27",
   "gated": false,
   "cat": [
    "chat"
+  ]
+ },
+ {
+  "repo": "Qwen/Qwen3.5-9B",
+  "nome": "Qwen3.5-9B",
+  "org": "Qwen",
+  "parametri": 9653104368,
+  "download": 2843092,
+  "like": 2643,
+  "tipo": "image-text-to-text",
+  "creato": "2026-02-27",
+  "gated": false,
+  "cat": [
+   "chat",
+   "vision"
   ]
  },
  {
@@ -103,7 +104,7 @@
   "nome": "SmolVLM2-500M-Video-Instruct",
   "org": "HuggingFaceTB",
   "parametri": 507482304,
-  "download": 861211,
+  "download": 831640,
   "like": 212,
   "tipo": "image-text-to-text",
   "creato": "2025-02-11",
@@ -118,8 +119,8 @@
   "nome": "gemma-3-4b-it",
   "org": "google",
   "parametri": 4300079472,
-  "download": 662234,
-  "like": 1843,
+  "download": 646714,
+  "like": 1844,
   "tipo": "image-text-to-text",
   "creato": "2025-02-20",
   "gated": true,
@@ -148,7 +149,7 @@
   "nome": "DeepSeek-R1-Distill-Qwen-1.5B",
   "org": "deepseek-ai",
   "parametri": 1777088000,
-  "download": 509563,
+  "download": 504098,
   "like": 1647,
   "tipo": "text-generation",
   "creato": "2025-01-20",
@@ -162,7 +163,7 @@
   "nome": "Phi-4-mini-instruct",
   "org": "microsoft",
   "parametri": 3836021760,
-  "download": 317480,
+  "download": 316391,
   "like": 900,
   "tipo": "text-generation",
   "creato": "2025-02-19",
@@ -190,7 +191,7 @@
   "nome": "DeepSeek-R1-Distill-Qwen-7B",
   "org": "deepseek-ai",
   "parametri": 7615616512,
-  "download": 255406,
+  "download": 252407,
   "like": 945,
   "tipo": "text-generation",
   "creato": "2025-01-20",
@@ -204,8 +205,8 @@
   "nome": "OLMo-2-0425-1B-Instruct",
   "org": "allenai",
   "parametri": 1484916736,
-  "download": 244834,
-  "like": 60,
+  "download": 245577,
+  "like": 61,
   "tipo": "text-generation",
   "creato": "2025-04-29",
   "gated": false,
@@ -219,7 +220,7 @@
   "org": "LiquidAI",
   "parametri": 1728801536,
   "download": 218888,
-  "like": 1581,
+  "like": 1582,
   "tipo": "text-generation",
   "creato": "2026-10-23",
   "gated": false,
@@ -233,7 +234,7 @@
   "org": "openbmb",
   "parametri": 15002556640,
   "download": 209955,
-  "like": 1450,
+  "like": 1453,
   "tipo": "text-generation",
   "creato": "2026-11-18",
   "gated": false,
@@ -246,7 +247,7 @@
   "nome": "SmolLM3-3B",
   "org": "HuggingFaceTB",
   "parametri": 3075098624,
-  "download": 184205,
+  "download": 181610,
   "like": 1114,
   "tipo": "text-generation",
   "creato": "2025-07-08",
@@ -260,8 +261,8 @@
   "nome": "gemma-3-1b-it",
   "org": "google",
   "parametri": 999885952,
-  "download": 176658,
-  "like": 1472,
+  "download": 169292,
+  "like": 1473,
   "tipo": "text-generation",
   "creato": "2025-03-10",
   "gated": true,
@@ -274,7 +275,7 @@
   "nome": "OLMoE-1B-7B-0125-Instruct",
   "org": "allenai",
   "parametri": 6919161856,
-  "download": 158108,
+  "download": 157740,
   "like": 70,
   "tipo": "text-generation",
   "creato": "2025-01-27",
@@ -288,7 +289,7 @@
   "nome": "SmolVLM-500M-Instruct",
   "org": "HuggingFaceTB",
   "parametri": 507482304,
-  "download": 157615,
+  "download": 157609,
   "like": 206,
   "tipo": "image-text-to-text",
   "creato": "2025-01-20",
@@ -303,8 +304,8 @@
   "nome": "gemma-3-12b-it",
   "org": "google",
   "parametri": 12187325040,
-  "download": 155584,
-  "like": 984,
+  "download": 143686,
+  "like": 985,
   "tipo": "image-text-to-text",
   "creato": "2025-03-01",
   "gated": true,
@@ -333,7 +334,7 @@
   "nome": "NVIDIA-Nemotron-Nano-9B-v2",
   "org": "nvidia",
   "parametri": 8888227328,
-  "download": 125938,
+  "download": 114484,
   "like": 537,
   "tipo": "text-generation",
   "creato": "2025-08-12",
@@ -362,7 +363,7 @@
   "org": "webAI-Official",
   "parametri": 8791592960,
   "download": 92905,
-  "like": 486,
+  "like": 487,
   "tipo": "text-generation",
   "creato": "2026-10-14",
   "gated": false,
@@ -386,26 +387,12 @@
   ]
  },
  {
-  "repo": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
-  "nome": "DeepSeek-R1-0528-Qwen3-8B",
-  "org": "deepseek-ai",
-  "parametri": 8190735360,
-  "download": 84951,
-  "like": 1106,
-  "tipo": "text-generation",
-  "creato": "2025-05-29",
-  "gated": false,
-  "cat": [
-   "chat"
-  ]
- },
- {
   "repo": "ibm-granite/granite-docling-v2-2b",
   "nome": "granite-docling-v2-2b",
   "org": "ibm-granite",
   "parametri": 2683522544,
   "download": 82657,
-  "like": 1234,
+  "like": 1235,
   "tipo": "image-text-to-text",
   "creato": "2026-11-23",
   "gated": false,
@@ -420,13 +407,27 @@
   "org": "baidu",
   "parametri": 3336106240,
   "download": 77536,
-  "like": 3673,
+  "like": 3675,
   "tipo": "image-text-to-text",
   "creato": "2026-11-25",
   "gated": false,
   "cat": [
    "chat",
    "vision"
+  ]
+ },
+ {
+  "repo": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+  "nome": "DeepSeek-R1-Distill-Qwen-14B",
+  "org": "deepseek-ai",
+  "parametri": 14770033664,
+  "download": 75922,
+  "like": 733,
+  "tipo": "text-generation",
+  "creato": "2025-01-20",
+  "gated": false,
+  "cat": [
+   "chat"
   ]
  },
  {
@@ -460,18 +461,17 @@
   ]
  },
  {
-  "repo": "openbmb/MiniCPM-V-4_5",
-  "nome": "MiniCPM-V-4_5",
-  "org": "openbmb",
-  "parametri": 8695895280,
-  "download": 72626,
-  "like": 719,
-  "tipo": "image-text-to-text",
-  "creato": "2025-08-24",
+  "repo": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+  "nome": "DeepSeek-R1-Distill-Llama-8B",
+  "org": "deepseek-ai",
+  "parametri": 8030261248,
+  "download": 72663,
+  "like": 895,
+  "tipo": "text-generation",
+  "creato": "2025-01-20",
   "gated": false,
   "cat": [
-   "chat",
-   "vision"
+   "chat"
   ]
  },
  {
@@ -508,7 +508,7 @@
   "org": "ibm-granite",
   "parametri": 8791592960,
   "download": 71128,
-  "like": 147,
+  "like": 148,
   "tipo": "text-generation",
   "creato": "2026-08-07",
   "gated": false,
@@ -517,17 +517,18 @@
   ]
  },
  {
-  "repo": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
-  "nome": "DeepSeek-R1-Distill-Llama-8B",
-  "org": "deepseek-ai",
-  "parametri": 8030261248,
-  "download": 70706,
-  "like": 895,
-  "tipo": "text-generation",
-  "creato": "2025-01-20",
+  "repo": "openbmb/MiniCPM-V-4_5",
+  "nome": "MiniCPM-V-4_5",
+  "org": "openbmb",
+  "parametri": 8695895280,
+  "download": 70019,
+  "like": 719,
+  "tipo": "image-text-to-text",
+  "creato": "2025-08-24",
   "gated": false,
   "cat": [
-   "chat"
+   "chat",
+   "vision"
   ]
  },
  {
@@ -546,29 +547,14 @@
   ]
  },
  {
-  "repo": "nvidia/Llama-3.1-Nemotron-Nano-VL-8B-V1",
-  "nome": "Llama-3.1-Nemotron-Nano-VL-8B-V1",
-  "org": "nvidia",
-  "parametri": 8721768454,
-  "download": 69039,
-  "like": 181,
-  "tipo": "image-text-to-text",
-  "creato": "2025-06-03",
-  "gated": false,
-  "cat": [
-   "chat",
-   "vision"
-  ]
- },
- {
-  "repo": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
-  "nome": "DeepSeek-R1-Distill-Qwen-14B",
+  "repo": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+  "nome": "DeepSeek-R1-0528-Qwen3-8B",
   "org": "deepseek-ai",
-  "parametri": 14770033664,
-  "download": 65738,
-  "like": 733,
+  "parametri": 8190735360,
+  "download": 64636,
+  "like": 1107,
   "tipo": "text-generation",
-  "creato": "2025-01-20",
+  "creato": "2025-05-29",
   "gated": false,
   "cat": [
    "chat"
@@ -593,7 +579,7 @@
   "nome": "SmolVLM2-2.2B-Instruct",
   "org": "HuggingFaceTB",
   "parametri": 2246784880,
-  "download": 62840,
+  "download": 62290,
   "like": 349,
   "tipo": "image-text-to-text",
   "creato": "2025-02-08",
@@ -604,26 +590,12 @@
   ]
  },
  {
-  "repo": "ibm-granite/granite-4.0-h-micro",
-  "nome": "granite-4.0-h-micro",
-  "org": "ibm-granite",
-  "parametri": 3191396096,
-  "download": 62610,
-  "like": 150,
-  "tipo": "text-generation",
-  "creato": "2025-09-16",
-  "gated": false,
-  "cat": [
-   "chat"
-  ]
- },
- {
   "repo": "LiquidAI/LFM3-VL-2B",
   "nome": "LFM3-VL-2B",
   "org": "LiquidAI",
   "parametri": 1918181888,
   "download": 61633,
-  "like": 326,
+  "like": 328,
   "tipo": "image-text-to-text",
   "creato": "2026-10-19",
   "gated": false,
@@ -633,11 +605,54 @@
   ]
  },
  {
+  "repo": "nvidia/Llama-3.1-Nemotron-Nano-VL-8B-V1",
+  "nome": "Llama-3.1-Nemotron-Nano-VL-8B-V1",
+  "org": "nvidia",
+  "parametri": 8721768454,
+  "download": 60498,
+  "like": 181,
+  "tipo": "image-text-to-text",
+  "creato": "2025-06-03",
+  "gated": false,
+  "cat": [
+   "chat",
+   "vision"
+  ]
+ },
+ {
+  "repo": "nvidia/Llama-3.1-Nemotron-Nano-8B-v1",
+  "nome": "Llama-3.1-Nemotron-Nano-8B-v1",
+  "org": "nvidia",
+  "parametri": 8030261248,
+  "download": 55459,
+  "like": 226,
+  "tipo": "text-generation",
+  "creato": "2025-03-16",
+  "gated": false,
+  "cat": [
+   "chat"
+  ]
+ },
+ {
+  "repo": "ibm-granite/granite-4.0-h-micro",
+  "nome": "granite-4.0-h-micro",
+  "org": "ibm-granite",
+  "parametri": 3191396096,
+  "download": 55186,
+  "like": 150,
+  "tipo": "text-generation",
+  "creato": "2025-09-16",
+  "gated": false,
+  "cat": [
+   "chat"
+  ]
+ },
+ {
   "repo": "ibm-granite/granite-3.3-8b-instruct",
   "nome": "granite-3.3-8b-instruct",
   "org": "ibm-granite",
   "parametri": 8170864640,
-  "download": 53068,
+  "download": 52843,
   "like": 164,
   "tipo": "text-generation",
   "creato": "2025-04-09",
@@ -651,38 +666,10 @@
   "nome": "granite-4.0-h-tiny",
   "org": "ibm-granite",
   "parametri": 6939037248,
-  "download": 50357,
+  "download": 50375,
   "like": 224,
   "tipo": "text-generation",
   "creato": "2025-09-16",
-  "gated": false,
-  "cat": [
-   "chat"
-  ]
- },
- {
-  "repo": "nvidia/Llama-3.1-Nemotron-Nano-8B-v1",
-  "nome": "Llama-3.1-Nemotron-Nano-8B-v1",
-  "org": "nvidia",
-  "parametri": 8030261248,
-  "download": 49806,
-  "like": 226,
-  "tipo": "text-generation",
-  "creato": "2025-03-16",
-  "gated": false,
-  "cat": [
-   "chat"
-  ]
- },
- {
-  "repo": "microsoft/Phi-tiny-MoE-instruct",
-  "nome": "Phi-tiny-MoE-instruct",
-  "org": "microsoft",
-  "parametri": 3755220288,
-  "download": 48619,
-  "like": 47,
-  "tipo": "text-generation",
-  "creato": "2025-06-23",
   "gated": false,
   "cat": [
    "chat"
@@ -722,7 +709,7 @@
   "org": "inclusionAI",
   "parametri": 873438784,
   "download": 43831,
-  "like": 202,
+  "like": 203,
   "tipo": "image-text-to-text",
   "creato": "2026-12-24",
   "gated": false,
@@ -732,28 +719,42 @@
   ]
  },
  {
-  "repo": "microsoft/Phi-4-mini-reasoning",
-  "nome": "Phi-4-mini-reasoning",
-  "org": "microsoft",
-  "parametri": 3836021760,
-  "download": 40477,
-  "like": 253,
+  "repo": "google/cellgemma-e4b",
+  "nome": "cellgemma-e4b",
+  "org": "google",
+  "parametri": 7730531370,
+  "download": 38715,
+  "like": 989,
   "tipo": "text-generation",
-  "creato": "2025-04-29",
+  "creato": "2026-09-27",
   "gated": false,
   "cat": [
    "chat"
   ]
  },
  {
-  "repo": "google/cellgemma-e4b",
-  "nome": "cellgemma-e4b",
-  "org": "google",
-  "parametri": 7730531370,
-  "download": 38715,
-  "like": 988,
+  "repo": "microsoft/Phi-tiny-MoE-instruct",
+  "nome": "Phi-tiny-MoE-instruct",
+  "org": "microsoft",
+  "parametri": 3755220288,
+  "download": 38688,
+  "like": 47,
   "tipo": "text-generation",
-  "creato": "2026-09-27",
+  "creato": "2025-06-23",
+  "gated": false,
+  "cat": [
+   "chat"
+  ]
+ },
+ {
+  "repo": "microsoft/Phi-4-mini-reasoning",
+  "nome": "Phi-4-mini-reasoning",
+  "org": "microsoft",
+  "parametri": 3836021760,
+  "download": 36683,
+  "like": 253,
+  "tipo": "text-generation",
+  "creato": "2025-04-29",
   "gated": false,
   "cat": [
    "chat"
@@ -764,7 +765,7 @@
   "nome": "GLM-4.1V-9B-Thinking",
   "org": "zai-org",
   "parametri": 10292777472,
-  "download": 32356,
+  "download": 31374,
   "like": 791,
   "tipo": "image-text-to-text",
   "creato": "2025-06-28",
@@ -821,7 +822,7 @@
   "nome": "MiMo-7B-RL",
   "org": "XiaomiMiMo",
   "parametri": 7833409536,
-  "download": 23019,
+  "download": 22913,
   "like": 282,
   "tipo": "text-generation",
   "creato": "2025-04-29",
@@ -835,7 +836,7 @@
   "nome": "Phi-4-reasoning",
   "org": "microsoft",
   "parametri": 14659507200,
-  "download": 20849,
+  "download": 20320,
   "like": 232,
   "tipo": "text-generation",
   "creato": "2025-04-09",
@@ -849,7 +850,7 @@
   "nome": "GLM-4-9B-0414",
   "org": "zai-org",
   "parametri": 9400279040,
-  "download": 19505,
+  "download": 18969,
   "like": 111,
   "tipo": "text-generation",
   "creato": "2025-04-07",
@@ -893,7 +894,7 @@
   "nome": "Apertus-8B-Instruct-2509",
   "org": "swiss-ai",
   "parametri": 8053338176,
-  "download": 17580,
+  "download": 17283,
   "like": 498,
   "tipo": "text-generation",
   "creato": "2025-08-13",
@@ -922,7 +923,7 @@
   "nome": "Moonlight-16B-A3B-Instruct",
   "org": "moonshotai",
   "parametri": 15960111936,
-  "download": 16671,
+  "download": 15946,
   "like": 215,
   "tipo": "text-generation",
   "creato": "2025-02-22",
@@ -937,7 +938,7 @@
   "org": "tencent",
   "parametri": 561003636,
   "download": 15264,
-  "like": 59,
+  "like": 60,
   "tipo": "text-generation",
   "creato": "2026-12-17",
   "gated": false,
@@ -964,7 +965,7 @@
   "nome": "Apriel-Nemotron-15b-Thinker",
   "org": "ServiceNow-AI",
   "parametri": 14974182400,
-  "download": 12494,
+  "download": 11946,
   "like": 129,
   "tipo": "text-generation",
   "creato": "2025-05-06",
@@ -1009,7 +1010,7 @@
   "org": "swiss-ai",
   "parametri": 8903547555,
   "download": 9941,
-  "like": 221,
+  "like": 222,
   "tipo": "image-text-to-text",
   "creato": "2026-07-24",
   "gated": true,
@@ -1066,7 +1067,7 @@
   "nome": "Hunyuan-7B-Instruct",
   "org": "tencent",
   "parametri": 7504568320,
-  "download": 5470,
+  "download": 5414,
   "like": 90,
   "tipo": "text-generation",
   "creato": "2025-07-30",
@@ -1081,7 +1082,7 @@
   "org": "inclusionAI",
   "parametri": 9653104368,
   "download": 5243,
-  "like": 19,
+  "like": 20,
   "tipo": "image-text-to-text",
   "creato": "2026-12-22",
   "gated": false,
@@ -1102,21 +1103,6 @@
   "gated": false,
   "cat": [
    "chat"
-  ]
- },
- {
-  "repo": "XiaomiMiMo/MiMo-VL-7B-RL-2508",
-  "nome": "MiMo-VL-7B-RL-2508",
-  "org": "XiaomiMiMo",
-  "parametri": 8306217216,
-  "download": 4484,
-  "like": 96,
-  "tipo": "image-text-to-text",
-  "creato": "2025-08-07",
-  "gated": false,
-  "cat": [
-   "chat",
-   "vision"
   ]
  },
  {
@@ -1143,6 +1129,21 @@
   "like": 11,
   "tipo": "image-text-to-text",
   "creato": "2026-12-22",
+  "gated": false,
+  "cat": [
+   "chat",
+   "vision"
+  ]
+ },
+ {
+  "repo": "XiaomiMiMo/MiMo-VL-7B-RL-2508",
+  "nome": "MiMo-VL-7B-RL-2508",
+  "org": "XiaomiMiMo",
+  "parametri": 8306217216,
+  "download": 4431,
+  "like": 96,
+  "tipo": "image-text-to-text",
+  "creato": "2025-08-07",
   "gated": false,
   "cat": [
    "chat",
@@ -1184,7 +1185,7 @@
   "nome": "GLM-Z1-9B-0414",
   "org": "zai-org",
   "parametri": 9400279040,
-  "download": 3561,
+  "download": 3315,
   "like": 93,
   "tipo": "text-generation",
   "creato": "2025-04-08",
