@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-31-hugging-face-launches-agentic-resource-discovery-1-0-and-banyan-data-d",
+ "titolo": "Hugging Face launches Agentic Resource Discovery 1.0 and Banyan data discovery service",
+ "descr": "ARD 1.0 standardises agent access to open data, and Banyan lets agents query over 125,000 public variables without hard‑coded connectors.",
+ "tema": "Research",
+ "paragrafi": [
+  "Hugging Face announced Agentic Resource Discovery (ARD) 1.0 on December 30, 2026, adding a stable protocol for agents to locate MCP servers, skills, spaces and datasets at runtime.",
+  "The release includes the Open Knowledge Format (OKF) that describes variables – their meaning, units, source and query templates – in Markdown front‑matter readable by language models.",
+  "Banyan, built on ARD and OKF, indexes more than 125,000 public variables from sources such as the SEC, World Bank, Eurostat and US Census, and exposes a search endpoint at https://huggingface-banyan-search.hf.space/mcp with no API key required.",
+  "An example query asked whether Apple’s 2023 R&D spend exceeded Spain’s total R&D.",
+  "Banyan returns concise variable cards and source‑level access templates, letting even frontier models avoid extra turns parsing unfamiliar schemas."
+ ],
+ "perche": [
+  "For AI developers, ARD 1.0 and Banyan provide a unified, live‑data discovery layer that reduces hard‑coding and improves efficiency of retrieval‑augmented generation. Users of free or locally‑run models can now tap live public datasets through standardised OKF descriptors without needing paid data services."
+ ],
+ "pubblicato": "2026-12-31",
+ "titoloFonte": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+ "fonti": [
+  {
+   "nome": "Hugging Face",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "titolo": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "ufficiale": true,
+   "data": "2026-12-30"
+  }
+ ],
+ "frasiTolte": 1
+}
