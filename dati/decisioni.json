@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30",
+ "aggiornato": "2026-12-31",
  "suite": {
   "versione": "decision-index-0.3",
   "test": 42,
@@ -6520,6 +6520,32 @@
    "licenza": "apache-2.0"
   },
   {
+   "id": "tiny-decision-1.1b",
+   "nome": "tiny-decision-1.1b",
+   "org": "",
+   "tipo": "full fine-tune",
+   "b": 1.1,
+   "stimato": false,
+   "repo": "AdelZakirov/tiny-decision-1.1b",
+   "base": "GyrTech/saif-2b-r3",
+   "nota": null,
+   "punti": 46.15,
+   "pubblico": 64.1,
+   "ms": 33,
+   "p95": 118,
+   "ece": 0.032,
+   "acc": 0.7738,
+   "aree": {
+    "knowledge": 40.9,
+    "language": 65.4,
+    "retrieval": 74.1,
+    "tools": 87.3,
+    "arts": 58.1
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
+  },
+  {
    "id": "decision-2.0-lux-9b",
    "nome": "vLLM-SR Decision 2.0 Lux 9B",
    "org": "vLLM Semantic Router",
@@ -7602,6 +7628,32 @@
    },
    "vision": null,
    "licenza": "cc-by-nc-4.0"
+  },
+  {
+   "id": "rwkv7-decision-2.9b-v1.1",
+   "nome": "RWKV7-Decision-2.9B v1.1",
+   "org": "RWKV Agent Lab",
+   "tipo": "full fine-tune",
+   "b": 2.9,
+   "stimato": false,
+   "repo": "RWKV-Agent-Lab/RWKV7-Decision-2.9B",
+   "base": "RWKV/RWKV7-G1l-2.9B-20261031",
+   "nota": null,
+   "punti": 39.41,
+   "pubblico": 47.04,
+   "ms": 35.1,
+   "p95": 156.1,
+   "ece": 0.0671,
+   "acc": 0.6624,
+   "aree": {
+    "knowledge": 26,
+    "language": 47.7,
+    "retrieval": 63.3,
+    "tools": 63.5,
+    "arts": 37.2
+   },
+   "vision": null,
+   "licenza": "apache-2.0"
   },
   {
    "id": "gs1-2b-v1",
