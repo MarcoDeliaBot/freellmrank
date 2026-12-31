@@ -17,8 +17,8 @@ import { teachingCard } from './skill/fatti.mjs';
 import { textIssues } from './skill/copione.mjs';
 import { loadTrialCatalogue, auditCatalogue } from './skill/catalogo.mjs';
 
-function run(command,args) {
-  const r=spawnSync(command,args,{cwd:ROOT,encoding:'utf8',timeout:300000,maxBuffer:8e6});
+function run(command,args,timeout=300000) {
+  const r=spawnSync(command,args,{cwd:ROOT,encoding:'utf8',timeout,maxBuffer:8e6});
   if(r.status!==0)throw Error(`${command}: ${(r.stderr||r.stdout||r.error?.message||'').slice(-2000)}`);
   return r.stdout;
 }
@@ -57,7 +57,7 @@ if(args.includes('--pubblica')) {
     const info=JSON.parse(fs.readFileSync(video.files.find(f=>f.endsWith('.json')),'utf8'));
     // 5/12/2026 (Marco: «correggili»): drafts, like every non-news video (skill video-virali, point 3). n8n reads releases
     // without a token, so a draft stays out of the upload queue until Marco publishes it after review.
-    run('gh',['release','create',video.release,...video.files,'--target',process.env.GITHUB_SHA || run('git',['rev-parse','HEAD']).trim(),'--title',info.titolo,'--notes',`Full story: https://freellmarena.com/${result.tipo==='skill'?'skills':'tutorials'}/${result.slug}`,'--latest=false','--draft']);
+    run(process.execPath,[path.join(ROOT,'script/brag/pubblica-release.mjs'),video.release,...video.files,'--target',process.env.GITHUB_SHA || run('git',['rev-parse','HEAD']).trim(),'--title',info.titolo,'--notes',`Full story: https://freellmarena.com/${result.tipo==='skill'?'skills':'tutorials'}/${result.slug}`,'--latest=false','--draft'],900000);
   }
   console.log(`Published ${delivery.completed.length*2} verified releases`);
   process.exit(0);
