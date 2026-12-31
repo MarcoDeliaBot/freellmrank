@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3.6 Flash (High)",
+    "MiMo-V2.5-Pro"
+  ],
+  "descr": "Gemini 3.6 Flash leads MiMo-V2.5-Pro in Arena chat and coding scores, with a free API option.",
+  "risposta": "Gemini 3.6 Flash is ahead of MiMo-V2.5-Pro in the Arena comparison. It scores 1483 versus 1466, a 17-point lead. Voters chose Gemini about 52 % of the time, reflecting a real advantage. The lead holds in both chat and coding categories.",
+  "dimensioni": "Gemini 3.6 Flash does not disclose its model size, so download information is unavailable. MiMo-V2.5-Pro totals 1023.2 B parameters, of which 42.9 B are active, and requires roughly 621 GB to download in a 4-bit representation. The 4-bit format reduces the download size but remains substantial for most home connections.",
+  "velocita": "Gemini 3.6 Flash can only be accessed through an online API; none of the listed GPUs, including RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max, and Ryzen AI Max+, can run it locally. MiMo-V2.5-Pro also does not fit on any of these consumer cards, meaning it needs external compute resources as well. Because neither model fits on the listed GPUs, users must rely on cloud endpoints or custom clusters to generate text.",
+  "gratisA": "Gemini 3.6 Flash is reachable for free via Google’s Gemini API free tier. The service uses a proprietary license and does not appear on FreeLLMArena’s try-and-compare page. The free tier imposes usage caps but is sufficient for casual experimentation.",
+  "gratisB": "MiMo-V2.5-Pro can be downloaded and executed locally under an MIT license after the 621 GB download. Like Gemini, it is not listed on FreeLLMArena’s try-and-compare page. The MIT license lets you modify and redistribute the model as you see fit.",
+  "sceglieA": "Choose Gemini 3.6 Flash when you prioritize the highest Arena scores for both chat and coding among free-accessible models. Its online API eliminates the need for powerful local GPUs, which is convenient for hobbyists. Gemini holds rank 31 of 437 models, showing strong overall performance.",
+  "sceglieB": "Choose MiMo-V2.5-Pro if you need a model with open weights and an MIT license that you can host yourself. It may fit specialized server setups that can accommodate its 621 GB download and large memory footprint. MiMo-V2.5-Pro sits at rank 61 of 437, indicating solid but lower placement.",
+  "categorie": {
+    "Chat": "In the Arena chat category Gemini 3.6 Flash scores 1483 versus MiMo-V2.5-Pro’s 1466, giving Gemini a clear lead. Both models compete, but Gemini remains ahead by a comfortable margin.",
+    "WebDev (coding)": "For coding, Gemini 3.6 Flash attains 1538 points while MiMo-V2.5-Pro reaches 1479, again placing Gemini ahead. The advantage is consistent across the coding benchmark."
+  },
+  "scritto": "2026-12-31",
+  "aggiornato": "2026-12-31",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "Gemini 3.6 Flash (High)",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1483,
+    "puntiB": 1466,
+    "dataArena": "2026-12-28"
+  }
+}

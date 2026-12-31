@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "GLM-5.2 (Max)",
+    "GLM-5.3-Flash"
+  ],
+  "descr": "GLM-5.3-Flash vs GLM-5.2: both score 1475 in Arena, have similar capabilities, and need large hardware.",
+  "risposta": "The models are about even in Arena. Their chat scores are identical at 1475. No clear winner emerges. Their overall ranks are close, 42 and 46 of 437.",
+  "dimensioni": "GLM-5.2 weighs 753.3 B, with 50.3 B active parameters, and its 4-bit download is about 458 GB. GLM-5.3-Flash weighs 321.3 B, with 24.7 B active parameters, and its 4-bit download is about 196 GB. Both models have open weights and are released under an MIT license.",
+  "velocita": "Both models exceed the memory limits of the listed home GPUs and CPUs. They do not fit on RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, or Ryzen AI Max+ 395 128 GB. Even the newest RTX 5090 or the Mac M4 Max with 128 GB RAM cannot load them in 4-bit mode.",
+  "gratisA": "GLM-5.2 can be used for free by downloading the open weights and running it at home under an MIT license. GLM-5.2 cannot be tried on FreeLLMArena’s Try & compare page.",
+  "gratisB": "GLM-5.3-Flash can be used for free by downloading the open weights and running it at home under an MIT license. GLM-5.3-Flash cannot be tried on FreeLLMArena’s Try & compare page.",
+  "sceglieA": "Pick GLM-5.2 if you need the larger model despite the same Arena performance. Its higher parameter count may suit tasks that benefit from size. Both require high-end hardware, so they are suited for users with access to large servers.",
+  "sceglieB": "Pick GLM-5.3-Flash if storage or download size is a concern. Its smaller footprint reduces bandwidth and disk usage while keeping the same score. Both require high-end hardware, so they are suited for users with access to large servers.",
+  "categorie": {
+    "Chat": "Both models receive a chat score of 1475, making them about even in the Arena chat category.",
+    "WebDev (coding)": "GLM-5.2 scores 1608 and GLM-5.3-Flash scores 1612 in coding, a difference that is still considered about even."
+  },
+  "scritto": "2026-12-31",
+  "aggiornato": "2026-12-31",
+  "scrittore": "groq",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "download and run at home · MIT license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1475,
+    "puntiB": 1475,
+    "dataArena": "2026-12-28"
+  }
+}
