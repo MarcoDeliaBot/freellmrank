@@ -1,0 +1,28 @@
+{
+ "nome": "2026-12-31-tencent-paper-youtu-vl-gui-a-compact-gui-only-agent-toward-high-perfor",
+ "titolo": "Tencent paper: Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+ "descr": "Tencent released Youtu‑VL‑GUI, an open‑source agent that interacts with computers using only screenshots, mouse, and keyboard.",
+ "tema": "Research",
+ "paragrafi": [
+  "Tencent released Youtu‑VL‑GUI, an open‑source agent that interacts with computers using only screenshots, mouse, and keyboard.",
+  "The model was fine‑tuned with supervised data and reinforcement learning on live desktops, then evaluated on three platforms.",
+  "On macOS it scored 75.0% on MacAgentBench and 89.6% on MacArena, leading other open‑source models in the test.",
+  "On Windows the agent achieved 67.5% on Windows Agent Arena, remaining competitive with models an order of magnitude larger.",
+  "For Ubuntu, Youtu‑VL‑GUI recorded a 56.1% score on the long‑horizon OSWorld2.1 benchmark, the highest among GUI‑only open‑source agents."
+ ],
+ "perche": [
+  "The results show that a compact, GUI‑only model can match or exceed much larger open‑source agents, lowering hardware requirements for end users. Developers of free or locally run AI tools can consider Youtu‑VL‑GUI as a viable option for building accessible desktop automation without relying on closed systems."
+ ],
+ "pubblicato": "2026-12-31",
+ "titoloFonte": "Tencent paper: Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+ "fonti": [
+  {
+   "nome": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.48633",
+   "titolo": "Tencent paper: Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "ufficiale": true,
+   "data": "2026-12-29"
+  }
+ ],
+ "frasiTolte": 2
+}
