@@ -1,0 +1,27 @@
+{
+ "nome": "2026-12-31-facebook-research-releases-stem-fission-a-state-of-the-art-audio-sourc",
+ "titolo": "Facebook Research releases Stem Fission, a state‑of‑the‑art audio source separation model",
+ "descr": "Stem Fission separates songs into vocals, bass, drums and other instruments, offering large and small versions for high quality or fast on‑device inference.",
+ "tema": "Research",
+ "paragrafi": [
+  "Facebook Research announced Stem Fission, an audio source separation model that splits a song into four stems: vocals, bass, drums and other instruments.",
+  "A dereverb‑v1‑Large variant isolates vocals and removes reverb, using 909 million parameters, 3.6 GB storage and 7 GB VRAM.",
+  "The large model runs about 40× slower than the small model but yields higher fidelity; the small model runs faster and fits on consumer hardware, making it suitable for on‑device use.",
+  "Installation requires Python 3.11+ and a GPU; the command‑line tool can separate full songs or individual stems, and weights are downloaded from Hugging Face on first use."
+ ],
+ "perche": [
+  "For users needing high‑quality stem extraction, Stem Fission provides a research‑grade solution that can run on a single GPU. The small model enables local processing on consumer machines, supporting privacy‑focused workflows without relying on cloud services."
+ ],
+ "pubblicato": "2026-12-31",
+ "titoloFonte": "facebookresearch/stem-fission: Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments.",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "titolo": "facebookresearch/stem-fission: Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments.",
+   "ufficiale": true,
+   "data": "2026-12-23"
+  }
+ ],
+ "frasiTolte": 1
+}
