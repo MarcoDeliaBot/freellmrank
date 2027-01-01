@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "GLM-5.3 (Max)",
+    "MiMo-V2.5-Pro"
+  ],
+  "descr": "GLM-5.3 ranks 33rd on Arena, ahead of MiMo-V2.5-Pro which is 61st.",
+  "risposta": "GLM-5.3 holds a real lead over MiMo-V2.5-Pro in Arena scores. Blind human voters prefer the zai model about 52% of the time in direct matches. The chat score difference of 16 points puts GLM-5.3 clearly ahead in overall preference.",
+  "dimensioni": "GLM-5.3 has a total size of 753.3 B with 50.2 B active parameters, requiring a 4-bit download of about 458 GB. MiMo-V2.5-Pro is larger at 1023.2 B total with 42.9 B active, and its 4-bit download is about 621 GB. Both models use open weights and an MIT license.",
+  "velocita": "Neither GLM-5.3 nor MiMo-V2.5-Pro fits fully on any listed home hardware configuration. Tests on RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB show that both models do not fit within the available memory for 4-bit inference at 8K context with 64 GB of system RAM for offload.",
+  "gratisA": "GLM-5.3 is available through a free API on OpenRouter. You can also download the weights to run it at home under an MIT license. It cannot be tried directly on the FreeLLMArena Try & compare page.",
+  "gratisB": "MiMo-V2.5-Pro is designed for home use, so you can download its weights and run them locally. It operates under an MIT license for free usage. This model is not available on the FreeLLMArena Try & compare page for direct testing.",
+  "sceglieA": "Choose GLM-5.3 if you need a larger active parameter count and access to a free API on OpenRouter. Its smaller total size also makes the general download lighter than its competitor.",
+  "sceglieB": "Pick MiMo-V2.5-Pro if you prefer a tool that is exclusively for local deployment without API dependencies. Its first appearance on Arena was earlier, in April 2026, compared to GLM-5.3 which arrived in August 2026.",
+  "categorie": {
+    "Chat": "GLM-5.3 scores 1482 in the chat category, making it rank 33 of 437 models. MiMo-V2.5-Pro trails with a score of 1466 and a rank of 61 of 437 models.",
+    "WebDev (coding)": "GLM-5.3 dominates the coding category with a score of 1620. MiMo-V2.5-Pro manages 1479 in the same category, leaving a significant gap for the xiaomi model."
+  },
+  "scritto": "2027-01-01",
+  "aggiornato": "2027-01-01",
+  "scrittore": "qwen",
+  "fatti": {
+    "leader": "GLM-5.3 (Max)",
+    "gratisA": "free API on OpenRouter · download and run at home · MIT license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1482,
+    "puntiB": 1466,
+    "dataArena": "2026-12-28"
+  }
+}

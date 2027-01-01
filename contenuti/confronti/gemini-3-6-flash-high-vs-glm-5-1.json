@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3.6 Flash (High)",
+    "GLM-5.1"
+  ],
+  "descr": "Gemini 3.6 Flash leads GLM-5.1 in Arena scores and speed.",
+  "risposta": "Gemini 3.6 Flash is the better model. It scored 1483 points compared with GLM-5.1's 1465. The blind vote favored Gemini about 53 % of the time. The gap of 18 points counts as a real lead.",
+  "dimensioni": "Gemini 3.6 Flash does not disclose its model size, and a download size is not provided. GLM-5.1 weighs 753.9 B overall, with 50.8 B active parameters, and requires roughly 458 GB to download in 4-bit format.",
+  "velocita": "Both models run only through an online service; neither fits on any listed home GPU or CPU configuration. Gemini 3.6 Flash is marked as online-only, and GLM-5.1 does not fit on any of the tested hardware.",
+  "gratisA": "Gemini 3.6 Flash can be accessed for free via Google’s Gemini API free tier. The model is proprietary but the API allows limited free usage.",
+  "gratisB": "GLM-5.1 is released under an MIT license and can be downloaded and run locally at no cost. Users must obtain the weights and run the model on their own hardware.",
+  "sceglieA": "Pick Gemini 3.6 Flash when you need higher overall chat quality and better coding performance according to Arena scores. It also offers a free API if you prefer not to manage hardware. The model is suited for users who favor a cloud-based solution.",
+  "sceglieB": "Choose GLM-5.1 if you prefer open weights and the ability to run the model entirely offline. The MIT license lets you modify and integrate the model freely. It is a good fit for developers who want full control over deployment.",
+  "categorie": {
+    "Chat": "In the Chat category Gemini 3.6 Flash leads with 1483 points against GLM-5.1's 1465. The margin reflects a modest but consistent preference for Gemini's responses.",
+    "WebDev (coding)": "For coding tasks Gemini 3.6 Flash also scores higher, 1538 versus 1509 for GLM-5.1. The advantage suggests better code generation and problem-solving ability."
+  },
+  "scritto": "2027-01-01",
+  "aggiornato": "2027-01-01",
+  "scrittore": "workers",
+  "fatti": {
+    "leader": "Gemini 3.6 Flash (High)",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1483,
+    "puntiB": 1465,
+    "dataArena": "2026-12-28"
+  }
+}
