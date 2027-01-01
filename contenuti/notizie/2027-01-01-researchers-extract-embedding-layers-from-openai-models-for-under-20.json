@@ -1,0 +1,34 @@
+{
+ "nome": "2027-01-01-researchers-extract-embedding-layers-from-openai-models-for-under-20",
+ "titolo": "Researchers extract embedding layers from OpenAI models for under $20",
+ "descr": "A new model‑stealing attack recovers projection matrices of Ada and Babbage, revealing hidden dimensions and costing less than $2,000 for larger models.",
+ "tema": "Research",
+ "paragrafi": [
+  "The technique recovers the embedding projection layer of a transformer model, given standard API access. It extracts the full projection matrix of OpenAI’s Ada and Babbage models for under $20 USD.",
+  "The authors also determine that Ada and Babbage have hidden dimensions of 1024 and 2048 respectively, and they estimate that stealing the entire matrix of gpt‑3.5‑turbo would cost under $2,000 in queries.",
+  "Distillation attacks work by issuing massive numbers of prompts, recording the replies, and training a rival model on that data. This new method shows a concrete, low‑cost way to do that against production services.",
+  "\"We introduce the first model‑stealing attack\" said Nicholas Carlini, lead author of the study."
+ ],
+ "perche": [
+  "The attack highlights that even modest query budgets can expose proprietary model internals, raising security concerns for API‑based services. Users of free or locally hosted models—such as Gemini 3.8 Flash or Qwen3.8‑Max, which rank among the top free chat models—avoid this risk by keeping the model off‑line, while paid API users must consider stronger defenses."
+ ],
+ "pubblicato": "2027-01-01",
+ "titoloFonte": "What Is a Distillation Attack? How It Works and Defenses",
+ "fonti": [
+  {
+   "nome": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+   "titolo": "What Is a Distillation Attack? How It Works and Defenses",
+   "ufficiale": false,
+   "data": "2027-01-01"
+  },
+  {
+   "nome": "arxiv.org",
+   "url": "https://arxiv.org/abs/2403.06634",
+   "titolo": "[2403.06634] Stealing Part of a Production Language Model",
+   "ufficiale": true,
+   "data": "2027-01-01"
+  }
+ ],
+ "frasiTolte": 1
+}

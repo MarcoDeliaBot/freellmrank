@@ -1,0 +1,28 @@
+{
+ "nome": "2027-01-01-claude-skill-unslop-dashboard-redesigns-raw-dashboards-into-polished-d",
+ "titolo": "Claude skill 'unslop-dashboard' redesigns raw dashboards into polished designs",
+ "descr": "Yasir Noori released unslop-dashboard, a Claude skill that refines vibecoded dashboards with consistent spacing, colors, icons, and typography.",
+ "tema": "Software",
+ "paragrafi": [
+  "Yasir Noori published unslop-dashboard on GitHub. It is a Claude skill that transforms vibecoded dashboards into designs that follow a unified visual language.",
+  "The skill processes one layer at a time: first it adjusts spacing, then applies a single color palette, followed by icons, typography, and small charts. It keeps original data, names, numbers, and dates unchanged.",
+  "Users clone the repository, copy the unslop-dashboard folder into the Claude skills directory, and upload a zipped version through the Claude app. The skill can be invoked with prompts such as “Unslop this dashboard.”",
+  "The repository includes a SKILL.md guide, component references, a CSS file with colors and type, and a charts.js file that renders three small charts without external dependencies.",
+  "The skill works best on product screens like dashboards, admin panels, and boards, but not on marketing pages. It uses Geist and Inter fonts, the free Hugeicons set, and is released under the MIT license."
+ ],
+ "perche": [
+  "The skill gives developers a fast way to apply professional styling to internal tools, saving time and ensuring visual consistency. Its MIT license lets anyone modify or redistribute the code, supporting the community’s focus on free and open tools."
+ ],
+ "pubblicato": "2027-01-01",
+ "titoloFonte": "yasirnoori/unslop-dashboard: A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+ "fonti": [
+  {
+   "nome": "GitHub trending",
+   "url": "https://github.com/yasirnoori/unslop-dashboard",
+   "titolo": "yasirnoori/unslop-dashboard: A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+   "ufficiale": false,
+   "data": "2026-12-31"
+  }
+ ],
+ "frasiTolte": 0
+}
