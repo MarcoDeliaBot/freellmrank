@@ -34888,6 +34888,18 @@
     "tipo": "News"
    },
    "data": "2027-01-01"
+  },
+  "/blog/news-2027-01-01-farrashaykar-not-just-x-anti-slop-and-humanizer-skill-for-every-medium.html": {
+   "post": {
+    "slug": "news-2027-01-01-farrashaykar-not-just-x-anti-slop-and-humanizer-skill-for-every-medium",
+    "titolo": "farrashaykar/not-just-x: Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Man",
+    "descr": "The open‑source tool detects AI‑generated habits, preserves facts and rewrites text in a human tone across English, Indonesian and several beta languages.",
+    "data": "2027-01-01",
+    "tema": "Software",
+    "corpo": "The repository farrashaykar/not-just-x provides an anti‑slop and humanizer skill that works on prose, captions, product pages, code comments and other developer text.\n\nIt includes 413 tests, covers 11 domains, 46 sub‑mediums and 185 language‑specific rules, achieving held‑out AUC 0.920 for Indonesian, 0.806 for English and 0.614 for Mandarin (beta).\n\nUsers can install via npm (npm install -g not-just-x), add it as a Claude Code plugin, invoke it as a GitHub Action, or copy the plain‑Markdown rules into any chat interface without Node.\n\nThe workflow kit content‑agent‑kit integrates the skill from brief to repurposing, ensuring fact guard and voice consistency throughout a content pipeline.\n\n## What it means for you\n\nThe tool gives developers a free, model‑agnostic way to improve output quality and keep factual accuracy, valuable for those using open‑source or locally hosted models. It also offers a low‑cost alternative to paid post‑processing services for creators who need consistent, human‑like text.\n\n## Sources\n\n- [farrashaykar/not-just-x: Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No](https://github.com/farrashaykar/not-just-x), GitHub trending, 28 Dec 2026\n\n<small>Written automatically from the sources above, then checked by our code: every number and name must appear in them, and no sentence may copy a source. Spotted a mistake? [Report it](/report?from=/blog/news-2027-01-01-farrashaykar-not-just-x-anti-slop-and-humanizer-skill-for-every-medium).</small>\n",
+    "tipo": "News"
+   },
+   "data": "2027-01-01"
   }
  },
  "ricostruzione": {
