@@ -1,0 +1,35 @@
+{
+ "nome": "2027-01-01-river-ai-open-sources-2-66-trillion-parameter-river-1-base-after-60-da",
+ "titolo": "River AI open-sources 2.66 trillion‑parameter River‑1‑Base after 60‑day build",
+ "descr": "River‑1‑Base, a 2.66 T‑parameter LLM, was trained in 60 days using 1.38 M GPU‑hours at a cost of about $7.5 M and released under an open‑weight license.",
+ "tema": "LLMs",
+ "paragrafi": [
+  "River AI, founded by three former xAI researchers, announced the open‑source release of River‑1‑Base on Dec 31 2026.",
+  "The model contains 2.66 trillion parameters and was trained in roughly 60 days by a four‑person team on NVIDIA GB300 GPUs.",
+  "Training consumed 1.38 million GPU‑hours, estimated at $7.5 million, and used about half the token count typical for competitive coding reasoning models.",
+  "River introduced two architectural tweaks: Engram conditional memory, accounting for just under one‑tenth of the parameters, and exclusive self‑attention to reduce hardware usage.",
+  "The code and model weights are hosted on Hugging Face; the open‑weight license requires downstream models to retain the \"River\" name."
+ ],
+ "perche": [
+  "For developers seeking free, large‑scale LLMs, River‑1‑Base offers a high‑parameter baseline that can be fine‑tuned without licensing fees. Its relatively low training cost and open‑weight terms may encourage more experimentation with frontier models in research and hobbyist projects."
+ ],
+ "pubblicato": "2027-01-01",
+ "titoloFonte": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+ "fonti": [
+  {
+   "nome": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+   "titolo": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+   "ufficiale": false,
+   "data": "2027-01-01"
+  },
+  {
+   "nome": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "titolo": "Grok 5 and River-1-Base",
+   "ufficiale": false,
+   "data": "2026-12-31"
+  }
+ ],
+ "frasiTolte": 0
+}
