@@ -1,0 +1,31 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3 Flash",
+    "GLM-5.3-Flash"
+  ],
+  "descr": "Gemini 3 Flash and GLM-5.3-Flash are about even on Arena, with GLM-5.3-Flash ahead in WebDev.",
+  "risposta": "Gemini 3 Flash and GLM-5.3-Flash are about even in general chat performance. Their Arena scores differ by only 2 points, making them statistically similar in blind human voting. However, GLM-5.3-Flash performs significantly better in web development tasks.",
+  "dimensioni": "Google has not made the size of Gemini 3 Flash public. GLM-5.3-Flash is a 321.3 B parameter model with 24.7 B active parameters. The 4-bit download for GLM-5.3-Flash is about 196 GB.",
+  "velocita": "Neither model fits fully on a single home machine according to the provided hardware estimates. Gemini 3 Flash is listed as online-only for all tested systems, including the RTX 3090, RTX 4090, RTX 5090, RX 7900 XTX, Mac M4 Max 128 GB, and Ryzen AI Max+ 395 128 GB. GLM-5.3-Flash also does not fit on any of these machines.",
+  "gratisA": "You can use Gemini 3 Flash for free through the free API tier from Google. It operates under a proprietary license. You cannot try it directly on the FreeLLMArena Try & compare page.",
+  "gratisB": "You can download and run GLM-5.3-Flash at home under an MIT license. The model has open weights. You cannot try it directly on the FreeLLMArena Try & compare page.",
+  "sceglieA": "Pick Gemini 3 Flash if you prefer using a managed API service from Google. It is suitable for users who want to avoid local hardware requirements.",
+  "sceglieB": "Pick GLM-5.3-Flash if you need strong coding capabilities for web development. It is also the right choice if you want to run an open-weight model locally.",
+  "categorie": {
+    "Chat": "The chat scores are 1473 for Gemini 3 Flash and 1475 for GLM-5.3-Flash. This difference is small enough that they are considered about even in this category.",
+    "WebDev (coding)": "GLM-5.3-Flash leads in web development with a score of 1612 compared to 1440 for Gemini 3 Flash. The zai model shows a clear advantage in coding tasks.",
+    "Vision": "Both models score nearly identically in vision tasks, with 1272 for Gemini 3 Flash and 1275 for GLM-5.3-Flash. They are considered about even in this category."
+  },
+  "scritto": "2027-01-02",
+  "aggiornato": "2027-01-02",
+  "scrittore": "qwen",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1473,
+    "puntiB": 1475,
+    "dataArena": "2026-12-28"
+  }
+}

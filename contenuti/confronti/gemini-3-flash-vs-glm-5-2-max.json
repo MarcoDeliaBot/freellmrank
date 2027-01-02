@@ -1,0 +1,30 @@
+{
+  "versione": 2,
+  "coppia": [
+    "Gemini 3 Flash",
+    "GLM-5.2 (Max)"
+  ],
+  "descr": "Gemini 3 Flash and GLM-5.2 are about even in chat, but GLM-5.2 leads in coding.",
+  "risposta": "Gemini 3 Flash and GLM-5.2 are statistically tied in chat quality. The scores are 1473 and 1475 respectively. In a blind vote, each model wins roughly half the time. The difference is too small to declare a clear winner in general conversation.",
+  "dimensioni": "GLM-5.2 is a massive model with 753.3 B total parameters and 50.3 B active parameters. The 4-bit download requires about 458 GB of storage space. Google has not made the size of Gemini 3 Flash public. This lack of transparency makes direct size comparison impossible.",
+  "velocita": "Neither model fits on any listed home hardware configuration. Gemini 3 Flash is proprietary and only available online. GLM-5.2 is too large for the tested machines, including those with 128 GB of RAM. You cannot run either model locally on the specified home setups.",
+  "gratisA": "You access Gemini 3 Flash through the free Google API tier. It uses a proprietary license from Google. You cannot download the weights to run it on your own computer. The service is available via the Gemini API free tier for developers.",
+  "gratisB": "GLM-5.2 has open weights under an MIT license. You can download the model and run it at home if you have sufficient hardware. The file size is large, requiring about 458 GB for the 4-bit version. This makes it a heavy project for local deployment.",
+  "sceglieA": "Choose Gemini 3 Flash if you want easy online access without managing hardware. It is good for quick tasks via the free API. You avoid the complexity of downloading large files.",
+  "sceglieB": "Pick GLM-5.2 if you need strong coding performance. It scores significantly higher in web development tasks. Use it if you have the storage and compute power to host it locally.",
+  "categorie": {
+    "Chat": "The chat scores are nearly identical at 1473 and 1475. Users find both models equally capable in general conversation. The blind votes show no clear preference for either side.",
+    "WebDev (coding)": "GLM-5.2 leads this category with a score of 1608. Gemini 3 Flash scores 1440 in coding tasks. This gap suggests GLM-5.2 is more effective for software development work."
+  },
+  "scritto": "2027-01-02",
+  "aggiornato": "2027-01-02",
+  "scrittore": "qwen",
+  "fatti": {
+    "leader": "even",
+    "gratisA": "free API from Google (Gemini API free tier) · Proprietary license",
+    "gratisB": "download and run at home · MIT license",
+    "puntiA": 1473,
+    "puntiB": 1475,
+    "dataArena": "2026-12-28"
+  }
+}
